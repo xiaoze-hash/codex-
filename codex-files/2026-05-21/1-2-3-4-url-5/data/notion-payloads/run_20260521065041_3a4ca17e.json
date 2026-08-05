@@ -1,0 +1,81 @@
+{
+  "generatedAt": "2026-05-21T06:50:42.661Z",
+  "taskId": "task_20260521064558_42c974aa",
+  "runId": "run_20260521065041_3a4ca17e",
+  "status": "pending_review",
+  "requirement": {
+    "topic": "模型判断测试",
+    "keywords": [
+      "帐篷",
+      "山地",
+      "自然光",
+      "家庭露营"
+    ],
+    "style": "真实照片、明亮、干净、适合内容封面",
+    "avoid": [
+      "低清晰度",
+      "水印",
+      "过度摆拍"
+    ],
+    "imageCount": 2,
+    "orientation": "vertical",
+    "modelJudgeEnabled": true,
+    "modelMinScore": 70,
+    "modelJudgePrompt": "判断图片是否符合主题、方向和清晰度，低于通过分不要上传。",
+    "sources": [
+      "demo"
+    ],
+    "manualUrls": [],
+    "reviewNote": "优先选择画面干净、有自然光、主体明确的图片。"
+  },
+  "images": [
+    {
+      "title": "模型判断测试候选 1",
+      "source": "demo",
+      "sourcePage": "https://picsum.photos/",
+      "originalUrl": "https://picsum.photos/seed/%E6%A8%A1%E5%9E%8B%E5%88%A4%E6%96%AD%E6%B5%8B%E8%AF%95-%E5%B8%90%E7%AF%B7-%E5%B1%B1%E5%9C%B0-%E8%87%AA%E7%84%B6%E5%85%89-%E5%AE%B6%E5%BA%AD%E9%9C%B2%E8%90%A5-1/900/1200",
+      "normalizedUrl": "https://picsum.photos/seed/%E6%A8%A1%E5%9E%8B%E5%88%A4%E6%96%AD%E6%B5%8B%E8%AF%95-%E5%B8%90%E7%AF%B7-%E5%B1%B1%E5%9C%B0-%E8%87%AA%E7%84%B6%E5%85%89-%E5%AE%B6%E5%BA%AD%E9%9C%B2%E8%90%A5-1/900/1200",
+      "transferUrl": "/storage/084973eb8de8e5f5891a632528f04157869ae21c39541f927355d2bbeccc6ee4.jpg",
+      "hash": "084973eb8de8e5f5891a632528f04157869ae21c39541f927355d2bbeccc6ee4",
+      "width": 900,
+      "height": 1200,
+      "bytes": 172300,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 91,
+        "minScore": 70,
+        "reasons": [
+          "标题或链接与本次主题匹配",
+          "图片方向符合要求",
+          "图片尺寸适合转存和复核"
+        ],
+        "prompt": "判断图片是否符合主题、方向和清晰度，低于通过分不要上传。"
+      }
+    },
+    {
+      "title": "模型判断测试候选 2",
+      "source": "demo",
+      "sourcePage": "https://picsum.photos/",
+      "originalUrl": "https://picsum.photos/seed/%E6%A8%A1%E5%9E%8B%E5%88%A4%E6%96%AD%E6%B5%8B%E8%AF%95-%E5%B8%90%E7%AF%B7-%E5%B1%B1%E5%9C%B0-%E8%87%AA%E7%84%B6%E5%85%89-%E5%AE%B6%E5%BA%AD%E9%9C%B2%E8%90%A5-2/900/1200",
+      "normalizedUrl": "https://picsum.photos/seed/%E6%A8%A1%E5%9E%8B%E5%88%A4%E6%96%AD%E6%B5%8B%E8%AF%95-%E5%B8%90%E7%AF%B7-%E5%B1%B1%E5%9C%B0-%E8%87%AA%E7%84%B6%E5%85%89-%E5%AE%B6%E5%BA%AD%E9%9C%B2%E8%90%A5-2/900/1200",
+      "transferUrl": "/storage/bd99f5e522e0fd55f17213f16c2c32ec931e352f3100d8bcf315f705c08d2a6a.jpg",
+      "hash": "bd99f5e522e0fd55f17213f16c2c32ec931e352f3100d8bcf315f705c08d2a6a",
+      "width": 900,
+      "height": 1200,
+      "bytes": 206335,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 91,
+        "minScore": 70,
+        "reasons": [
+          "标题或链接与本次主题匹配",
+          "图片方向符合要求",
+          "图片尺寸适合转存和复核"
+        ],
+        "prompt": "判断图片是否符合主题、方向和清晰度，低于通过分不要上传。"
+      }
+    }
+  ]
+}

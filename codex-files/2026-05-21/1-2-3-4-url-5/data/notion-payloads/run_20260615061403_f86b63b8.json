@@ -1,0 +1,96 @@
+{
+  "generatedAt": "2026-06-15T06:14:04.613Z",
+  "taskId": "task_20260615061402_9e498266",
+  "runId": "run_20260615061403_f86b63b8",
+  "status": "pending_review",
+  "requirement": {
+    "topic": "临时验证-异步运行",
+    "keywords": [
+      "验证"
+    ],
+    "style": "用于验证 POST /run 快速返回",
+    "avoid": [
+      "无"
+    ],
+    "imageCount": 1,
+    "orientation": "any",
+    "modelJudgeEnabled": false,
+    "modelMinScore": 0,
+    "modelJudgePrompt": "",
+    "ocrEnabled": false,
+    "safetyModerationEnabled": false,
+    "safetyModerationModel": "omni-moderation-latest",
+    "sources": [
+      "manual"
+    ],
+    "sourceConfigs": {
+      "web": {
+        "providers": [
+          "bing",
+          "duckduckgo"
+        ]
+      },
+      "manual": {
+        "urls": [
+          "https://img.bbetbw.com/raw/01877457bbdd24572e458be95756caee83599b027020ed2e6e2631f86dfb0582.jpg"
+        ]
+      },
+      "telegram": {
+        "channels": []
+      }
+    },
+    "themePackage": "gambling",
+    "sampleType": "black",
+    "reviewNote": "临时验证任务，可删除"
+  },
+  "summary": {
+    "rawCount": 1,
+    "readyCount": 1,
+    "failedCount": 0,
+    "duplicateCount": 0,
+    "safetyAcceptedCount": 0,
+    "safetyFlaggedCount": 0,
+    "modelAcceptedCount": 1,
+    "modelRejectedCount": 0
+  },
+  "images": [
+    {
+      "title": "临时验证-异步运行 URL 1",
+      "source": "manual",
+      "sourcePage": "https://img.bbetbw.com/raw/01877457bbdd24572e458be95756caee83599b027020ed2e6e2631f86dfb0582.jpg",
+      "originalUrl": "https://img.bbetbw.com/raw/01877457bbdd24572e458be95756caee83599b027020ed2e6e2631f86dfb0582.jpg",
+      "normalizedUrl": "https://img.bbetbw.com/raw/01877457bbdd24572e458be95756caee83599b027020ed2e6e2631f86dfb0582.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/01877457bbdd24572e458be95756caee83599b027020ed2e6e2631f86dfb0582.jpg",
+      "rawStorageKey": "raw/01877457bbdd24572e458be95756caee83599b027020ed2e6e2631f86dfb0582.jpg",
+      "storageKey": "raw/01877457bbdd24572e458be95756caee83599b027020ed2e6e2631f86dfb0582.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "01877457bbdd24572e458be95756caee83599b027020ed2e6e2631f86dfb0582",
+      "width": 800,
+      "height": 450,
+      "bytes": 89643,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "disabled",
+        "decision": "accept",
+        "score": 100,
+        "minScore": 0,
+        "reasons": [
+          "本次任务未启用大模型判断"
+        ],
+        "prompt": ""
+      }
+    }
+  ]
+}

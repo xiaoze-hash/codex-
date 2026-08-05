@@ -1,0 +1,30 @@
+{
+  "updated_at": "2026-07-22T06:54:00.514Z",
+  "endpoint": "http://local-proxy/v1/messages",
+  "selected_types": [
+    "text",
+    "image",
+    "video",
+    "document"
+  ],
+  "selected_queues": [],
+  "selected_models": [
+    "codex/gpt-5.6-sol",
+    "claude-sonnet-5",
+    "gemini-3.1-pro-preview",
+    "deepseek/deepseek-v4-pro",
+    "qwen/qwen3.7-max",
+    "moonshotai/kimi-k2.6"
+  ],
+  "total_scope": 6492,
+  "already_complete": 6451,
+  "pending_at_start": 41,
+  "completed_this_run": 41,
+  "remaining": 0,
+  "rate_per_minute": 10.81,
+  "eta_minutes": 0,
+  "status_counts": {
+    "completed": 41
+  },
+  "stopping": false
+}

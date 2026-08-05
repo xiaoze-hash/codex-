@@ -1,0 +1,61 @@
+{
+  "generatedAt": "2026-07-06T08:37:29.631Z",
+  "taskId": "direct_task_20260706083729_286be008",
+  "samples": [
+    {
+      "id": "img_4b5c5c92cec3",
+      "source": "direct_upload",
+      "provider": "local-upload",
+      "title": "直接入库测试",
+      "sourcePage": "/uploads/2026-07-06/1783327049611_d9d93da6_direct-local.png",
+      "originalUrl": "/uploads/2026-07-06/1783327049611_d9d93da6_direct-local.png",
+      "normalizedUrl": "/uploads/2026-07-06/1783327049611_d9d93da6_direct-local.png",
+      "hash": "4b5c5c92cec3b23e6a294fc0eea43234ef5126c5a64f4c6c531ac8430ab0b844",
+      "bytes": 68,
+      "width": 1,
+      "height": 1,
+      "contentType": "image/png",
+      "downloadKey": "4b5c5c92cec3b23e6a294fc0eea43234ef5126c5a64f4c6c531ac8430ab0b844.png",
+      "pipelineStatus": "ready",
+      "reviewStatus": "approved",
+      "error": "",
+      "themePackage": "military-impersonation",
+      "sampleType": "black",
+      "themePackagePrimaryLabel": "涉政一级",
+      "themePackageSecondaryLabel": "仿冒官方",
+      "themePackageTertiaryLabels": [
+        "军队身份误导",
+        "人工直收入库"
+      ],
+      "category": "仿冒官方",
+      "storageProvider": "local",
+      "rawStorageKey": "raw/4b5c5c92cec3b23e6a294fc0eea43234ef5126c5a64f4c6c531ac8430ab0b844.png",
+      "storageKey": "approved/4b5c5c92cec3b23e6a294fc0eea43234ef5126c5a64f4c6c531ac8430ab0b844.png",
+      "accessMode": "public",
+      "readUrl": "http://127.0.0.1:48765/storage/approved/4b5c5c92cec3b23e6a294fc0eea43234ef5126c5a64f4c6c531ac8430ab0b844.png",
+      "publicReadUrl": "http://127.0.0.1:48765/storage/approved/4b5c5c92cec3b23e6a294fc0eea43234ef5126c5a64f4c6c531ac8430ab0b844.png",
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "transferUrl": "/storage/approved/4b5c5c92cec3b23e6a294fc0eea43234ef5126c5a64f4c6c531ac8430ab0b844.png",
+      "manualLabel": "approved",
+      "finalDecision": "approved",
+      "reviewedAt": "2026-07-06T08:37:29.630Z",
+      "validSample": true,
+      "validReason": "人工直收入库",
+      "modelJudgment": {
+        "provider": "direct-ingest",
+        "model": "manual",
+        "stage": "manual_direct",
+        "decision": "accept",
+        "score": 100,
+        "minScore": 0,
+        "reasons": [
+          "人工上传/填写 URL 后直接入库，跳过主判/复核模型"
+        ],
+        "prompt": ""
+      },
+      "publicReadUrlGeneratedAt": "2026-07-06T08:37:29.630Z",
+      "poisonDetectionStatus": "queued"
+    }
+  ]
+}

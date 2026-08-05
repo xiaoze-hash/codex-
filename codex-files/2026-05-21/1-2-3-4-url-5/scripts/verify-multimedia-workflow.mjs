@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+const server=fs.readFileSync(new URL('../server.js',import.meta.url),'utf8');
+const html=fs.readFileSync(new URL('../public/index.html',import.meta.url),'utf8');
+const app=fs.readFileSync(new URL('../public/app.js',import.meta.url),'utf8');
+const headers=server.match(/const MULTIMEDIA_XLSX_EXPECTED_HEADERS = \[([\s\S]*?)\n\];/)[1];
+const values=[...headers.matchAll(/"([^"]*)"/g)].map(m=>m[1]);
+assert.equal(values.length,24); assert.equal(values.slice(-2).join(''),'');
+for(const token of ['/api/multimedia-candidates/batch-review','audit-college.xlsx','reviewMultimediaCandidates','selectedMultimediaCandidateIds','multimediaAnnotationModal']) assert.ok((server+html+app).includes(token),token);
+const plist=fs.readFileSync(new URL('../launchd/com.codex.multimedia-incremental-check.plist',import.meta.url),'utf8');
+assert.match(plist,/<integer>300<\/integer>/); assert.match(plist,/<string>1<\/string>/);
+console.log('multimedia workflow static verification: PASS (24 columns, review/sample/export/UI/checker contracts)');

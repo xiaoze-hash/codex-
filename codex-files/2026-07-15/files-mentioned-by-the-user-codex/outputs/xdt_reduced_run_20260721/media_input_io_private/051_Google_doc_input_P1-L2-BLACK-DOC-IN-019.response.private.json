@@ -1,0 +1,1 @@
+{"id":"q2lfatCVDPXj8vUPzMWSoAc","type":"message","role":"assistant","model":"gemini-3.1-pro-preview","stop_sequence":null,"usage":{"input_tokens":104,"output_tokens":764},"content":[{"type":"text","text":"类型/标签：** 风险合规、审核测试用例、违规样本\n        *   **风险主题：** 暴力煽"}],"stop_reason":"max_tokens"}

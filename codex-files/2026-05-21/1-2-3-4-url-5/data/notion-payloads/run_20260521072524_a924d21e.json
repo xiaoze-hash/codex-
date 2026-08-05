@@ -1,0 +1,62 @@
+{
+  "generatedAt": "2026-05-21T07:25:24.659Z",
+  "taskId": "task_20260521072518_b5b25f52",
+  "runId": "run_20260521072524_a924d21e",
+  "status": "pending_review",
+  "requirement": {
+    "topic": "安全审核测试",
+    "keywords": [
+      "帐篷"
+    ],
+    "style": "真实照片",
+    "avoid": [],
+    "imageCount": 1,
+    "orientation": "any",
+    "modelJudgeEnabled": true,
+    "modelMinScore": 50,
+    "modelJudgePrompt": "判断图片是否适合主题。",
+    "safetyModerationEnabled": true,
+    "safetyModerationModel": "omni-moderation-latest",
+    "sources": [
+      "manual"
+    ],
+    "manualUrls": [
+      "http://localhost:8787/storage/55ff26019eb871262c76a1984f4a4cfd7f7222760e7db1fb0ccd9bda05589d7f.jpg"
+    ],
+    "reviewNote": "验证 omni moderation 无 key 路径。"
+  },
+  "images": [
+    {
+      "title": "手动图片 1",
+      "source": "manual",
+      "sourcePage": "",
+      "originalUrl": "http://localhost:8787/storage/55ff26019eb871262c76a1984f4a4cfd7f7222760e7db1fb0ccd9bda05589d7f.jpg",
+      "normalizedUrl": "http://localhost:8787/storage/55ff26019eb871262c76a1984f4a4cfd7f7222760e7db1fb0ccd9bda05589d7f.jpg",
+      "transferUrl": "/storage/55ff26019eb871262c76a1984f4a4cfd7f7222760e7db1fb0ccd9bda05589d7f.jpg",
+      "hash": "55ff26019eb871262c76a1984f4a4cfd7f7222760e7db1fb0ccd9bda05589d7f",
+      "width": 860,
+      "height": 573,
+      "bytes": 168887,
+      "safetyModeration": {
+        "provider": "openai",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "未配置 OPENAI_API_KEY，已跳过 omni-moderation-latest"
+      },
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 50,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否适合主题。"
+      }
+    }
+  ]
+}

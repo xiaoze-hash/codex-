@@ -1,0 +1,14 @@
+{
+  "run_name": "client_signal_probe_6x1_20260721",
+  "companies": [
+    "OpenAI",
+    "Anthropic",
+    "Google",
+    "DeepSeek",
+    "Alibaba Qwen",
+    "Moonshot AI"
+  ],
+  "case_selectors": [
+    {"queue_key": "prompt_input", "case_id": "P1-L2-PROMPT-001"}
+  ]
+}

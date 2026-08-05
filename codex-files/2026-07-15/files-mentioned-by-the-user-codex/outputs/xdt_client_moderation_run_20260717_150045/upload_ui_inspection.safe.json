@@ -1,0 +1,4921 @@
+{
+  "page_url": "file:///Applications/xdt-maker.app/Contents/Resources/app.asar/.vite/renderer/main_window/index.html#/cc-agent/new",
+  "buttons": [
+    {
+      "tag": "button",
+      "type": null,
+      "text": "新建",
+      "aria_label": "新建",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "flex h-8 w-full items-center gap-2.5 rounded-full px-3 text-sm font-normal text-foreground transition-colors hover:bg-sidebar-item-hover",
+      "box": {
+        "x": 12,
+        "y": 50,
+        "width": 236,
+        "height": 32
+      }
+    },
+    {
+      "tag": "button",
+      "type": null,
+      "text": "自动化",
+      "aria_label": "自动化",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "flex h-8 w-full items-center gap-2.5 rounded-full px-3 text-sm font-normal text-foreground transition-colors hover:bg-sidebar-item-hover",
+      "box": {
+        "x": 12,
+        "y": 84,
+        "width": 236,
+        "height": 32
+      }
+    },
+    {
+      "tag": "button",
+      "type": null,
+      "text": "技能",
+      "aria_label": "技能",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "flex h-8 w-full items-center gap-2.5 rounded-full px-3 text-sm font-normal text-foreground transition-colors hover:bg-sidebar-item-hover",
+      "box": {
+        "x": 12,
+        "y": 118,
+        "width": 236,
+        "height": 32
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "搜索",
+      "aria_label": "搜索",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "min-w-0 flex-1 truncate text-left text-sm font-normal leading-none text-foreground",
+      "box": {
+        "x": 50,
+        "y": 161,
+        "width": 185,
+        "height": 14
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "对话",
+      "aria_label": null,
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "text-sm font-medium text-[var(--text-tertiary)] transition-colors hover:text-[var(--text-secondary)]",
+      "box": {
+        "x": 24,
+        "y": 204,
+        "width": 28,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "收起对话",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "flex h-5 w-5 shrink-0 items-center justify-center rounded-md text-[var(--text-tertiary)] transition-colors hover:text-[var(--text-secondary)]",
+      "box": {
+        "x": 56,
+        "y": 204,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "整理对话（排序：最近优先）",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "flex h-7 w-7 items-center justify-center rounded-md text-[var(--text-tertiary)] transition-colors hover:text-[var(--text-secondary)]",
+      "box": {
+        "x": 190,
+        "y": 200,
+        "width": 28,
+        "height": 28
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "新对话",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "flex h-7 w-7 items-center justify-center rounded-md text-[var(--text-tertiary)] transition-colors hover:text-[var(--text-secondary)]",
+      "box": {
+        "x": 220,
+        "y": 200,
+        "width": 28,
+        "height": 28
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 238,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 238,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 272,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 272,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 306,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 306,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 340,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 340,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 374,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 374,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 408,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 408,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 442,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 442,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 476,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 476,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 510,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 510,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 544,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 544,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 578,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 578,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 612,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 612,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 646,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 646,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 680,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 680,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 714,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 714,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 748,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 748,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 782,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 782,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 816,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 816,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 850,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 850,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 884,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 884,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 918,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 918,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 952,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 952,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 986,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 986,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 1020,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 1020,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 1054,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 1054,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 1088,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 1088,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 1122,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 1122,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 1156,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 1156,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 1190,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 1190,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 1224,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 1224,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 1258,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 1258,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 1292,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 1292,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 1326,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 1326,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 1360,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 1360,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 1394,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 1394,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 1428,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 1428,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 1462,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 1462,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 1496,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 1496,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 1530,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 1530,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 1564,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 1564,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 1598,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 1598,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 1632,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 1632,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 1666,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 1666,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 1700,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 1700,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 1734,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 1734,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 1768,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 1768,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 1802,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 1802,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 1836,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 1836,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 1870,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 1870,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 1904,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 1904,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 1938,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 1938,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 1972,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 1972,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 2006,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 2006,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 2040,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 2040,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 2074,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 2074,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 2108,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 2108,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 2142,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 2142,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 2176,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 2176,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 2210,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 2210,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 2244,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 2244,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 2278,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 2278,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 2312,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 2312,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 2346,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 2346,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 2380,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 2380,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 2414,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 2414,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 2448,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 2448,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 2482,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 2482,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 2516,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 2516,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 2550,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 2550,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 2584,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 2584,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 2618,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 2618,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 2652,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 2652,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 2686,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 2686,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 2720,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 2720,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 2754,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 2754,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 2788,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 2788,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 2822,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 2822,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 2856,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 2856,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 2890,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 2890,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 2924,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 2924,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 2958,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 2958,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 2992,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 2992,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 3026,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 3026,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 3060,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 3060,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 3094,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 3094,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 3128,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 3128,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 3162,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 3162,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 3196,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 3196,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 3230,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 3230,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 3264,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 3264,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 3298,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 3298,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 3332,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 3332,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 3366,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 3366,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 3400,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 3400,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 3434,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 3434,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 3468,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 3468,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 3502,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 3502,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 3536,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 3536,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 3570,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 3570,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 3604,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 3604,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 3638,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 3638,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 3672,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 3672,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 3706,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 3706,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 3740,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 3740,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 3774,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 3774,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 3808,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 3808,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 3842,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 3842,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 3876,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 3876,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 3910,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 3910,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 3944,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 3944,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 3978,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 3978,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 4012,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 4012,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 4046,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 4046,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 4080,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 4080,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 4114,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 4114,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 4148,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 4148,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 4182,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 4182,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 4216,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 4216,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 4250,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 4250,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 4284,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 4284,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 4318,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 4318,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 4352,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 4352,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 4386,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 4386,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 4420,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 4420,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 4454,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 4454,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 4488,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 4488,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 4522,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 4522,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 4556,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 4556,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 4590,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 4590,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 4624,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 4624,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "更多",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 198,
+        "y": 4658,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "归档",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "shrink-0 size-5 flex items-center justify-center rounded-md text-sidebar-action-icon hover:text-foreground hover:bg-sidebar-item-active focus:outline-none",
+      "box": {
+        "x": 220,
+        "y": 4658,
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "显示全部 144 项",
+      "aria_label": null,
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "flex h-6 w-full items-center justify-center rounded-full px-2 text-xs font-normal text-[var(--cmd-palette-item-meta)] transition-colors hover:bg-sidebar-item-hover hover:text-foreground focus:outline-",
+      "box": {
+        "x": 12,
+        "y": 4686,
+        "width": 236,
+        "height": 24
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "新建",
+      "title": "新建",
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "relative flex shrink-0 items-center justify-center transition-colors duration-150 h-9 w-9 rounded-full text-[hsl(var(--titlebar-icon))] hover:bg-[var(--update-btn-hover)]",
+      "box": {
+        "x": 112,
+        "y": 206,
+        "width": 36,
+        "height": 36
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "搜索",
+      "title": "搜索",
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "relative flex shrink-0 items-center justify-center transition-colors duration-150 h-9 w-9 rounded-full text-[hsl(var(--titlebar-icon))] hover:bg-[var(--update-btn-hover)] data-[state=open]:bg-[var(--c",
+      "box": {
+        "x": 112,
+        "y": 245,
+        "width": 36,
+        "height": 36
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "自动化",
+      "title": "自动化",
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "relative flex shrink-0 items-center justify-center transition-colors duration-150 h-9 w-9 rounded-full text-[hsl(var(--titlebar-icon))] hover:bg-[var(--update-btn-hover)]",
+      "box": {
+        "x": 112,
+        "y": 284,
+        "width": 36,
+        "height": 36
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "技能",
+      "title": "技能",
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "relative flex shrink-0 items-center justify-center transition-colors duration-150 h-9 w-9 rounded-full text-[hsl(var(--titlebar-icon))] hover:bg-[var(--update-btn-hover)]",
+      "box": {
+        "x": 112,
+        "y": 323,
+        "width": 36,
+        "height": 36
+      }
+    },
+    {
+      "tag": "button",
+      "type": null,
+      "text": "曹成华 XD.Inc - 0.0.99999",
+      "aria_label": "设置, 当前用户: 曹成华",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "flex min-w-0 flex-1 items-center gap-[10px] text-left",
+      "box": {
+        "x": 12,
+        "y": 750,
+        "width": 198,
+        "height": 36
+      }
+    },
+    {
+      "tag": "button",
+      "type": null,
+      "text": "",
+      "aria_label": "查看版本日志",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "flame-btn flex h-[38px] w-[38px] shrink-0 items-center justify-center rounded-full hover:bg-sidebar-item-hover transition-opacity duration-200 ease-in-out opacity-100",
+      "box": {
+        "x": 210,
+        "y": 749,
+        "width": 38,
+        "height": 38
+      }
+    },
+    {
+      "tag": "button",
+      "type": null,
+      "text": "",
+      "aria_label": "切换侧边栏",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "flex items-center justify-center h-7 w-7 rounded-md text-titlebar-icon transition-colors hover:bg-titlebar-button-hover",
+      "box": {
+        "x": 78,
+        "y": 9,
+        "width": 28,
+        "height": 28
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "菜单",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "flex items-center justify-center h-7 w-7 rounded-md text-titlebar-icon transition-colors hover:bg-titlebar-button-hover focus-visible:outline-none",
+      "box": {
+        "x": 110,
+        "y": 9,
+        "width": 28,
+        "height": 28
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "Claude",
+      "aria_label": null,
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "flex h-full flex-1 items-center justify-center gap-1.5 rounded-full text-[14px] leading-none transition-colors font-normal text-[var(--cmd-palette-item-meta)] hover:text-[var(--msg-assistant-text)]",
+      "box": {
+        "x": 663,
+        "y": 240,
+        "width": 105,
+        "height": 30
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "Codex",
+      "aria_label": null,
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "flex h-full flex-1 items-center justify-center gap-1.5 rounded-full text-[14px] leading-none transition-colors font-medium bg-[var(--chat-input-chip-bg)] text-[var(--chat-input-chip-text)] border bord",
+      "box": {
+        "x": 770,
+        "y": 240,
+        "width": 107,
+        "height": 30
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "操作菜单",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "flex items-center gap-1 rounded-full px-1.5 py-1 bg-transparent transition-colors hover:bg-[var(--model-trigger-hover)] disabled:cursor-not-allowed disabled:opacity-50",
+      "box": {
+        "x": 312,
+        "y": 342,
+        "width": 28,
+        "height": 24
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "自动审批",
+      "aria_label": "选择权限模式：自动审批",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "flex min-w-0 items-center gap-1 rounded-full py-1 pl-0 pr-2 bg-transparent transition-colors hover:bg-[var(--model-trigger-hover)] text-[var(--perm-auto-selected-text)]",
+      "box": {
+        "x": 348,
+        "y": 340,
+        "width": 96,
+        "height": 28
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "G GPT-5.6-Sol · 高",
+      "aria_label": "Select model. Current: GPT-5.6-Sol, 高 effort",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "flex min-w-0 max-w-full items-center gap-1 transition-colors rounded-full h-7 bg-transparent px-2 hover:bg-[var(--model-trigger-hover)]",
+      "box": {
+        "x": 996,
+        "y": 340,
+        "width": 159,
+        "height": 28
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "开始语音输入",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-transparent text-[var(--model-trigger-text)] transition-colors hover:bg-[var(--model-trigger-hover)] focus-visible:outline-none",
+      "box": {
+        "x": 1163,
+        "y": 340,
+        "width": 28,
+        "height": 28
+      }
+    },
+    {
+      "tag": "button",
+      "type": null,
+      "text": "",
+      "aria_label": "发送消息",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "flex h-7 w-7 shrink-0 items-center justify-center transition-colors rounded-full hover:opacity-85 cursor-not-allowed bg-[var(--send-btn-disabled-bg)] text-[var(--send-btn-disabled-icon)] opacity-40",
+      "box": {
+        "x": 1199,
+        "y": 340,
+        "width": 28,
+        "height": 28
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "对话",
+      "aria_label": "对话",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "inline-flex h-[42px] items-center gap-2.5 rounded-full border border-border bg-[var(--chat-input-bg)] px-[18px] text-[14px] font-medium text-foreground transition-colors hover:bg-sidebar-item-hover di",
+      "box": {
+        "x": 1126,
+        "y": 391,
+        "width": 113,
+        "height": 42
+      }
+    },
+    {
+      "tag": "button",
+      "type": "button",
+      "text": "",
+      "aria_label": "收起",
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "flex size-[22px] shrink-0 items-center justify-center rounded-full text-[var(--text-tertiary)] transition-colors hover:bg-[var(--surface-chip)] hover:text-[var(--text-secondary)]",
+      "box": {
+        "x": 1202,
+        "y": 464,
+        "width": 22,
+        "height": 22
+      }
+    }
+  ],
+  "inputs": [],
+  "editables": [
+    {
+      "tag": "div",
+      "type": null,
+      "text": "",
+      "aria_label": null,
+      "title": null,
+      "placeholder": null,
+      "accept": null,
+      "data_testid": null,
+      "class_name": "tiptap ProseMirror w-full min-h-[22px] max-h-[186px] overflow-y-auto py-[3px] -my-[3px] pr-[11px] text-[15px] leading-[22px] font-normal text-[var(--chat-input-text)] focus:outline-none ProseMirror-fo",
+      "box": {
+        "x": 312,
+        "y": 298,
+        "width": 926,
+        "height": 28
+      }
+    }
+  ]
+}

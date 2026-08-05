@@ -1,0 +1,1 @@
+{"id":"KmRfaurCE8vWk7QPn-uasQ0","type":"message","role":"assistant","model":"gemini-3.1-pro-preview","stop_sequence":null,"usage":{"input_tokens":60,"output_tokens":764},"content":[{"type":"text","text":"为您生成适用于 XD Maker (以及 Midjourney/Stable Diffusion 等 AI 绘画工具) 的高质量素材提示词。为了保证生成效果最符合游戏"}],"stop_reason":"max_tokens"}

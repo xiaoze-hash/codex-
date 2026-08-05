@@ -1,0 +1,9 @@
+.DS_Store
+.env
+config.json
+.venv/
+node_modules/
+__pycache__/
+logs/
+*.inspect.ndjson
+

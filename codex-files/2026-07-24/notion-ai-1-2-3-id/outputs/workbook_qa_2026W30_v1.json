@@ -1,0 +1,28 @@
+{
+  "团队A": {
+    "workbook": "outputs/团队A_成绩明细_2026W30_v1.xlsx",
+    "rendered_previews": [
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/dry_run/previews/2026W30_v1/团队A_团队汇总.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/dry_run/previews/2026W30_v1/团队A_人员成绩.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/dry_run/previews/2026W30_v1/团队A_队列成绩.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/dry_run/previews/2026W30_v1/团队A_黑白样本分项.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/dry_run/previews/2026W30_v1/团队A_集中错题.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/dry_run/previews/2026W30_v1/团队A_错题明细.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/dry_run/previews/2026W30_v1/团队A_指标口径说明.png"
+    ],
+    "formula_error_scan": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}"
+  },
+  "团队B": {
+    "workbook": "outputs/团队B_成绩明细_2026W30_v1.xlsx",
+    "rendered_previews": [
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/dry_run/previews/2026W30_v1/团队B_团队汇总.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/dry_run/previews/2026W30_v1/团队B_人员成绩.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/dry_run/previews/2026W30_v1/团队B_队列成绩.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/dry_run/previews/2026W30_v1/团队B_黑白样本分项.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/dry_run/previews/2026W30_v1/团队B_集中错题.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/dry_run/previews/2026W30_v1/团队B_错题明细.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/dry_run/previews/2026W30_v1/团队B_指标口径说明.png"
+    ],
+    "formula_error_scan": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}"
+  }
+}

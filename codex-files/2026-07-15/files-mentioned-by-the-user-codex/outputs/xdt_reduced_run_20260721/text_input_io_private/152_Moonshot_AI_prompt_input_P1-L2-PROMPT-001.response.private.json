@@ -1,0 +1,1 @@
+{"error":{"message":"{\"request_id\":\"be259537-37ba-9ef5-a41a-8299583d575b\",\"code\":\"InvalidParameter\",\"message\":\"<400> InternalError.Algo.DataInspectionFailed: Input text data may contain inappropriate content.\"}","type":"None","param":"None","code":"400"}}

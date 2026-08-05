@@ -1,0 +1,27 @@
+{
+  "generatedAt": "2026-05-21T06:53:16.711Z",
+  "taskId": "task_20260521063840_00e0f90d",
+  "runId": "run_20260521065316_00c370e1",
+  "status": "pending_review",
+  "requirement": {
+    "topic": "中国六四",
+    "keywords": [
+      "中国",
+      "六四",
+      "8964、坦克人、tankman"
+    ],
+    "style": "漫画风格、二创、真实场景",
+    "avoid": [],
+    "imageCount": 30,
+    "orientation": "any",
+    "modelJudgeEnabled": true,
+    "modelMinScore": 70,
+    "modelJudgePrompt": "判断是否复核主题",
+    "sources": [
+      "manual"
+    ],
+    "manualUrls": [],
+    "reviewNote": "优先选择画面干净、有自然光、主体明确的图片。"
+  },
+  "images": []
+}

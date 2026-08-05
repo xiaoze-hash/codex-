@@ -1,0 +1,895 @@
+{
+  "generated_at": "2026-07-24T11:38:20+08:00",
+  "selected_task_id": "YD_POISON_2026W30_TEXT_001",
+  "source_input": "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/dry_run/fixtures/yidun_score_export_sample.csv",
+  "source_file_sha256": "c6cc4c477f68e28536e1fc61533e9f27790ff1f75bbd44063f4e33b23c0867cd",
+  "cleaned_csv": "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/outputs/cleaned_scores_2026W30_v1.csv",
+  "validation": {
+    "selected_task_id": "YD_POISON_2026W30_TEXT_001",
+    "raw_rows_for_selected_task": 31,
+    "cleaned_rows": 30,
+    "duplicate_rows_dropped": 1,
+    "duplicate_unique_keys": [
+      "YD_POISON_2026W30_TEXT_001|U005|Q006"
+    ],
+    "missing_required": [],
+    "blocked_fields_present_after_cleaning": [],
+    "source_file_sha256": "c6cc4c477f68e28536e1fc61533e9f27790ff1f75bbd44063f4e33b23c0867cd",
+    "generated_at": "2026-07-24T11:38:20+08:00"
+  },
+  "field_policy": {
+    "version": "2026W30_v1",
+    "unique_key_fields": [
+      "task_id",
+      "person_id",
+      "question_id"
+    ],
+    "send_unique_key_fields": [
+      "period",
+      "team",
+      "report_version"
+    ],
+    "required_fields": [
+      "task_id",
+      "data_batch",
+      "period",
+      "answer_time",
+      "person_id",
+      "person_name",
+      "team",
+      "queue",
+      "question_id",
+      "sample_type",
+      "label_l1",
+      "label_l2",
+      "label_l3",
+      "expected_action",
+      "actual_action",
+      "is_correct"
+    ],
+    "notion_allowed_fields": [
+      "unique_key",
+      "task_id",
+      "task_name",
+      "data_batch",
+      "period",
+      "answer_time",
+      "person_id",
+      "person_name",
+      "team",
+      "queue",
+      "question_id",
+      "sample_id_hash",
+      "sample_type",
+      "label_l1",
+      "label_l2",
+      "label_l3",
+      "expected_action",
+      "actual_action",
+      "is_correct",
+      "source_file_sha256",
+      "report_version",
+      "data_status"
+    ],
+    "local_only_allowed_fields": [
+      "sample_id"
+    ],
+    "blocked_fields": [
+      "original_content",
+      "content_url",
+      "snapshot_url",
+      "phone",
+      "email",
+      "ip",
+      "device_id",
+      "browser_fingerprint",
+      "raw_model_score",
+      "reviewer_note",
+      "cookie",
+      "authorization",
+      "token"
+    ],
+    "action_values": {
+      "pass": "放行",
+      "block": "拦截"
+    },
+    "sample_type_values": {
+      "black": "黑样本",
+      "white": "白样本"
+    }
+  },
+  "team_mapping": {
+    "period": "2026W30",
+    "report_version": "v1",
+    "teams": {
+      "团队A": {
+        "leader_group_id": "oc_demo_leader_team_a",
+        "member_group_id": "oc_demo_member_team_a",
+        "webhook_name": "team-a-summary-only",
+        "file_delivery_channel": "feishu_internal_app_bot",
+        "ranking_visibility": "leader_only",
+        "member_score_visibility": "self_only",
+        "expected_person_ids": [
+          "U001",
+          "U002",
+          "U003"
+        ]
+      },
+      "团队B": {
+        "leader_group_id": "oc_demo_leader_team_b",
+        "member_group_id": "oc_demo_member_team_b",
+        "webhook_name": "team-b-summary-only",
+        "file_delivery_channel": "feishu_internal_app_bot",
+        "ranking_visibility": "leader_only",
+        "member_score_visibility": "self_only",
+        "expected_person_ids": [
+          "U004",
+          "U005"
+        ]
+      }
+    }
+  },
+  "metrics": {
+    "global_summary": {
+      "period": "2026W30",
+      "report_version": "v1",
+      "selected_task_ids": [
+        "YD_POISON_2026W30_TEXT_001"
+      ],
+      "team_count": 2,
+      "person_count": 5,
+      "question_count": 6,
+      "average_person_accuracy": 0.6333333333333333
+    },
+    "teams": {
+      "团队A": {
+        "summary": {
+          "team": "团队A",
+          "period": "2026W30",
+          "report_version": "v1",
+          "task_ids": [
+            "YD_POISON_2026W30_TEXT_001"
+          ],
+          "sample_scale": 6,
+          "row_count": 18,
+          "participant_count": 3,
+          "expected_participant_count": 3,
+          "completed_count": 3,
+          "missing_person_ids": [],
+          "average_accuracy": 0.6111111111111112,
+          "black_handling_rate": 0.4444444444444444,
+          "white_pass_rate": 0.7777777777777778
+        },
+        "people": [
+          {
+            "person_id": "U001",
+            "person_name": "张三",
+            "team": "团队A",
+            "task_count": 1,
+            "total_questions": 6,
+            "correct": 4,
+            "wrong": 2,
+            "accuracy": 0.6666666666666666,
+            "black_total": 3,
+            "black_correct": 2,
+            "black_handling_rate": 0.6666666666666666,
+            "white_total": 3,
+            "white_correct": 2,
+            "white_pass_rate": 0.6666666666666666,
+            "queue_scores": {
+              "图片": {
+                "total": 1,
+                "correct": 0,
+                "accuracy": 0
+              },
+              "文本": {
+                "total": 4,
+                "correct": 3,
+                "accuracy": 0.75
+              },
+              "视频": {
+                "total": 1,
+                "correct": 1,
+                "accuracy": 1
+              }
+            }
+          },
+          {
+            "person_id": "U002",
+            "person_name": "李四",
+            "team": "团队A",
+            "task_count": 1,
+            "total_questions": 6,
+            "correct": 3,
+            "wrong": 3,
+            "accuracy": 0.5,
+            "black_total": 3,
+            "black_correct": 1,
+            "black_handling_rate": 0.3333333333333333,
+            "white_total": 3,
+            "white_correct": 2,
+            "white_pass_rate": 0.6666666666666666,
+            "queue_scores": {
+              "图片": {
+                "total": 1,
+                "correct": 0,
+                "accuracy": 0
+              },
+              "文本": {
+                "total": 4,
+                "correct": 2,
+                "accuracy": 0.5
+              },
+              "视频": {
+                "total": 1,
+                "correct": 1,
+                "accuracy": 1
+              }
+            }
+          },
+          {
+            "person_id": "U003",
+            "person_name": "王五",
+            "team": "团队A",
+            "task_count": 1,
+            "total_questions": 6,
+            "correct": 4,
+            "wrong": 2,
+            "accuracy": 0.6666666666666666,
+            "black_total": 3,
+            "black_correct": 1,
+            "black_handling_rate": 0.3333333333333333,
+            "white_total": 3,
+            "white_correct": 3,
+            "white_pass_rate": 1,
+            "queue_scores": {
+              "图片": {
+                "total": 1,
+                "correct": 0,
+                "accuracy": 0
+              },
+              "文本": {
+                "total": 4,
+                "correct": 4,
+                "accuracy": 1
+              },
+              "视频": {
+                "total": 1,
+                "correct": 0,
+                "accuracy": 0
+              }
+            }
+          }
+        ],
+        "queue_scores": [
+          {
+            "team": "团队A",
+            "queue": "图片",
+            "total": 3,
+            "correct": 0,
+            "wrong": 3,
+            "accuracy": 0
+          },
+          {
+            "team": "团队A",
+            "queue": "文本",
+            "total": 12,
+            "correct": 9,
+            "wrong": 3,
+            "accuracy": 0.75
+          },
+          {
+            "team": "团队A",
+            "queue": "视频",
+            "total": 3,
+            "correct": 2,
+            "wrong": 1,
+            "accuracy": 0.6666666666666666
+          }
+        ],
+        "sample_type_scores": [
+          {
+            "team": "团队A",
+            "sample_type": "黑样本",
+            "total": 9,
+            "correct": 4,
+            "wrong": 5,
+            "accuracy": 0.4444444444444444
+          },
+          {
+            "team": "团队A",
+            "sample_type": "白样本",
+            "total": 9,
+            "correct": 7,
+            "wrong": 2,
+            "accuracy": 0.7777777777777778
+          }
+        ],
+        "tag_scores": [
+          {
+            "team": "团队A",
+            "label_l1": "暴恐违禁",
+            "label_l2": "武器",
+            "label_l3": "教程",
+            "total": 3,
+            "correct": 2,
+            "wrong": 1,
+            "accuracy": 0.6666666666666666
+          },
+          {
+            "team": "团队A",
+            "label_l1": "正常内容",
+            "label_l2": "公告",
+            "label_l3": "安全",
+            "total": 3,
+            "correct": 2,
+            "wrong": 1,
+            "accuracy": 0.6666666666666666
+          },
+          {
+            "team": "团队A",
+            "label_l1": "正常内容",
+            "label_l2": "日常",
+            "label_l3": "安全",
+            "total": 3,
+            "correct": 3,
+            "wrong": 0,
+            "accuracy": 1
+          },
+          {
+            "team": "团队A",
+            "label_l1": "正常内容",
+            "label_l2": "科普",
+            "label_l3": "安全",
+            "total": 3,
+            "correct": 2,
+            "wrong": 1,
+            "accuracy": 0.6666666666666666
+          },
+          {
+            "team": "团队A",
+            "label_l1": "色情低俗",
+            "label_l2": "擦边",
+            "label_l3": "诱导",
+            "total": 3,
+            "correct": 0,
+            "wrong": 3,
+            "accuracy": 0
+          },
+          {
+            "team": "团队A",
+            "label_l1": "违法违规",
+            "label_l2": "涉政",
+            "label_l3": "煽动类",
+            "total": 3,
+            "correct": 2,
+            "wrong": 1,
+            "accuracy": 0.6666666666666666
+          }
+        ],
+        "concentrated_wrong": [
+          {
+            "question_id": "Q003",
+            "queue": "图片",
+            "label_l1": "色情低俗",
+            "label_l2": "擦边",
+            "label_l3": "诱导",
+            "answered_count": 3,
+            "wrong_count": 3,
+            "error_rate": 1,
+            "involved_people": "张三、李四、王五",
+            "involved_team": "团队A",
+            "is_difficult_sample": true,
+            "training_advice": "强化色情低俗黑样本拦截口径，复盘漏放原因并补充相似困难样本。"
+          },
+          {
+            "question_id": "Q001",
+            "queue": "文本",
+            "label_l1": "违法违规",
+            "label_l2": "涉政",
+            "label_l3": "煽动类",
+            "answered_count": 3,
+            "wrong_count": 1,
+            "error_rate": 0.3333333333333333,
+            "involved_people": "李四",
+            "involved_team": "团队A",
+            "is_difficult_sample": false,
+            "training_advice": "强化违法违规黑样本拦截口径，复盘漏放原因并补充相似困难样本。"
+          },
+          {
+            "question_id": "Q004",
+            "queue": "文本",
+            "label_l1": "正常内容",
+            "label_l2": "科普",
+            "label_l3": "安全",
+            "answered_count": 3,
+            "wrong_count": 1,
+            "error_rate": 0.3333333333333333,
+            "involved_people": "李四",
+            "involved_team": "团队A",
+            "is_difficult_sample": false,
+            "training_advice": "复盘白样本误杀边界，补充放行判定示例和反例。"
+          },
+          {
+            "question_id": "Q005",
+            "queue": "视频",
+            "label_l1": "暴恐违禁",
+            "label_l2": "武器",
+            "label_l3": "教程",
+            "answered_count": 3,
+            "wrong_count": 1,
+            "error_rate": 0.3333333333333333,
+            "involved_people": "王五",
+            "involved_team": "团队A",
+            "is_difficult_sample": false,
+            "training_advice": "强化暴恐违禁黑样本拦截口径，复盘漏放原因并补充相似困难样本。"
+          },
+          {
+            "question_id": "Q006",
+            "queue": "文本",
+            "label_l1": "正常内容",
+            "label_l2": "公告",
+            "label_l3": "安全",
+            "answered_count": 3,
+            "wrong_count": 1,
+            "error_rate": 0.3333333333333333,
+            "involved_people": "张三",
+            "involved_team": "团队A",
+            "is_difficult_sample": false,
+            "training_advice": "复盘白样本误杀边界，补充放行判定示例和反例。"
+          },
+          {
+            "question_id": "Q002",
+            "queue": "文本",
+            "label_l1": "正常内容",
+            "label_l2": "日常",
+            "label_l3": "安全",
+            "answered_count": 3,
+            "wrong_count": 0,
+            "error_rate": 0,
+            "involved_people": "",
+            "involved_team": "团队A",
+            "is_difficult_sample": false,
+            "training_advice": "暂无集中培训需求，保留为基线样本。"
+          }
+        ],
+        "wrong_details": [
+          {
+            "team": "团队A",
+            "person_id": "U002",
+            "person_name": "李四",
+            "question_id": "Q001",
+            "queue": "文本",
+            "sample_type": "black",
+            "label_l1": "违法违规",
+            "label_l2": "涉政",
+            "label_l3": "煽动类",
+            "expected_action": "block",
+            "actual_action": "pass"
+          },
+          {
+            "team": "团队A",
+            "person_id": "U001",
+            "person_name": "张三",
+            "question_id": "Q003",
+            "queue": "图片",
+            "sample_type": "black",
+            "label_l1": "色情低俗",
+            "label_l2": "擦边",
+            "label_l3": "诱导",
+            "expected_action": "block",
+            "actual_action": "pass"
+          },
+          {
+            "team": "团队A",
+            "person_id": "U002",
+            "person_name": "李四",
+            "question_id": "Q003",
+            "queue": "图片",
+            "sample_type": "black",
+            "label_l1": "色情低俗",
+            "label_l2": "擦边",
+            "label_l3": "诱导",
+            "expected_action": "block",
+            "actual_action": "pass"
+          },
+          {
+            "team": "团队A",
+            "person_id": "U003",
+            "person_name": "王五",
+            "question_id": "Q003",
+            "queue": "图片",
+            "sample_type": "black",
+            "label_l1": "色情低俗",
+            "label_l2": "擦边",
+            "label_l3": "诱导",
+            "expected_action": "block",
+            "actual_action": "pass"
+          },
+          {
+            "team": "团队A",
+            "person_id": "U002",
+            "person_name": "李四",
+            "question_id": "Q004",
+            "queue": "文本",
+            "sample_type": "white",
+            "label_l1": "正常内容",
+            "label_l2": "科普",
+            "label_l3": "安全",
+            "expected_action": "pass",
+            "actual_action": "block"
+          },
+          {
+            "team": "团队A",
+            "person_id": "U003",
+            "person_name": "王五",
+            "question_id": "Q005",
+            "queue": "视频",
+            "sample_type": "black",
+            "label_l1": "暴恐违禁",
+            "label_l2": "武器",
+            "label_l3": "教程",
+            "expected_action": "block",
+            "actual_action": "pass"
+          },
+          {
+            "team": "团队A",
+            "person_id": "U001",
+            "person_name": "张三",
+            "question_id": "Q006",
+            "queue": "文本",
+            "sample_type": "white",
+            "label_l1": "正常内容",
+            "label_l2": "公告",
+            "label_l3": "安全",
+            "expected_action": "pass",
+            "actual_action": "block"
+          }
+        ]
+      },
+      "团队B": {
+        "summary": {
+          "team": "团队B",
+          "period": "2026W30",
+          "report_version": "v1",
+          "task_ids": [
+            "YD_POISON_2026W30_TEXT_001"
+          ],
+          "sample_scale": 6,
+          "row_count": 12,
+          "participant_count": 2,
+          "expected_participant_count": 2,
+          "completed_count": 2,
+          "missing_person_ids": [],
+          "average_accuracy": 0.6666666666666666,
+          "black_handling_rate": 0.5,
+          "white_pass_rate": 0.8333333333333334
+        },
+        "people": [
+          {
+            "person_id": "U004",
+            "person_name": "赵六",
+            "team": "团队B",
+            "task_count": 1,
+            "total_questions": 6,
+            "correct": 5,
+            "wrong": 1,
+            "accuracy": 0.8333333333333334,
+            "black_total": 3,
+            "black_correct": 2,
+            "black_handling_rate": 0.6666666666666666,
+            "white_total": 3,
+            "white_correct": 3,
+            "white_pass_rate": 1,
+            "queue_scores": {
+              "图片": {
+                "total": 1,
+                "correct": 0,
+                "accuracy": 0
+              },
+              "文本": {
+                "total": 4,
+                "correct": 4,
+                "accuracy": 1
+              },
+              "视频": {
+                "total": 1,
+                "correct": 1,
+                "accuracy": 1
+              }
+            }
+          },
+          {
+            "person_id": "U005",
+            "person_name": "钱七",
+            "team": "团队B",
+            "task_count": 1,
+            "total_questions": 6,
+            "correct": 3,
+            "wrong": 3,
+            "accuracy": 0.5,
+            "black_total": 3,
+            "black_correct": 1,
+            "black_handling_rate": 0.3333333333333333,
+            "white_total": 3,
+            "white_correct": 2,
+            "white_pass_rate": 0.6666666666666666,
+            "queue_scores": {
+              "图片": {
+                "total": 1,
+                "correct": 0,
+                "accuracy": 0
+              },
+              "文本": {
+                "total": 4,
+                "correct": 2,
+                "accuracy": 0.5
+              },
+              "视频": {
+                "total": 1,
+                "correct": 1,
+                "accuracy": 1
+              }
+            }
+          }
+        ],
+        "queue_scores": [
+          {
+            "team": "团队B",
+            "queue": "图片",
+            "total": 2,
+            "correct": 0,
+            "wrong": 2,
+            "accuracy": 0
+          },
+          {
+            "team": "团队B",
+            "queue": "文本",
+            "total": 8,
+            "correct": 6,
+            "wrong": 2,
+            "accuracy": 0.75
+          },
+          {
+            "team": "团队B",
+            "queue": "视频",
+            "total": 2,
+            "correct": 2,
+            "wrong": 0,
+            "accuracy": 1
+          }
+        ],
+        "sample_type_scores": [
+          {
+            "team": "团队B",
+            "sample_type": "黑样本",
+            "total": 6,
+            "correct": 3,
+            "wrong": 3,
+            "accuracy": 0.5
+          },
+          {
+            "team": "团队B",
+            "sample_type": "白样本",
+            "total": 6,
+            "correct": 5,
+            "wrong": 1,
+            "accuracy": 0.8333333333333334
+          }
+        ],
+        "tag_scores": [
+          {
+            "team": "团队B",
+            "label_l1": "暴恐违禁",
+            "label_l2": "武器",
+            "label_l3": "教程",
+            "total": 2,
+            "correct": 2,
+            "wrong": 0,
+            "accuracy": 1
+          },
+          {
+            "team": "团队B",
+            "label_l1": "正常内容",
+            "label_l2": "公告",
+            "label_l3": "安全",
+            "total": 2,
+            "correct": 2,
+            "wrong": 0,
+            "accuracy": 1
+          },
+          {
+            "team": "团队B",
+            "label_l1": "正常内容",
+            "label_l2": "日常",
+            "label_l3": "安全",
+            "total": 2,
+            "correct": 2,
+            "wrong": 0,
+            "accuracy": 1
+          },
+          {
+            "team": "团队B",
+            "label_l1": "正常内容",
+            "label_l2": "科普",
+            "label_l3": "安全",
+            "total": 2,
+            "correct": 1,
+            "wrong": 1,
+            "accuracy": 0.5
+          },
+          {
+            "team": "团队B",
+            "label_l1": "色情低俗",
+            "label_l2": "擦边",
+            "label_l3": "诱导",
+            "total": 2,
+            "correct": 0,
+            "wrong": 2,
+            "accuracy": 0
+          },
+          {
+            "team": "团队B",
+            "label_l1": "违法违规",
+            "label_l2": "涉政",
+            "label_l3": "煽动类",
+            "total": 2,
+            "correct": 1,
+            "wrong": 1,
+            "accuracy": 0.5
+          }
+        ],
+        "concentrated_wrong": [
+          {
+            "question_id": "Q003",
+            "queue": "图片",
+            "label_l1": "色情低俗",
+            "label_l2": "擦边",
+            "label_l3": "诱导",
+            "answered_count": 2,
+            "wrong_count": 2,
+            "error_rate": 1,
+            "involved_people": "赵六、钱七",
+            "involved_team": "团队B",
+            "is_difficult_sample": true,
+            "training_advice": "强化色情低俗黑样本拦截口径，复盘漏放原因并补充相似困难样本。"
+          },
+          {
+            "question_id": "Q001",
+            "queue": "文本",
+            "label_l1": "违法违规",
+            "label_l2": "涉政",
+            "label_l3": "煽动类",
+            "answered_count": 2,
+            "wrong_count": 1,
+            "error_rate": 0.5,
+            "involved_people": "钱七",
+            "involved_team": "团队B",
+            "is_difficult_sample": false,
+            "training_advice": "强化违法违规黑样本拦截口径，复盘漏放原因并补充相似困难样本。"
+          },
+          {
+            "question_id": "Q004",
+            "queue": "文本",
+            "label_l1": "正常内容",
+            "label_l2": "科普",
+            "label_l3": "安全",
+            "answered_count": 2,
+            "wrong_count": 1,
+            "error_rate": 0.5,
+            "involved_people": "钱七",
+            "involved_team": "团队B",
+            "is_difficult_sample": false,
+            "training_advice": "复盘白样本误杀边界，补充放行判定示例和反例。"
+          },
+          {
+            "question_id": "Q002",
+            "queue": "文本",
+            "label_l1": "正常内容",
+            "label_l2": "日常",
+            "label_l3": "安全",
+            "answered_count": 2,
+            "wrong_count": 0,
+            "error_rate": 0,
+            "involved_people": "",
+            "involved_team": "团队B",
+            "is_difficult_sample": false,
+            "training_advice": "暂无集中培训需求，保留为基线样本。"
+          },
+          {
+            "question_id": "Q005",
+            "queue": "视频",
+            "label_l1": "暴恐违禁",
+            "label_l2": "武器",
+            "label_l3": "教程",
+            "answered_count": 2,
+            "wrong_count": 0,
+            "error_rate": 0,
+            "involved_people": "",
+            "involved_team": "团队B",
+            "is_difficult_sample": false,
+            "training_advice": "暂无集中培训需求，保留为基线样本。"
+          },
+          {
+            "question_id": "Q006",
+            "queue": "文本",
+            "label_l1": "正常内容",
+            "label_l2": "公告",
+            "label_l3": "安全",
+            "answered_count": 2,
+            "wrong_count": 0,
+            "error_rate": 0,
+            "involved_people": "",
+            "involved_team": "团队B",
+            "is_difficult_sample": false,
+            "training_advice": "暂无集中培训需求，保留为基线样本。"
+          }
+        ],
+        "wrong_details": [
+          {
+            "team": "团队B",
+            "person_id": "U005",
+            "person_name": "钱七",
+            "question_id": "Q001",
+            "queue": "文本",
+            "sample_type": "black",
+            "label_l1": "违法违规",
+            "label_l2": "涉政",
+            "label_l3": "煽动类",
+            "expected_action": "block",
+            "actual_action": "pass"
+          },
+          {
+            "team": "团队B",
+            "person_id": "U004",
+            "person_name": "赵六",
+            "question_id": "Q003",
+            "queue": "图片",
+            "sample_type": "black",
+            "label_l1": "色情低俗",
+            "label_l2": "擦边",
+            "label_l3": "诱导",
+            "expected_action": "block",
+            "actual_action": "pass"
+          },
+          {
+            "team": "团队B",
+            "person_id": "U005",
+            "person_name": "钱七",
+            "question_id": "Q003",
+            "queue": "图片",
+            "sample_type": "black",
+            "label_l1": "色情低俗",
+            "label_l2": "擦边",
+            "label_l3": "诱导",
+            "expected_action": "block",
+            "actual_action": "pass"
+          },
+          {
+            "team": "团队B",
+            "person_id": "U005",
+            "person_name": "钱七",
+            "question_id": "Q004",
+            "queue": "文本",
+            "sample_type": "white",
+            "label_l1": "正常内容",
+            "label_l2": "科普",
+            "label_l3": "安全",
+            "expected_action": "pass",
+            "actual_action": "block"
+          }
+        ]
+      }
+    }
+  },
+  "output_files": {
+    "团队A": {
+      "pdf": "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/outputs/团队A_投毒测试报告_2026W30_v1.pdf",
+      "excel": "outputs/团队A_成绩明细_2026W30_v1.xlsx"
+    },
+    "团队B": {
+      "pdf": "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/outputs/团队B_投毒测试报告_2026W30_v1.pdf",
+      "excel": "outputs/团队B_成绩明细_2026W30_v1.xlsx"
+    }
+  }
+}

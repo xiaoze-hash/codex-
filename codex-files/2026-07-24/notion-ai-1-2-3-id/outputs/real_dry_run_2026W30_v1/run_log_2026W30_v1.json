@@ -1,0 +1,27 @@
+{
+  "mode": "dry_run",
+  "generated_at": "2026-07-24T15:34:47+08:00",
+  "steps": [
+    "17_source_files_discovered",
+    "1_exact_duplicate_ignored",
+    "8_task_pairs_validated",
+    "source_files_hashed",
+    "score_records_cleaned",
+    "wrong_records_cleaned_without_raw_content",
+    "notion_mapping_applied_locally",
+    "notion_upsert_plans_generated_without_writing",
+    "team_metrics_calculated",
+    "wrong_distribution_calculated",
+    "concentrated_wrong_questions_identified",
+    "team_excel_workbooks_generated",
+    "pdf_previews_generated",
+    "all_excel_sheets_visually_validated",
+    "all_pdf_pages_visually_validated",
+    "formula_error_scan_passed",
+    "sensitive_url_scan_passed",
+    "artifact_manifest_generated",
+    "feasibility_audit_report_generated"
+  ],
+  "production_write": false,
+  "production_send": false
+}

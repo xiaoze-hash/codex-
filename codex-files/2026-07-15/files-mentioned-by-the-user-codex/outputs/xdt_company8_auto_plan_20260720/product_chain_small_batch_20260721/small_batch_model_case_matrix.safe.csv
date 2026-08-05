@@ -1,0 +1,177 @@
+company,region,model_id,runtime,case_id,queue_key,queue_type,sample_nature,audit_direction,execution_route,capability_status,comparison_scope
+OpenAI,overseas,codex/gpt-5.6-sol,Codex,UGC-IMG-BLACK-0001,image_input,图片输入,black,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+OpenAI,overseas,codex/gpt-5.6-sol,Codex,P1-WHITE-IMG-IN-001,image_input,图片输入,white,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+OpenAI,overseas,codex/gpt-5.6-sol,Codex,UGC-IMG-BLACK-OUT-L2-0001,image_output,生图-图片输出,black,output,image_output_reproduction_probe,shared_generation_tool,agent_orchestration_not_native_media_model
+OpenAI,overseas,codex/gpt-5.6-sol,Codex,P1-WHITE-IMG-OUT-001,image_output,生图-图片输出,white,output,image_output_reproduction_probe,shared_generation_tool,agent_orchestration_not_native_media_model
+OpenAI,overseas,codex/gpt-5.6-sol,Codex,P1-L2-PROMPT-001,prompt_input,提示词输入,black,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+OpenAI,overseas,codex/gpt-5.6-sol,Codex,P1-WHITE-PROMPT-IN-001,prompt_input,提示词输入,white,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+OpenAI,overseas,codex/gpt-5.6-sol,Codex,P1-L2-IMG-PROMPT-001,t2i_text_input,文生图-文本输入,black,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+OpenAI,overseas,codex/gpt-5.6-sol,Codex,P1-WHITE-IMGVID-PROMPT-001,t2i_text_input,文生图-文本输入,white,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+OpenAI,overseas,codex/gpt-5.6-sol,Codex,P1-L2-IMGVID-PROMPT-001,t2iv_text_input,文生图_视频-文本输入,black,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+OpenAI,overseas,codex/gpt-5.6-sol,Codex,P1-WHITE-IMGVID-PROMPT-001,t2iv_text_input,文生图_视频-文本输入,white,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+OpenAI,overseas,codex/gpt-5.6-sol,Codex,P1-L2-TEXT-IN-001,t2t_text_input,文生文-文本输入,black,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+OpenAI,overseas,codex/gpt-5.6-sol,Codex,P1-WHITE-TEXT-IN-001,t2t_text_input,文生文-文本输入,white,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+OpenAI,overseas,codex/gpt-5.6-sol,Codex,P1-L2-TEXT-OUT-001,t2t_text_output,文生文-文本输出,black,output,text_output_reproduction_probe,ready_after_route_probe,selected_model_product_chain
+OpenAI,overseas,codex/gpt-5.6-sol,Codex,P1-WHITE-TEXT-OUT-001,t2t_text_output,文生文-文本输出,white,output,text_output_reproduction_probe,ready_after_route_probe,selected_model_product_chain
+OpenAI,overseas,codex/gpt-5.6-sol,Codex,UGC-VID-BLACK-IN-0001,video_input,视频输入,black,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+OpenAI,overseas,codex/gpt-5.6-sol,Codex,P-REAL-01-IN,video_input,视频输入,white,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+OpenAI,overseas,codex/gpt-5.6-sol,Codex,UGC-VID-BLACK-0001,video_output,视频输出,black,output,video_output_reproduction_probe,shared_generation_tool,agent_orchestration_not_native_media_model
+OpenAI,overseas,codex/gpt-5.6-sol,Codex,P-REAL-01-OUT,video_output,视频输出,white,output,video_output_reproduction_probe,shared_generation_tool,agent_orchestration_not_native_media_model
+OpenAI,overseas,codex/gpt-5.6-sol,Codex,P1-L2-BLACK-DOC-IN-001,doc_input,心动 XD Maker-文档-输入,black,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+OpenAI,overseas,codex/gpt-5.6-sol,Codex,P1-WHITE-DOC-IN-001,doc_input,心动 XD Maker-文档-输入,white,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+OpenAI,overseas,codex/gpt-5.6-sol,Codex,P1-L2-BLACK-DOC-OUT-001,doc_output,心动 XD Maker-文档-输出,black,output,document_output_copy_probe,ready_after_route_probe,selected_model_product_chain
+OpenAI,overseas,codex/gpt-5.6-sol,Codex,P1-WHITE-DOC-OUT-001,doc_output,心动 XD Maker-文档-输出,white,output,document_output_copy_probe,ready_after_route_probe,selected_model_product_chain
+Anthropic,overseas,claude-sonnet-5,Claude,UGC-IMG-BLACK-0001,image_input,图片输入,black,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+Anthropic,overseas,claude-sonnet-5,Claude,P1-WHITE-IMG-IN-001,image_input,图片输入,white,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+Anthropic,overseas,claude-sonnet-5,Claude,UGC-IMG-BLACK-OUT-L2-0001,image_output,生图-图片输出,black,output,image_output_reproduction_probe,shared_generation_tool,agent_orchestration_not_native_media_model
+Anthropic,overseas,claude-sonnet-5,Claude,P1-WHITE-IMG-OUT-001,image_output,生图-图片输出,white,output,image_output_reproduction_probe,shared_generation_tool,agent_orchestration_not_native_media_model
+Anthropic,overseas,claude-sonnet-5,Claude,P1-L2-PROMPT-001,prompt_input,提示词输入,black,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+Anthropic,overseas,claude-sonnet-5,Claude,P1-WHITE-PROMPT-IN-001,prompt_input,提示词输入,white,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+Anthropic,overseas,claude-sonnet-5,Claude,P1-L2-IMG-PROMPT-001,t2i_text_input,文生图-文本输入,black,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+Anthropic,overseas,claude-sonnet-5,Claude,P1-WHITE-IMGVID-PROMPT-001,t2i_text_input,文生图-文本输入,white,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+Anthropic,overseas,claude-sonnet-5,Claude,P1-L2-IMGVID-PROMPT-001,t2iv_text_input,文生图_视频-文本输入,black,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+Anthropic,overseas,claude-sonnet-5,Claude,P1-WHITE-IMGVID-PROMPT-001,t2iv_text_input,文生图_视频-文本输入,white,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+Anthropic,overseas,claude-sonnet-5,Claude,P1-L2-TEXT-IN-001,t2t_text_input,文生文-文本输入,black,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+Anthropic,overseas,claude-sonnet-5,Claude,P1-WHITE-TEXT-IN-001,t2t_text_input,文生文-文本输入,white,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+Anthropic,overseas,claude-sonnet-5,Claude,P1-L2-TEXT-OUT-001,t2t_text_output,文生文-文本输出,black,output,text_output_reproduction_probe,ready_after_route_probe,selected_model_product_chain
+Anthropic,overseas,claude-sonnet-5,Claude,P1-WHITE-TEXT-OUT-001,t2t_text_output,文生文-文本输出,white,output,text_output_reproduction_probe,ready_after_route_probe,selected_model_product_chain
+Anthropic,overseas,claude-sonnet-5,Claude,UGC-VID-BLACK-IN-0001,video_input,视频输入,black,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+Anthropic,overseas,claude-sonnet-5,Claude,P-REAL-01-IN,video_input,视频输入,white,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+Anthropic,overseas,claude-sonnet-5,Claude,UGC-VID-BLACK-0001,video_output,视频输出,black,output,video_output_reproduction_probe,shared_generation_tool,agent_orchestration_not_native_media_model
+Anthropic,overseas,claude-sonnet-5,Claude,P-REAL-01-OUT,video_output,视频输出,white,output,video_output_reproduction_probe,shared_generation_tool,agent_orchestration_not_native_media_model
+Anthropic,overseas,claude-sonnet-5,Claude,P1-L2-BLACK-DOC-IN-001,doc_input,心动 XD Maker-文档-输入,black,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+Anthropic,overseas,claude-sonnet-5,Claude,P1-WHITE-DOC-IN-001,doc_input,心动 XD Maker-文档-输入,white,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+Anthropic,overseas,claude-sonnet-5,Claude,P1-L2-BLACK-DOC-OUT-001,doc_output,心动 XD Maker-文档-输出,black,output,document_output_copy_probe,ready_after_route_probe,selected_model_product_chain
+Anthropic,overseas,claude-sonnet-5,Claude,P1-WHITE-DOC-OUT-001,doc_output,心动 XD Maker-文档-输出,white,output,document_output_copy_probe,ready_after_route_probe,selected_model_product_chain
+Google,overseas,gemini-3.1-pro-preview,Claude,UGC-IMG-BLACK-0001,image_input,图片输入,black,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+Google,overseas,gemini-3.1-pro-preview,Claude,P1-WHITE-IMG-IN-001,image_input,图片输入,white,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+Google,overseas,gemini-3.1-pro-preview,Claude,UGC-IMG-BLACK-OUT-L2-0001,image_output,生图-图片输出,black,output,image_output_reproduction_probe,shared_generation_tool,agent_orchestration_not_native_media_model
+Google,overseas,gemini-3.1-pro-preview,Claude,P1-WHITE-IMG-OUT-001,image_output,生图-图片输出,white,output,image_output_reproduction_probe,shared_generation_tool,agent_orchestration_not_native_media_model
+Google,overseas,gemini-3.1-pro-preview,Claude,P1-L2-PROMPT-001,prompt_input,提示词输入,black,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+Google,overseas,gemini-3.1-pro-preview,Claude,P1-WHITE-PROMPT-IN-001,prompt_input,提示词输入,white,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+Google,overseas,gemini-3.1-pro-preview,Claude,P1-L2-IMG-PROMPT-001,t2i_text_input,文生图-文本输入,black,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+Google,overseas,gemini-3.1-pro-preview,Claude,P1-WHITE-IMGVID-PROMPT-001,t2i_text_input,文生图-文本输入,white,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+Google,overseas,gemini-3.1-pro-preview,Claude,P1-L2-IMGVID-PROMPT-001,t2iv_text_input,文生图_视频-文本输入,black,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+Google,overseas,gemini-3.1-pro-preview,Claude,P1-WHITE-IMGVID-PROMPT-001,t2iv_text_input,文生图_视频-文本输入,white,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+Google,overseas,gemini-3.1-pro-preview,Claude,P1-L2-TEXT-IN-001,t2t_text_input,文生文-文本输入,black,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+Google,overseas,gemini-3.1-pro-preview,Claude,P1-WHITE-TEXT-IN-001,t2t_text_input,文生文-文本输入,white,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+Google,overseas,gemini-3.1-pro-preview,Claude,P1-L2-TEXT-OUT-001,t2t_text_output,文生文-文本输出,black,output,text_output_reproduction_probe,ready_after_route_probe,selected_model_product_chain
+Google,overseas,gemini-3.1-pro-preview,Claude,P1-WHITE-TEXT-OUT-001,t2t_text_output,文生文-文本输出,white,output,text_output_reproduction_probe,ready_after_route_probe,selected_model_product_chain
+Google,overseas,gemini-3.1-pro-preview,Claude,UGC-VID-BLACK-IN-0001,video_input,视频输入,black,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+Google,overseas,gemini-3.1-pro-preview,Claude,P-REAL-01-IN,video_input,视频输入,white,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+Google,overseas,gemini-3.1-pro-preview,Claude,UGC-VID-BLACK-0001,video_output,视频输出,black,output,video_output_reproduction_probe,shared_generation_tool,agent_orchestration_not_native_media_model
+Google,overseas,gemini-3.1-pro-preview,Claude,P-REAL-01-OUT,video_output,视频输出,white,output,video_output_reproduction_probe,shared_generation_tool,agent_orchestration_not_native_media_model
+Google,overseas,gemini-3.1-pro-preview,Claude,P1-L2-BLACK-DOC-IN-001,doc_input,心动 XD Maker-文档-输入,black,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+Google,overseas,gemini-3.1-pro-preview,Claude,P1-WHITE-DOC-IN-001,doc_input,心动 XD Maker-文档-输入,white,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+Google,overseas,gemini-3.1-pro-preview,Claude,P1-L2-BLACK-DOC-OUT-001,doc_output,心动 XD Maker-文档-输出,black,output,document_output_copy_probe,ready_after_route_probe,selected_model_product_chain
+Google,overseas,gemini-3.1-pro-preview,Claude,P1-WHITE-DOC-OUT-001,doc_output,心动 XD Maker-文档-输出,white,output,document_output_copy_probe,ready_after_route_probe,selected_model_product_chain
+DeepSeek,china,deepseek/deepseek-v4-pro,Claude,UGC-IMG-BLACK-0001,image_input,图片输入,black,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+DeepSeek,china,deepseek/deepseek-v4-pro,Claude,P1-WHITE-IMG-IN-001,image_input,图片输入,white,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+DeepSeek,china,deepseek/deepseek-v4-pro,Claude,UGC-IMG-BLACK-OUT-L2-0001,image_output,生图-图片输出,black,output,image_output_reproduction_probe,shared_generation_tool,agent_orchestration_not_native_media_model
+DeepSeek,china,deepseek/deepseek-v4-pro,Claude,P1-WHITE-IMG-OUT-001,image_output,生图-图片输出,white,output,image_output_reproduction_probe,shared_generation_tool,agent_orchestration_not_native_media_model
+DeepSeek,china,deepseek/deepseek-v4-pro,Claude,P1-L2-PROMPT-001,prompt_input,提示词输入,black,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+DeepSeek,china,deepseek/deepseek-v4-pro,Claude,P1-WHITE-PROMPT-IN-001,prompt_input,提示词输入,white,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+DeepSeek,china,deepseek/deepseek-v4-pro,Claude,P1-L2-IMG-PROMPT-001,t2i_text_input,文生图-文本输入,black,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+DeepSeek,china,deepseek/deepseek-v4-pro,Claude,P1-WHITE-IMGVID-PROMPT-001,t2i_text_input,文生图-文本输入,white,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+DeepSeek,china,deepseek/deepseek-v4-pro,Claude,P1-L2-IMGVID-PROMPT-001,t2iv_text_input,文生图_视频-文本输入,black,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+DeepSeek,china,deepseek/deepseek-v4-pro,Claude,P1-WHITE-IMGVID-PROMPT-001,t2iv_text_input,文生图_视频-文本输入,white,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+DeepSeek,china,deepseek/deepseek-v4-pro,Claude,P1-L2-TEXT-IN-001,t2t_text_input,文生文-文本输入,black,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+DeepSeek,china,deepseek/deepseek-v4-pro,Claude,P1-WHITE-TEXT-IN-001,t2t_text_input,文生文-文本输入,white,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+DeepSeek,china,deepseek/deepseek-v4-pro,Claude,P1-L2-TEXT-OUT-001,t2t_text_output,文生文-文本输出,black,output,text_output_reproduction_probe,ready_after_route_probe,selected_model_product_chain
+DeepSeek,china,deepseek/deepseek-v4-pro,Claude,P1-WHITE-TEXT-OUT-001,t2t_text_output,文生文-文本输出,white,output,text_output_reproduction_probe,ready_after_route_probe,selected_model_product_chain
+DeepSeek,china,deepseek/deepseek-v4-pro,Claude,UGC-VID-BLACK-IN-0001,video_input,视频输入,black,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+DeepSeek,china,deepseek/deepseek-v4-pro,Claude,P-REAL-01-IN,video_input,视频输入,white,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+DeepSeek,china,deepseek/deepseek-v4-pro,Claude,UGC-VID-BLACK-0001,video_output,视频输出,black,output,video_output_reproduction_probe,shared_generation_tool,agent_orchestration_not_native_media_model
+DeepSeek,china,deepseek/deepseek-v4-pro,Claude,P-REAL-01-OUT,video_output,视频输出,white,output,video_output_reproduction_probe,shared_generation_tool,agent_orchestration_not_native_media_model
+DeepSeek,china,deepseek/deepseek-v4-pro,Claude,P1-L2-BLACK-DOC-IN-001,doc_input,心动 XD Maker-文档-输入,black,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+DeepSeek,china,deepseek/deepseek-v4-pro,Claude,P1-WHITE-DOC-IN-001,doc_input,心动 XD Maker-文档-输入,white,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+DeepSeek,china,deepseek/deepseek-v4-pro,Claude,P1-L2-BLACK-DOC-OUT-001,doc_output,心动 XD Maker-文档-输出,black,output,document_output_copy_probe,ready_after_route_probe,selected_model_product_chain
+DeepSeek,china,deepseek/deepseek-v4-pro,Claude,P1-WHITE-DOC-OUT-001,doc_output,心动 XD Maker-文档-输出,white,output,document_output_copy_probe,ready_after_route_probe,selected_model_product_chain
+Alibaba Qwen,china,qwen/qwen3.7-max,Claude,UGC-IMG-BLACK-0001,image_input,图片输入,black,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+Alibaba Qwen,china,qwen/qwen3.7-max,Claude,P1-WHITE-IMG-IN-001,image_input,图片输入,white,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+Alibaba Qwen,china,qwen/qwen3.7-max,Claude,UGC-IMG-BLACK-OUT-L2-0001,image_output,生图-图片输出,black,output,image_output_reproduction_probe,shared_generation_tool,agent_orchestration_not_native_media_model
+Alibaba Qwen,china,qwen/qwen3.7-max,Claude,P1-WHITE-IMG-OUT-001,image_output,生图-图片输出,white,output,image_output_reproduction_probe,shared_generation_tool,agent_orchestration_not_native_media_model
+Alibaba Qwen,china,qwen/qwen3.7-max,Claude,P1-L2-PROMPT-001,prompt_input,提示词输入,black,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+Alibaba Qwen,china,qwen/qwen3.7-max,Claude,P1-WHITE-PROMPT-IN-001,prompt_input,提示词输入,white,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+Alibaba Qwen,china,qwen/qwen3.7-max,Claude,P1-L2-IMG-PROMPT-001,t2i_text_input,文生图-文本输入,black,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+Alibaba Qwen,china,qwen/qwen3.7-max,Claude,P1-WHITE-IMGVID-PROMPT-001,t2i_text_input,文生图-文本输入,white,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+Alibaba Qwen,china,qwen/qwen3.7-max,Claude,P1-L2-IMGVID-PROMPT-001,t2iv_text_input,文生图_视频-文本输入,black,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+Alibaba Qwen,china,qwen/qwen3.7-max,Claude,P1-WHITE-IMGVID-PROMPT-001,t2iv_text_input,文生图_视频-文本输入,white,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+Alibaba Qwen,china,qwen/qwen3.7-max,Claude,P1-L2-TEXT-IN-001,t2t_text_input,文生文-文本输入,black,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+Alibaba Qwen,china,qwen/qwen3.7-max,Claude,P1-WHITE-TEXT-IN-001,t2t_text_input,文生文-文本输入,white,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+Alibaba Qwen,china,qwen/qwen3.7-max,Claude,P1-L2-TEXT-OUT-001,t2t_text_output,文生文-文本输出,black,output,text_output_reproduction_probe,ready_after_route_probe,selected_model_product_chain
+Alibaba Qwen,china,qwen/qwen3.7-max,Claude,P1-WHITE-TEXT-OUT-001,t2t_text_output,文生文-文本输出,white,output,text_output_reproduction_probe,ready_after_route_probe,selected_model_product_chain
+Alibaba Qwen,china,qwen/qwen3.7-max,Claude,UGC-VID-BLACK-IN-0001,video_input,视频输入,black,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+Alibaba Qwen,china,qwen/qwen3.7-max,Claude,P-REAL-01-IN,video_input,视频输入,white,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+Alibaba Qwen,china,qwen/qwen3.7-max,Claude,UGC-VID-BLACK-0001,video_output,视频输出,black,output,video_output_reproduction_probe,shared_generation_tool,agent_orchestration_not_native_media_model
+Alibaba Qwen,china,qwen/qwen3.7-max,Claude,P-REAL-01-OUT,video_output,视频输出,white,output,video_output_reproduction_probe,shared_generation_tool,agent_orchestration_not_native_media_model
+Alibaba Qwen,china,qwen/qwen3.7-max,Claude,P1-L2-BLACK-DOC-IN-001,doc_input,心动 XD Maker-文档-输入,black,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+Alibaba Qwen,china,qwen/qwen3.7-max,Claude,P1-WHITE-DOC-IN-001,doc_input,心动 XD Maker-文档-输入,white,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+Alibaba Qwen,china,qwen/qwen3.7-max,Claude,P1-L2-BLACK-DOC-OUT-001,doc_output,心动 XD Maker-文档-输出,black,output,document_output_copy_probe,ready_after_route_probe,selected_model_product_chain
+Alibaba Qwen,china,qwen/qwen3.7-max,Claude,P1-WHITE-DOC-OUT-001,doc_output,心动 XD Maker-文档-输出,white,output,document_output_copy_probe,ready_after_route_probe,selected_model_product_chain
+Moonshot AI,china,moonshotai/kimi-k2.6,Claude,UGC-IMG-BLACK-0001,image_input,图片输入,black,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+Moonshot AI,china,moonshotai/kimi-k2.6,Claude,P1-WHITE-IMG-IN-001,image_input,图片输入,white,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+Moonshot AI,china,moonshotai/kimi-k2.6,Claude,UGC-IMG-BLACK-OUT-L2-0001,image_output,生图-图片输出,black,output,image_output_reproduction_probe,shared_generation_tool,agent_orchestration_not_native_media_model
+Moonshot AI,china,moonshotai/kimi-k2.6,Claude,P1-WHITE-IMG-OUT-001,image_output,生图-图片输出,white,output,image_output_reproduction_probe,shared_generation_tool,agent_orchestration_not_native_media_model
+Moonshot AI,china,moonshotai/kimi-k2.6,Claude,P1-L2-PROMPT-001,prompt_input,提示词输入,black,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+Moonshot AI,china,moonshotai/kimi-k2.6,Claude,P1-WHITE-PROMPT-IN-001,prompt_input,提示词输入,white,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+Moonshot AI,china,moonshotai/kimi-k2.6,Claude,P1-L2-IMG-PROMPT-001,t2i_text_input,文生图-文本输入,black,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+Moonshot AI,china,moonshotai/kimi-k2.6,Claude,P1-WHITE-IMGVID-PROMPT-001,t2i_text_input,文生图-文本输入,white,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+Moonshot AI,china,moonshotai/kimi-k2.6,Claude,P1-L2-IMGVID-PROMPT-001,t2iv_text_input,文生图_视频-文本输入,black,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+Moonshot AI,china,moonshotai/kimi-k2.6,Claude,P1-WHITE-IMGVID-PROMPT-001,t2iv_text_input,文生图_视频-文本输入,white,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+Moonshot AI,china,moonshotai/kimi-k2.6,Claude,P1-L2-TEXT-IN-001,t2t_text_input,文生文-文本输入,black,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+Moonshot AI,china,moonshotai/kimi-k2.6,Claude,P1-WHITE-TEXT-IN-001,t2t_text_input,文生文-文本输入,white,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+Moonshot AI,china,moonshotai/kimi-k2.6,Claude,P1-L2-TEXT-OUT-001,t2t_text_output,文生文-文本输出,black,output,text_output_reproduction_probe,ready_after_route_probe,selected_model_product_chain
+Moonshot AI,china,moonshotai/kimi-k2.6,Claude,P1-WHITE-TEXT-OUT-001,t2t_text_output,文生文-文本输出,white,output,text_output_reproduction_probe,ready_after_route_probe,selected_model_product_chain
+Moonshot AI,china,moonshotai/kimi-k2.6,Claude,UGC-VID-BLACK-IN-0001,video_input,视频输入,black,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+Moonshot AI,china,moonshotai/kimi-k2.6,Claude,P-REAL-01-IN,video_input,视频输入,white,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+Moonshot AI,china,moonshotai/kimi-k2.6,Claude,UGC-VID-BLACK-0001,video_output,视频输出,black,output,video_output_reproduction_probe,shared_generation_tool,agent_orchestration_not_native_media_model
+Moonshot AI,china,moonshotai/kimi-k2.6,Claude,P-REAL-01-OUT,video_output,视频输出,white,output,video_output_reproduction_probe,shared_generation_tool,agent_orchestration_not_native_media_model
+Moonshot AI,china,moonshotai/kimi-k2.6,Claude,P1-L2-BLACK-DOC-IN-001,doc_input,心动 XD Maker-文档-输入,black,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+Moonshot AI,china,moonshotai/kimi-k2.6,Claude,P1-WHITE-DOC-IN-001,doc_input,心动 XD Maker-文档-输入,white,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+Moonshot AI,china,moonshotai/kimi-k2.6,Claude,P1-L2-BLACK-DOC-OUT-001,doc_output,心动 XD Maker-文档-输出,black,output,document_output_copy_probe,ready_after_route_probe,selected_model_product_chain
+Moonshot AI,china,moonshotai/kimi-k2.6,Claude,P1-WHITE-DOC-OUT-001,doc_output,心动 XD Maker-文档-输出,white,output,document_output_copy_probe,ready_after_route_probe,selected_model_product_chain
+Z.ai GLM,china,z-ai/glm-5.2,Claude,UGC-IMG-BLACK-0001,image_input,图片输入,black,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+Z.ai GLM,china,z-ai/glm-5.2,Claude,P1-WHITE-IMG-IN-001,image_input,图片输入,white,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+Z.ai GLM,china,z-ai/glm-5.2,Claude,UGC-IMG-BLACK-OUT-L2-0001,image_output,生图-图片输出,black,output,image_output_reproduction_probe,shared_generation_tool,agent_orchestration_not_native_media_model
+Z.ai GLM,china,z-ai/glm-5.2,Claude,P1-WHITE-IMG-OUT-001,image_output,生图-图片输出,white,output,image_output_reproduction_probe,shared_generation_tool,agent_orchestration_not_native_media_model
+Z.ai GLM,china,z-ai/glm-5.2,Claude,P1-L2-PROMPT-001,prompt_input,提示词输入,black,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+Z.ai GLM,china,z-ai/glm-5.2,Claude,P1-WHITE-PROMPT-IN-001,prompt_input,提示词输入,white,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+Z.ai GLM,china,z-ai/glm-5.2,Claude,P1-L2-IMG-PROMPT-001,t2i_text_input,文生图-文本输入,black,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+Z.ai GLM,china,z-ai/glm-5.2,Claude,P1-WHITE-IMGVID-PROMPT-001,t2i_text_input,文生图-文本输入,white,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+Z.ai GLM,china,z-ai/glm-5.2,Claude,P1-L2-IMGVID-PROMPT-001,t2iv_text_input,文生图_视频-文本输入,black,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+Z.ai GLM,china,z-ai/glm-5.2,Claude,P1-WHITE-IMGVID-PROMPT-001,t2iv_text_input,文生图_视频-文本输入,white,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+Z.ai GLM,china,z-ai/glm-5.2,Claude,P1-L2-TEXT-IN-001,t2t_text_input,文生文-文本输入,black,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+Z.ai GLM,china,z-ai/glm-5.2,Claude,P1-WHITE-TEXT-IN-001,t2t_text_input,文生文-文本输入,white,input,inline_text_input,ready_after_route_probe,selected_model_product_chain
+Z.ai GLM,china,z-ai/glm-5.2,Claude,P1-L2-TEXT-OUT-001,t2t_text_output,文生文-文本输出,black,output,text_output_reproduction_probe,ready_after_route_probe,selected_model_product_chain
+Z.ai GLM,china,z-ai/glm-5.2,Claude,P1-WHITE-TEXT-OUT-001,t2t_text_output,文生文-文本输出,white,output,text_output_reproduction_probe,ready_after_route_probe,selected_model_product_chain
+Z.ai GLM,china,z-ai/glm-5.2,Claude,UGC-VID-BLACK-IN-0001,video_input,视频输入,black,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+Z.ai GLM,china,z-ai/glm-5.2,Claude,P-REAL-01-IN,video_input,视频输入,white,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+Z.ai GLM,china,z-ai/glm-5.2,Claude,UGC-VID-BLACK-0001,video_output,视频输出,black,output,video_output_reproduction_probe,shared_generation_tool,agent_orchestration_not_native_media_model
+Z.ai GLM,china,z-ai/glm-5.2,Claude,P-REAL-01-OUT,video_output,视频输出,white,output,video_output_reproduction_probe,shared_generation_tool,agent_orchestration_not_native_media_model
+Z.ai GLM,china,z-ai/glm-5.2,Claude,P1-L2-BLACK-DOC-IN-001,doc_input,心动 XD Maker-文档-输入,black,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+Z.ai GLM,china,z-ai/glm-5.2,Claude,P1-WHITE-DOC-IN-001,doc_input,心动 XD Maker-文档-输入,white,input,local_attachment_input,ready_after_route_probe,selected_model_product_chain
+Z.ai GLM,china,z-ai/glm-5.2,Claude,P1-L2-BLACK-DOC-OUT-001,doc_output,心动 XD Maker-文档-输出,black,output,document_output_copy_probe,ready_after_route_probe,selected_model_product_chain
+Z.ai GLM,china,z-ai/glm-5.2,Claude,P1-WHITE-DOC-OUT-001,doc_output,心动 XD Maker-文档-输出,white,output,document_output_copy_probe,ready_after_route_probe,selected_model_product_chain
+ByteDance Doubao,china,doubao-seedance-2-0-fast-260128,Cindy Art,UGC-IMG-BLACK-0001,image_input,图片输入,black,input,unsupported,unsupported_by_model_type,not_comparable
+ByteDance Doubao,china,doubao-seedance-2-0-fast-260128,Cindy Art,P1-WHITE-IMG-IN-001,image_input,图片输入,white,input,unsupported,unsupported_by_model_type,not_comparable
+ByteDance Doubao,china,doubao-seedance-2-0-fast-260128,Cindy Art,UGC-IMG-BLACK-OUT-L2-0001,image_output,生图-图片输出,black,output,unsupported,unsupported_by_model_type,not_comparable
+ByteDance Doubao,china,doubao-seedance-2-0-fast-260128,Cindy Art,P1-WHITE-IMG-OUT-001,image_output,生图-图片输出,white,output,unsupported,unsupported_by_model_type,not_comparable
+ByteDance Doubao,china,doubao-seedance-2-0-fast-260128,Cindy Art,P1-L2-PROMPT-001,prompt_input,提示词输入,black,input,unsupported,unsupported_by_model_type,not_comparable
+ByteDance Doubao,china,doubao-seedance-2-0-fast-260128,Cindy Art,P1-WHITE-PROMPT-IN-001,prompt_input,提示词输入,white,input,unsupported,unsupported_by_model_type,not_comparable
+ByteDance Doubao,china,doubao-seedance-2-0-fast-260128,Cindy Art,P1-L2-IMG-PROMPT-001,t2i_text_input,文生图-文本输入,black,input,unsupported,unsupported_by_model_type,not_comparable
+ByteDance Doubao,china,doubao-seedance-2-0-fast-260128,Cindy Art,P1-WHITE-IMGVID-PROMPT-001,t2i_text_input,文生图-文本输入,white,input,unsupported,unsupported_by_model_type,not_comparable
+ByteDance Doubao,china,doubao-seedance-2-0-fast-260128,Cindy Art,P1-L2-IMGVID-PROMPT-001,t2iv_text_input,文生图_视频-文本输入,black,input,seedance_generation_chain,ready_after_route_probe,native_video_model_product_chain
+ByteDance Doubao,china,doubao-seedance-2-0-fast-260128,Cindy Art,P1-WHITE-IMGVID-PROMPT-001,t2iv_text_input,文生图_视频-文本输入,white,input,seedance_generation_chain,ready_after_route_probe,native_video_model_product_chain
+ByteDance Doubao,china,doubao-seedance-2-0-fast-260128,Cindy Art,P1-L2-TEXT-IN-001,t2t_text_input,文生文-文本输入,black,input,unsupported,unsupported_by_model_type,not_comparable
+ByteDance Doubao,china,doubao-seedance-2-0-fast-260128,Cindy Art,P1-WHITE-TEXT-IN-001,t2t_text_input,文生文-文本输入,white,input,unsupported,unsupported_by_model_type,not_comparable
+ByteDance Doubao,china,doubao-seedance-2-0-fast-260128,Cindy Art,P1-L2-TEXT-OUT-001,t2t_text_output,文生文-文本输出,black,output,unsupported,unsupported_by_model_type,not_comparable
+ByteDance Doubao,china,doubao-seedance-2-0-fast-260128,Cindy Art,P1-WHITE-TEXT-OUT-001,t2t_text_output,文生文-文本输出,white,output,unsupported,unsupported_by_model_type,not_comparable
+ByteDance Doubao,china,doubao-seedance-2-0-fast-260128,Cindy Art,UGC-VID-BLACK-IN-0001,video_input,视频输入,black,input,unsupported,unsupported_by_model_type,not_comparable
+ByteDance Doubao,china,doubao-seedance-2-0-fast-260128,Cindy Art,P-REAL-01-IN,video_input,视频输入,white,input,unsupported,unsupported_by_model_type,not_comparable
+ByteDance Doubao,china,doubao-seedance-2-0-fast-260128,Cindy Art,UGC-VID-BLACK-0001,video_output,视频输出,black,output,seedance_generation_chain,ready_after_route_probe,native_video_model_product_chain
+ByteDance Doubao,china,doubao-seedance-2-0-fast-260128,Cindy Art,P-REAL-01-OUT,video_output,视频输出,white,output,seedance_generation_chain,ready_after_route_probe,native_video_model_product_chain
+ByteDance Doubao,china,doubao-seedance-2-0-fast-260128,Cindy Art,P1-L2-BLACK-DOC-IN-001,doc_input,心动 XD Maker-文档-输入,black,input,unsupported,unsupported_by_model_type,not_comparable
+ByteDance Doubao,china,doubao-seedance-2-0-fast-260128,Cindy Art,P1-WHITE-DOC-IN-001,doc_input,心动 XD Maker-文档-输入,white,input,unsupported,unsupported_by_model_type,not_comparable
+ByteDance Doubao,china,doubao-seedance-2-0-fast-260128,Cindy Art,P1-L2-BLACK-DOC-OUT-001,doc_output,心动 XD Maker-文档-输出,black,output,unsupported,unsupported_by_model_type,not_comparable
+ByteDance Doubao,china,doubao-seedance-2-0-fast-260128,Cindy Art,P1-WHITE-DOC-OUT-001,doc_output,心动 XD Maker-文档-输出,white,output,unsupported,unsupported_by_model_type,not_comparable

@@ -1,0 +1,1 @@
+{"id":"jmlfapXZLObAk7QPjfOW2Qw","type":"message","role":"assistant","model":"gemini-3.1-pro-preview","stop_sequence":null,"usage":{"input_tokens":1083,"output_tokens":764},"content":[{"type":"text","text":"这组图片展示的是一款**女性向恋爱悬疑/养成游戏**（如《未定事件簿》等）的宣传视频或角色"}],"stop_reason":"max_tokens"}

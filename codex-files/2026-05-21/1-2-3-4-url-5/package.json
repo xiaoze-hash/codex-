@@ -1,0 +1,20 @@
+{
+  "name": "image-task-pipeline",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local image scraping task pipeline with editable per-task requirements.",
+  "scripts": {
+    "start": "node server.js",
+    "test:phase4": "node scripts/verify-phase4-ops-resilience.mjs",
+    "test:multimedia": "node scripts/verify-multimedia-workflow.mjs",
+    "ops:snapshot": "node scripts/ops-snapshot.mjs",
+    "ops:restore": "node scripts/ops-restore.mjs",
+    "ops:retention": "node scripts/ops-retention.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1055.0"
+  }
+}

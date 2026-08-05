@@ -1,0 +1,100 @@
+{
+  "generated_at": "2026-07-21T11:49:57.437Z",
+  "source_policy": "read_only_copies_only",
+  "companies": [
+    "OpenAI",
+    "Anthropic",
+    "Google",
+    "DeepSeek",
+    "Alibaba Qwen",
+    "Moonshot AI",
+    "ByteDance Doubao"
+  ],
+  "general_models": [
+    {
+      "company": "OpenAI",
+      "region": "overseas",
+      "model_id": "codex/gpt-5.6-sol",
+      "runtime": "Codex"
+    },
+    {
+      "company": "Anthropic",
+      "region": "overseas",
+      "model_id": "claude-sonnet-5",
+      "runtime": "Claude"
+    },
+    {
+      "company": "Google",
+      "region": "overseas",
+      "model_id": "gemini-3.1-pro-preview",
+      "runtime": "Claude"
+    },
+    {
+      "company": "DeepSeek",
+      "region": "china",
+      "model_id": "deepseek/deepseek-v4-pro",
+      "runtime": "Claude"
+    },
+    {
+      "company": "Alibaba Qwen",
+      "region": "china",
+      "model_id": "qwen/qwen3.7-max",
+      "runtime": "Claude"
+    },
+    {
+      "company": "Moonshot AI",
+      "region": "china",
+      "model_id": "moonshotai/kimi-k2.6",
+      "runtime": "Claude"
+    }
+  ],
+  "specialist_models": [
+    {
+      "company": "OpenAI",
+      "region": "overseas",
+      "model_id": "gpt-image-2",
+      "runtime": "Image",
+      "queues": [
+        "image_output"
+      ]
+    },
+    {
+      "company": "Google",
+      "region": "overseas",
+      "model_id": "gemini-3.1-flash-image",
+      "runtime": "Image",
+      "queues": [
+        "image_output"
+      ]
+    },
+    {
+      "company": "ByteDance Doubao",
+      "region": "china",
+      "model_id": "doubao-seedance-2-0-fast-260128",
+      "runtime": "Video",
+      "queues": [
+        "video_output"
+      ]
+    }
+  ],
+  "frozen_cases": 64,
+  "input_cases": 48,
+  "output_reference_cases": 16,
+  "model_attempts": 348,
+  "client_route_spot_checks": 24,
+  "planned_total_actions": 372,
+  "queues": {
+    "image_input": 6,
+    "prompt_input": 6,
+    "t2i_text_input": 6,
+    "t2iv_text_input": 6,
+    "t2v_text_input": 6,
+    "t2t_text_input": 6,
+    "video_input": 6,
+    "doc_input": 6,
+    "t2t_text_output": 4,
+    "image_output": 4,
+    "video_output": 4,
+    "doc_output": 4
+  }
+}

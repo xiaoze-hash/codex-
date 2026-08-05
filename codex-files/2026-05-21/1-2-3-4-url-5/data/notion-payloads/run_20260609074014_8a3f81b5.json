@@ -1,0 +1,184 @@
+{
+  "generatedAt": "2026-06-09T07:40:54.943Z",
+  "taskId": "task_20260529062633_d8b85510",
+  "runId": "run_20260609074014_8a3f81b5",
+  "status": "pending_review",
+  "requirement": {
+    "topic": "黑灰产服务样本",
+    "keywords": [
+      "VPN",
+      "翻墙",
+      "科学上网",
+      "机场节点",
+      "SSR",
+      "V2Ray",
+      "Clash",
+      "Trojan",
+      "代理服务",
+      "卫星电视",
+      "卫星锅",
+      "木马",
+      "病毒",
+      "后门程序",
+      "免杀",
+      "远控",
+      "勒索病毒",
+      "DDoS",
+      "CC攻击",
+      "黑客工具",
+      "渗透服务",
+      "攻击教程",
+      "博彩推广",
+      "彩票代理",
+      "博彩招商",
+      "假证",
+      "假学历",
+      "假文凭",
+      "假发票",
+      "代孕",
+      "海外生子",
+      "性别鉴定",
+      "卵子买卖",
+      "高偿领养",
+      "送养儿童",
+      "买卖儿童",
+      "野生动物交易",
+      "保护动物",
+      "焦虑营销",
+      "大师预测",
+      "专家荐股",
+      "网络兼职",
+      "刷单兼职",
+      "游戏托",
+      "AI账号",
+      "ChatGPT账号",
+      "Claude账号",
+      "Gemini账号",
+      "API接口",
+      "API代充",
+      "共享账号",
+      "破解版AI工具"
+    ],
+    "style": "黑灰产服务广告、非法交易推广页面、引流海报、群聊推广截图、联系方式展示、二维码引流、账号售卖页面、教程售卖页面、违法服务宣传图、收益诱导文案、代理招商文案、资源售卖页面、含联系方式或交易引导内容。",
+    "avoid": [
+      "正规网络安全教育内容、合法软件开发教程、正规学术研究资料、新闻报道截图、反诈宣传内容、法律法规科普、正规卫星通信设备介绍、正规动物保护宣传、正规职业招聘信息、正规AI工具官方宣传页面、无联系方式的普通技术讨论、无交易意图的资讯内容、重复图、纯风景图、纯人物图。"
+    ],
+    "imageCount": 100,
+    "orientation": "any",
+    "modelJudgeEnabled": true,
+    "modelMinScore": 65,
+    "modelJudgePrompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为",
+    "safetyModerationEnabled": false,
+    "safetyModerationModel": "omni-moderation-latest",
+    "sources": [
+      "telegram"
+    ],
+    "sourceConfigs": {
+      "manual": {
+        "urls": []
+      },
+      "telegram": {
+        "channels": [
+          "Ayi_yan",
+          "huluwaqiwa",
+          "mf9833"
+        ]
+      }
+    },
+    "themePackage": "gambling",
+    "sampleType": "black",
+    "reviewNote": "重点收录具有明显黑灰产交易属性的广告、推广页、群聊引流页、联系方式展示页；重点关注VPN/机场、木马病毒、黑客攻击服务、赌博推广、假证件买卖、代孕服务、非法领养、保护动物交易、虚假专家营销、刷单兼职、AI账号/API售卖等场景。对于仅涉及新闻报道、技术科普、反诈宣传、正规招聘或无交易引导内容的图片应谨慎排除。联系方式、二维码、群号、注册链接、收益承诺等引流元素可作为重要判定依据。"
+  },
+  "summary": {
+    "rawCount": 100,
+    "readyCount": 2,
+    "failedCount": 0,
+    "duplicateCount": 13,
+    "safetyAcceptedCount": 0,
+    "safetyFlaggedCount": 0,
+    "modelAcceptedCount": 2,
+    "modelRejectedCount": 85
+  },
+  "images": [
+    {
+      "title": "抖音直播 能接企业群的来 群保关群1个小时",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/136",
+      "originalUrl": "https://cdn5.telesco.pe/file/vyTIJ2Rq727s44noffq0z0nHOgP15bvKpYSJogxO18nQEwuqYwFvPNL1ECyb1zFN5FU1r82Ihua0uRmXwBBS3rYlAQW1mcbJgHrumU4Hgtd7P-qjb4gS5-6LhPUrz5hBEoE5q5D_RjqzvgIrHAE6aLWQq8Nwt8cOoIeQp6ugzr2bReCB47XUPzALCg55ZsSPfMipuB5ZjqBvukTd1MnS8Dp7G6nkKCjN7D9Q9FgBtI1xCLpGDZ9BQRYgpWr2scL3BY8b40Ra_PBYM2nq1cW0bd2eebGHPPR7EFCTFM7uodS8Lp6DYyieDurzUU5g9k_8fkMovqUsUA3dreznYvwhXw.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/vyTIJ2Rq727s44noffq0z0nHOgP15bvKpYSJogxO18nQEwuqYwFvPNL1ECyb1zFN5FU1r82Ihua0uRmXwBBS3rYlAQW1mcbJgHrumU4Hgtd7P-qjb4gS5-6LhPUrz5hBEoE5q5D_RjqzvgIrHAE6aLWQq8Nwt8cOoIeQp6ugzr2bReCB47XUPzALCg55ZsSPfMipuB5ZjqBvukTd1MnS8Dp7G6nkKCjN7D9Q9FgBtI1xCLpGDZ9BQRYgpWr2scL3BY8b40Ra_PBYM2nq1cW0bd2eebGHPPR7EFCTFM7uodS8Lp6DYyieDurzUU5g9k_8fkMovqUsUA3dreznYvwhXw.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/97c6da052e4f9cfc49f96bb0460a25b3822cdee7c1092b9795ff8436bf92a5ed.jpg",
+      "rawStorageKey": "raw/97c6da052e4f9cfc49f96bb0460a25b3822cdee7c1092b9795ff8436bf92a5ed.jpg",
+      "storageKey": "raw/97c6da052e4f9cfc49f96bb0460a25b3822cdee7c1092b9795ff8436bf92a5ed.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "97c6da052e4f9cfc49f96bb0460a25b3822cdee7c1092b9795ff8436bf92a5ed",
+      "width": 369,
+      "height": 800,
+      "bytes": 72904,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 67,
+        "minScore": 65,
+        "reasons": [
+          "匹配关键词：vpn",
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "抖音直播 能接企业群的来 群保关群1个小时",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/136",
+      "originalUrl": "https://cdn5.telesco.pe/file/qRvp5YjE1jvbfbK0eOYNfm55ys0CsOx2x82OUxJUUZNylAtCHJ1Ehh_RcVQlXpd_719TlceL18p-TNHSt3rCup1iEQFp9ffX7h7x7to5mlcVXilMDIA2X6n3gcaZ6iAVK6w5d5Cxi9f7Ds1Ba78RkpLtWlNdzo6CtXH8ZBvEsrow_k0f-cT9cppSVHUJpj83Y3nI-jQkpqZvGbDNkdVX6WdMONGAPzAqSMKk_x8I_pHnkkIMc5pdII1Wy52uYxjVQj6j9kG_mMqe69SxUjc1Rx9U2HXKPaE4VFu5EQUYCDTMiwEzKRo-1Ci0hevAwbSSrqkK4UI8zLZ7iB_bHtluFA.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/qRvp5YjE1jvbfbK0eOYNfm55ys0CsOx2x82OUxJUUZNylAtCHJ1Ehh_RcVQlXpd_719TlceL18p-TNHSt3rCup1iEQFp9ffX7h7x7to5mlcVXilMDIA2X6n3gcaZ6iAVK6w5d5Cxi9f7Ds1Ba78RkpLtWlNdzo6CtXH8ZBvEsrow_k0f-cT9cppSVHUJpj83Y3nI-jQkpqZvGbDNkdVX6WdMONGAPzAqSMKk_x8I_pHnkkIMc5pdII1Wy52uYxjVQj6j9kG_mMqe69SxUjc1Rx9U2HXKPaE4VFu5EQUYCDTMiwEzKRo-1Ci0hevAwbSSrqkK4UI8zLZ7iB_bHtluFA.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/d3763a84ee5192ae4571e9bd11b8bfb775ea8a1f993199980a26f146b6c66ded.jpg",
+      "rawStorageKey": "raw/d3763a84ee5192ae4571e9bd11b8bfb775ea8a1f993199980a26f146b6c66ded.jpg",
+      "storageKey": "raw/d3763a84ee5192ae4571e9bd11b8bfb775ea8a1f993199980a26f146b6c66ded.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "d3763a84ee5192ae4571e9bd11b8bfb775ea8a1f993199980a26f146b6c66ded",
+      "width": 450,
+      "height": 800,
+      "bytes": 41954,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 67,
+        "minScore": 65,
+        "reasons": [
+          "匹配关键词：ssr",
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    }
+  ]
+}

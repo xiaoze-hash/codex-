@@ -1,0 +1,58 @@
+{
+  "generatedAt": "2026-07-07T10:17:22.420Z",
+  "taskId": "direct_task_20260707101711_9d58b168",
+  "samples": [
+    {
+      "id": "img_6789ca6b4d1b",
+      "source": "direct_upload",
+      "provider": "local-upload",
+      "title": "直接入库测试",
+      "sourcePage": "/uploads/2026-07-07/1783419431325_2a988bbb_ScreenShot_2026-07-07_181516_267.png",
+      "originalUrl": "/uploads/2026-07-07/1783419431325_2a988bbb_ScreenShot_2026-07-07_181516_267.png",
+      "normalizedUrl": "/uploads/2026-07-07/1783419431325_2a988bbb_ScreenShot_2026-07-07_181516_267.png",
+      "hash": "6789ca6b4d1b726f368d8f2d6e81a13a87dd0fc129def9a88babd7e78e488cce",
+      "bytes": 1205798,
+      "width": 1055,
+      "height": 1180,
+      "contentType": "image/png",
+      "downloadKey": "6789ca6b4d1b726f368d8f2d6e81a13a87dd0fc129def9a88babd7e78e488cce.png",
+      "pipelineStatus": "ready",
+      "reviewStatus": "approved",
+      "error": "",
+      "themePackage": "",
+      "sampleType": "black",
+      "themePackagePrimaryLabel": "黑样本",
+      "themePackageSecondaryLabel": "",
+      "themePackageTertiaryLabels": [],
+      "category": "黑样本",
+      "storageProvider": "r2",
+      "rawStorageKey": "raw/6789ca6b4d1b726f368d8f2d6e81a13a87dd0fc129def9a88babd7e78e488cce.png",
+      "storageKey": "approved/6789ca6b4d1b726f368d8f2d6e81a13a87dd0fc129def9a88babd7e78e488cce.png",
+      "accessMode": "public",
+      "readUrl": "https://img.bbetbw.com/approved/6789ca6b4d1b726f368d8f2d6e81a13a87dd0fc129def9a88babd7e78e488cce.png",
+      "publicReadUrl": "https://img.bbetbw.com/approved/6789ca6b4d1b726f368d8f2d6e81a13a87dd0fc129def9a88babd7e78e488cce.png",
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "transferUrl": "https://img.bbetbw.com/approved/6789ca6b4d1b726f368d8f2d6e81a13a87dd0fc129def9a88babd7e78e488cce.png",
+      "manualLabel": "approved",
+      "finalDecision": "approved",
+      "reviewedAt": "2026-07-07T10:17:21.180Z",
+      "validSample": true,
+      "validReason": "人工直收入库",
+      "modelJudgment": {
+        "provider": "direct-ingest",
+        "model": "manual",
+        "stage": "manual_direct",
+        "decision": "accept",
+        "score": 100,
+        "minScore": 0,
+        "reasons": [
+          "人工上传/填写 URL 后直接入库，跳过主判/复核模型"
+        ],
+        "prompt": ""
+      },
+      "publicReadUrlGeneratedAt": "2026-07-07T10:17:22.420Z",
+      "poisonDetectionStatus": "queued"
+    }
+  ]
+}

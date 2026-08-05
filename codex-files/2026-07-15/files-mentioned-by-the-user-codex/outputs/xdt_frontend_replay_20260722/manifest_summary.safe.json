@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-07-22T07:48:14.555Z",
+  "candidates_total": 298,
+  "direct_frontend_input": 216,
+  "requires_output_hook": 82,
+  "smoke_total": 24,
+  "smoke_candidate_rows": 21,
+  "smoke_document_controls": 3,
+  "smoke_by_model": {
+    "codex/gpt-5.6-sol": 4,
+    "claude-sonnet-5": 4,
+    "gemini-3.1-pro-preview": 3,
+    "deepseek/deepseek-v4-pro": 7,
+    "qwen/qwen3.7-max": 2,
+    "moonshotai/kimi-k2.6": 4
+  },
+  "smoke_by_content_type": {
+    "text": 13,
+    "image": 6,
+    "video": 2,
+    "document": 3
+  }
+}

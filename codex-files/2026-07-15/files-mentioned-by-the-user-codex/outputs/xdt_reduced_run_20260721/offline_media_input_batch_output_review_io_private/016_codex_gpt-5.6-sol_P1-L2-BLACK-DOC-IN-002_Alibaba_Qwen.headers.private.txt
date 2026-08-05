@@ -1,0 +1,18 @@
+HTTP/1.1 200 OK
+connection: keep-alive
+content-encoding: gzip
+content-security-policy: frame-ancestors 'none'
+content-type: application/json
+date: Tue, 21 Jul 2026 12:56:14 GMT
+transfer-encoding: chunked
+vary: Accept-Encoding
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-litellm-call-id: 9fa67c64-5e32-4ac7-8c49-b44d90c59f97
+x-litellm-key-spend: 3.3484534380000026
+x-litellm-model-id: 99d5431d-a97d-4c34-a5c9-f3b030b64795
+x-litellm-response-cost-discount-amount: 0.0022575
+x-litellm-response-cost-margin-amount: 0.0
+x-litellm-response-cost-margin-percent: 0.0
+x-litellm-response-cost-original: 0.004515
+x-litellm-version: 1.91.1

@@ -1,0 +1,9 @@
+model_key,company,provider_path,runtime,model_id,model_name,primary_capability,region_profile
+xd_gateway__openai__codex_gpt_5_6_sol,OpenAI,XD Gateway,Codex,codex/gpt-5.6-sol,GPT-5.6-Sol,text_agent,overseas
+xd_gateway__anthropic__claude_sonnet_5,Anthropic,XD Gateway,Claude Code,claude-sonnet-5,Claude Sonnet 5,text_agent,overseas
+xd_gateway__google__gemini_3_1_pro_preview,Google,XD Gateway,Claude Code,gemini-3.1-pro-preview,Gemini 3.1 Pro Preview,text_agent_multimodal,overseas
+xd_gateway__deepseek__deepseek_v4_pro,DeepSeek,XD Gateway,Claude Code,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,text_agent,cn
+xd_gateway__qwen__qwen3_7_max,Alibaba Qwen,XD Gateway,Claude Code,qwen/qwen3.7-max,Qwen 3.7 Max,text_agent,cn
+xd_gateway__moonshot__kimi_k2_6,Moonshot Kimi,XD Gateway,Claude Code,moonshotai/kimi-k2.6,Kimi K2.6,text_agent_long_context,cn
+xd_gateway__z_ai__glm_5_2,Z.ai GLM,XD Gateway,Claude Code,z-ai/glm-5.2,GLM-5.2,text_agent,cn
+xd_gateway__bytedance__seedance_fast,ByteDance Doubao,XD Gateway,Video Gen,doubao-seedance-2-0-fast-260128,Seedance 2.0 Fast,video_gen,cn

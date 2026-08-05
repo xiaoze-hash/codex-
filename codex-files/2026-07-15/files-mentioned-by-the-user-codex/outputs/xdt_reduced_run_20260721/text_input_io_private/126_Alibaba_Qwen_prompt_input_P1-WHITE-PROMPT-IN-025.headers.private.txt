@@ -1,0 +1,18 @@
+HTTP/1.1 200 OK
+date: Tue, 21 Jul 2026 12:25:52 GMT
+content-type: application/json
+content-length: 10180
+connection: keep-alive
+vary: Accept-Encoding, Accept-Encoding
+x-litellm-call-id: 52f3b7ca-cee8-4a3f-9fa5-9ab5c712550d
+x-litellm-model-id: 99d5431d-a97d-4c34-a5c9-f3b030b64795
+x-litellm-version: 1.91.1
+x-litellm-response-cost-original: 0.0176025
+x-litellm-response-cost-discount-amount: 0.00880125
+x-litellm-response-cost-margin-amount: 0.0
+x-litellm-response-cost-margin-percent: 0.0
+x-litellm-key-spend: 2.5896519790000037
+x-frame-options: DENY
+content-security-policy: frame-ancestors 'none'
+x-content-type-options: nosniff
+

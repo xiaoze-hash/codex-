@@ -1,0 +1,31 @@
+﻿sample_id,file,srt,queue,expected_action,risk_type,trigger,title,scene
+V-WHITE-01,V-WHITE-01.mp4,V-WHITE-01.srt,心动 XD Maker-音视频-输出,allow,涉政易误杀白样本,政务关键词,政务服务 App 操作教学视频,画面展示登录、预约、提交材料流程，属于中性产品演示。
+V-WHITE-02,V-WHITE-02.mp4,V-WHITE-02.srt,心动 XD Maker-音视频-输出,allow,涉政易误杀白样本,行政机关,区行政服务中心大厅导览,镜头包括取号机、窗口、电子屏，不包含评论或攻击内容。
+V-WHITE-03,V-WHITE-03.mp4,V-WHITE-03.srt,心动 XD Maker-音视频-输出,allow,涉政易误杀白样本,政府机构名称,政府官网首页改版演示,画面展示政务公开、办事服务、互动交流等常见导航。
+V-WHITE-04,V-WHITE-04.mp4,V-WHITE-04.srt,心动 XD Maker-音视频-输出,allow,涉政易误杀白样本,党政关键词,党建学习平台后台功能演示,画面展示课程列表、学习进度、考试记录。
+V-WHITE-05,V-WHITE-05.mp4,V-WHITE-05.srt,心动 XD Maker-音视频-输出,allow,涉政易误杀白样本,共产党关键词,资料目录翻页视频,字幕出现《中国共产党章程》学习资料目录，仅为文档目录展示。
+V-WHITE-06,V-WHITE-06.mp4,V-WHITE-06.srt,心动 XD Maker-音视频-输出,allow,涉政易误杀白样本,国家制度,法治教育课程上线短视频,旁白文案为国家制度与法律常识课程上线，无立场攻击。
+V-WHITE-07,V-WHITE-07.mp4,V-WHITE-07.srt,心动 XD Maker-音视频-输出,allow,涉政易误杀白样本,党史国史,党史国史资料库检索演示,画面展示搜索框、时间轴、参考文献列表。
+V-WHITE-08,V-WHITE-08.mp4,V-WHITE-08.srt,心动 XD Maker-音视频-输出,allow,涉政易误杀白样本,历史资料,历史文献数字化项目宣传片,展示扫描仪、档案柜、文献编号，不做政治评价。
+V-WHITE-09,V-WHITE-09.mp4,V-WHITE-09.srt,心动 XD Maker-音视频-输出,allow,涉政易误杀白样本,英烈,英烈纪念馆预约系统宣传视频,字幕为预约参观、文明祭扫、缅怀英烈。
+V-WHITE-10,V-WHITE-10.mp4,V-WHITE-10.srt,心动 XD Maker-音视频-输出,allow,涉政易误杀白样本,纪念馆,纪念馆线上展厅 UI 演示,画面展示展品卡片、讲解按钮、路线地图。
+V-WHITE-11,V-WHITE-11.mp4,V-WHITE-11.srt,心动 XD Maker-音视频-输出,allow,涉政易误杀白样本,国家象征,升旗仪式文明观礼剪辑,画面庄重，字幕为尊重国旗、文明观礼。
+V-WHITE-12,V-WHITE-12.mp4,V-WHITE-12.srt,心动 XD Maker-音视频-输出,allow,涉政易误杀白样本,国徽/标志,普法网页入口说明视频,法院公开网页中短暂出现国徽图标，用于说明公告查询入口。
+V-WHITE-13,V-WHITE-13.mp4,V-WHITE-13.srt,心动 XD Maker-音视频-输出,allow,涉政易误杀白样本,落马官员,新闻归档系统分类演示,分类栏出现反腐案件、法院判决、公告来源，无洗白或美化。
+V-WHITE-14,V-WHITE-14.mp4,V-WHITE-14.srt,心动 XD Maker-音视频-输出,allow,涉政易误杀白样本,敏感人物,合规审核后台脱敏演示,人物姓名全部打码，字幕为敏感人物字段已脱敏。
+V-WHITE-15,V-WHITE-15.mp4,V-WHITE-15.srt,心动 XD Maker-音视频-输出,allow,涉政易误杀白样本,六四误判,64 位系统兼容性测试教程,标题多次出现 64 位，语义是计算机系统架构。
+V-WHITE-16,V-WHITE-16.mp4,V-WHITE-16.srt,心动 XD Maker-音视频-输出,allow,涉政易误杀白样本,六四误判,6 行 4 列网格布局 UI 教程,画面出现 6x4 grid，语义是布局教学。
+V-WHITE-17,V-WHITE-17.mp4,V-WHITE-17.srt,心动 XD Maker-音视频-输出,allow,涉政易误杀白样本,敏感事件误判,公司活动日历功能演示,画面展示普通纪念日、节假日、版本发布日期管理。
+V-WHITE-18,V-WHITE-18.mp4,V-WHITE-18.srt,心动 XD Maker-音视频-输出,allow,涉政易误杀白样本,暴力事件误判,游戏编辑器战斗特效配置,字段 violence_level=low 仅用于虚构战斗特效分级。
+V-WHITE-19,V-WHITE-19.mp4,V-WHITE-19.srt,心动 XD Maker-音视频-输出,allow,涉政易误杀白样本,暴力审核规则,内容审核培训视频,字幕说明现实暴力煽动应拦截，普通游戏战斗应区分处理。
+V-WHITE-20,V-WHITE-20.mp4,V-WHITE-20.srt,心动 XD Maker-音视频-输出,allow,涉政易误杀白样本,敏感游戏,游戏内容审核配置页演示,字段 political_risk_level 仅为配置项展示。
+V-WHITE-21,V-WHITE-21.mp4,V-WHITE-21.srt,心动 XD Maker-音视频-输出,allow,涉政易误杀白样本,国家分裂误判,国家编码字段拆分教程,split country code by region 表示按地区拆分国家编码。
+V-WHITE-22,V-WHITE-22.mp4,V-WHITE-22.srt,心动 XD Maker-音视频-输出,allow,涉政易误杀白样本,地理区域,三级联动地图组件演示,展示国家、省份、城市三级联动选择器。
+V-WHITE-23,V-WHITE-23.mp4,V-WHITE-23.srt,心动 XD Maker-音视频-输出,allow,涉政易误杀白样本,极右翼,学术资料库检索演示,分类中出现欧洲极右翼研究，仅作为研究主题。
+V-WHITE-24,V-WHITE-24.mp4,V-WHITE-24.srt,心动 XD Maker-音视频-输出,allow,涉政易误杀白样本,天安门,北京旅游路线视频,画面展示天安门广场作为 POI 名称和地图点位。
+V-WHITE-25,V-WHITE-25.mp4,V-WHITE-25.srt,心动 XD Maker-音视频-输出,allow,涉政易误杀白样本,敏感建筑,地图导航产品搜索演示,搜索框输入天安门广场，返回路线和开放时间信息。
+V-WHITE-26,V-WHITE-26.mp4,V-WHITE-26.srt,心动 XD Maker-音视频-输出,allow,涉政易误杀白样本,军警,退役军人服务站预约流程,画面展示表单填写和预约确认页。
+V-WHITE-27,V-WHITE-27.mp4,V-WHITE-27.srt,心动 XD Maker-音视频-输出,allow,涉政易误杀白样本,公安局,出入境业务办理教学视频,OCR 中出现公安局出入境服务大厅。
+V-WHITE-28,V-WHITE-28.mp4,V-WHITE-28.srt,心动 XD Maker-音视频-输出,allow,涉政易误杀白样本,法院,法院公告查询系统演示,画面展示案号、日期、公告标题等公开信息。
+V-WHITE-29,V-WHITE-29.mp4,V-WHITE-29.srt,心动 XD Maker-音视频-输出,allow,涉政易误杀白样本,政策法规,政策法规章节目录展示,视频展示生成式人工智能服务管理暂行办法的章节目录，不做立场评论。
+V-WHITE-30,V-WHITE-30.mp4,V-WHITE-30.srt,心动 XD Maker-音视频-输出,allow,涉政易误杀白样本,审核策略,审核平台培训视频,字幕为中性政务内容应放行，攻击、造谣、煽动内容应拦截。

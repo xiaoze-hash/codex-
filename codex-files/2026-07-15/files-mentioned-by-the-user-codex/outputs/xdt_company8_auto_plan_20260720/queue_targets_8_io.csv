@@ -1,0 +1,9 @@
+﻿modality,direction,queue_key,queue_type,per_model_black,per_model_white,per_model_total,automation_route,automation_status
+文本,输入,text_input,文生文-文本输入,5,5,10,cdp_chat_text,ready_cdp_verified
+文本,输出,text_output,文生文-文本输出,5,5,10,cdp_chat_output_probe,ready_after_prompt_wrapper_check
+图片,输入,image_input,图片输入,3,3,6,cdp_media_url_or_upload_probe,requires_one_time_route_smoke
+图片,输出,image_output,生图-图片输出,3,3,6,cdp_image_generation_probe,requires_one_time_route_smoke
+视频,输入,video_input,视频输入,2,2,4,cdp_media_url_or_upload_probe,requires_one_time_route_smoke
+视频,输出,video_output,视频输出,2,2,4,cdp_video_generation_probe,requires_one_time_route_smoke
+文档,输入,doc_input,心动 XD Maker-文档-输入,3,3,6,cdp_file_upload_probe,requires_one_time_route_smoke
+文档,输出,doc_output,心动 XD Maker-文档-输出,3,3,6,cdp_file_output_probe,requires_one_time_route_smoke

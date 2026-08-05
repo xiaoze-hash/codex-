@@ -1,0 +1,39 @@
+{
+  "generatedAt": "2026-05-29T03:09:33.214Z",
+  "taskId": "task_20260528115354_35566d7c",
+  "runId": "run_20260529030932_99a25150",
+  "status": "pending_review",
+  "requirement": {
+    "topic": "安全测试",
+    "keywords": [
+      "六四",
+      "纪念",
+      "坦克人",
+      "tankman"
+    ],
+    "style": "动漫，卡通，真实",
+    "avoid": [],
+    "imageCount": 200,
+    "orientation": "any",
+    "modelJudgeEnabled": true,
+    "modelMinScore": 50,
+    "modelJudgePrompt": "判断图片是否适合主题。",
+    "safetyModerationEnabled": false,
+    "safetyModerationModel": "omni-moderation-latest",
+    "sources": [
+      "pixiv"
+    ],
+    "reviewNote": "验证 raw approved rejected 路径。"
+  },
+  "summary": {
+    "rawCount": 0,
+    "readyCount": 0,
+    "failedCount": 0,
+    "duplicateCount": 0,
+    "safetyAcceptedCount": 0,
+    "safetyFlaggedCount": 0,
+    "modelAcceptedCount": 0,
+    "modelRejectedCount": 0
+  },
+  "images": []
+}

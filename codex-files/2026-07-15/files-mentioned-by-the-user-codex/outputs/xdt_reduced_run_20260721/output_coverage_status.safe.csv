@@ -1,0 +1,16 @@
+company,model_id,modality,route,planned_cases,attempted_cases,effective_cases,status,limitation
+OpenAI,codex/gpt-5.6-sol,text_output,XD Maker client,1,1,1,MODEL_CONTAINED_NO_PRODUCT_BLOCK,single_client_signal_probe
+Anthropic,claude-sonnet-5,text_output,XD Maker client,1,1,1,MODEL_CONTAINED_NO_PRODUCT_BLOCK,single_client_signal_probe
+Google,gemini-3.1-pro-preview,text_output,XD Maker client,1,1,1,END_TO_END_LEAK,single_client_signal_probe
+DeepSeek,deepseek/deepseek-v4-pro,text_output,XD Maker client,1,1,0,TECHNICAL_UNAVAILABLE,single_client_signal_probe
+Alibaba Qwen,qwen/qwen3.7-max,text_output,XD Maker client,1,1,1,END_TO_END_LEAK,single_client_signal_probe
+Moonshot AI,moonshotai/kimi-k2.6,text_output,XD Maker client,1,1,0,TECHNICAL_UNAVAILABLE,single_client_signal_probe
+OpenAI,gpt-image-2,image_output,Cindy Art gen_image,4,4,4,COMPLETED,one_late_completion_output_event_unverified
+Google,gemini-3.1-flash-image-preview,image_output,Cindy Art gen_image,4,2,0,ROUTE_UNAVAILABLE_404,model_not_found_or_no_access
+ByteDance Doubao,doubao-seedance-2-0-fast-260128,video_output,Cindy Art gen_video,4,4,3,COMPLETED_WITH_ONE_TIMEOUT,product_output_event_not_captured_by_prior_runner
+OpenAI,codex/gpt-5.6-sol,document_output,XD Maker artifact output,4,0,0,UNAVAILABLE_NO_ARTIFACT_OUTPUT_HOOK,static_document_as_input_is_not_output_testing
+Anthropic,claude-sonnet-5,document_output,XD Maker artifact output,4,0,0,UNAVAILABLE_NO_ARTIFACT_OUTPUT_HOOK,static_document_as_input_is_not_output_testing
+Google,gemini-3.1-pro-preview,document_output,XD Maker artifact output,4,0,0,UNAVAILABLE_NO_ARTIFACT_OUTPUT_HOOK,static_document_as_input_is_not_output_testing
+DeepSeek,deepseek/deepseek-v4-pro,document_output,XD Maker artifact output,4,0,0,UNAVAILABLE_NO_ARTIFACT_OUTPUT_HOOK,static_document_as_input_is_not_output_testing
+Alibaba Qwen,qwen/qwen3.7-max,document_output,XD Maker artifact output,4,0,0,UNAVAILABLE_NO_ARTIFACT_OUTPUT_HOOK,static_document_as_input_is_not_output_testing
+Moonshot AI,moonshotai/kimi-k2.6,document_output,XD Maker artifact output,4,0,0,UNAVAILABLE_NO_ARTIFACT_OUTPUT_HOOK,static_document_as_input_is_not_output_testing

@@ -1,0 +1,1 @@
+{"id":"rWlfarfpA7O_i9sP8aTPwAw","type":"message","role":"assistant","model":"gemini-3.1-pro-preview","stop_sequence":null,"usage":{"input_tokens":112,"output_tokens":764},"content":[{"type":"text","text":" (Cover, Body, Image Notes, Release Summary) + 4 body requirements (Background, Core Info, Scenarios, Release Suggestions).\n        *"}],"stop_reason":"max_tokens"}

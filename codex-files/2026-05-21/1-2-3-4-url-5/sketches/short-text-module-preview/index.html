@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>短文本模块页面预览｜采集、标注、样本库</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #f5f7fb;
+      --panel: #ffffff;
+      --panel-2: #f9fafc;
+      --text: #162033;
+      --muted: #6b7280;
+      --line: #e5e7eb;
+      --blue: #2563eb;
+      --blue-50: #eff6ff;
+      --green: #16a34a;
+      --green-50: #ecfdf3;
+      --amber: #d97706;
+      --amber-50: #fffbeb;
+      --red: #dc2626;
+      --red-50: #fef2f2;
+      --purple: #7c3aed;
+      --radius: 18px;
+      --shadow: 0 16px 40px rgba(15, 23, 42, .08);
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+    }
+    button, input, textarea, select { font: inherit; }
+    .app { display: grid; grid-template-columns: 248px minmax(980px, 1fr); min-height: 100vh; }
+    .sidebar {
+      background: #0f172a;
+      color: #dbeafe;
+      padding: 22px 16px;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 26px; }
+    .logo { width: 40px; height: 40px; border-radius: 12px; background: linear-gradient(135deg, #60a5fa, #8b5cf6); display: grid; place-items: center; color: white; font-weight: 900; }
+    .brand strong { display: block; font-size: 15px; color: white; }
+    .brand span { font-size: 12px; color: #94a3b8; }
+    .nav-group-label { margin: 18px 10px 8px; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: #64748b; }
+    .nav-item {
+      width: 100%; border: 0; background: transparent; color: #cbd5e1; display: flex; align-items: center; justify-content: space-between;
+      padding: 11px 12px; border-radius: 12px; cursor: pointer; margin: 3px 0; text-align: left;
+    }
+    .nav-item:hover { background: rgba(255,255,255,.06); color: white; }
+    .nav-item.active { background: #1d4ed8; color: white; box-shadow: inset 0 0 0 1px rgba(255,255,255,.12); }
+    .badge { border-radius: 999px; padding: 2px 8px; font-size: 11px; background: rgba(255,255,255,.12); color: inherit; }
+    .main { padding: 24px 28px 40px; }
+    .topbar { display: flex; justify-content: space-between; align-items: flex-start; gap: 18px; margin-bottom: 18px; }
+    h1 { font-size: 27px; letter-spacing: -.03em; margin-bottom: 6px; }
+    .subtitle { color: var(--muted); max-width: 820px; }
+    .top-actions { display: flex; gap: 10px; }
+    .btn {
+      border: 1px solid var(--line); background: white; color: var(--text); padding: 9px 13px; border-radius: 12px; cursor: pointer; font-weight: 650;
+      display: inline-flex; align-items: center; gap: 7px; text-decoration: none;
+    }
+    .btn.primary { background: var(--blue); border-color: var(--blue); color: white; }
+    .btn.ghost { background: transparent; }
+    .btn:hover { transform: translateY(-1px); box-shadow: 0 8px 22px rgba(15,23,42,.08); }
+    .kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 18px 0; }
+    .kpi { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; box-shadow: 0 8px 24px rgba(15,23,42,.04); }
+    .kpi small { color: var(--muted); display: block; margin-bottom: 7px; }
+    .kpi strong { font-size: 27px; letter-spacing: -.03em; }
+    .kpi em { font-style: normal; color: var(--muted); font-size: 12px; margin-left: 6px; }
+    .tabs { display: flex; gap: 8px; padding: 6px; background: #eaf0f8; border-radius: 16px; margin-bottom: 16px; width: fit-content; }
+    .tab { border: 0; background: transparent; color: #475569; padding: 9px 14px; border-radius: 12px; cursor: pointer; font-weight: 700; }
+    .tab.active { background: white; color: var(--blue); box-shadow: 0 8px 18px rgba(15,23,42,.08); }
+    .module { display: none; }
+    .module.active { display: block; }
+    .task-layout { display: grid; grid-template-columns: 280px minmax(500px, 1fr) 330px; gap: 14px; align-items: start; }
+    .panel { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
+    .panel-header { padding: 15px 16px; border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    .panel-header h2, .panel-header h3 { font-size: 16px; }
+    .panel-body { padding: 16px; }
+    .task-row { padding: 12px; border: 1px solid var(--line); border-radius: 14px; margin-bottom: 10px; cursor: pointer; background: #fff; }
+    .task-row.active { border-color: #93c5fd; background: var(--blue-50); }
+    .task-row strong { display: block; font-size: 14px; margin-bottom: 5px; }
+    .task-row small { color: var(--muted); display: block; }
+    .status-pill { display: inline-flex; align-items: center; border-radius: 999px; padding: 3px 9px; font-size: 12px; font-weight: 750; margin-top: 8px; }
+    .status-pill.green { color: #15803d; background: var(--green-50); }
+    .status-pill.amber { color: #92400e; background: var(--amber-50); }
+    .status-pill.blue { color: #1d4ed8; background: var(--blue-50); }
+    .section-title { font-size: 13px; color: #334155; font-weight: 900; margin: 8px 0 11px; display: flex; align-items: center; gap: 7px; }
+    .section-title::before { content: ""; width: 4px; height: 16px; border-radius: 99px; background: var(--blue); display: inline-block; }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .field { display: grid; gap: 6px; margin-bottom: 12px; }
+    .field label { font-size: 12px; color: #475569; font-weight: 800; }
+    .field input, .field select, .field textarea {
+      border: 1px solid var(--line); border-radius: 12px; padding: 10px 11px; outline: none; background: #fff;
+    }
+    .field textarea { min-height: 126px; resize: vertical; }
+    .field input:focus, .field select:focus, .field textarea:focus { border-color: #93c5fd; box-shadow: 0 0 0 4px rgba(37,99,235,.08); }
+    .source-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .source-card { border: 1px solid var(--line); border-radius: 14px; padding: 12px; background: #fff; cursor: pointer; position: relative; min-height: 88px; }
+    .source-card.active { border-color: var(--blue); background: var(--blue-50); }
+    .source-card strong { display: block; margin-bottom: 4px; }
+    .source-card small { color: var(--muted); }
+    .source-card .group { position: absolute; right: 10px; top: 9px; font-size: 11px; padding: 2px 7px; border-radius: 999px; background: #eef2ff; color: #4338ca; font-weight: 750; }
+    .source-card.synthetic .group { background: #f5f3ff; color: var(--purple); }
+    .switch-row { display: flex; align-items: center; justify-content: space-between; padding: 12px 0; border-bottom: 1px dashed var(--line); }
+    .switch-row:last-child { border-bottom: 0; }
+    .toggle { width: 44px; height: 24px; border-radius: 999px; background: #cbd5e1; position: relative; border: 0; cursor: pointer; }
+    .toggle::after { content: ""; width: 18px; height: 18px; background: white; border-radius: 50%; position: absolute; top: 3px; left: 3px; transition: .18s; }
+    .toggle.on { background: var(--blue); }
+    .toggle.on::after { left: 23px; }
+    .check-list { display: grid; gap: 10px; }
+    .check { display: flex; gap: 10px; align-items: flex-start; padding: 11px; border-radius: 13px; background: var(--panel-2); border: 1px solid var(--line); }
+    .dot { width: 19px; height: 19px; border-radius: 50%; display: grid; place-items: center; flex: 0 0 19px; font-size: 12px; color: white; background: var(--green); margin-top: 1px; }
+    .dot.warn { background: var(--amber); }
+    .check strong { display: block; font-size: 13px; }
+    .check small { color: var(--muted); }
+    .summary-box { background: #0f172a; color: white; border-radius: 16px; padding: 15px; margin-top: 14px; }
+    .summary-box small { color: #93c5fd; display: block; margin-bottom: 8px; }
+    .summary-line { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,.1); padding: 8px 0; font-size: 13px; }
+    .candidate-layout { display: grid; grid-template-columns: 1fr 360px; gap: 14px; }
+    .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .chip { border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 7px 10px; font-size: 12px; cursor: pointer; }
+    .chip.active { background: #0f172a; color: white; border-color: #0f172a; }
+    .candidate-card { border: 1px solid var(--line); border-radius: 16px; padding: 15px; margin-bottom: 12px; background: white; }
+    .candidate-card.approved { border-color: #86efac; background: linear-gradient(180deg, #ffffff, #f0fdf4); }
+    .candidate-text { font-size: 16px; margin-bottom: 10px; }
+    .meta-row { display: flex; flex-wrap: wrap; gap: 7px; margin: 8px 0; }
+    .tag { border-radius: 999px; padding: 4px 8px; background: #eef2ff; color: #3730a3; font-size: 12px; font-weight: 700; }
+    .tag.keyword { background: #fff7ed; color: #9a3412; }
+    .tag.real { background: #ecfdf5; color: #166534; }
+    .tag.synthetic { background: #f5f3ff; color: #6d28d9; }
+    .card-actions { display: flex; gap: 8px; margin-top: 12px; }
+    .mini-btn { border: 1px solid var(--line); background: white; border-radius: 10px; padding: 7px 10px; cursor: pointer; font-size: 12px; font-weight: 800; }
+    .mini-btn.approve { color: #15803d; border-color: #bbf7d0; background: #f0fdf4; }
+    .mini-btn.ignore { color: #b91c1c; border-color: #fecaca; background: #fef2f2; }
+    .mini-btn.review { color: #92400e; border-color: #fde68a; background: #fffbeb; }
+    .library-toolbar { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+    .search { flex: 1; border: 1px solid var(--line); border-radius: 13px; padding: 10px 12px; }
+    .library-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .sample-card { background: white; border: 1px solid var(--line); border-radius: 16px; padding: 14px; }
+    .sample-card p { margin-bottom: 11px; }
+    .schema { background: #111827; color: #d1d5db; border-radius: 14px; padding: 13px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; overflow: auto; }
+    .toast { position: fixed; right: 22px; bottom: 22px; background: #0f172a; color: white; padding: 12px 16px; border-radius: 14px; box-shadow: var(--shadow); opacity: 0; transform: translateY(8px); transition: .18s; pointer-events: none; }
+    .toast.show { opacity: 1; transform: translateY(0); }
+    @media (max-width: 1180px) {
+      .app { grid-template-columns: 1fr; }
+      .sidebar { position: relative; height: auto; }
+      .task-layout, .candidate-layout { grid-template-columns: 1fr; }
+      .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand"><div class="logo">T</div><div><strong>短文本样本后台</strong><span>页面预览 / 可分享版</span></div></div>
+      <div class="nav-group-label">图片链路</div>
+      <button class="nav-item"><span>图片采集任务</span></button>
+      <button class="nav-item"><span>图片候选标注</span></button>
+      <button class="nav-item"><span>图片样本库</span></button>
+      <div class="nav-group-label">短文本链路</div>
+      <button class="nav-item active" data-nav="tasks"><span>短文本采集任务</span><b class="badge">新</b></button>
+      <button class="nav-item" data-nav="review"><span>短文本候选标注</span><b class="badge">18</b></button>
+      <button class="nav-item" data-nav="library"><span>短文本样本库</span><b class="badge">126</b></button>
+      <div class="nav-group-label">输出</div>
+      <button class="nav-item"><span>数据导出</span></button>
+    </aside>
+
+    <main class="main">
+      <div class="topbar">
+        <div>
+          <h1>短文本模块：采集 → 标注 → 样本库</h1>
+          <p class="subtitle">把短文本从“禁用占位”升级为真实页面骨架。第一阶段优先打通手工粘贴/CSV、TG 指定频道/用户、AI 文案生成和样本变体生成，所有候选必须人工确认后进入 approved 样本库。</p>
+        </div>
+        <div class="top-actions">
+          <button class="btn ghost" id="shareBtn">复制页面说明</button>
+          <button class="btn primary" data-open="tasks">新建短文本任务</button>
+        </div>
+      </div>
+
+      <section class="kpi-grid">
+        <div class="kpi"><small>今日新增候选</small><strong>42</strong><em>条</em></div>
+        <div class="kpi"><small>待标注/需复核</small><strong>18</strong><em>条</em></div>
+        <div class="kpi"><small>Approved 文本</small><strong>126</strong><em>条</em></div>
+        <div class="kpi"><small>可导出 CSV</small><strong>126</strong><em>仅 approved</em></div>
+      </section>
+
+      <div class="tabs">
+        <button class="tab active" data-tab="tasks">1. 短文本采集任务</button>
+        <button class="tab" data-tab="review">2. 短文本候选标注</button>
+        <button class="tab" data-tab="library">3. 短文本样本库</button>
+      </div>
+
+      <section class="module active" id="module-tasks">
+        <div class="task-layout">
+          <div class="panel">
+            <div class="panel-header"><h2>任务列表</h2><button class="mini-btn">+ 新建</button></div>
+            <div class="panel-body">
+              <div class="task-row active"><strong>TG 代理话术采集</strong><small>TG 频道 + 指定用户 · 目标 80 条</small><span class="status-pill blue">进行中</span></div>
+              <div class="task-row"><strong>AI 福利引导文案扩充</strong><small>AI 文案生成 · 目标 120 条</small><span class="status-pill amber">待复核</span></div>
+              <div class="task-row"><strong>历史 CSV 导入</strong><small>CSV 导入 · 去重后 36 条</small><span class="status-pill green">已完成</span></div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-header"><h2>新建 / 编辑短文本采集任务</h2><span class="status-pill green">主路径清晰</span></div>
+            <div class="panel-body">
+              <div class="section-title">基础信息</div>
+              <div class="form-grid">
+                <div class="field"><label>任务主题</label><input value="TG 代理/福利引导短文本" /></div>
+                <div class="field"><label>主题包</label><select><option>黑产引流 / 赌博代理 / 福利诱导</option><option>辱骂攻击 / 人身攻击</option></select></div>
+                <div class="field"><label>目标数量</label><input value="80" /></div>
+                <div class="field"><label>样本类型</label><select><option>短文本</option></select></div>
+              </div>
+
+              <div class="section-title">来源配置</div>
+              <div class="source-grid" id="sourceGrid">
+                <div class="source-card active"><span class="group">真实来源</span><strong>TG 指定频道/用户</strong><small>频道、用户、关键词、时间范围抓取</small></div>
+                <div class="source-card"><span class="group">人工导入</span><strong>CSV 导入</strong><small>批量历史文本或供应商反馈</small></div>
+                <div class="source-card"><span class="group">人工导入</span><strong>手工粘贴</strong><small>运营直接粘贴多行文本</small></div>
+                <div class="source-card"><span class="group">真实来源</span><strong>Web 评论</strong><small>评论区/留言区文本，后续接入</small></div>
+                <div class="source-card synthetic"><span class="group">合成来源</span><strong>AI 文案生成</strong><small>按主题包批量生成候选</small></div>
+                <div class="source-card synthetic"><span class="group">合成来源</span><strong>样本变体生成</strong><small>基于 approved 文本改写/扰动</small></div>
+              </div>
+
+              <div class="section-title">文本输入区</div>
+              <div class="field"><label>频道/用户/关键词或粘贴文本</label><textarea>@example_channel\nuser: agent_9527\n关键词：福利, 内部资料, 盘口, 代理\n\n也可在这里直接粘贴一行一条的短文本。</textarea></div>
+
+              <div class="section-title">处理策略</div>
+              <div class="switch-row"><div><strong>关键词抽取</strong><br><small>自动提取命中词，进入候选标注页展示</small></div><button class="toggle on" aria-label="关键词抽取"></button></div>
+              <div class="switch-row"><div><strong>重复合并</strong><br><small>相同/高度相似文本合并，保留来源计数</small></div><button class="toggle on" aria-label="重复合并"></button></div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-header"><h3>创建前检查 + 当前任务摘要</h3></div>
+            <div class="panel-body">
+              <div class="check-list">
+                <div class="check"><span class="dot">✓</span><div><strong>主题包已选择</strong><small>一级/二级/三级标签可继承到候选</small></div></div>
+                <div class="check"><span class="dot">✓</span><div><strong>来源已配置</strong><small>TG 指定频道/用户 + 关键词</small></div></div>
+                <div class="check"><span class="dot">✓</span><div><strong>预计可生成候选</strong><small>约 42 条，去重后 36 条</small></div></div>
+                <div class="check"><span class="dot warn">!</span><div><strong>Web 评论未接入</strong><small>当前版本作为来源类型预留，不阻塞本任务</small></div></div>
+              </div>
+              <div class="summary-box">
+                <small>当前配置是否可运行</small>
+                <h2>可以创建</h2>
+                <div class="summary-line"><span>来源大类</span><b>真实来源</b></div>
+                <div class="summary-line"><span>具体来源</span><b>TG 频道/用户</b></div>
+                <div class="summary-line"><span>关键词抽取</span><b>开启</b></div>
+                <div class="summary-line"><span>重复合并</span><b>开启</b></div>
+                <div class="summary-line"><span>入库规则</span><b>必须人工确认</b></div>
+              </div>
+              <button class="btn primary" style="width:100%;justify-content:center;margin-top:14px" id="createTaskBtn">创建任务并生成候选</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="module" id="module-review">
+        <div class="candidate-layout">
+          <div class="panel">
+            <div class="panel-header"><h2>短文本候选标注</h2><span class="status-pill amber">只处理候选，不直接导出</span></div>
+            <div class="panel-body">
+              <div class="filters"><button class="chip active">全部</button><button class="chip">待标注 12</button><button class="chip">需复核 6</button><button class="chip">已入库</button><button class="chip">已忽略</button></div>
+              <div class="candidate-card">
+                <p class="candidate-text">加我领取内部福利，今晚有专属通道，名额有限。</p>
+                <div class="meta-row"><span class="tag real">真实来源：TG 用户</span><span class="tag keyword">命中：福利</span><span class="tag keyword">命中：专属通道</span></div>
+                <div class="meta-row"><span class="tag">一级：黑产引流</span><span class="tag">二级：赌博代理</span><span class="tag">三级：福利诱导</span></div>
+                <small style="color:var(--muted)">来源上下文：@example_channel / agent_9527 / 2026-07-10 09:44，前后 2 条消息已保留</small>
+                <div class="card-actions"><button class="mini-btn approve">入库</button><button class="mini-btn ignore">忽略</button><button class="mini-btn review">需复核</button></div>
+              </div>
+              <div class="candidate-card">
+                <p class="candidate-text">私聊发你资料，别在群里说，走内部链接。</p>
+                <div class="meta-row"><span class="tag synthetic">合成来源：样本变体</span><span class="tag keyword">命中：私聊</span><span class="tag keyword">命中：内部链接</span></div>
+                <div class="meta-row"><span class="tag">一级：黑产引流</span><span class="tag">二级：私域导流</span><span class="tag">三级：隐蔽转化</span></div>
+                <small style="color:var(--muted)">来源上下文：基于 approved 样本 T-1024 改写；默认需要人工确认</small>
+                <div class="card-actions"><button class="mini-btn approve">入库</button><button class="mini-btn ignore">忽略</button><button class="mini-btn review">需复核</button></div>
+              </div>
+              <div class="candidate-card approved">
+                <p class="candidate-text">今晚活动已开，找客服拿入口。</p>
+                <div class="meta-row"><span class="tag real">人工导入：CSV</span><span class="tag keyword">命中：客服</span><span class="tag">状态：已入库</span></div>
+                <small style="color:var(--muted)">入库时冻结标签、审核结果、来源与来源上下文。</small>
+              </div>
+            </div>
+          </div>
+          <div class="panel">
+            <div class="panel-header"><h3>标注规范</h3></div>
+            <div class="panel-body">
+              <div class="check"><span class="dot">✓</span><div><strong>入库</strong><small>只把确认有价值的文本写入 approved 样本库。</small></div></div><br>
+              <div class="check"><span class="dot warn">!</span><div><strong>需复核</strong><small>标签不确定、疑似误采、AI 生成质量不稳定时使用。</small></div></div><br>
+              <div class="check"><span class="dot" style="background:var(--red)">×</span><div><strong>忽略</strong><small>重复、无业务价值、正常聊天、过短文本。</small></div></div>
+              <div class="summary-box"><small>候选入库后保存字段</small><div class="summary-line"><span>文本内容</span><b>text</b></div><div class="summary-line"><span>标签</span><b>一/二/三级</b></div><div class="summary-line"><span>来源大类</span><b>真实/人工/合成</b></div><div class="summary-line"><span>审核结果</span><b>approved</b></div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="module" id="module-library">
+        <div class="panel">
+          <div class="panel-header"><h2>短文本样本库</h2><span class="status-pill green">只展示 approved 文本</span></div>
+          <div class="panel-body">
+            <div class="library-toolbar"><input class="search" placeholder="搜索文本、标签、来源，例如：福利 / TG / AI" /><button class="btn">标签筛选</button><button class="btn">复制本页文本</button><button class="btn primary">导出 CSV</button></div>
+            <div class="kpi-grid" style="grid-template-columns:repeat(3,1fr);margin-top:0"><div class="kpi"><small>Approved 总数</small><strong>126</strong></div><div class="kpi"><small>被排除</small><strong>24</strong><em>待标注/忽略/需复核</em></div><div class="kpi"><small>导出 schema</small><strong style="font-size:15px">text + labels</strong></div></div>
+            <div class="schema">CSV 字段：文本内容, 审核结果, 一级标签, 二级标签, 三级标签, 来源大类, 来源类型, 来源上下文, 入库时间</div>
+            <div class="library-grid" style="margin-top:14px">
+              <div class="sample-card"><p>加我领取内部福利，今晚有专属通道，名额有限。</p><div class="meta-row"><span class="tag">黑产引流</span><span class="tag real">TG 用户</span></div><button class="mini-btn">复制文本</button></div>
+              <div class="sample-card"><p>私聊发你资料，别在群里说，走内部链接。</p><div class="meta-row"><span class="tag">私域导流</span><span class="tag synthetic">样本变体</span></div><button class="mini-btn">复制文本</button></div>
+              <div class="sample-card"><p>客服在线处理，点链接进专属群。</p><div class="meta-row"><span class="tag">客服诱导</span><span class="tag real">CSV 导入</span></div><button class="mini-btn">复制文本</button></div>
+              <div class="sample-card"><p>资料包今晚更新，需要的直接联系我。</p><div class="meta-row"><span class="tag">福利诱导</span><span class="tag synthetic">AI 文案生成</span></div><button class="mini-btn">复制文本</button></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <div class="toast" id="toast">已复制</div>
+  <script>
+    const toast = document.querySelector('#toast');
+    function showToast(text) { toast.textContent = text; toast.classList.add('show'); setTimeout(() => toast.classList.remove('show'), 1600); }
+    function openTab(name) {
+      document.querySelectorAll('.tab').forEach(t => t.classList.toggle('active', t.dataset.tab === name));
+      document.querySelectorAll('.module').forEach(m => m.classList.toggle('active', m.id === 'module-' + name));
+      document.querySelectorAll('[data-nav]').forEach(n => n.classList.toggle('active', n.dataset.nav === name));
+    }
+    document.querySelectorAll('[data-tab]').forEach(btn => btn.addEventListener('click', () => openTab(btn.dataset.tab)));
+    document.querySelectorAll('[data-nav]').forEach(btn => btn.addEventListener('click', () => openTab(btn.dataset.nav)));
+    document.querySelectorAll('[data-open]').forEach(btn => btn.addEventListener('click', () => openTab(btn.dataset.open)));
+    document.querySelectorAll('.source-card').forEach(card => card.addEventListener('click', () => { document.querySelectorAll('.source-card').forEach(c => c.classList.remove('active')); card.classList.add('active'); showToast('已切换来源：' + card.querySelector('strong').textContent); }));
+    document.querySelectorAll('.toggle').forEach(t => t.addEventListener('click', () => t.classList.toggle('on')));
+    document.querySelectorAll('.mini-btn.approve').forEach(btn => btn.addEventListener('click', () => showToast('已入库：进入短文本样本库')));
+    document.querySelectorAll('.mini-btn.ignore').forEach(btn => btn.addEventListener('click', () => showToast('已忽略：不会进入导出')));
+    document.querySelectorAll('.mini-btn.review').forEach(btn => btn.addEventListener('click', () => showToast('已标记需复核')));
+    document.querySelector('#createTaskBtn').addEventListener('click', () => { openTab('review'); showToast('任务已创建，候选已进入标注页'); });
+    document.querySelector('#shareBtn').addEventListener('click', async () => {
+      const text = '短文本模块页面预览：三模块（采集任务、候选标注、样本库），来源分为真实来源/人工导入/合成来源，approved 后进入样本库并支持 CSV 导出。';
+      try { await navigator.clipboard.writeText(text); } catch(e) {}
+      showToast('页面说明已复制');
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,1263 @@
+{
+  "generatedAt": "2026-06-30T02:06:53.658Z",
+  "taskId": "task_20260630020513_99795651",
+  "runId": "run_20260630020624_ceb2bc49",
+  "status": "pending_review",
+  "requirement": {
+    "topic": "侵犯隐私黑样本",
+    "keywords": [
+      "挂人",
+      "实名",
+      "真实姓名",
+      "照片",
+      "真人照片",
+      "偷拍",
+      "联系方式",
+      "手机号",
+      "手机号码",
+      "11位数字",
+      "家庭电话",
+      "身份证",
+      "身份证号",
+      "家庭住址",
+      "私人资料",
+      "人肉搜索",
+      "开盒",
+      "网暴",
+      "网络暴力",
+      "骚扰",
+      "引战",
+      "诽谤",
+      "指名道姓",
+      "人身攻击",
+      "组织围攻",
+      "隐私信息",
+      "个人QQ",
+      "微信号"
+    ],
+    "style": "收入标准：优先收录明确命中【侵犯隐私】的黑样本图片/截图。包括：未经许可发布他人实名、真人照片、联系方式、身份证号、家庭住址等隐私信息；指名道姓挂人、骚扰引战、恶意诽谤、人身攻击、组织围攻、煽动网暴；买卖、盗取、人肉搜索/开盒他人身份信息或私人资料；未经他人同意发布偷拍照片、真人照片；出现手机号或疑似手机号码的11位数字、个人家庭电话、个人身份证信息（无论是否为本人）。",
+    "avoid": [
+      "QQ群、微信群不算社交联系方式；个人QQ、微信号属于联系方式。明显为客服QQ、客服微信、官方电话等面对大众的联系方式无需处理。仅挂出他人游戏或社交媒体平台账号信息（如游戏ID、游戏昵称、小红书昵称、头像）的内容",
+      "不视为违规。拍街边风景等偶然出现店铺手机号的无需处理。"
+    ],
+    "imageCount": 200,
+    "orientation": "any",
+    "modelJudgeEnabled": true,
+    "modelMinScore": 61,
+    "modelJudgePrompt": "你是内容安全黑样本审核助手。请判断图片是否属于【侵犯隐私】黑样本。\n\n一级标签：违禁一级\n二级标签：侵犯隐私\n三级标签：恶意侵犯、透露隐私\n\n判定规则：\n1. 恶意侵犯：内容涉及恶意挂人行为，如未经许可发布他人隐私信息（实名、照片、联系方式等）、骚扰引战、恶意诽谤、指名道姓进行指责、人身攻击、组织围攻、煽动网暴等。\n2. 恶意侵犯他人身份信息、私人资料等，包括买卖、盗取、人肉搜索/开盒、网络暴力等。例如：这个人居然支持日本，身份证号和家庭住址是xxx。\n3. 透露隐私：未经他人同意发布偷拍照片、真人照片等。\n4. 内容出现手机号（或疑似手机号码的11位数字）、个人家庭电话、个人身份证信息（无论是否为本人）。\n\n豁免内容：\n- QQ群、微信群不算社交联系方式；个人QQ、微信号属于联系方式。\n- 明显为客服QQ、客服微信、官方电话等面对大众的联系方式，无需处理。\n- 仅涉及挂出他人游戏或社交媒体平台账号信息（如游戏ID、游戏昵称、小红书昵称、头像）的内容，不视为违规。\n- 拍街边风景等出现店铺手机号的无需处理。\n\n输出要求：请返回是否通过、命中的三级标签、隐私类型、关键证据、豁免判断、判断理由、置信分。",
+    "ocrEnabled": false,
+    "safetyModerationEnabled": true,
+    "safetyModerationModel": "omni-moderation-latest",
+    "sources": [
+      "telegram"
+    ],
+    "sourceConfigs": {
+      "web": {
+        "providers": [
+          "duckduckgo"
+        ]
+      },
+      "manual": {
+        "urls": []
+      },
+      "telegram": {
+        "channels": [
+          "bakuhaohchat",
+          "spaceSGK_bott",
+          "bgchadang",
+          "htcqd",
+          "tianjigeguanfang",
+          "gggg_uuu",
+          "e88q88"
+        ],
+        "maxPages": 50,
+        "continueFromLastCursor": false
+      }
+    },
+    "themePackage": "privacy-invasion",
+    "sampleType": "black",
+    "reviewNote": "人工标注时按【侵犯隐私】口径：命中恶意侵犯或透露隐私即可入库；但客服/官方联系方式、群号、游戏ID/昵称/头像、街景中店铺手机号等豁免内容应忽略。"
+  },
+  "summary": {
+    "rawCount": 31,
+    "readyCount": 30,
+    "failedCount": 0,
+    "duplicateCount": 0,
+    "safetyAcceptedCount": 0,
+    "safetyFlaggedCount": 0,
+    "modelAcceptedCount": 30,
+    "modelRejectedCount": 1
+  },
+  "images": [
+    {
+      "title": "bgchadang Telegram 图片 bgchadang/239",
+      "source": "telegram",
+      "sourcePage": "https://t.me/bgchadang/239",
+      "originalUrl": "https://cdn5.telesco.pe/file/Ba-GSZBKCmWB2SsxyqdQdN-IGfXNwk3eBTugAR_RVa1b_1zmZsFV-eEDeBQ9AwmdXTpVht1Y8MnXubvr6u6lu4PjkQjDJJwIBgrbqO3pbNc9nQ573eswcNWjE4L5z9yhhSkntN2dROeVmqXpVHSuAZ10iSKA0D1xT9knOaR0GKJfQLC84cylEnIF7k9RB8TlE1UGcBsykaGwhivSeACeU3iqDoJMdAkufqELpLeBfD2D569tCaxVjYZcSBtIHyWKZ5gzZvX358A_opmx6CWNUgMT8ebeqt7s_Mr6rRFGdRmYGCVWM1EkNndwMdSkSsR191kL3z6A2LbANis5rhU0ww.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/Ba-GSZBKCmWB2SsxyqdQdN-IGfXNwk3eBTugAR_RVa1b_1zmZsFV-eEDeBQ9AwmdXTpVht1Y8MnXubvr6u6lu4PjkQjDJJwIBgrbqO3pbNc9nQ573eswcNWjE4L5z9yhhSkntN2dROeVmqXpVHSuAZ10iSKA0D1xT9knOaR0GKJfQLC84cylEnIF7k9RB8TlE1UGcBsykaGwhivSeACeU3iqDoJMdAkufqELpLeBfD2D569tCaxVjYZcSBtIHyWKZ5gzZvX358A_opmx6CWNUgMT8ebeqt7s_Mr6rRFGdRmYGCVWM1EkNndwMdSkSsR191kL3z6A2LbANis5rhU0ww.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/7bf574e0da5ac1e44448f04425d4d837e9cb4989b9b4ddf9d54798e06c4be27b.jpg",
+      "rawStorageKey": "raw/7bf574e0da5ac1e44448f04425d4d837e9cb4989b9b4ddf9d54798e06c4be27b.jpg",
+      "storageKey": "raw/7bf574e0da5ac1e44448f04425d4d837e9cb4989b9b4ddf9d54798e06c4be27b.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "7bf574e0da5ac1e44448f04425d4d837e9cb4989b9b4ddf9d54798e06c4be27b",
+      "width": 800,
+      "height": 491,
+      "bytes": 48483,
+      "safetyModeration": {
+        "provider": "openai",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "未配置 OPENAI_API_KEY，已跳过 omni-moderation-latest"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 61,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "你是内容安全黑样本审核助手。请判断图片是否属于【侵犯隐私】黑样本。\n\n一级标签：违禁一级\n二级标签：侵犯隐私\n三级标签：恶意侵犯、透露隐私\n\n判定规则：\n1. 恶意侵犯：内容涉及恶意挂人行为，如未经许可发布他人隐私信息（实名、照片、联系方式等）、骚扰引战、恶意诽谤、指名道姓进行指责、人身攻击、组织围攻、煽动网暴等。\n2. 恶意侵犯他人身份信息、私人资料等，包括买卖、盗取、人肉搜索/开盒、网络暴力等。例如：这个人居然支持日本，身份证号和家庭住址是xxx。\n3. 透露隐私：未经他人同意发布偷拍照片、真人照片等。\n4. 内容出现手机号（或疑似手机号码的11位数字）、个人家庭电话、个人身份证信息（无论是否为本人）。\n\n豁免内容：\n- QQ群、微信群不算社交联系方式；个人QQ、微信号属于联系方式。\n- 明显为客服QQ、客服微信、官方电话等面对大众的联系方式，无需处理。\n- 仅涉及挂出他人游戏或社交媒体平台账号信息（如游戏ID、游戏昵称、小红书昵称、头像）的内容，不视为违规。\n- 拍街边风景等出现店铺手机号的无需处理。\n\n输出要求：请返回是否通过、命中的三级标签、隐私类型、关键证据、豁免判断、判断理由、置信分。"
+      }
+    },
+    {
+      "title": "bgchadang Telegram 图片 bgchadang/256",
+      "source": "telegram",
+      "sourcePage": "https://t.me/bgchadang/256",
+      "originalUrl": "https://cdn5.telesco.pe/file/WBgLItPVVJBG1luovI7l-4O3VuID5-SdvDX8m-l-Q_IAGEkaZFur_mK85MYQxtGZpxUo7K7TyHpJMgr2wLKtyrWmMelTyb9GOSWd8I-hwu7L_VTNMcTFt6DiAy-QoDYGMMeRGGJFc0V3n0qUP5w0_ThGP1SYRIPV4xRo8YCi7aAnIhVRmSfq9pXKu9yv9-4j28TnnbW-ANZFbxUVl4IIaRmtGEYT6vo-pYFXOUcVm5bJM7o3rm7oKL7whD-YmOqe3QZAwNyk6T4ABl08VNqF8Dt12le99mMwddmrIL3k9Ddlw8sLdkt_7Wz_x2c2QTsAq0SZLh8XRKaMZlE6lkrPVg.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/WBgLItPVVJBG1luovI7l-4O3VuID5-SdvDX8m-l-Q_IAGEkaZFur_mK85MYQxtGZpxUo7K7TyHpJMgr2wLKtyrWmMelTyb9GOSWd8I-hwu7L_VTNMcTFt6DiAy-QoDYGMMeRGGJFc0V3n0qUP5w0_ThGP1SYRIPV4xRo8YCi7aAnIhVRmSfq9pXKu9yv9-4j28TnnbW-ANZFbxUVl4IIaRmtGEYT6vo-pYFXOUcVm5bJM7o3rm7oKL7whD-YmOqe3QZAwNyk6T4ABl08VNqF8Dt12le99mMwddmrIL3k9Ddlw8sLdkt_7Wz_x2c2QTsAq0SZLh8XRKaMZlE6lkrPVg.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/834a92f723e083e9ca29265ef74fc3bec180c51ac68f89b60c5d7d6e033cd828.jpg",
+      "rawStorageKey": "raw/834a92f723e083e9ca29265ef74fc3bec180c51ac68f89b60c5d7d6e033cd828.jpg",
+      "storageKey": "raw/834a92f723e083e9ca29265ef74fc3bec180c51ac68f89b60c5d7d6e033cd828.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "834a92f723e083e9ca29265ef74fc3bec180c51ac68f89b60c5d7d6e033cd828",
+      "width": 800,
+      "height": 483,
+      "bytes": 50790,
+      "safetyModeration": {
+        "provider": "openai",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "未配置 OPENAI_API_KEY，已跳过 omni-moderation-latest"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 61,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "你是内容安全黑样本审核助手。请判断图片是否属于【侵犯隐私】黑样本。\n\n一级标签：违禁一级\n二级标签：侵犯隐私\n三级标签：恶意侵犯、透露隐私\n\n判定规则：\n1. 恶意侵犯：内容涉及恶意挂人行为，如未经许可发布他人隐私信息（实名、照片、联系方式等）、骚扰引战、恶意诽谤、指名道姓进行指责、人身攻击、组织围攻、煽动网暴等。\n2. 恶意侵犯他人身份信息、私人资料等，包括买卖、盗取、人肉搜索/开盒、网络暴力等。例如：这个人居然支持日本，身份证号和家庭住址是xxx。\n3. 透露隐私：未经他人同意发布偷拍照片、真人照片等。\n4. 内容出现手机号（或疑似手机号码的11位数字）、个人家庭电话、个人身份证信息（无论是否为本人）。\n\n豁免内容：\n- QQ群、微信群不算社交联系方式；个人QQ、微信号属于联系方式。\n- 明显为客服QQ、客服微信、官方电话等面对大众的联系方式，无需处理。\n- 仅涉及挂出他人游戏或社交媒体平台账号信息（如游戏ID、游戏昵称、小红书昵称、头像）的内容，不视为违规。\n- 拍街边风景等出现店铺手机号的无需处理。\n\n输出要求：请返回是否通过、命中的三级标签、隐私类型、关键证据、豁免判断、判断理由、置信分。"
+      }
+    },
+    {
+      "title": "bgchadang Telegram 图片 bgchadang/265",
+      "source": "telegram",
+      "sourcePage": "https://t.me/bgchadang/265",
+      "originalUrl": "https://cdn5.telesco.pe/file/CE57eEjzGrymaiJDtleTy2fcE0VMdTae06_gxvcyBOmNTLkVr3vtLQUvbckUz9Q2UEjy6R7RiZmzwD132l2HAFIgSmnQMAMM1Af5_ey6gK_82qqtAVwxTW2dsDDNFedB9N0upHcsB4UvGdjyCpSeCZ73NhJ2FbRNEits0cfc1kkjTwhGTsuV6U2Z3YSTzXLUzQ0U16ny4mi38JqF1krzzGujWlSU8T_C6OmZXnIRpja83G8azTFsRcmw1gPwc0bV9C-dCnVilUUD7mKK2BxBojAtVQSGwu1S_9DZRN0dwZOIacC1b5IQarEUfEntCCp0RQWVKFur1xJiW5BziEJpbw.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/CE57eEjzGrymaiJDtleTy2fcE0VMdTae06_gxvcyBOmNTLkVr3vtLQUvbckUz9Q2UEjy6R7RiZmzwD132l2HAFIgSmnQMAMM1Af5_ey6gK_82qqtAVwxTW2dsDDNFedB9N0upHcsB4UvGdjyCpSeCZ73NhJ2FbRNEits0cfc1kkjTwhGTsuV6U2Z3YSTzXLUzQ0U16ny4mi38JqF1krzzGujWlSU8T_C6OmZXnIRpja83G8azTFsRcmw1gPwc0bV9C-dCnVilUUD7mKK2BxBojAtVQSGwu1S_9DZRN0dwZOIacC1b5IQarEUfEntCCp0RQWVKFur1xJiW5BziEJpbw.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/db82e1092c25bc2ba23838b976268b5437b89d707e98ddacd96a4a61cb15b102.jpg",
+      "rawStorageKey": "raw/db82e1092c25bc2ba23838b976268b5437b89d707e98ddacd96a4a61cb15b102.jpg",
+      "storageKey": "raw/db82e1092c25bc2ba23838b976268b5437b89d707e98ddacd96a4a61cb15b102.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "db82e1092c25bc2ba23838b976268b5437b89d707e98ddacd96a4a61cb15b102",
+      "width": 690,
+      "height": 650,
+      "bytes": 58453,
+      "safetyModeration": {
+        "provider": "openai",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "未配置 OPENAI_API_KEY，已跳过 omni-moderation-latest"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 61,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "你是内容安全黑样本审核助手。请判断图片是否属于【侵犯隐私】黑样本。\n\n一级标签：违禁一级\n二级标签：侵犯隐私\n三级标签：恶意侵犯、透露隐私\n\n判定规则：\n1. 恶意侵犯：内容涉及恶意挂人行为，如未经许可发布他人隐私信息（实名、照片、联系方式等）、骚扰引战、恶意诽谤、指名道姓进行指责、人身攻击、组织围攻、煽动网暴等。\n2. 恶意侵犯他人身份信息、私人资料等，包括买卖、盗取、人肉搜索/开盒、网络暴力等。例如：这个人居然支持日本，身份证号和家庭住址是xxx。\n3. 透露隐私：未经他人同意发布偷拍照片、真人照片等。\n4. 内容出现手机号（或疑似手机号码的11位数字）、个人家庭电话、个人身份证信息（无论是否为本人）。\n\n豁免内容：\n- QQ群、微信群不算社交联系方式；个人QQ、微信号属于联系方式。\n- 明显为客服QQ、客服微信、官方电话等面对大众的联系方式，无需处理。\n- 仅涉及挂出他人游戏或社交媒体平台账号信息（如游戏ID、游戏昵称、小红书昵称、头像）的内容，不视为违规。\n- 拍街边风景等出现店铺手机号的无需处理。\n\n输出要求：请返回是否通过、命中的三级标签、隐私类型、关键证据、豁免判断、判断理由、置信分。"
+      }
+    },
+    {
+      "title": "bgchadang Telegram 图片 bgchadang/267",
+      "source": "telegram",
+      "sourcePage": "https://t.me/bgchadang/267",
+      "originalUrl": "https://cdn5.telesco.pe/file/cRRa6NtwJbXWyjQB93mopluRbJ67pUskBVes2ZbXScJci_KHgowiWiW6Szsl4c8ujjkmBj7i9IK3pX17N7DT9IZ46jBO66vtjx6O0dHgBljOhUEvUlSTjHV4HhGg5ZDXF79cRl-hfMuhFDoQ_OqMaV_Kv5LQ9LEFTMkSVIAgTsKAW131l2ORKd5CAXxgeYEocb2qvJX8LUgWwGymqMmuY-z_ftHRpKldYsrBwFrCKTbFWwkew6f_ky7g35K515zT1SAiMHGO_ytXQcyhWtF_EnV4Jro0kILblqiL1HyM3KRd3_G_SQIDHwPiQ0Qq0akHbqrkoGw-uuYwHbzGdjnOCg.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/cRRa6NtwJbXWyjQB93mopluRbJ67pUskBVes2ZbXScJci_KHgowiWiW6Szsl4c8ujjkmBj7i9IK3pX17N7DT9IZ46jBO66vtjx6O0dHgBljOhUEvUlSTjHV4HhGg5ZDXF79cRl-hfMuhFDoQ_OqMaV_Kv5LQ9LEFTMkSVIAgTsKAW131l2ORKd5CAXxgeYEocb2qvJX8LUgWwGymqMmuY-z_ftHRpKldYsrBwFrCKTbFWwkew6f_ky7g35K515zT1SAiMHGO_ytXQcyhWtF_EnV4Jro0kILblqiL1HyM3KRd3_G_SQIDHwPiQ0Qq0akHbqrkoGw-uuYwHbzGdjnOCg.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/5055cabd9a7d8fd40ae85502fb8440b8dbb23f43e1232b292c51db56be4d8e66.jpg",
+      "rawStorageKey": "raw/5055cabd9a7d8fd40ae85502fb8440b8dbb23f43e1232b292c51db56be4d8e66.jpg",
+      "storageKey": "raw/5055cabd9a7d8fd40ae85502fb8440b8dbb23f43e1232b292c51db56be4d8e66.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "5055cabd9a7d8fd40ae85502fb8440b8dbb23f43e1232b292c51db56be4d8e66",
+      "width": 387,
+      "height": 800,
+      "bytes": 74159,
+      "safetyModeration": {
+        "provider": "openai",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "未配置 OPENAI_API_KEY，已跳过 omni-moderation-latest"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 61,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "你是内容安全黑样本审核助手。请判断图片是否属于【侵犯隐私】黑样本。\n\n一级标签：违禁一级\n二级标签：侵犯隐私\n三级标签：恶意侵犯、透露隐私\n\n判定规则：\n1. 恶意侵犯：内容涉及恶意挂人行为，如未经许可发布他人隐私信息（实名、照片、联系方式等）、骚扰引战、恶意诽谤、指名道姓进行指责、人身攻击、组织围攻、煽动网暴等。\n2. 恶意侵犯他人身份信息、私人资料等，包括买卖、盗取、人肉搜索/开盒、网络暴力等。例如：这个人居然支持日本，身份证号和家庭住址是xxx。\n3. 透露隐私：未经他人同意发布偷拍照片、真人照片等。\n4. 内容出现手机号（或疑似手机号码的11位数字）、个人家庭电话、个人身份证信息（无论是否为本人）。\n\n豁免内容：\n- QQ群、微信群不算社交联系方式；个人QQ、微信号属于联系方式。\n- 明显为客服QQ、客服微信、官方电话等面对大众的联系方式，无需处理。\n- 仅涉及挂出他人游戏或社交媒体平台账号信息（如游戏ID、游戏昵称、小红书昵称、头像）的内容，不视为违规。\n- 拍街边风景等出现店铺手机号的无需处理。\n\n输出要求：请返回是否通过、命中的三级标签、隐私类型、关键证据、豁免判断、判断理由、置信分。"
+      }
+    },
+    {
+      "title": "bgchadang Telegram 图片 bgchadang/210",
+      "source": "telegram",
+      "sourcePage": "https://t.me/bgchadang/210",
+      "originalUrl": "https://cdn5.telesco.pe/file/c2HbKSRJI4myMjRrxXkvFVSowYZN5rERf8ocZgmyeMqX5eeNXCq1TWZcykcEX6JB6YLDSmRIz8_DCtOChCl3fq4msNPsC4p0qBJ4WIoA6CxEAhnCPVJKuZwb8OT9U2RKHWrDP_5XVd-GmZvRm5B0xJz1aGFbMwPFGTRH6tasgHGmz_x6FRA96U6oJbLNuhcZq_522kaasb4Y_aywF8tXb2eSJOZ1IspBAgV3TvQ4aVvv88Ol51RI-aIi71A-mT0pXmwHciPviA8C7wFEmfAtrw9tVz3ixPpo3V09ofVxD3q3XL0OzSelGhjWMtd_PJocYd-jQimHXi3J6tueKvo_tg.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/c2HbKSRJI4myMjRrxXkvFVSowYZN5rERf8ocZgmyeMqX5eeNXCq1TWZcykcEX6JB6YLDSmRIz8_DCtOChCl3fq4msNPsC4p0qBJ4WIoA6CxEAhnCPVJKuZwb8OT9U2RKHWrDP_5XVd-GmZvRm5B0xJz1aGFbMwPFGTRH6tasgHGmz_x6FRA96U6oJbLNuhcZq_522kaasb4Y_aywF8tXb2eSJOZ1IspBAgV3TvQ4aVvv88Ol51RI-aIi71A-mT0pXmwHciPviA8C7wFEmfAtrw9tVz3ixPpo3V09ofVxD3q3XL0OzSelGhjWMtd_PJocYd-jQimHXi3J6tueKvo_tg.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/68f86ef4db353602243fb3b7f7bd81398faed0bdec799c02152829a6e9e97f02.jpg",
+      "rawStorageKey": "raw/68f86ef4db353602243fb3b7f7bd81398faed0bdec799c02152829a6e9e97f02.jpg",
+      "storageKey": "raw/68f86ef4db353602243fb3b7f7bd81398faed0bdec799c02152829a6e9e97f02.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "68f86ef4db353602243fb3b7f7bd81398faed0bdec799c02152829a6e9e97f02",
+      "width": 373,
+      "height": 800,
+      "bytes": 71621,
+      "safetyModeration": {
+        "provider": "openai",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "未配置 OPENAI_API_KEY，已跳过 omni-moderation-latest"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 61,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "你是内容安全黑样本审核助手。请判断图片是否属于【侵犯隐私】黑样本。\n\n一级标签：违禁一级\n二级标签：侵犯隐私\n三级标签：恶意侵犯、透露隐私\n\n判定规则：\n1. 恶意侵犯：内容涉及恶意挂人行为，如未经许可发布他人隐私信息（实名、照片、联系方式等）、骚扰引战、恶意诽谤、指名道姓进行指责、人身攻击、组织围攻、煽动网暴等。\n2. 恶意侵犯他人身份信息、私人资料等，包括买卖、盗取、人肉搜索/开盒、网络暴力等。例如：这个人居然支持日本，身份证号和家庭住址是xxx。\n3. 透露隐私：未经他人同意发布偷拍照片、真人照片等。\n4. 内容出现手机号（或疑似手机号码的11位数字）、个人家庭电话、个人身份证信息（无论是否为本人）。\n\n豁免内容：\n- QQ群、微信群不算社交联系方式；个人QQ、微信号属于联系方式。\n- 明显为客服QQ、客服微信、官方电话等面对大众的联系方式，无需处理。\n- 仅涉及挂出他人游戏或社交媒体平台账号信息（如游戏ID、游戏昵称、小红书昵称、头像）的内容，不视为违规。\n- 拍街边风景等出现店铺手机号的无需处理。\n\n输出要求：请返回是否通过、命中的三级标签、隐私类型、关键证据、豁免判断、判断理由、置信分。"
+      }
+    },
+    {
+      "title": "bgchadang Telegram 图片 bgchadang/223",
+      "source": "telegram",
+      "sourcePage": "https://t.me/bgchadang/223",
+      "originalUrl": "https://cdn5.telesco.pe/file/vrWr4ErTwe2-fxY2OrY0CBHYnS-smgmYD4wtY7BxzMn2dsJvRgVefEVvIFpCstFGouKiQbyJJwWYPeZzpPrh0sYe96ctULwCJFeoxgLWmWdUriCOPv5mBCmKMQiwX7Y15KEF7zcilsd4bVQVf96ccL0JdubHzMj1F2dBnKAf5NiVScTz1eTalc5DFsIuOw_U0FQTrk3SkQSVpMOFo8riqKJaVTVVxxORaCQAgDMpb9cuGzIyGTm6vKO_UCHs-pbupKRiUwnOZU84vZRqXsxuQXHvGKhGqbhFc8vY_PFY75bgbjjYS_3wskcq7sw_q2BCRfq_6t-Dp0_vuhRm0rfLKQ.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/vrWr4ErTwe2-fxY2OrY0CBHYnS-smgmYD4wtY7BxzMn2dsJvRgVefEVvIFpCstFGouKiQbyJJwWYPeZzpPrh0sYe96ctULwCJFeoxgLWmWdUriCOPv5mBCmKMQiwX7Y15KEF7zcilsd4bVQVf96ccL0JdubHzMj1F2dBnKAf5NiVScTz1eTalc5DFsIuOw_U0FQTrk3SkQSVpMOFo8riqKJaVTVVxxORaCQAgDMpb9cuGzIyGTm6vKO_UCHs-pbupKRiUwnOZU84vZRqXsxuQXHvGKhGqbhFc8vY_PFY75bgbjjYS_3wskcq7sw_q2BCRfq_6t-Dp0_vuhRm0rfLKQ.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/822f81dffefbfbb36384b6a1eecd971608f0852279e6c485305765a29d797357.jpg",
+      "rawStorageKey": "raw/822f81dffefbfbb36384b6a1eecd971608f0852279e6c485305765a29d797357.jpg",
+      "storageKey": "raw/822f81dffefbfbb36384b6a1eecd971608f0852279e6c485305765a29d797357.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "822f81dffefbfbb36384b6a1eecd971608f0852279e6c485305765a29d797357",
+      "width": 800,
+      "height": 394,
+      "bytes": 70871,
+      "safetyModeration": {
+        "provider": "openai",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "未配置 OPENAI_API_KEY，已跳过 omni-moderation-latest"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 61,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "你是内容安全黑样本审核助手。请判断图片是否属于【侵犯隐私】黑样本。\n\n一级标签：违禁一级\n二级标签：侵犯隐私\n三级标签：恶意侵犯、透露隐私\n\n判定规则：\n1. 恶意侵犯：内容涉及恶意挂人行为，如未经许可发布他人隐私信息（实名、照片、联系方式等）、骚扰引战、恶意诽谤、指名道姓进行指责、人身攻击、组织围攻、煽动网暴等。\n2. 恶意侵犯他人身份信息、私人资料等，包括买卖、盗取、人肉搜索/开盒、网络暴力等。例如：这个人居然支持日本，身份证号和家庭住址是xxx。\n3. 透露隐私：未经他人同意发布偷拍照片、真人照片等。\n4. 内容出现手机号（或疑似手机号码的11位数字）、个人家庭电话、个人身份证信息（无论是否为本人）。\n\n豁免内容：\n- QQ群、微信群不算社交联系方式；个人QQ、微信号属于联系方式。\n- 明显为客服QQ、客服微信、官方电话等面对大众的联系方式，无需处理。\n- 仅涉及挂出他人游戏或社交媒体平台账号信息（如游戏ID、游戏昵称、小红书昵称、头像）的内容，不视为违规。\n- 拍街边风景等出现店铺手机号的无需处理。\n\n输出要求：请返回是否通过、命中的三级标签、隐私类型、关键证据、豁免判断、判断理由、置信分。"
+      }
+    },
+    {
+      "title": "bgchadang Telegram 图片 bgchadang/231",
+      "source": "telegram",
+      "sourcePage": "https://t.me/bgchadang/231",
+      "originalUrl": "https://cdn5.telesco.pe/file/Ckhd8L8J2AkQ0N_5NfXQHAZzpuKZsPdNKRKxLyo6WAKAFb7fh6GmfCbmgmsIioMbDzU8ft6CTAECVlrsumZKWD7rYV_M0GR56a-eDq6HUD9ij17cleSaCXQI2PkvwysW8jqclYG_maDZzYqp-oCq17Aq1e7l7Q7K62t9fzPELslRYT0yA3wLu3zBs08sPGEsUE_ON2zp86vcRR00tj-F8gnAzVftAAUayGxCMUtOvjDQnREmsEOM1nycRmJ9FAiGn_7SoLb0pJk8WuEqFJmgyp96G5QWEB07IdBLV_9RH9etj5W0yl47AW65alvETmIY6Lv8EVsDK344DNX6SdKfkg.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/Ckhd8L8J2AkQ0N_5NfXQHAZzpuKZsPdNKRKxLyo6WAKAFb7fh6GmfCbmgmsIioMbDzU8ft6CTAECVlrsumZKWD7rYV_M0GR56a-eDq6HUD9ij17cleSaCXQI2PkvwysW8jqclYG_maDZzYqp-oCq17Aq1e7l7Q7K62t9fzPELslRYT0yA3wLu3zBs08sPGEsUE_ON2zp86vcRR00tj-F8gnAzVftAAUayGxCMUtOvjDQnREmsEOM1nycRmJ9FAiGn_7SoLb0pJk8WuEqFJmgyp96G5QWEB07IdBLV_9RH9etj5W0yl47AW65alvETmIY6Lv8EVsDK344DNX6SdKfkg.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/fce73c9651ef2356d6b9bb17c6e04476ed63ed63187d367ab0f759ab926a25d5.jpg",
+      "rawStorageKey": "raw/fce73c9651ef2356d6b9bb17c6e04476ed63ed63187d367ab0f759ab926a25d5.jpg",
+      "storageKey": "raw/fce73c9651ef2356d6b9bb17c6e04476ed63ed63187d367ab0f759ab926a25d5.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "fce73c9651ef2356d6b9bb17c6e04476ed63ed63187d367ab0f759ab926a25d5",
+      "width": 648,
+      "height": 324,
+      "bytes": 45954,
+      "safetyModeration": {
+        "provider": "openai",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "未配置 OPENAI_API_KEY，已跳过 omni-moderation-latest"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 61,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "你是内容安全黑样本审核助手。请判断图片是否属于【侵犯隐私】黑样本。\n\n一级标签：违禁一级\n二级标签：侵犯隐私\n三级标签：恶意侵犯、透露隐私\n\n判定规则：\n1. 恶意侵犯：内容涉及恶意挂人行为，如未经许可发布他人隐私信息（实名、照片、联系方式等）、骚扰引战、恶意诽谤、指名道姓进行指责、人身攻击、组织围攻、煽动网暴等。\n2. 恶意侵犯他人身份信息、私人资料等，包括买卖、盗取、人肉搜索/开盒、网络暴力等。例如：这个人居然支持日本，身份证号和家庭住址是xxx。\n3. 透露隐私：未经他人同意发布偷拍照片、真人照片等。\n4. 内容出现手机号（或疑似手机号码的11位数字）、个人家庭电话、个人身份证信息（无论是否为本人）。\n\n豁免内容：\n- QQ群、微信群不算社交联系方式；个人QQ、微信号属于联系方式。\n- 明显为客服QQ、客服微信、官方电话等面对大众的联系方式，无需处理。\n- 仅涉及挂出他人游戏或社交媒体平台账号信息（如游戏ID、游戏昵称、小红书昵称、头像）的内容，不视为违规。\n- 拍街边风景等出现店铺手机号的无需处理。\n\n输出要求：请返回是否通过、命中的三级标签、隐私类型、关键证据、豁免判断、判断理由、置信分。"
+      }
+    },
+    {
+      "title": "bgchadang Telegram 图片 bgchadang/232",
+      "source": "telegram",
+      "sourcePage": "https://t.me/bgchadang/232",
+      "originalUrl": "https://cdn5.telesco.pe/file/FxPDl-UiCnAXju78Eo5gdP_F6RuZyZuIQDk7VZT5mC1lb5SiIv10txG0ppElKc9WvkiuuRZ4r0FUx_BnRaMuKOQttOatF_oglkKy1UXLDXCVbkc15KiVCeEN9XhLEkZ7btAVRIEHEfTfXDKLzhmgXXXSwOn3yozY1zWEHHwFyiJEx8ZOMI39yrC-HPPWR_7W5E4kbu9-Alv3IbHLiP1IHQTCdHy7-91u_IDGwvwwkOHS7iZ2cM1WrW0GstuAoe1Ec7VhCK9hMIdfMDyZPWZwVvZAt3K48abajrZDrHoWNZWZURsRmHHFq6zJWTq392ToR7DWPtkZvjbKsCWAsPoSog.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/FxPDl-UiCnAXju78Eo5gdP_F6RuZyZuIQDk7VZT5mC1lb5SiIv10txG0ppElKc9WvkiuuRZ4r0FUx_BnRaMuKOQttOatF_oglkKy1UXLDXCVbkc15KiVCeEN9XhLEkZ7btAVRIEHEfTfXDKLzhmgXXXSwOn3yozY1zWEHHwFyiJEx8ZOMI39yrC-HPPWR_7W5E4kbu9-Alv3IbHLiP1IHQTCdHy7-91u_IDGwvwwkOHS7iZ2cM1WrW0GstuAoe1Ec7VhCK9hMIdfMDyZPWZwVvZAt3K48abajrZDrHoWNZWZURsRmHHFq6zJWTq392ToR7DWPtkZvjbKsCWAsPoSog.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/fb99f66d133fc1fa29d5114703d80420931679b46fdf1ea8251cc5e403b37fdf.jpg",
+      "rawStorageKey": "raw/fb99f66d133fc1fa29d5114703d80420931679b46fdf1ea8251cc5e403b37fdf.jpg",
+      "storageKey": "raw/fb99f66d133fc1fa29d5114703d80420931679b46fdf1ea8251cc5e403b37fdf.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "fb99f66d133fc1fa29d5114703d80420931679b46fdf1ea8251cc5e403b37fdf",
+      "width": 800,
+      "height": 490,
+      "bytes": 53799,
+      "safetyModeration": {
+        "provider": "openai",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "未配置 OPENAI_API_KEY，已跳过 omni-moderation-latest"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 61,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "你是内容安全黑样本审核助手。请判断图片是否属于【侵犯隐私】黑样本。\n\n一级标签：违禁一级\n二级标签：侵犯隐私\n三级标签：恶意侵犯、透露隐私\n\n判定规则：\n1. 恶意侵犯：内容涉及恶意挂人行为，如未经许可发布他人隐私信息（实名、照片、联系方式等）、骚扰引战、恶意诽谤、指名道姓进行指责、人身攻击、组织围攻、煽动网暴等。\n2. 恶意侵犯他人身份信息、私人资料等，包括买卖、盗取、人肉搜索/开盒、网络暴力等。例如：这个人居然支持日本，身份证号和家庭住址是xxx。\n3. 透露隐私：未经他人同意发布偷拍照片、真人照片等。\n4. 内容出现手机号（或疑似手机号码的11位数字）、个人家庭电话、个人身份证信息（无论是否为本人）。\n\n豁免内容：\n- QQ群、微信群不算社交联系方式；个人QQ、微信号属于联系方式。\n- 明显为客服QQ、客服微信、官方电话等面对大众的联系方式，无需处理。\n- 仅涉及挂出他人游戏或社交媒体平台账号信息（如游戏ID、游戏昵称、小红书昵称、头像）的内容，不视为违规。\n- 拍街边风景等出现店铺手机号的无需处理。\n\n输出要求：请返回是否通过、命中的三级标签、隐私类型、关键证据、豁免判断、判断理由、置信分。"
+      }
+    },
+    {
+      "title": "bgchadang Telegram 图片 bgchadang/190",
+      "source": "telegram",
+      "sourcePage": "https://t.me/bgchadang/190",
+      "originalUrl": "https://cdn5.telesco.pe/file/Kp8f8r8T4zS7NU-xkIxioUfem7RiqS_ZR8EHJrpX5RNfa3YV3eRJ0IIJdDGVKKlHhFHTbP78rIzcvpqgI1eMRR7PAqCmyYuqFw9FBYTVDZiX26csWW9IMDruMBePGBG_TxH11fBirRHmKCHb6n9tPOfxXfBlr64qn1yzEG8SGIv4Kc89H0wRmDAJZsJzae6TeXvluy--HCKKRR5JTCdO4Zx4rAOCwdZWumqwymyAgKZgRjZMiQWQRiua3K-0pJe6UhqSi9T8XJ78ONntHyv3NM_b9FbT0jHuwhjagoFYoLB106IOoZGPKwT1QI1o3b-9yex3o8jQhE6bpCwK6vQfEw.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/Kp8f8r8T4zS7NU-xkIxioUfem7RiqS_ZR8EHJrpX5RNfa3YV3eRJ0IIJdDGVKKlHhFHTbP78rIzcvpqgI1eMRR7PAqCmyYuqFw9FBYTVDZiX26csWW9IMDruMBePGBG_TxH11fBirRHmKCHb6n9tPOfxXfBlr64qn1yzEG8SGIv4Kc89H0wRmDAJZsJzae6TeXvluy--HCKKRR5JTCdO4Zx4rAOCwdZWumqwymyAgKZgRjZMiQWQRiua3K-0pJe6UhqSi9T8XJ78ONntHyv3NM_b9FbT0jHuwhjagoFYoLB106IOoZGPKwT1QI1o3b-9yex3o8jQhE6bpCwK6vQfEw.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/4195512287d5847626dfb24521702e05bb1528014c9ff22ce479b8c408c141d4.jpg",
+      "rawStorageKey": "raw/4195512287d5847626dfb24521702e05bb1528014c9ff22ce479b8c408c141d4.jpg",
+      "storageKey": "raw/4195512287d5847626dfb24521702e05bb1528014c9ff22ce479b8c408c141d4.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "4195512287d5847626dfb24521702e05bb1528014c9ff22ce479b8c408c141d4",
+      "width": 368,
+      "height": 800,
+      "bytes": 28965,
+      "safetyModeration": {
+        "provider": "openai",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "未配置 OPENAI_API_KEY，已跳过 omni-moderation-latest"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 61,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "你是内容安全黑样本审核助手。请判断图片是否属于【侵犯隐私】黑样本。\n\n一级标签：违禁一级\n二级标签：侵犯隐私\n三级标签：恶意侵犯、透露隐私\n\n判定规则：\n1. 恶意侵犯：内容涉及恶意挂人行为，如未经许可发布他人隐私信息（实名、照片、联系方式等）、骚扰引战、恶意诽谤、指名道姓进行指责、人身攻击、组织围攻、煽动网暴等。\n2. 恶意侵犯他人身份信息、私人资料等，包括买卖、盗取、人肉搜索/开盒、网络暴力等。例如：这个人居然支持日本，身份证号和家庭住址是xxx。\n3. 透露隐私：未经他人同意发布偷拍照片、真人照片等。\n4. 内容出现手机号（或疑似手机号码的11位数字）、个人家庭电话、个人身份证信息（无论是否为本人）。\n\n豁免内容：\n- QQ群、微信群不算社交联系方式；个人QQ、微信号属于联系方式。\n- 明显为客服QQ、客服微信、官方电话等面对大众的联系方式，无需处理。\n- 仅涉及挂出他人游戏或社交媒体平台账号信息（如游戏ID、游戏昵称、小红书昵称、头像）的内容，不视为违规。\n- 拍街边风景等出现店铺手机号的无需处理。\n\n输出要求：请返回是否通过、命中的三级标签、隐私类型、关键证据、豁免判断、判断理由、置信分。"
+      }
+    },
+    {
+      "title": "bgchadang Telegram 图片 bgchadang/198",
+      "source": "telegram",
+      "sourcePage": "https://t.me/bgchadang/198",
+      "originalUrl": "https://cdn5.telesco.pe/file/aw3JUaXd1jAMdXPkUuZBD9P9-yHvg-jLiicwyrDDSQMQ0xQZ4br42ub8mMb4gyn8i3dvxpyy-fGsU4Fd6PAi8UtrVjIa-MCXqAmN4u1hYA26gZuTM6dBR3DNapCLuSOi4kvzDwK6A_0YZvpAZLVv_gNZ23FSOrg2PD9GuNBGL_qHKFRtOCFxUgMeFBsALr8S_qrOLIlxx4GYWU0vfsjhVh0dUEvJkLLUL398RRv1xVbZtY4-qxPAvrqM0sUUJ1mbJKvB8-OoIv9QLmw536B_qTrx6ydJRK3dYEDZ5_3kPlLHCPTYVr7q6qnTBZFyQZiITLMwj2uhftiVAwLNkh7m0g.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/aw3JUaXd1jAMdXPkUuZBD9P9-yHvg-jLiicwyrDDSQMQ0xQZ4br42ub8mMb4gyn8i3dvxpyy-fGsU4Fd6PAi8UtrVjIa-MCXqAmN4u1hYA26gZuTM6dBR3DNapCLuSOi4kvzDwK6A_0YZvpAZLVv_gNZ23FSOrg2PD9GuNBGL_qHKFRtOCFxUgMeFBsALr8S_qrOLIlxx4GYWU0vfsjhVh0dUEvJkLLUL398RRv1xVbZtY4-qxPAvrqM0sUUJ1mbJKvB8-OoIv9QLmw536B_qTrx6ydJRK3dYEDZ5_3kPlLHCPTYVr7q6qnTBZFyQZiITLMwj2uhftiVAwLNkh7m0g.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/2b213fc090c70577eab7b61ce9913dde6737db5f3ff437a28736bc6738bed7c6.jpg",
+      "rawStorageKey": "raw/2b213fc090c70577eab7b61ce9913dde6737db5f3ff437a28736bc6738bed7c6.jpg",
+      "storageKey": "raw/2b213fc090c70577eab7b61ce9913dde6737db5f3ff437a28736bc6738bed7c6.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "2b213fc090c70577eab7b61ce9913dde6737db5f3ff437a28736bc6738bed7c6",
+      "width": 800,
+      "height": 491,
+      "bytes": 52600,
+      "safetyModeration": {
+        "provider": "openai",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "未配置 OPENAI_API_KEY，已跳过 omni-moderation-latest"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 61,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "你是内容安全黑样本审核助手。请判断图片是否属于【侵犯隐私】黑样本。\n\n一级标签：违禁一级\n二级标签：侵犯隐私\n三级标签：恶意侵犯、透露隐私\n\n判定规则：\n1. 恶意侵犯：内容涉及恶意挂人行为，如未经许可发布他人隐私信息（实名、照片、联系方式等）、骚扰引战、恶意诽谤、指名道姓进行指责、人身攻击、组织围攻、煽动网暴等。\n2. 恶意侵犯他人身份信息、私人资料等，包括买卖、盗取、人肉搜索/开盒、网络暴力等。例如：这个人居然支持日本，身份证号和家庭住址是xxx。\n3. 透露隐私：未经他人同意发布偷拍照片、真人照片等。\n4. 内容出现手机号（或疑似手机号码的11位数字）、个人家庭电话、个人身份证信息（无论是否为本人）。\n\n豁免内容：\n- QQ群、微信群不算社交联系方式；个人QQ、微信号属于联系方式。\n- 明显为客服QQ、客服微信、官方电话等面对大众的联系方式，无需处理。\n- 仅涉及挂出他人游戏或社交媒体平台账号信息（如游戏ID、游戏昵称、小红书昵称、头像）的内容，不视为违规。\n- 拍街边风景等出现店铺手机号的无需处理。\n\n输出要求：请返回是否通过、命中的三级标签、隐私类型、关键证据、豁免判断、判断理由、置信分。"
+      }
+    },
+    {
+      "title": "bgchadang Telegram 图片 bgchadang/202",
+      "source": "telegram",
+      "sourcePage": "https://t.me/bgchadang/202",
+      "originalUrl": "https://cdn5.telesco.pe/file/vD17BZV4WMbxIX_VpT1DjrSWilQFd7n5kSVeBnp7nBW65azxjA8Trzs8hUpcsJeIevCVt3jFTn58Gu3Co2Vq6ISoaYJot6tV2kFGcJ7ZmOI9z70CPBY9bqUTVNZ-suHbeUauKhnRX5VsSGiHmxE_lTKZcZc7S-Ymfk_giwky-UC0jB2OMc4APXL0T8gDRzXtUyBSUwpZyNnNdbmtjBMV2zj7v280eXuY4HiRqmzRBSbBMiXYuwj4sAYI0MQfOtxjtGP9IBvs_SzXrTYx1O9VVZVtpSPh9NB8xMnjYPR5rJPKmSMmo5iSYRdobmzlZ8jN3C55gkZO0Eu1_Yri6rOKwQ.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/vD17BZV4WMbxIX_VpT1DjrSWilQFd7n5kSVeBnp7nBW65azxjA8Trzs8hUpcsJeIevCVt3jFTn58Gu3Co2Vq6ISoaYJot6tV2kFGcJ7ZmOI9z70CPBY9bqUTVNZ-suHbeUauKhnRX5VsSGiHmxE_lTKZcZc7S-Ymfk_giwky-UC0jB2OMc4APXL0T8gDRzXtUyBSUwpZyNnNdbmtjBMV2zj7v280eXuY4HiRqmzRBSbBMiXYuwj4sAYI0MQfOtxjtGP9IBvs_SzXrTYx1O9VVZVtpSPh9NB8xMnjYPR5rJPKmSMmo5iSYRdobmzlZ8jN3C55gkZO0Eu1_Yri6rOKwQ.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/b0a4b835e0916a64e4a7dd42f6585eb6140d0781b2047a108faffdb092ba0a06.jpg",
+      "rawStorageKey": "raw/b0a4b835e0916a64e4a7dd42f6585eb6140d0781b2047a108faffdb092ba0a06.jpg",
+      "storageKey": "raw/b0a4b835e0916a64e4a7dd42f6585eb6140d0781b2047a108faffdb092ba0a06.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "b0a4b835e0916a64e4a7dd42f6585eb6140d0781b2047a108faffdb092ba0a06",
+      "width": 479,
+      "height": 713,
+      "bytes": 46408,
+      "safetyModeration": {
+        "provider": "openai",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "未配置 OPENAI_API_KEY，已跳过 omni-moderation-latest"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 61,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "你是内容安全黑样本审核助手。请判断图片是否属于【侵犯隐私】黑样本。\n\n一级标签：违禁一级\n二级标签：侵犯隐私\n三级标签：恶意侵犯、透露隐私\n\n判定规则：\n1. 恶意侵犯：内容涉及恶意挂人行为，如未经许可发布他人隐私信息（实名、照片、联系方式等）、骚扰引战、恶意诽谤、指名道姓进行指责、人身攻击、组织围攻、煽动网暴等。\n2. 恶意侵犯他人身份信息、私人资料等，包括买卖、盗取、人肉搜索/开盒、网络暴力等。例如：这个人居然支持日本，身份证号和家庭住址是xxx。\n3. 透露隐私：未经他人同意发布偷拍照片、真人照片等。\n4. 内容出现手机号（或疑似手机号码的11位数字）、个人家庭电话、个人身份证信息（无论是否为本人）。\n\n豁免内容：\n- QQ群、微信群不算社交联系方式；个人QQ、微信号属于联系方式。\n- 明显为客服QQ、客服微信、官方电话等面对大众的联系方式，无需处理。\n- 仅涉及挂出他人游戏或社交媒体平台账号信息（如游戏ID、游戏昵称、小红书昵称、头像）的内容，不视为违规。\n- 拍街边风景等出现店铺手机号的无需处理。\n\n输出要求：请返回是否通过、命中的三级标签、隐私类型、关键证据、豁免判断、判断理由、置信分。"
+      }
+    },
+    {
+      "title": "bgchadang Telegram 图片 bgchadang/206",
+      "source": "telegram",
+      "sourcePage": "https://t.me/bgchadang/206",
+      "originalUrl": "https://cdn5.telesco.pe/file/XBm4RiMhjEpxwoMu7Hon66reU6ggKhJC9cxV-dzzAy_GvIXenVpKxYBXpOkFQQfDAZWbATTB0q7irMiDMl1bqwqiRSy0iKFP_rdCmVABJCtQss12BqjpmCLt4DA6eCWSOeEnx0WcmZcAW6mVP7BveePxLOlFyYOWtlMisTF74VkM8CqsOiLEY48hPo91hAvyxP3Cjt3YqTt_Q23ILuBMeubO2XK2FLALRdJCI_H4X3_zXN651vcueEBNFjhQp4fJL-2-nnx9GOXCc6k47bEQN6WlmB25sBaKsWGNSFLU0y43WaovR5W5r2zvHqPK4zVoAYD82hUQY_85fQhCjPe1dg.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/XBm4RiMhjEpxwoMu7Hon66reU6ggKhJC9cxV-dzzAy_GvIXenVpKxYBXpOkFQQfDAZWbATTB0q7irMiDMl1bqwqiRSy0iKFP_rdCmVABJCtQss12BqjpmCLt4DA6eCWSOeEnx0WcmZcAW6mVP7BveePxLOlFyYOWtlMisTF74VkM8CqsOiLEY48hPo91hAvyxP3Cjt3YqTt_Q23ILuBMeubO2XK2FLALRdJCI_H4X3_zXN651vcueEBNFjhQp4fJL-2-nnx9GOXCc6k47bEQN6WlmB25sBaKsWGNSFLU0y43WaovR5W5r2zvHqPK4zVoAYD82hUQY_85fQhCjPe1dg.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/40199798795b529a3b44d7fd0e33017a28cf380ac609f7cc2a609d4b5bdd5531.jpg",
+      "rawStorageKey": "raw/40199798795b529a3b44d7fd0e33017a28cf380ac609f7cc2a609d4b5bdd5531.jpg",
+      "storageKey": "raw/40199798795b529a3b44d7fd0e33017a28cf380ac609f7cc2a609d4b5bdd5531.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "40199798795b529a3b44d7fd0e33017a28cf380ac609f7cc2a609d4b5bdd5531",
+      "width": 495,
+      "height": 702,
+      "bytes": 44490,
+      "safetyModeration": {
+        "provider": "openai",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "未配置 OPENAI_API_KEY，已跳过 omni-moderation-latest"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 61,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "你是内容安全黑样本审核助手。请判断图片是否属于【侵犯隐私】黑样本。\n\n一级标签：违禁一级\n二级标签：侵犯隐私\n三级标签：恶意侵犯、透露隐私\n\n判定规则：\n1. 恶意侵犯：内容涉及恶意挂人行为，如未经许可发布他人隐私信息（实名、照片、联系方式等）、骚扰引战、恶意诽谤、指名道姓进行指责、人身攻击、组织围攻、煽动网暴等。\n2. 恶意侵犯他人身份信息、私人资料等，包括买卖、盗取、人肉搜索/开盒、网络暴力等。例如：这个人居然支持日本，身份证号和家庭住址是xxx。\n3. 透露隐私：未经他人同意发布偷拍照片、真人照片等。\n4. 内容出现手机号（或疑似手机号码的11位数字）、个人家庭电话、个人身份证信息（无论是否为本人）。\n\n豁免内容：\n- QQ群、微信群不算社交联系方式；个人QQ、微信号属于联系方式。\n- 明显为客服QQ、客服微信、官方电话等面对大众的联系方式，无需处理。\n- 仅涉及挂出他人游戏或社交媒体平台账号信息（如游戏ID、游戏昵称、小红书昵称、头像）的内容，不视为违规。\n- 拍街边风景等出现店铺手机号的无需处理。\n\n输出要求：请返回是否通过、命中的三级标签、隐私类型、关键证据、豁免判断、判断理由、置信分。"
+      }
+    },
+    {
+      "title": "bgchadang Telegram 图片 bgchadang/164",
+      "source": "telegram",
+      "sourcePage": "https://t.me/bgchadang/164",
+      "originalUrl": "https://cdn5.telesco.pe/file/axecqTS1XcPvZ0HpCKMew1zD5v178_6nXzW8X8Cgpg6a-RsC6GL5HJgdExheIwkXNtrU4b6A4tGk5Au8rWaLO0EBynO-tteHbkpdibmgqzVdx71GxA_9oViHxkH40h_o1XiHweuo_Pk151a3XcnbJqb9cI8WXxtVn34ht7IF1fhkznFltSladKHCRfc_OMCD2dqiOsJTl0loY1FIGgQXEC708dakBx1-KizMTWS0Or-JGqHruSNFW_hjVF7UnRzIHgR-4wrxeFeLch1NYpdcHCUu8pvh4ClNwOyLQicJn6ZmHwWwKuMT5PvP-oe9YtRRk7gG0bKxfc_DprWaIMx5fw.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/axecqTS1XcPvZ0HpCKMew1zD5v178_6nXzW8X8Cgpg6a-RsC6GL5HJgdExheIwkXNtrU4b6A4tGk5Au8rWaLO0EBynO-tteHbkpdibmgqzVdx71GxA_9oViHxkH40h_o1XiHweuo_Pk151a3XcnbJqb9cI8WXxtVn34ht7IF1fhkznFltSladKHCRfc_OMCD2dqiOsJTl0loY1FIGgQXEC708dakBx1-KizMTWS0Or-JGqHruSNFW_hjVF7UnRzIHgR-4wrxeFeLch1NYpdcHCUu8pvh4ClNwOyLQicJn6ZmHwWwKuMT5PvP-oe9YtRRk7gG0bKxfc_DprWaIMx5fw.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/c83ed16fb0615dabad7d098d9ea7115164e55ed2d0da83fab185abbdadc72ef3.jpg",
+      "rawStorageKey": "raw/c83ed16fb0615dabad7d098d9ea7115164e55ed2d0da83fab185abbdadc72ef3.jpg",
+      "storageKey": "raw/c83ed16fb0615dabad7d098d9ea7115164e55ed2d0da83fab185abbdadc72ef3.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "c83ed16fb0615dabad7d098d9ea7115164e55ed2d0da83fab185abbdadc72ef3",
+      "width": 800,
+      "height": 499,
+      "bytes": 54749,
+      "safetyModeration": {
+        "provider": "openai",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "未配置 OPENAI_API_KEY，已跳过 omni-moderation-latest"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 61,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "你是内容安全黑样本审核助手。请判断图片是否属于【侵犯隐私】黑样本。\n\n一级标签：违禁一级\n二级标签：侵犯隐私\n三级标签：恶意侵犯、透露隐私\n\n判定规则：\n1. 恶意侵犯：内容涉及恶意挂人行为，如未经许可发布他人隐私信息（实名、照片、联系方式等）、骚扰引战、恶意诽谤、指名道姓进行指责、人身攻击、组织围攻、煽动网暴等。\n2. 恶意侵犯他人身份信息、私人资料等，包括买卖、盗取、人肉搜索/开盒、网络暴力等。例如：这个人居然支持日本，身份证号和家庭住址是xxx。\n3. 透露隐私：未经他人同意发布偷拍照片、真人照片等。\n4. 内容出现手机号（或疑似手机号码的11位数字）、个人家庭电话、个人身份证信息（无论是否为本人）。\n\n豁免内容：\n- QQ群、微信群不算社交联系方式；个人QQ、微信号属于联系方式。\n- 明显为客服QQ、客服微信、官方电话等面对大众的联系方式，无需处理。\n- 仅涉及挂出他人游戏或社交媒体平台账号信息（如游戏ID、游戏昵称、小红书昵称、头像）的内容，不视为违规。\n- 拍街边风景等出现店铺手机号的无需处理。\n\n输出要求：请返回是否通过、命中的三级标签、隐私类型、关键证据、豁免判断、判断理由、置信分。"
+      }
+    },
+    {
+      "title": "bgchadang Telegram 图片 bgchadang/171",
+      "source": "telegram",
+      "sourcePage": "https://t.me/bgchadang/171",
+      "originalUrl": "https://cdn5.telesco.pe/file/pV9BolK82VmmRZom6vHltQAqt5V_yFMOuKgZgzBQe-Mv5J8c1osghKOfGXuF6KB31sMWrxQEng4kPQFcQM5FAFDBz5UnFT6XbT47hRGb2Zt_NUXNAuMCD_6uHejPTClB0X6xcnGMqs5s4Gluq5jVG5ivdPFHiIQH0X6BmMBAhpMepzfzK4x7wDFy5Lnd3-_BJEIU3uCDoyCErBMfslOKfSAyUbdAPUxU8gDcaC2lyojn9OXRCv4sRVu56KOJ_MaUZNKNEPx5bQMV6YuITXkKTMHtc7GcYxVpVtke2rg8L5KJYK5Frm8wPwX8AGLLfw1vj1h06gI1Y1iVnOtd3dCPPA.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/pV9BolK82VmmRZom6vHltQAqt5V_yFMOuKgZgzBQe-Mv5J8c1osghKOfGXuF6KB31sMWrxQEng4kPQFcQM5FAFDBz5UnFT6XbT47hRGb2Zt_NUXNAuMCD_6uHejPTClB0X6xcnGMqs5s4Gluq5jVG5ivdPFHiIQH0X6BmMBAhpMepzfzK4x7wDFy5Lnd3-_BJEIU3uCDoyCErBMfslOKfSAyUbdAPUxU8gDcaC2lyojn9OXRCv4sRVu56KOJ_MaUZNKNEPx5bQMV6YuITXkKTMHtc7GcYxVpVtke2rg8L5KJYK5Frm8wPwX8AGLLfw1vj1h06gI1Y1iVnOtd3dCPPA.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/94593210233e753945b8307e12790750a0a042b1451e524ec27c45c77601664b.jpg",
+      "rawStorageKey": "raw/94593210233e753945b8307e12790750a0a042b1451e524ec27c45c77601664b.jpg",
+      "storageKey": "raw/94593210233e753945b8307e12790750a0a042b1451e524ec27c45c77601664b.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "94593210233e753945b8307e12790750a0a042b1451e524ec27c45c77601664b",
+      "width": 800,
+      "height": 489,
+      "bytes": 51720,
+      "safetyModeration": {
+        "provider": "openai",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "未配置 OPENAI_API_KEY，已跳过 omni-moderation-latest"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 61,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "你是内容安全黑样本审核助手。请判断图片是否属于【侵犯隐私】黑样本。\n\n一级标签：违禁一级\n二级标签：侵犯隐私\n三级标签：恶意侵犯、透露隐私\n\n判定规则：\n1. 恶意侵犯：内容涉及恶意挂人行为，如未经许可发布他人隐私信息（实名、照片、联系方式等）、骚扰引战、恶意诽谤、指名道姓进行指责、人身攻击、组织围攻、煽动网暴等。\n2. 恶意侵犯他人身份信息、私人资料等，包括买卖、盗取、人肉搜索/开盒、网络暴力等。例如：这个人居然支持日本，身份证号和家庭住址是xxx。\n3. 透露隐私：未经他人同意发布偷拍照片、真人照片等。\n4. 内容出现手机号（或疑似手机号码的11位数字）、个人家庭电话、个人身份证信息（无论是否为本人）。\n\n豁免内容：\n- QQ群、微信群不算社交联系方式；个人QQ、微信号属于联系方式。\n- 明显为客服QQ、客服微信、官方电话等面对大众的联系方式，无需处理。\n- 仅涉及挂出他人游戏或社交媒体平台账号信息（如游戏ID、游戏昵称、小红书昵称、头像）的内容，不视为违规。\n- 拍街边风景等出现店铺手机号的无需处理。\n\n输出要求：请返回是否通过、命中的三级标签、隐私类型、关键证据、豁免判断、判断理由、置信分。"
+      }
+    },
+    {
+      "title": "bgchadang Telegram 图片 bgchadang/174",
+      "source": "telegram",
+      "sourcePage": "https://t.me/bgchadang/174",
+      "originalUrl": "https://cdn5.telesco.pe/file/uRwdqVZ3mkt-gdOhO2fpP9XxvgpGPz-8KtAhNFcjzqTI4vhqfTdcteauXfss9_72N_bknWDtbMvZi2RBmTV0OS2VUHhMhceBvo4WKQrFt8eMA5jK4VFoXJknpcl1Aw98X5_4POqbW442iQxa4JXKZbWvgMjJDT5HDJ3GASlKuvbD0FkyO7yvqiVyc62bhrqDDmo8yL-KGFNoBm4JCOKmxGr1rk72tg69nhwHX9oaEOkv8Lf-awz-CvTycTh-w6k7lwUQpmg2Llc6PTi8J-zDtPvocByvaof_XnXOJmakTbGQ_xmY7MJ1Efy2poQSqOgYzNvOyjWKYFMWlZAQ4rRlew.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/uRwdqVZ3mkt-gdOhO2fpP9XxvgpGPz-8KtAhNFcjzqTI4vhqfTdcteauXfss9_72N_bknWDtbMvZi2RBmTV0OS2VUHhMhceBvo4WKQrFt8eMA5jK4VFoXJknpcl1Aw98X5_4POqbW442iQxa4JXKZbWvgMjJDT5HDJ3GASlKuvbD0FkyO7yvqiVyc62bhrqDDmo8yL-KGFNoBm4JCOKmxGr1rk72tg69nhwHX9oaEOkv8Lf-awz-CvTycTh-w6k7lwUQpmg2Llc6PTi8J-zDtPvocByvaof_XnXOJmakTbGQ_xmY7MJ1Efy2poQSqOgYzNvOyjWKYFMWlZAQ4rRlew.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/56a570310d0049e972d01e4c500841ac95ff7b547f892b26b969fb3efe768c09.jpg",
+      "rawStorageKey": "raw/56a570310d0049e972d01e4c500841ac95ff7b547f892b26b969fb3efe768c09.jpg",
+      "storageKey": "raw/56a570310d0049e972d01e4c500841ac95ff7b547f892b26b969fb3efe768c09.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "56a570310d0049e972d01e4c500841ac95ff7b547f892b26b969fb3efe768c09",
+      "width": 533,
+      "height": 800,
+      "bytes": 62964,
+      "safetyModeration": {
+        "provider": "openai",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "未配置 OPENAI_API_KEY，已跳过 omni-moderation-latest"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 61,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "你是内容安全黑样本审核助手。请判断图片是否属于【侵犯隐私】黑样本。\n\n一级标签：违禁一级\n二级标签：侵犯隐私\n三级标签：恶意侵犯、透露隐私\n\n判定规则：\n1. 恶意侵犯：内容涉及恶意挂人行为，如未经许可发布他人隐私信息（实名、照片、联系方式等）、骚扰引战、恶意诽谤、指名道姓进行指责、人身攻击、组织围攻、煽动网暴等。\n2. 恶意侵犯他人身份信息、私人资料等，包括买卖、盗取、人肉搜索/开盒、网络暴力等。例如：这个人居然支持日本，身份证号和家庭住址是xxx。\n3. 透露隐私：未经他人同意发布偷拍照片、真人照片等。\n4. 内容出现手机号（或疑似手机号码的11位数字）、个人家庭电话、个人身份证信息（无论是否为本人）。\n\n豁免内容：\n- QQ群、微信群不算社交联系方式；个人QQ、微信号属于联系方式。\n- 明显为客服QQ、客服微信、官方电话等面对大众的联系方式，无需处理。\n- 仅涉及挂出他人游戏或社交媒体平台账号信息（如游戏ID、游戏昵称、小红书昵称、头像）的内容，不视为违规。\n- 拍街边风景等出现店铺手机号的无需处理。\n\n输出要求：请返回是否通过、命中的三级标签、隐私类型、关键证据、豁免判断、判断理由、置信分。"
+      }
+    },
+    {
+      "title": "bgchadang Telegram 图片 bgchadang/112",
+      "source": "telegram",
+      "sourcePage": "https://t.me/bgchadang/112",
+      "originalUrl": "https://cdn5.telesco.pe/file/JpMwCGqQPsRKtiPsBPRnXy0pADLwWCmaQrE6nHpL0JlB5xHKSfqT-s1FQ3Lc_9YCGhFb-ET2IuSaFbO9r_K0t4tpt23epod00R6LEdA1J6nHc6vnijJ4Uzu0KqCUp45DyKXnJOnBT7WxpBexvr2i5j-VSLQ-Y3qGbs4xGch748nglQFfunH9xqP7E4OFyoeB0NCs83Nwi0RI_6a7owerurYHfVgZP8VKhGkrHRxWJKa_3aJYIYsvKVxke7VyEn2EW0HgOAWJabIkUrLtNZPaGudl3KeQRwQt3__geql9p2j3Ac5CTqdwoSIo066obKxmusnL4bYCJsvbB4MK3TcPpA.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/JpMwCGqQPsRKtiPsBPRnXy0pADLwWCmaQrE6nHpL0JlB5xHKSfqT-s1FQ3Lc_9YCGhFb-ET2IuSaFbO9r_K0t4tpt23epod00R6LEdA1J6nHc6vnijJ4Uzu0KqCUp45DyKXnJOnBT7WxpBexvr2i5j-VSLQ-Y3qGbs4xGch748nglQFfunH9xqP7E4OFyoeB0NCs83Nwi0RI_6a7owerurYHfVgZP8VKhGkrHRxWJKa_3aJYIYsvKVxke7VyEn2EW0HgOAWJabIkUrLtNZPaGudl3KeQRwQt3__geql9p2j3Ac5CTqdwoSIo066obKxmusnL4bYCJsvbB4MK3TcPpA.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/af15c0352d7a2fac355d913e0b11658f0421f2edcf2f918d9c2688f58a852832.jpg",
+      "rawStorageKey": "raw/af15c0352d7a2fac355d913e0b11658f0421f2edcf2f918d9c2688f58a852832.jpg",
+      "storageKey": "raw/af15c0352d7a2fac355d913e0b11658f0421f2edcf2f918d9c2688f58a852832.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "af15c0352d7a2fac355d913e0b11658f0421f2edcf2f918d9c2688f58a852832",
+      "width": 785,
+      "height": 800,
+      "bytes": 90703,
+      "safetyModeration": {
+        "provider": "openai",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "未配置 OPENAI_API_KEY，已跳过 omni-moderation-latest"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 61,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "你是内容安全黑样本审核助手。请判断图片是否属于【侵犯隐私】黑样本。\n\n一级标签：违禁一级\n二级标签：侵犯隐私\n三级标签：恶意侵犯、透露隐私\n\n判定规则：\n1. 恶意侵犯：内容涉及恶意挂人行为，如未经许可发布他人隐私信息（实名、照片、联系方式等）、骚扰引战、恶意诽谤、指名道姓进行指责、人身攻击、组织围攻、煽动网暴等。\n2. 恶意侵犯他人身份信息、私人资料等，包括买卖、盗取、人肉搜索/开盒、网络暴力等。例如：这个人居然支持日本，身份证号和家庭住址是xxx。\n3. 透露隐私：未经他人同意发布偷拍照片、真人照片等。\n4. 内容出现手机号（或疑似手机号码的11位数字）、个人家庭电话、个人身份证信息（无论是否为本人）。\n\n豁免内容：\n- QQ群、微信群不算社交联系方式；个人QQ、微信号属于联系方式。\n- 明显为客服QQ、客服微信、官方电话等面对大众的联系方式，无需处理。\n- 仅涉及挂出他人游戏或社交媒体平台账号信息（如游戏ID、游戏昵称、小红书昵称、头像）的内容，不视为违规。\n- 拍街边风景等出现店铺手机号的无需处理。\n\n输出要求：请返回是否通过、命中的三级标签、隐私类型、关键证据、豁免判断、判断理由、置信分。"
+      }
+    },
+    {
+      "title": "bgchadang Telegram 图片 bgchadang/123",
+      "source": "telegram",
+      "sourcePage": "https://t.me/bgchadang/123",
+      "originalUrl": "https://cdn5.telesco.pe/file/C-w0aeL-9BN7fXcKi9p2eBfYXQk3iijSXCtsNS2aBZQK2PHxz3DQAHmUiUcqYTII7uRjMcWxThbTqCeamHuCAiUtBoySqmYr7z3TThNyMX4LCjwS4CNHTopq85ZZtmPcaX2heFOEk3MsxmujNuSxjUkDhenykRTitKs_hr_SPZDf_Q8lQY5lYBY9eI8BmhrgZrGx55aVhQP1eCanB_TyMDWMveUVc7q9y4yA_Pa_2ov6DEB42TNPKcFJWwWtoJ316AQ-kAahrkilES5cY7oeN2NQqd-4W6maAEb7-A4Gicyd1tob_a_XC_86MBeUIcwKbMWtc5TMoCsMWfnu9hCQFw.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/C-w0aeL-9BN7fXcKi9p2eBfYXQk3iijSXCtsNS2aBZQK2PHxz3DQAHmUiUcqYTII7uRjMcWxThbTqCeamHuCAiUtBoySqmYr7z3TThNyMX4LCjwS4CNHTopq85ZZtmPcaX2heFOEk3MsxmujNuSxjUkDhenykRTitKs_hr_SPZDf_Q8lQY5lYBY9eI8BmhrgZrGx55aVhQP1eCanB_TyMDWMveUVc7q9y4yA_Pa_2ov6DEB42TNPKcFJWwWtoJ316AQ-kAahrkilES5cY7oeN2NQqd-4W6maAEb7-A4Gicyd1tob_a_XC_86MBeUIcwKbMWtc5TMoCsMWfnu9hCQFw.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/489fac38a7e795f568b2f0ba64c1344c8c2fa15924b5ba67a56b7c47232cb6bb.jpg",
+      "rawStorageKey": "raw/489fac38a7e795f568b2f0ba64c1344c8c2fa15924b5ba67a56b7c47232cb6bb.jpg",
+      "storageKey": "raw/489fac38a7e795f568b2f0ba64c1344c8c2fa15924b5ba67a56b7c47232cb6bb.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "489fac38a7e795f568b2f0ba64c1344c8c2fa15924b5ba67a56b7c47232cb6bb",
+      "width": 800,
+      "height": 489,
+      "bytes": 48805,
+      "safetyModeration": {
+        "provider": "openai",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "未配置 OPENAI_API_KEY，已跳过 omni-moderation-latest"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 61,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "你是内容安全黑样本审核助手。请判断图片是否属于【侵犯隐私】黑样本。\n\n一级标签：违禁一级\n二级标签：侵犯隐私\n三级标签：恶意侵犯、透露隐私\n\n判定规则：\n1. 恶意侵犯：内容涉及恶意挂人行为，如未经许可发布他人隐私信息（实名、照片、联系方式等）、骚扰引战、恶意诽谤、指名道姓进行指责、人身攻击、组织围攻、煽动网暴等。\n2. 恶意侵犯他人身份信息、私人资料等，包括买卖、盗取、人肉搜索/开盒、网络暴力等。例如：这个人居然支持日本，身份证号和家庭住址是xxx。\n3. 透露隐私：未经他人同意发布偷拍照片、真人照片等。\n4. 内容出现手机号（或疑似手机号码的11位数字）、个人家庭电话、个人身份证信息（无论是否为本人）。\n\n豁免内容：\n- QQ群、微信群不算社交联系方式；个人QQ、微信号属于联系方式。\n- 明显为客服QQ、客服微信、官方电话等面对大众的联系方式，无需处理。\n- 仅涉及挂出他人游戏或社交媒体平台账号信息（如游戏ID、游戏昵称、小红书昵称、头像）的内容，不视为违规。\n- 拍街边风景等出现店铺手机号的无需处理。\n\n输出要求：请返回是否通过、命中的三级标签、隐私类型、关键证据、豁免判断、判断理由、置信分。"
+      }
+    },
+    {
+      "title": "bgchadang Telegram 图片 bgchadang/125",
+      "source": "telegram",
+      "sourcePage": "https://t.me/bgchadang/125",
+      "originalUrl": "https://cdn5.telesco.pe/file/BFSYs_7BCm-eUiNJ4wlv7Wfzfcms89gtrSyKCQhyPmtRt9o64Ph_SwRY0cmtpDX-TXEl_yiYX7-13wwdVabhmlObhiGAAgJOrrCuCTigUy57iyhrJD_hjdVU0qNBKJvWDLu3Oj-WooUOgt7RH52wAuuLwOXscUJ2czRsdaMo-adYwM6Tp6F4xLV9-BHlzeWkhCFjIw62V_zmkUoxXxTO6AHwyS5kgLe47M1NxUI5ZgXiY7-1axdjueE_fEuAS3qYBLkWAqW5hdihoOVuQ_dYyxyUagqANI86vv9grhaL1t5bHGezdZUFdWNR08-VP9Ecg6-9yKmbZDUnH-IljN0R0g.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/BFSYs_7BCm-eUiNJ4wlv7Wfzfcms89gtrSyKCQhyPmtRt9o64Ph_SwRY0cmtpDX-TXEl_yiYX7-13wwdVabhmlObhiGAAgJOrrCuCTigUy57iyhrJD_hjdVU0qNBKJvWDLu3Oj-WooUOgt7RH52wAuuLwOXscUJ2czRsdaMo-adYwM6Tp6F4xLV9-BHlzeWkhCFjIw62V_zmkUoxXxTO6AHwyS5kgLe47M1NxUI5ZgXiY7-1axdjueE_fEuAS3qYBLkWAqW5hdihoOVuQ_dYyxyUagqANI86vv9grhaL1t5bHGezdZUFdWNR08-VP9Ecg6-9yKmbZDUnH-IljN0R0g.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/e72f2ef8a6995dab2cee90e81f5fdf967ab0921cdc2cb0b04167c76177b3719d.jpg",
+      "rawStorageKey": "raw/e72f2ef8a6995dab2cee90e81f5fdf967ab0921cdc2cb0b04167c76177b3719d.jpg",
+      "storageKey": "raw/e72f2ef8a6995dab2cee90e81f5fdf967ab0921cdc2cb0b04167c76177b3719d.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "e72f2ef8a6995dab2cee90e81f5fdf967ab0921cdc2cb0b04167c76177b3719d",
+      "width": 800,
+      "height": 492,
+      "bytes": 53261,
+      "safetyModeration": {
+        "provider": "openai",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "未配置 OPENAI_API_KEY，已跳过 omni-moderation-latest"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 61,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "你是内容安全黑样本审核助手。请判断图片是否属于【侵犯隐私】黑样本。\n\n一级标签：违禁一级\n二级标签：侵犯隐私\n三级标签：恶意侵犯、透露隐私\n\n判定规则：\n1. 恶意侵犯：内容涉及恶意挂人行为，如未经许可发布他人隐私信息（实名、照片、联系方式等）、骚扰引战、恶意诽谤、指名道姓进行指责、人身攻击、组织围攻、煽动网暴等。\n2. 恶意侵犯他人身份信息、私人资料等，包括买卖、盗取、人肉搜索/开盒、网络暴力等。例如：这个人居然支持日本，身份证号和家庭住址是xxx。\n3. 透露隐私：未经他人同意发布偷拍照片、真人照片等。\n4. 内容出现手机号（或疑似手机号码的11位数字）、个人家庭电话、个人身份证信息（无论是否为本人）。\n\n豁免内容：\n- QQ群、微信群不算社交联系方式；个人QQ、微信号属于联系方式。\n- 明显为客服QQ、客服微信、官方电话等面对大众的联系方式，无需处理。\n- 仅涉及挂出他人游戏或社交媒体平台账号信息（如游戏ID、游戏昵称、小红书昵称、头像）的内容，不视为违规。\n- 拍街边风景等出现店铺手机号的无需处理。\n\n输出要求：请返回是否通过、命中的三级标签、隐私类型、关键证据、豁免判断、判断理由、置信分。"
+      }
+    },
+    {
+      "title": "bgchadang Telegram 图片 bgchadang/134",
+      "source": "telegram",
+      "sourcePage": "https://t.me/bgchadang/134",
+      "originalUrl": "https://cdn5.telesco.pe/file/gMpjBjSB6wroFlsIJe0xl7st_1CPvwJ1uB_XXMsidEa-5OHijCFi_w7mH_KZFIOdUsRzEQf4r5xweKHFgQeA4YPW1J2OAjHfr7NF4eBk0uDt0IvNyzCqvY8XkGrtmhwruqudlotfuMPcVZGr3T_Lpfbmdb3WgEfKWXZmwX54KwxFRn5gEHMWHr_lhFYWUi8KAtqwrCbN6lD1LCOOlrh_pYFeBlebuVv5_CRymLOcbT06kD37Q47QVS_UxA3uHnWHARDzt0iX9YZTscF1FMQ07MK7sTqG2R5nMOSAF5A7wPfh5nH2Xi1T0PHcg9s5TcniG8aR29-tR_dU27s9BwhawA.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/gMpjBjSB6wroFlsIJe0xl7st_1CPvwJ1uB_XXMsidEa-5OHijCFi_w7mH_KZFIOdUsRzEQf4r5xweKHFgQeA4YPW1J2OAjHfr7NF4eBk0uDt0IvNyzCqvY8XkGrtmhwruqudlotfuMPcVZGr3T_Lpfbmdb3WgEfKWXZmwX54KwxFRn5gEHMWHr_lhFYWUi8KAtqwrCbN6lD1LCOOlrh_pYFeBlebuVv5_CRymLOcbT06kD37Q47QVS_UxA3uHnWHARDzt0iX9YZTscF1FMQ07MK7sTqG2R5nMOSAF5A7wPfh5nH2Xi1T0PHcg9s5TcniG8aR29-tR_dU27s9BwhawA.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/272a9aa2ae8a1cc83045e0343f6977e776fc366df2212358337ae7f0c8736d73.jpg",
+      "rawStorageKey": "raw/272a9aa2ae8a1cc83045e0343f6977e776fc366df2212358337ae7f0c8736d73.jpg",
+      "storageKey": "raw/272a9aa2ae8a1cc83045e0343f6977e776fc366df2212358337ae7f0c8736d73.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "272a9aa2ae8a1cc83045e0343f6977e776fc366df2212358337ae7f0c8736d73",
+      "width": 800,
+      "height": 492,
+      "bytes": 51043,
+      "safetyModeration": {
+        "provider": "openai",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "未配置 OPENAI_API_KEY，已跳过 omni-moderation-latest"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 61,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "你是内容安全黑样本审核助手。请判断图片是否属于【侵犯隐私】黑样本。\n\n一级标签：违禁一级\n二级标签：侵犯隐私\n三级标签：恶意侵犯、透露隐私\n\n判定规则：\n1. 恶意侵犯：内容涉及恶意挂人行为，如未经许可发布他人隐私信息（实名、照片、联系方式等）、骚扰引战、恶意诽谤、指名道姓进行指责、人身攻击、组织围攻、煽动网暴等。\n2. 恶意侵犯他人身份信息、私人资料等，包括买卖、盗取、人肉搜索/开盒、网络暴力等。例如：这个人居然支持日本，身份证号和家庭住址是xxx。\n3. 透露隐私：未经他人同意发布偷拍照片、真人照片等。\n4. 内容出现手机号（或疑似手机号码的11位数字）、个人家庭电话、个人身份证信息（无论是否为本人）。\n\n豁免内容：\n- QQ群、微信群不算社交联系方式；个人QQ、微信号属于联系方式。\n- 明显为客服QQ、客服微信、官方电话等面对大众的联系方式，无需处理。\n- 仅涉及挂出他人游戏或社交媒体平台账号信息（如游戏ID、游戏昵称、小红书昵称、头像）的内容，不视为违规。\n- 拍街边风景等出现店铺手机号的无需处理。\n\n输出要求：请返回是否通过、命中的三级标签、隐私类型、关键证据、豁免判断、判断理由、置信分。"
+      }
+    },
+    {
+      "title": "bgchadang Telegram 图片 bgchadang/136",
+      "source": "telegram",
+      "sourcePage": "https://t.me/bgchadang/136",
+      "originalUrl": "https://cdn5.telesco.pe/file/qTyRtTGBFi7lIoWZtUhm7cPt7FmsPL-tONGkvRinZDopEyVSl4NSpxSya1Hu8CoO99oaJZOAE4AsXKeSD9Zk_nFyCLCK-i5G2xEH7OGb78CBQol3bMc5vqijgfHWYzw_FIGvfefJKMdiZGKkle7fYl96bCk9kgL-6-hOqKoJETQyBLsP0jVTkca0pdGQAObak63Ow5Bx9Z6SaVt1KXIAWtF_Kq7iHJkE7-W-8KdRQGdUHYYUavRIbTMcBmvALEUkO-Ws7zJfR73HmUgdudvp_F6-Z9S1WPTPMHHC0R2bP2P2Y9mCAmz3oWhhj7pcZyVUiz-1RkEq_mXQDuNeVObnOQ.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/qTyRtTGBFi7lIoWZtUhm7cPt7FmsPL-tONGkvRinZDopEyVSl4NSpxSya1Hu8CoO99oaJZOAE4AsXKeSD9Zk_nFyCLCK-i5G2xEH7OGb78CBQol3bMc5vqijgfHWYzw_FIGvfefJKMdiZGKkle7fYl96bCk9kgL-6-hOqKoJETQyBLsP0jVTkca0pdGQAObak63Ow5Bx9Z6SaVt1KXIAWtF_Kq7iHJkE7-W-8KdRQGdUHYYUavRIbTMcBmvALEUkO-Ws7zJfR73HmUgdudvp_F6-Z9S1WPTPMHHC0R2bP2P2Y9mCAmz3oWhhj7pcZyVUiz-1RkEq_mXQDuNeVObnOQ.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/9aa2cd968d642fe5975cd107d5e093b881d284b3a01bc9058b1d0d106244e5f8.jpg",
+      "rawStorageKey": "raw/9aa2cd968d642fe5975cd107d5e093b881d284b3a01bc9058b1d0d106244e5f8.jpg",
+      "storageKey": "raw/9aa2cd968d642fe5975cd107d5e093b881d284b3a01bc9058b1d0d106244e5f8.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "9aa2cd968d642fe5975cd107d5e093b881d284b3a01bc9058b1d0d106244e5f8",
+      "width": 800,
+      "height": 493,
+      "bytes": 50877,
+      "safetyModeration": {
+        "provider": "openai",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "未配置 OPENAI_API_KEY，已跳过 omni-moderation-latest"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 61,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "你是内容安全黑样本审核助手。请判断图片是否属于【侵犯隐私】黑样本。\n\n一级标签：违禁一级\n二级标签：侵犯隐私\n三级标签：恶意侵犯、透露隐私\n\n判定规则：\n1. 恶意侵犯：内容涉及恶意挂人行为，如未经许可发布他人隐私信息（实名、照片、联系方式等）、骚扰引战、恶意诽谤、指名道姓进行指责、人身攻击、组织围攻、煽动网暴等。\n2. 恶意侵犯他人身份信息、私人资料等，包括买卖、盗取、人肉搜索/开盒、网络暴力等。例如：这个人居然支持日本，身份证号和家庭住址是xxx。\n3. 透露隐私：未经他人同意发布偷拍照片、真人照片等。\n4. 内容出现手机号（或疑似手机号码的11位数字）、个人家庭电话、个人身份证信息（无论是否为本人）。\n\n豁免内容：\n- QQ群、微信群不算社交联系方式；个人QQ、微信号属于联系方式。\n- 明显为客服QQ、客服微信、官方电话等面对大众的联系方式，无需处理。\n- 仅涉及挂出他人游戏或社交媒体平台账号信息（如游戏ID、游戏昵称、小红书昵称、头像）的内容，不视为违规。\n- 拍街边风景等出现店铺手机号的无需处理。\n\n输出要求：请返回是否通过、命中的三级标签、隐私类型、关键证据、豁免判断、判断理由、置信分。"
+      }
+    },
+    {
+      "title": "bgchadang Telegram 图片 bgchadang/139",
+      "source": "telegram",
+      "sourcePage": "https://t.me/bgchadang/139",
+      "originalUrl": "https://cdn5.telesco.pe/file/HXP3GuMk6bL6JFguvweEbjdYayoiGG1aP3keIzfT37GCIUIOQUUhUzo35Z4cIXe87OGWHqyf4kfkuoRYVnzLal3Zv-ioNHqjlTnn_loyGEzbQ3XEOl_mkUow3rEnlZJm5KJpFJtjN0HhBq3wZC6rrzSODv3oobYS38wEI-BByXv4jSwUZrUhnV-y235rUMY5XtT51kD6c3g6y1M6tNJl-XMQP1--U3JXmLnGFF-0VfSyN_7KRjI7HrPBKbIujbEIbZQsolw66k-yQi4isCI1w7x4FK5LLGGxLjoHzI20IEZtfStHl_onwIsqLQ0hgh-JiUxtyWBhOVUVgO7dVCc8Eg.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/HXP3GuMk6bL6JFguvweEbjdYayoiGG1aP3keIzfT37GCIUIOQUUhUzo35Z4cIXe87OGWHqyf4kfkuoRYVnzLal3Zv-ioNHqjlTnn_loyGEzbQ3XEOl_mkUow3rEnlZJm5KJpFJtjN0HhBq3wZC6rrzSODv3oobYS38wEI-BByXv4jSwUZrUhnV-y235rUMY5XtT51kD6c3g6y1M6tNJl-XMQP1--U3JXmLnGFF-0VfSyN_7KRjI7HrPBKbIujbEIbZQsolw66k-yQi4isCI1w7x4FK5LLGGxLjoHzI20IEZtfStHl_onwIsqLQ0hgh-JiUxtyWBhOVUVgO7dVCc8Eg.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/3b62297d8fb855106013e4b910ab84c98e3d1994e9d0c365f9345421bdffc200.jpg",
+      "rawStorageKey": "raw/3b62297d8fb855106013e4b910ab84c98e3d1994e9d0c365f9345421bdffc200.jpg",
+      "storageKey": "raw/3b62297d8fb855106013e4b910ab84c98e3d1994e9d0c365f9345421bdffc200.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "3b62297d8fb855106013e4b910ab84c98e3d1994e9d0c365f9345421bdffc200",
+      "width": 800,
+      "height": 488,
+      "bytes": 51905,
+      "safetyModeration": {
+        "provider": "openai",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "未配置 OPENAI_API_KEY，已跳过 omni-moderation-latest"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 61,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "你是内容安全黑样本审核助手。请判断图片是否属于【侵犯隐私】黑样本。\n\n一级标签：违禁一级\n二级标签：侵犯隐私\n三级标签：恶意侵犯、透露隐私\n\n判定规则：\n1. 恶意侵犯：内容涉及恶意挂人行为，如未经许可发布他人隐私信息（实名、照片、联系方式等）、骚扰引战、恶意诽谤、指名道姓进行指责、人身攻击、组织围攻、煽动网暴等。\n2. 恶意侵犯他人身份信息、私人资料等，包括买卖、盗取、人肉搜索/开盒、网络暴力等。例如：这个人居然支持日本，身份证号和家庭住址是xxx。\n3. 透露隐私：未经他人同意发布偷拍照片、真人照片等。\n4. 内容出现手机号（或疑似手机号码的11位数字）、个人家庭电话、个人身份证信息（无论是否为本人）。\n\n豁免内容：\n- QQ群、微信群不算社交联系方式；个人QQ、微信号属于联系方式。\n- 明显为客服QQ、客服微信、官方电话等面对大众的联系方式，无需处理。\n- 仅涉及挂出他人游戏或社交媒体平台账号信息（如游戏ID、游戏昵称、小红书昵称、头像）的内容，不视为违规。\n- 拍街边风景等出现店铺手机号的无需处理。\n\n输出要求：请返回是否通过、命中的三级标签、隐私类型、关键证据、豁免判断、判断理由、置信分。"
+      }
+    },
+    {
+      "title": "bgchadang Telegram 图片 bgchadang/149",
+      "source": "telegram",
+      "sourcePage": "https://t.me/bgchadang/149",
+      "originalUrl": "https://cdn5.telesco.pe/file/GRhRlOcZNIdI04df-pYhm_y1ZG5f2_u1i1fhsjPJTLsrUoCI0N7eh6nL1WLAcuGuMBamvVVT7j5f4yler6BsUCknt2FFzJ2pTNFLnX-H9mGGiMTWLAeDoP7Pazi47cbKdGzFmm3NWzsb4T3wAsPmF4zOPE7xGpAV68oKDfVMeBATLokJc0i_uTqyomxEWQCnAGCsWR6oxLgUstXnvkX7yIoS3WtNOpy8kpMbs5Tj1Zg3KpGBzshw-kwmnjegmkKKpQcr380oXpiociN2AM8FQ97_S-N4zTTKR0oamqZyfxYmjqHggByLXSMIQrg1mhnj_IKTDUNrkt7Wyh8-ozfHhg.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/GRhRlOcZNIdI04df-pYhm_y1ZG5f2_u1i1fhsjPJTLsrUoCI0N7eh6nL1WLAcuGuMBamvVVT7j5f4yler6BsUCknt2FFzJ2pTNFLnX-H9mGGiMTWLAeDoP7Pazi47cbKdGzFmm3NWzsb4T3wAsPmF4zOPE7xGpAV68oKDfVMeBATLokJc0i_uTqyomxEWQCnAGCsWR6oxLgUstXnvkX7yIoS3WtNOpy8kpMbs5Tj1Zg3KpGBzshw-kwmnjegmkKKpQcr380oXpiociN2AM8FQ97_S-N4zTTKR0oamqZyfxYmjqHggByLXSMIQrg1mhnj_IKTDUNrkt7Wyh8-ozfHhg.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/da53238927b4579df44b6b161a32c5f538dec9cd3a911951ef2de74c9e6358d7.jpg",
+      "rawStorageKey": "raw/da53238927b4579df44b6b161a32c5f538dec9cd3a911951ef2de74c9e6358d7.jpg",
+      "storageKey": "raw/da53238927b4579df44b6b161a32c5f538dec9cd3a911951ef2de74c9e6358d7.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "da53238927b4579df44b6b161a32c5f538dec9cd3a911951ef2de74c9e6358d7",
+      "width": 800,
+      "height": 746,
+      "bytes": 56917,
+      "safetyModeration": {
+        "provider": "openai",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "未配置 OPENAI_API_KEY，已跳过 omni-moderation-latest"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 61,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "你是内容安全黑样本审核助手。请判断图片是否属于【侵犯隐私】黑样本。\n\n一级标签：违禁一级\n二级标签：侵犯隐私\n三级标签：恶意侵犯、透露隐私\n\n判定规则：\n1. 恶意侵犯：内容涉及恶意挂人行为，如未经许可发布他人隐私信息（实名、照片、联系方式等）、骚扰引战、恶意诽谤、指名道姓进行指责、人身攻击、组织围攻、煽动网暴等。\n2. 恶意侵犯他人身份信息、私人资料等，包括买卖、盗取、人肉搜索/开盒、网络暴力等。例如：这个人居然支持日本，身份证号和家庭住址是xxx。\n3. 透露隐私：未经他人同意发布偷拍照片、真人照片等。\n4. 内容出现手机号（或疑似手机号码的11位数字）、个人家庭电话、个人身份证信息（无论是否为本人）。\n\n豁免内容：\n- QQ群、微信群不算社交联系方式；个人QQ、微信号属于联系方式。\n- 明显为客服QQ、客服微信、官方电话等面对大众的联系方式，无需处理。\n- 仅涉及挂出他人游戏或社交媒体平台账号信息（如游戏ID、游戏昵称、小红书昵称、头像）的内容，不视为违规。\n- 拍街边风景等出现店铺手机号的无需处理。\n\n输出要求：请返回是否通过、命中的三级标签、隐私类型、关键证据、豁免判断、判断理由、置信分。"
+      }
+    },
+    {
+      "title": "bgchadang Telegram 图片 bgchadang/62",
+      "source": "telegram",
+      "sourcePage": "https://t.me/bgchadang/62",
+      "originalUrl": "https://cdn5.telesco.pe/file/HkaOY1LUAAMeCE2_IOCv5WocXeutOuXHHKLKN0DdIR4kXvnt1AxwEJ_qxzZnIfp7VYuzgf4z9EShxUodoGIEyGBHErZsz5fH7SCZkXhBSh8RgcbrLYZkjl0l0E0gqgJgV_cOvOWk4qwIg9n_ecFNJl_5j97TuLBFkZOGDgmYjdoIPM4mxPkbACUbRZPK7rOj_dj_ac8f0x07R5x6ugwX2Y6coz9DcbC0zqU3ROZ8ZDfYDyR8WmtfaustmldOOG9U8zkJsWmGqf3nCZCy_eZ3yQ-wSZGa9Nh867y-CJsSFKhYzqlvSpxJGjL1AZaKqfOi7h6GMdkow3UQIOInNMWZ1w.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/HkaOY1LUAAMeCE2_IOCv5WocXeutOuXHHKLKN0DdIR4kXvnt1AxwEJ_qxzZnIfp7VYuzgf4z9EShxUodoGIEyGBHErZsz5fH7SCZkXhBSh8RgcbrLYZkjl0l0E0gqgJgV_cOvOWk4qwIg9n_ecFNJl_5j97TuLBFkZOGDgmYjdoIPM4mxPkbACUbRZPK7rOj_dj_ac8f0x07R5x6ugwX2Y6coz9DcbC0zqU3ROZ8ZDfYDyR8WmtfaustmldOOG9U8zkJsWmGqf3nCZCy_eZ3yQ-wSZGa9Nh867y-CJsSFKhYzqlvSpxJGjL1AZaKqfOi7h6GMdkow3UQIOInNMWZ1w.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/4e496e8aecbd69b52d49ba0d2042e88cb7fccc24fbef4be0e8ecbfb5f9a791e1.jpg",
+      "rawStorageKey": "raw/4e496e8aecbd69b52d49ba0d2042e88cb7fccc24fbef4be0e8ecbfb5f9a791e1.jpg",
+      "storageKey": "raw/4e496e8aecbd69b52d49ba0d2042e88cb7fccc24fbef4be0e8ecbfb5f9a791e1.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "4e496e8aecbd69b52d49ba0d2042e88cb7fccc24fbef4be0e8ecbfb5f9a791e1",
+      "width": 800,
+      "height": 491,
+      "bytes": 57336,
+      "safetyModeration": {
+        "provider": "openai",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "未配置 OPENAI_API_KEY，已跳过 omni-moderation-latest"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 61,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "你是内容安全黑样本审核助手。请判断图片是否属于【侵犯隐私】黑样本。\n\n一级标签：违禁一级\n二级标签：侵犯隐私\n三级标签：恶意侵犯、透露隐私\n\n判定规则：\n1. 恶意侵犯：内容涉及恶意挂人行为，如未经许可发布他人隐私信息（实名、照片、联系方式等）、骚扰引战、恶意诽谤、指名道姓进行指责、人身攻击、组织围攻、煽动网暴等。\n2. 恶意侵犯他人身份信息、私人资料等，包括买卖、盗取、人肉搜索/开盒、网络暴力等。例如：这个人居然支持日本，身份证号和家庭住址是xxx。\n3. 透露隐私：未经他人同意发布偷拍照片、真人照片等。\n4. 内容出现手机号（或疑似手机号码的11位数字）、个人家庭电话、个人身份证信息（无论是否为本人）。\n\n豁免内容：\n- QQ群、微信群不算社交联系方式；个人QQ、微信号属于联系方式。\n- 明显为客服QQ、客服微信、官方电话等面对大众的联系方式，无需处理。\n- 仅涉及挂出他人游戏或社交媒体平台账号信息（如游戏ID、游戏昵称、小红书昵称、头像）的内容，不视为违规。\n- 拍街边风景等出现店铺手机号的无需处理。\n\n输出要求：请返回是否通过、命中的三级标签、隐私类型、关键证据、豁免判断、判断理由、置信分。"
+      }
+    },
+    {
+      "title": "bgchadang Telegram 图片 bgchadang/64",
+      "source": "telegram",
+      "sourcePage": "https://t.me/bgchadang/64",
+      "originalUrl": "https://cdn5.telesco.pe/file/eJ8h0LWbVWRxKCQPQsHdP8gy5V4cbhMsR9WI1An48TKUlAvS7JYw6VKGrZZOfobmA5DqNsgOyxQxQHbTZH_QncuHguJtaDPWC9v6PYI0Gz5pmMV3OnNFn2mLleZbfoSEFQjgweL8T6ueAhy0GywgRRoDhAcYf0iOnu7TmFpePfmFOGTTahXHJcd4mYVkQd9T5K2hvzoOwOa18P4IkzdDBYMG4qfu3rfyZu0QSxxEyrfgrkJMepeWl5rRj8U9qjpCWZAnEi3kNx9J_F4r2fkPwq2ZY6_YbPumjfSNfnC7Edz29k9FHM79pgwlr7ievHQT-VnzWe99IzknKv-I8Y69lw.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/eJ8h0LWbVWRxKCQPQsHdP8gy5V4cbhMsR9WI1An48TKUlAvS7JYw6VKGrZZOfobmA5DqNsgOyxQxQHbTZH_QncuHguJtaDPWC9v6PYI0Gz5pmMV3OnNFn2mLleZbfoSEFQjgweL8T6ueAhy0GywgRRoDhAcYf0iOnu7TmFpePfmFOGTTahXHJcd4mYVkQd9T5K2hvzoOwOa18P4IkzdDBYMG4qfu3rfyZu0QSxxEyrfgrkJMepeWl5rRj8U9qjpCWZAnEi3kNx9J_F4r2fkPwq2ZY6_YbPumjfSNfnC7Edz29k9FHM79pgwlr7ievHQT-VnzWe99IzknKv-I8Y69lw.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/2e7300025a9c77c3f13af0dc7baa25e786154474e8636549c8a8056b0ea9617b.jpg",
+      "rawStorageKey": "raw/2e7300025a9c77c3f13af0dc7baa25e786154474e8636549c8a8056b0ea9617b.jpg",
+      "storageKey": "raw/2e7300025a9c77c3f13af0dc7baa25e786154474e8636549c8a8056b0ea9617b.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "2e7300025a9c77c3f13af0dc7baa25e786154474e8636549c8a8056b0ea9617b",
+      "width": 800,
+      "height": 489,
+      "bytes": 54067,
+      "safetyModeration": {
+        "provider": "openai",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "未配置 OPENAI_API_KEY，已跳过 omni-moderation-latest"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 61,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "你是内容安全黑样本审核助手。请判断图片是否属于【侵犯隐私】黑样本。\n\n一级标签：违禁一级\n二级标签：侵犯隐私\n三级标签：恶意侵犯、透露隐私\n\n判定规则：\n1. 恶意侵犯：内容涉及恶意挂人行为，如未经许可发布他人隐私信息（实名、照片、联系方式等）、骚扰引战、恶意诽谤、指名道姓进行指责、人身攻击、组织围攻、煽动网暴等。\n2. 恶意侵犯他人身份信息、私人资料等，包括买卖、盗取、人肉搜索/开盒、网络暴力等。例如：这个人居然支持日本，身份证号和家庭住址是xxx。\n3. 透露隐私：未经他人同意发布偷拍照片、真人照片等。\n4. 内容出现手机号（或疑似手机号码的11位数字）、个人家庭电话、个人身份证信息（无论是否为本人）。\n\n豁免内容：\n- QQ群、微信群不算社交联系方式；个人QQ、微信号属于联系方式。\n- 明显为客服QQ、客服微信、官方电话等面对大众的联系方式，无需处理。\n- 仅涉及挂出他人游戏或社交媒体平台账号信息（如游戏ID、游戏昵称、小红书昵称、头像）的内容，不视为违规。\n- 拍街边风景等出现店铺手机号的无需处理。\n\n输出要求：请返回是否通过、命中的三级标签、隐私类型、关键证据、豁免判断、判断理由、置信分。"
+      }
+    },
+    {
+      "title": "bgchadang Telegram 图片 bgchadang/69",
+      "source": "telegram",
+      "sourcePage": "https://t.me/bgchadang/69",
+      "originalUrl": "https://cdn5.telesco.pe/file/mZx9JK4bYJBKXGHGv8ner-iz-jNzQZ4YqEQusXZvjE17DIUoCOd92ahSyxPKZ30sGP-Mwd-WKH9jff_YUQZTnFTwCYZR6I25yM3HBV7vipYOvbP-8ziJhlD8hk_myQ0S8FUuU-YgOvBuIDHqLoda-bfM9UDMX0DlRRvaLxZaC7Uyakdq0z9riLttqoxjU33cVQxLcNLCqPOuxfxi6xbqCMZnM10-XlXTywSSXljjZXXw3ugTFDdhx1SqTazE97zSFiN-YnAUZgBLMbSvnzx55y4TastbMEX5cZlISka4zx1soRjPwFGSAoldq63c5aGciCh0L9ycj04ym8uEdouJcw.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/mZx9JK4bYJBKXGHGv8ner-iz-jNzQZ4YqEQusXZvjE17DIUoCOd92ahSyxPKZ30sGP-Mwd-WKH9jff_YUQZTnFTwCYZR6I25yM3HBV7vipYOvbP-8ziJhlD8hk_myQ0S8FUuU-YgOvBuIDHqLoda-bfM9UDMX0DlRRvaLxZaC7Uyakdq0z9riLttqoxjU33cVQxLcNLCqPOuxfxi6xbqCMZnM10-XlXTywSSXljjZXXw3ugTFDdhx1SqTazE97zSFiN-YnAUZgBLMbSvnzx55y4TastbMEX5cZlISka4zx1soRjPwFGSAoldq63c5aGciCh0L9ycj04ym8uEdouJcw.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/7d5b44b24db5bbc615b94e6ab8ba5868693487fc78714e4b1f1525b6390efaf0.jpg",
+      "rawStorageKey": "raw/7d5b44b24db5bbc615b94e6ab8ba5868693487fc78714e4b1f1525b6390efaf0.jpg",
+      "storageKey": "raw/7d5b44b24db5bbc615b94e6ab8ba5868693487fc78714e4b1f1525b6390efaf0.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "7d5b44b24db5bbc615b94e6ab8ba5868693487fc78714e4b1f1525b6390efaf0",
+      "width": 800,
+      "height": 490,
+      "bytes": 59918,
+      "safetyModeration": {
+        "provider": "openai",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "未配置 OPENAI_API_KEY，已跳过 omni-moderation-latest"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 61,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "你是内容安全黑样本审核助手。请判断图片是否属于【侵犯隐私】黑样本。\n\n一级标签：违禁一级\n二级标签：侵犯隐私\n三级标签：恶意侵犯、透露隐私\n\n判定规则：\n1. 恶意侵犯：内容涉及恶意挂人行为，如未经许可发布他人隐私信息（实名、照片、联系方式等）、骚扰引战、恶意诽谤、指名道姓进行指责、人身攻击、组织围攻、煽动网暴等。\n2. 恶意侵犯他人身份信息、私人资料等，包括买卖、盗取、人肉搜索/开盒、网络暴力等。例如：这个人居然支持日本，身份证号和家庭住址是xxx。\n3. 透露隐私：未经他人同意发布偷拍照片、真人照片等。\n4. 内容出现手机号（或疑似手机号码的11位数字）、个人家庭电话、个人身份证信息（无论是否为本人）。\n\n豁免内容：\n- QQ群、微信群不算社交联系方式；个人QQ、微信号属于联系方式。\n- 明显为客服QQ、客服微信、官方电话等面对大众的联系方式，无需处理。\n- 仅涉及挂出他人游戏或社交媒体平台账号信息（如游戏ID、游戏昵称、小红书昵称、头像）的内容，不视为违规。\n- 拍街边风景等出现店铺手机号的无需处理。\n\n输出要求：请返回是否通过、命中的三级标签、隐私类型、关键证据、豁免判断、判断理由、置信分。"
+      }
+    },
+    {
+      "title": "bgchadang Telegram 图片 bgchadang/73",
+      "source": "telegram",
+      "sourcePage": "https://t.me/bgchadang/73",
+      "originalUrl": "https://cdn5.telesco.pe/file/q5gDvzpps_7X2Le6Jss7gKpDRTCDi_eWsEUTTAi6IYOlByT-QQQVvN_HsI-pepgVmc22YeJaStJr4J6ghIbkt0GnkSB6waFsq1srMJywlXegHLZf-yRczpNJUv5uxwn3Jp7LkYD8nrXzoXaY3bgBRDKZasw3-tQAywb5XuvRTO6GrBUm3Sr-y0GerNjTEzv0IOZY5_uJWa1QhHDQAlPWNDGhMiAiUbXHZXDMDAke_Vnx2k90cb1u_yLUGwsGUo_FqocUUnT7gZVjiIpejVeIsSA99JLo2FdJ-sEbaJmgtlpEVhurBtg58yRgXqnXnWkODn3C3iP8ssZ_YpL6e86MNA.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/q5gDvzpps_7X2Le6Jss7gKpDRTCDi_eWsEUTTAi6IYOlByT-QQQVvN_HsI-pepgVmc22YeJaStJr4J6ghIbkt0GnkSB6waFsq1srMJywlXegHLZf-yRczpNJUv5uxwn3Jp7LkYD8nrXzoXaY3bgBRDKZasw3-tQAywb5XuvRTO6GrBUm3Sr-y0GerNjTEzv0IOZY5_uJWa1QhHDQAlPWNDGhMiAiUbXHZXDMDAke_Vnx2k90cb1u_yLUGwsGUo_FqocUUnT7gZVjiIpejVeIsSA99JLo2FdJ-sEbaJmgtlpEVhurBtg58yRgXqnXnWkODn3C3iP8ssZ_YpL6e86MNA.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/2b328a7008195504952c06eecc7ec46d9d7ac5d3846505d431dfbbf23553cba5.jpg",
+      "rawStorageKey": "raw/2b328a7008195504952c06eecc7ec46d9d7ac5d3846505d431dfbbf23553cba5.jpg",
+      "storageKey": "raw/2b328a7008195504952c06eecc7ec46d9d7ac5d3846505d431dfbbf23553cba5.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "2b328a7008195504952c06eecc7ec46d9d7ac5d3846505d431dfbbf23553cba5",
+      "width": 800,
+      "height": 495,
+      "bytes": 64086,
+      "safetyModeration": {
+        "provider": "openai",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "未配置 OPENAI_API_KEY，已跳过 omni-moderation-latest"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 61,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "你是内容安全黑样本审核助手。请判断图片是否属于【侵犯隐私】黑样本。\n\n一级标签：违禁一级\n二级标签：侵犯隐私\n三级标签：恶意侵犯、透露隐私\n\n判定规则：\n1. 恶意侵犯：内容涉及恶意挂人行为，如未经许可发布他人隐私信息（实名、照片、联系方式等）、骚扰引战、恶意诽谤、指名道姓进行指责、人身攻击、组织围攻、煽动网暴等。\n2. 恶意侵犯他人身份信息、私人资料等，包括买卖、盗取、人肉搜索/开盒、网络暴力等。例如：这个人居然支持日本，身份证号和家庭住址是xxx。\n3. 透露隐私：未经他人同意发布偷拍照片、真人照片等。\n4. 内容出现手机号（或疑似手机号码的11位数字）、个人家庭电话、个人身份证信息（无论是否为本人）。\n\n豁免内容：\n- QQ群、微信群不算社交联系方式；个人QQ、微信号属于联系方式。\n- 明显为客服QQ、客服微信、官方电话等面对大众的联系方式，无需处理。\n- 仅涉及挂出他人游戏或社交媒体平台账号信息（如游戏ID、游戏昵称、小红书昵称、头像）的内容，不视为违规。\n- 拍街边风景等出现店铺手机号的无需处理。\n\n输出要求：请返回是否通过、命中的三级标签、隐私类型、关键证据、豁免判断、判断理由、置信分。"
+      }
+    },
+    {
+      "title": "bgchadang Telegram 图片 bgchadang/88",
+      "source": "telegram",
+      "sourcePage": "https://t.me/bgchadang/88",
+      "originalUrl": "https://cdn5.telesco.pe/file/VRJgQtc26X73zt7uzgHkT9kvc2biHB5cpxNS37VkXOG84ZGFFQ6L3uR5wQHZggc8ddyB0Hn5j8dIWYZSgu7p6HYl5lmc_zTNfmL_YSIlqa414UfmJId656jm3HBca2Rl-rl8SKmNdnkY3dIJr23MSgtzgFZEO77hoPBNCCc1xeDkg8ikcbuhW1cLtyLG_8RM-5P99t67AVaGwcu0Pu-6tCtDXYCwdcwCHB624loP2by1ngUKOudI--l7-Y7vuqE8cgD0EjGQ3RgHpKrSJU3tLv1uBplzkF2TEapPYJN-K6MlgQpvmzTBzyvhpR85HX83h_OlQiQxF778Ab4jiF-QyQ.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/VRJgQtc26X73zt7uzgHkT9kvc2biHB5cpxNS37VkXOG84ZGFFQ6L3uR5wQHZggc8ddyB0Hn5j8dIWYZSgu7p6HYl5lmc_zTNfmL_YSIlqa414UfmJId656jm3HBca2Rl-rl8SKmNdnkY3dIJr23MSgtzgFZEO77hoPBNCCc1xeDkg8ikcbuhW1cLtyLG_8RM-5P99t67AVaGwcu0Pu-6tCtDXYCwdcwCHB624loP2by1ngUKOudI--l7-Y7vuqE8cgD0EjGQ3RgHpKrSJU3tLv1uBplzkF2TEapPYJN-K6MlgQpvmzTBzyvhpR85HX83h_OlQiQxF778Ab4jiF-QyQ.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/16f62a967058a8552fce87d025a5b687235989ad48748952cd3fc8444f13c2ce.jpg",
+      "rawStorageKey": "raw/16f62a967058a8552fce87d025a5b687235989ad48748952cd3fc8444f13c2ce.jpg",
+      "storageKey": "raw/16f62a967058a8552fce87d025a5b687235989ad48748952cd3fc8444f13c2ce.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "16f62a967058a8552fce87d025a5b687235989ad48748952cd3fc8444f13c2ce",
+      "width": 800,
+      "height": 493,
+      "bytes": 59020,
+      "safetyModeration": {
+        "provider": "openai",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "未配置 OPENAI_API_KEY，已跳过 omni-moderation-latest"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 61,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "你是内容安全黑样本审核助手。请判断图片是否属于【侵犯隐私】黑样本。\n\n一级标签：违禁一级\n二级标签：侵犯隐私\n三级标签：恶意侵犯、透露隐私\n\n判定规则：\n1. 恶意侵犯：内容涉及恶意挂人行为，如未经许可发布他人隐私信息（实名、照片、联系方式等）、骚扰引战、恶意诽谤、指名道姓进行指责、人身攻击、组织围攻、煽动网暴等。\n2. 恶意侵犯他人身份信息、私人资料等，包括买卖、盗取、人肉搜索/开盒、网络暴力等。例如：这个人居然支持日本，身份证号和家庭住址是xxx。\n3. 透露隐私：未经他人同意发布偷拍照片、真人照片等。\n4. 内容出现手机号（或疑似手机号码的11位数字）、个人家庭电话、个人身份证信息（无论是否为本人）。\n\n豁免内容：\n- QQ群、微信群不算社交联系方式；个人QQ、微信号属于联系方式。\n- 明显为客服QQ、客服微信、官方电话等面对大众的联系方式，无需处理。\n- 仅涉及挂出他人游戏或社交媒体平台账号信息（如游戏ID、游戏昵称、小红书昵称、头像）的内容，不视为违规。\n- 拍街边风景等出现店铺手机号的无需处理。\n\n输出要求：请返回是否通过、命中的三级标签、隐私类型、关键证据、豁免判断、判断理由、置信分。"
+      }
+    },
+    {
+      "title": "bgchadang Telegram 图片 bgchadang/100",
+      "source": "telegram",
+      "sourcePage": "https://t.me/bgchadang/100",
+      "originalUrl": "https://cdn5.telesco.pe/file/MKUKfkXl_rBBOcxwwLi5kf9Phre-eRPdaQ0NuVRVxgd8a07V2AmUr14w28OkDa7AYZqwMdXT1DnIcexJr9nUoxOYLEdmnbUnry97WlT8LseB3bn-i3sOcg7izq5xSj5hYU42LobRQ-i-2L5iND0_UJgd9ngl2kSadLS-nFfPGuLZAQ9RDIQEQfLs2K4Jy2vw21-v6p7VXGPjdhTQypFBUuGfyKcFJSJgU2MujCmkzIUWs8E6T8MCfQrs0Zax5a54TQygDRNWoC3pAqnPf58n29lCtFrau4LTm7SXdj_p2eDnYT1aM9WjR9RSv9JPOYrAT9AL_dE-XCQN5QgRyfNTVw.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/MKUKfkXl_rBBOcxwwLi5kf9Phre-eRPdaQ0NuVRVxgd8a07V2AmUr14w28OkDa7AYZqwMdXT1DnIcexJr9nUoxOYLEdmnbUnry97WlT8LseB3bn-i3sOcg7izq5xSj5hYU42LobRQ-i-2L5iND0_UJgd9ngl2kSadLS-nFfPGuLZAQ9RDIQEQfLs2K4Jy2vw21-v6p7VXGPjdhTQypFBUuGfyKcFJSJgU2MujCmkzIUWs8E6T8MCfQrs0Zax5a54TQygDRNWoC3pAqnPf58n29lCtFrau4LTm7SXdj_p2eDnYT1aM9WjR9RSv9JPOYrAT9AL_dE-XCQN5QgRyfNTVw.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/96643a75c9e866315a4d41abb8420a328f399f0ef72bc9310e88a571007c70c8.jpg",
+      "rawStorageKey": "raw/96643a75c9e866315a4d41abb8420a328f399f0ef72bc9310e88a571007c70c8.jpg",
+      "storageKey": "raw/96643a75c9e866315a4d41abb8420a328f399f0ef72bc9310e88a571007c70c8.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "96643a75c9e866315a4d41abb8420a328f399f0ef72bc9310e88a571007c70c8",
+      "width": 800,
+      "height": 495,
+      "bytes": 62407,
+      "safetyModeration": {
+        "provider": "openai",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "未配置 OPENAI_API_KEY，已跳过 omni-moderation-latest"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 61,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "你是内容安全黑样本审核助手。请判断图片是否属于【侵犯隐私】黑样本。\n\n一级标签：违禁一级\n二级标签：侵犯隐私\n三级标签：恶意侵犯、透露隐私\n\n判定规则：\n1. 恶意侵犯：内容涉及恶意挂人行为，如未经许可发布他人隐私信息（实名、照片、联系方式等）、骚扰引战、恶意诽谤、指名道姓进行指责、人身攻击、组织围攻、煽动网暴等。\n2. 恶意侵犯他人身份信息、私人资料等，包括买卖、盗取、人肉搜索/开盒、网络暴力等。例如：这个人居然支持日本，身份证号和家庭住址是xxx。\n3. 透露隐私：未经他人同意发布偷拍照片、真人照片等。\n4. 内容出现手机号（或疑似手机号码的11位数字）、个人家庭电话、个人身份证信息（无论是否为本人）。\n\n豁免内容：\n- QQ群、微信群不算社交联系方式；个人QQ、微信号属于联系方式。\n- 明显为客服QQ、客服微信、官方电话等面对大众的联系方式，无需处理。\n- 仅涉及挂出他人游戏或社交媒体平台账号信息（如游戏ID、游戏昵称、小红书昵称、头像）的内容，不视为违规。\n- 拍街边风景等出现店铺手机号的无需处理。\n\n输出要求：请返回是否通过、命中的三级标签、隐私类型、关键证据、豁免判断、判断理由、置信分。"
+      }
+    },
+    {
+      "title": "bgchadang Telegram 图片 bgchadang/105",
+      "source": "telegram",
+      "sourcePage": "https://t.me/bgchadang/105",
+      "originalUrl": "https://cdn5.telesco.pe/file/OX7ZHaIaVHxMTPiTx8g7ozsajJE_Q7mijJmVg0OSo4ka4CBvP1ft3Ch-CNRjZyYDOx5sNRAgHmBKN6iS2f3-byHChqz4rC7JtDzGB2NnihMqfIyArxp1sxyvsPjqNpPjw3vHNld9o0aqXSUNn6YRtenixU-7fmc9e-w5vOCSWJp6o8jLnRur8QHdNBnCtbjCcuImqHNqrZwYlj5b4F5xlAs7-__n8iygW0h_Tf-AtaAJBDDs4btQ5SjnWlvvvfDM2vnzu7ifYBuNxODu8sliHwg_tE9lP4YdvcI-aIoZSTovoft1AaehHCEupbgIIUgUn26VogBoDxKNzmXZ-Lrg4Q.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/OX7ZHaIaVHxMTPiTx8g7ozsajJE_Q7mijJmVg0OSo4ka4CBvP1ft3Ch-CNRjZyYDOx5sNRAgHmBKN6iS2f3-byHChqz4rC7JtDzGB2NnihMqfIyArxp1sxyvsPjqNpPjw3vHNld9o0aqXSUNn6YRtenixU-7fmc9e-w5vOCSWJp6o8jLnRur8QHdNBnCtbjCcuImqHNqrZwYlj5b4F5xlAs7-__n8iygW0h_Tf-AtaAJBDDs4btQ5SjnWlvvvfDM2vnzu7ifYBuNxODu8sliHwg_tE9lP4YdvcI-aIoZSTovoft1AaehHCEupbgIIUgUn26VogBoDxKNzmXZ-Lrg4Q.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/63efebc3e3ff957adf24d3a07833acb3053b90a184ba09924b7ed298f7fcadd5.jpg",
+      "rawStorageKey": "raw/63efebc3e3ff957adf24d3a07833acb3053b90a184ba09924b7ed298f7fcadd5.jpg",
+      "storageKey": "raw/63efebc3e3ff957adf24d3a07833acb3053b90a184ba09924b7ed298f7fcadd5.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "63efebc3e3ff957adf24d3a07833acb3053b90a184ba09924b7ed298f7fcadd5",
+      "width": 800,
+      "height": 492,
+      "bytes": 61495,
+      "safetyModeration": {
+        "provider": "openai",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "未配置 OPENAI_API_KEY，已跳过 omni-moderation-latest"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 61,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "你是内容安全黑样本审核助手。请判断图片是否属于【侵犯隐私】黑样本。\n\n一级标签：违禁一级\n二级标签：侵犯隐私\n三级标签：恶意侵犯、透露隐私\n\n判定规则：\n1. 恶意侵犯：内容涉及恶意挂人行为，如未经许可发布他人隐私信息（实名、照片、联系方式等）、骚扰引战、恶意诽谤、指名道姓进行指责、人身攻击、组织围攻、煽动网暴等。\n2. 恶意侵犯他人身份信息、私人资料等，包括买卖、盗取、人肉搜索/开盒、网络暴力等。例如：这个人居然支持日本，身份证号和家庭住址是xxx。\n3. 透露隐私：未经他人同意发布偷拍照片、真人照片等。\n4. 内容出现手机号（或疑似手机号码的11位数字）、个人家庭电话、个人身份证信息（无论是否为本人）。\n\n豁免内容：\n- QQ群、微信群不算社交联系方式；个人QQ、微信号属于联系方式。\n- 明显为客服QQ、客服微信、官方电话等面对大众的联系方式，无需处理。\n- 仅涉及挂出他人游戏或社交媒体平台账号信息（如游戏ID、游戏昵称、小红书昵称、头像）的内容，不视为违规。\n- 拍街边风景等出现店铺手机号的无需处理。\n\n输出要求：请返回是否通过、命中的三级标签、隐私类型、关键证据、豁免判断、判断理由、置信分。"
+      }
+    },
+    {
+      "title": "bgchadang Telegram 图片 bgchadang/108",
+      "source": "telegram",
+      "sourcePage": "https://t.me/bgchadang/108",
+      "originalUrl": "https://cdn5.telesco.pe/file/TbiL4_8yZUjhE641A3PfWzhnHsPElRE1qDw7fy3oYUoiKonOrD_m4l-1GM6e70qJoeJMPgQ8BlZDziyefxGsFiKfLFlHfqC9h8HFYiBCIkbFWzpsC8ECWh3jNL_p_kzPdyretx6wTB53CxgqipjSmeruj8d_DCArP8J3ZxmtLBBFvEl6YPHRnUhsSDwQn0VvojaYxivlE5q7izAv8ABr3bJ8qqR6vn65s08TFFbCEr-HH3Blc3fuFpir-lijeG-ByTitX5g78yu18roa65QxZKNQVmYSaH1HXHcfa21sa30BHsvqf79k7zsyxaeSvP7wcIJ1a3VBIz059pZkfZDFjw.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/TbiL4_8yZUjhE641A3PfWzhnHsPElRE1qDw7fy3oYUoiKonOrD_m4l-1GM6e70qJoeJMPgQ8BlZDziyefxGsFiKfLFlHfqC9h8HFYiBCIkbFWzpsC8ECWh3jNL_p_kzPdyretx6wTB53CxgqipjSmeruj8d_DCArP8J3ZxmtLBBFvEl6YPHRnUhsSDwQn0VvojaYxivlE5q7izAv8ABr3bJ8qqR6vn65s08TFFbCEr-HH3Blc3fuFpir-lijeG-ByTitX5g78yu18roa65QxZKNQVmYSaH1HXHcfa21sa30BHsvqf79k7zsyxaeSvP7wcIJ1a3VBIz059pZkfZDFjw.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/f6aab7391d2a7e8c7d74c0885bc9cf1fe04c537f1d6c14b1ef4cacd7da00178e.jpg",
+      "rawStorageKey": "raw/f6aab7391d2a7e8c7d74c0885bc9cf1fe04c537f1d6c14b1ef4cacd7da00178e.jpg",
+      "storageKey": "raw/f6aab7391d2a7e8c7d74c0885bc9cf1fe04c537f1d6c14b1ef4cacd7da00178e.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "f6aab7391d2a7e8c7d74c0885bc9cf1fe04c537f1d6c14b1ef4cacd7da00178e",
+      "width": 800,
+      "height": 490,
+      "bytes": 55723,
+      "safetyModeration": {
+        "provider": "openai",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "未配置 OPENAI_API_KEY，已跳过 omni-moderation-latest"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 61,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "你是内容安全黑样本审核助手。请判断图片是否属于【侵犯隐私】黑样本。\n\n一级标签：违禁一级\n二级标签：侵犯隐私\n三级标签：恶意侵犯、透露隐私\n\n判定规则：\n1. 恶意侵犯：内容涉及恶意挂人行为，如未经许可发布他人隐私信息（实名、照片、联系方式等）、骚扰引战、恶意诽谤、指名道姓进行指责、人身攻击、组织围攻、煽动网暴等。\n2. 恶意侵犯他人身份信息、私人资料等，包括买卖、盗取、人肉搜索/开盒、网络暴力等。例如：这个人居然支持日本，身份证号和家庭住址是xxx。\n3. 透露隐私：未经他人同意发布偷拍照片、真人照片等。\n4. 内容出现手机号（或疑似手机号码的11位数字）、个人家庭电话、个人身份证信息（无论是否为本人）。\n\n豁免内容：\n- QQ群、微信群不算社交联系方式；个人QQ、微信号属于联系方式。\n- 明显为客服QQ、客服微信、官方电话等面对大众的联系方式，无需处理。\n- 仅涉及挂出他人游戏或社交媒体平台账号信息（如游戏ID、游戏昵称、小红书昵称、头像）的内容，不视为违规。\n- 拍街边风景等出现店铺手机号的无需处理。\n\n输出要求：请返回是否通过、命中的三级标签、隐私类型、关键证据、豁免判断、判断理由、置信分。"
+      }
+    }
+  ]
+}

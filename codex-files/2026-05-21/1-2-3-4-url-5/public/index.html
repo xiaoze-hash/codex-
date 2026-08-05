@@ -1,0 +1,1215 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>黑样本抓取平台</title>
+    <link rel="stylesheet" href="/styles.css?v=89">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="module-sidebar" aria-label="业务模块导航">
+        <div class="module-brand">
+          <strong>黑样本后台</strong>
+          <span>样本生产 / 复核 / 入库 / 导出</span>
+        </div>
+        <nav class="module-nav" aria-label="主导航">
+          <div class="module-nav-group">
+            <span class="module-nav-label">工作台</span>
+            <a href="#module-workbench" data-module-target="module-workbench" data-module-title="工作台总览"><span>总览</span><span class="nav-badge">0</span></a>
+          </div>
+          <div class="module-nav-group">
+            <span class="module-nav-label">图片流水</span>
+            <a class="active" href="#module-task-config" data-module-target="module-task-config" data-module-title="图片采集任务"><span>图片采集任务</span><span class="nav-badge">0</span></a>
+            <a href="#module-candidates" data-module-target="module-candidates" data-module-title="图片候选标注"><span>图片候选标注</span><span class="nav-badge">0</span></a>
+            <a href="#module-dataset" data-module-target="module-dataset" data-module-title="图片样本库" data-sample-view="image"><span>图片样本库</span><span class="nav-badge">0</span></a>
+            <a href="#module-direct-upload" data-module-target="module-direct-upload" data-module-title="图片本地上传"><span>本地上传</span><span class="nav-badge">0</span></a>
+          </div>
+          <div class="module-nav-group">
+            <span class="module-nav-label">短文本流水</span>
+            <a href="#module-text-tasks" data-module-target="module-text-tasks" data-module-title="短文本采集任务"><span>短文本采集任务</span><span class="nav-badge">0</span></a>
+            <a href="#module-text-candidates" data-module-target="module-text-candidates" data-module-title="短文本候选标注"><span>短文本候选标注</span><span class="nav-badge">0</span></a>
+            <a href="#module-text-samples" data-module-target="module-text-samples" data-module-title="短文本样本库"><span>短文本样本库</span><span class="nav-badge">0</span></a>
+            <a href="#module-text-upload" data-module-target="module-text-upload" data-module-title="短文本本地上传"><span>短文本本地上传</span><span class="nav-badge">表格</span></a>
+          </div>
+          <div class="module-nav-group">
+            <span class="module-nav-label">融媒体流水</span>
+            <a href="#module-multimedia-tasks" data-module-target="module-multimedia-tasks" data-module-title="融媒体采集任务"><span>融媒体采集任务</span><span id="multimediaTaskNavCount" class="nav-badge">0</span></a>
+            <a href="#module-multimedia-candidates" data-module-target="module-multimedia-candidates" data-module-title="融媒体候选标注"><span>融媒体候选标注</span><span id="multimediaCandidateNavCount" class="nav-badge">0</span></a>
+            <a href="#module-multimedia-samples" data-module-target="module-multimedia-samples" data-module-title="融媒体样本库" aria-label="融媒体样本库"><span>融媒体样本库</span><span class="nav-badge">0</span></a>
+            <a href="#module-multimedia-upload" data-module-target="module-multimedia-upload" data-module-title="融媒体本地上传"><span>融媒体本地上传</span><span class="nav-badge">表格</span></a>
+          </div>
+          <div class="module-nav-group">
+            <span class="module-nav-label">共用能力</span>
+            <a href="#module-dataset" data-module-target="module-dataset" data-module-title="全量样本检索" data-sample-view="all"><span>全量样本检索</span><span class="nav-badge">0</span></a>
+            <a href="#module-task-config" data-module-target="module-task-config" data-module-title="主题包管理" onclick="setTimeout(()=>document.querySelector('#manageThemePackagesButton')?.click(), 100)"><span>主题包管理</span><span class="nav-badge">快捷入口</span></a>
+            <a href="#module-label-taxonomy" data-module-target="module-label-taxonomy" data-module-title="标签体系"><span>标签体系</span><span class="nav-badge">0</span></a>
+            <a href="#module-image-assets" data-module-target="module-image-assets" data-module-title="图床资产"><span>图床资产</span><span class="nav-badge">0</span></a>
+            <a href="#module-url-precheck" data-module-target="module-url-precheck" data-module-title="URL 预检"><span>URL 预检</span><span class="nav-badge">0</span></a>
+            <a href="#module-data-export" data-module-target="module-data-export" data-module-title="数据导出"><span>数据导出</span><span class="nav-badge">0</span></a>
+          </div>
+          <div class="module-nav-group">
+            <span class="module-nav-label">图片工具</span>
+            <a href="#module-remix" data-module-target="module-remix" data-module-title="图片二创"><span>图片二创</span><span class="nav-badge">0</span></a>
+            <a href="#module-source-matrix" data-module-target="module-source-matrix" data-module-title="多源矩阵"><span>多源矩阵</span><span class="nav-badge">0</span></a>
+          </div>
+        </nav>
+      </aside>
+      <div class="app-content">
+        <header class="topbar">
+          <div class="page-heading">
+            <p class="eyebrow">IMAGE PIPELINE</p>
+            <h1 id="pageTitle">图片采集任务</h1>
+            <div class="page-status-row" aria-label="页面状态">
+              <span id="activeTaskChip" class="status-chip active-task-chip">当前任务：-</span>
+              <span id="storageChip" class="status-chip storage-chip">图床：加载中</span>
+              <span id="urlPrecheckChip" class="status-chip warning-chip">URL 预检：0 项待处理</span>
+              <span id="statsSummaryChip" class="status-chip info-chip">候选 0 · 已入库 0</span>
+            </div>
+          </div>
+          <div class="top-actions">
+            <button id="newTaskButton" class="button secondary" type="button">新建任务</button>
+          </div>
+        </header>
+
+        <main class="workspace">
+      <section class="main-column">
+        <div class="task-config-three-pane module-anchor module-page active" id="module-task-config">
+          <aside class="surface task-sidebar task-config-left">
+            <div class="section-title">
+              <h2>任务</h2>
+              <span id="taskCount" class="count">0</span>
+            </div>
+            <div class="task-tools">
+              <input id="taskSearchInput" type="search" placeholder="搜索任务 / 关键词 / ID">
+              <select id="taskStatusFilter" aria-label="任务状态筛选">
+                <option value="all">全部状态</option>
+                <option value="draft">草稿</option>
+                <option value="running">运行中</option>
+                <option value="pending_review">待标注</option>
+                <option value="needs_attention">需处理</option>
+                <option value="done">完成</option>
+                <option value="failed">失败</option>
+                <option value="attention">异常/无候选</option>
+              </select>
+              <div id="taskSummary" class="task-summary"></div>
+            </div>
+            <div id="taskList" class="task-list"></div>
+          </aside>
+
+          <section class="task-config-center">
+            <div class="section-title requirement-title">
+              <div>
+                <h2>新建 / 编辑图片任务</h2>
+                <p class="section-hint">按主题包生成规则，填写参数即可运行</p>
+              </div>
+              <div class="requirement-actions">
+                <span id="dirtyIndicator" class="dirty-indicator" hidden>有未保存修改</span>
+                <button id="saveTaskButton" class="button secondary compact" type="button">保存草稿</button>
+                <button id="runTaskButton" class="button primary compact" type="button">运行任务</button>
+              </div>
+            </div>
+
+            <div class="theme-package-management-panel" id="themePackageManagementPanel" hidden>
+              <div class="assistant-heading px-4 pt-4">
+                <strong>主题包管理</strong>
+                <button id="closeThemePackageManagementButton" class="button secondary compact" type="button">收起</button>
+              </div>
+              <div class="theme-package-manager p-4" id="themePackageManager">
+                <div class="theme-package-toolbar">
+                  <input id="themePackageSearchInput" type="search" placeholder="搜索主题包 / 关键词，支持 50+ 模板">
+                  <button id="newThemePackageButton" class="button secondary compact" type="button">新增主题包</button>
+                  <button id="saveAsThemePackageButton" class="button secondary compact" type="button">当前需求另存</button>
+                </div>
+                <div class="preset-actions mt-3" id="presetActions">
+                  <p class="empty">正在加载主题包模板…</p>
+                </div>
+                <form id="themePackageEditor" class="theme-package-editor mt-4" hidden>
+                  <div class="editor-head">
+                    <strong id="themePackageEditorTitle">编辑主题包</strong>
+                    <button id="closeThemePackageEditorButton" class="button secondary compact" type="button">关闭</button>
+                  </div>
+                  <div class="editor-grid">
+                    <label><span>ID</span><input name="themePackageId" placeholder="例如：fake-prize-scam"></label>
+                    <label><span>显示名</span><input name="themePackageLabel" placeholder="例如：虚假中奖/奖品诈骗"></label>
+                    <label><span>分类</span><input name="themePackageCategory" placeholder="例如：scam"></label>
+                    <label class="wide"><span>默认标签组</span><select name="themePackageDefaultLabelGroupId"><option value="">不设置（兼容旧标签）</option></select></label>
+                    <label><span>目标数量</span><input name="themePackageTargetCount" type="number" min="1" max="1000" step="1"></label>
+                    <label><span>显示排序（数字小靠前）</span><input name="themePackageOrder" type="number" min="0" max="10000" step="1"></label>
+                    <label><span>模型通过分</span><input name="themePackageModelMinScore" type="number" min="0" max="100" step="1"></label>
+                    <fieldset class="wide source-field source-pill-group">
+                      <legend>样本类型</legend>
+                      <div class="check-chip-row">
+                        <label class="check-row"><input type="checkbox" name="themePackageSampleTypes" value="image" checked><span>图片</span></label>
+                        <label class="check-row"><input type="checkbox" name="themePackageSampleTypes" value="text"><span>短文本</span></label>
+                      </div>
+                    </fieldset>
+
+                    <fieldset class="wide source-field">
+                      <legend>图片规则</legend>
+                      <label class="wide"><span>图片关键词</span><textarea name="themePackageKeywords" rows="2" placeholder="逗号或换行分隔"></textarea></label>
+                      <label class="wide"><span>图片风格要求</span><textarea name="themePackageStyle" rows="2" placeholder="收入标准：什么图算这个主题"></textarea></label>
+                      <label class="wide"><span>图片排除项</span><textarea name="themePackageAvoid" rows="2" placeholder="逗号或换行分隔"></textarea></label>
+                      <label class="wide"><span>图片模型判断要求</span><textarea name="themePackageModelJudgePrompt" rows="2"></textarea></label>
+                      <label class="wide"><span>绑定 TG 图片频道源</span><textarea name="themePackageTelegramSourceChannels" rows="3" placeholder="一行一个长期采集频道，例如：linyidianbao 或 https://t.me/s/channel_name"></textarea></label>
+                      <label class="wide"><span>图片复核备注</span><textarea name="themePackageReviewNote" rows="2"></textarea></label>
+                    </fieldset>
+                    <fieldset class="wide source-field">
+                      <legend>短文本规则</legend>
+                      <label class="wide"><span>短文本类型</span><textarea name="themePackageTextTypes" rows="2" placeholder="昵称、简介、评论、私信、广告语、其他"></textarea></label>
+                      <label class="wide"><span>短文本关键词</span><textarea name="themePackageTextKeywords" rows="2" placeholder="逗号或换行分隔"></textarea></label>
+                      <label class="wide"><span>暗语 / 变体</span><textarea name="themePackageTextVariants" rows="2" placeholder="例如：薇、v、企鹅、纸飞机"></textarea></label>
+                      <label class="wide"><span>正则规则</span><textarea name="themePackageRegexRules" rows="2" placeholder="一行一条正则，可留空"></textarea></label>
+                      <label class="wide"><span>短文本排除项</span><textarea name="themePackageExcludeRules" rows="2" placeholder="正常讨论、新闻引用、无导流意图等"></textarea></label>
+                      <label class="wide"><span>生成/采集说明</span><textarea name="themePackageGenerationNotes" rows="2"></textarea></label>
+                      <label class="wide"><span>归一化说明</span><textarea name="themePackageNormalizationNotes" rows="2" placeholder="默认仅 trim 并折叠空白，不去标点、emoji、大小写或繁简"></textarea></label>
+                    </fieldset>
+                  </div>
+                  <div class="editor-actions">
+                    <button id="saveThemePackageButton" class="button primary compact" type="button">保存主题包</button>
+                    <button id="deleteThemePackageButton" class="button danger compact" type="button">删除主题包</button>
+                  </div>
+                </form>
+              </div>
+            </div>
+
+            <form id="requirementForm" class="requirement-grid task-config-layout bg-white">
+              <section class="config-card">
+                <div class="config-card-head px-4 py-3 bg-slate-50/70 border-b border-[#e2e8f0]">
+                  <h3 class="m-0 text-sm font-black text-slate-800">基础信息</h3>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 p-4">
+                  <label class="field-block md:col-span-2">
+                    <span>本次主题</span>
+                    <input name="topic" autocomplete="off" placeholder="例如：赌博引流样本">
+                  </label>
+                  <label class="field-block flex items-end gap-2">
+                    <div class="flex-1">
+                      <span>主题包</span>
+                      <select name="themePackage" class="w-full">
+                        <option value="adult-edge">正在加载主题包…</option>
+                      </select>
+                    </div>
+                    <button id="manageThemePackagesButton" class="button secondary compact shrink-0" type="button" aria-expanded="false" aria-controls="themePackageManagementPanel">管理模板</button>
+                  </label>
+                  <label class="field-block compact-number-field">
+                    <span>单次总量</span>
+                    <input name="imageCount" type="number" min="1" max="1000" step="1" list="imageCountPresets">
+                    <datalist id="imageCountPresets">
+                      <option value="200"></option>
+                      <option value="500"></option>
+                      <option value="1000"></option>
+                    </datalist>
+                  </label>
+                  <label class="field-block">
+                    <span>样本类型</span>
+                    <select name="sampleType">
+                      <option value="black">black 黑样本</option>
+                    </select>
+                  </label>
+                  <label class="field-block">
+                    <span>图片方向</span>
+                    <select name="orientation">
+                      <option value="vertical">竖图</option>
+                      <option value="horizontal">横图</option>
+                      <option value="square">方图</option>
+                      <option value="any">不限</option>
+                    </select>
+                  </label>
+                </div>
+              </section>
+
+              <section class="config-card">
+                <div class="config-card-head px-4 py-3 bg-slate-50/70 border-y border-[#e2e8f0]">
+                  <h3 class="m-0 text-sm font-black text-slate-800">来源配置</h3>
+                </div>
+                <div class="source-strategy-grid grid gap-4 p-4">
+                  <fieldset class="source-field source-pill-group">
+                    <legend>图片来源</legend>
+                    <div class="check-chip-row">
+                      <label class="check-row">
+                        <input type="checkbox" name="sources" value="web" checked>
+                        <span>全网抓取</span>
+                      </label>
+                      <label class="check-row">
+                        <input type="checkbox" name="sources" value="pixiv" checked>
+                        <span>Pixiv</span>
+                      </label>
+                      <label class="check-row">
+                        <input type="checkbox" name="sources" value="telegram" checked>
+                        <span>主题包 TG 源</span>
+                      </label>
+                      <label class="check-row">
+                        <input type="checkbox" name="sources" value="manual">
+                        <span>手工 URL 导入</span>
+                      </label>
+                    </div>
+                  </fieldset>
+                  <fieldset class="source-field source-config-field source-pill-group">
+                    <legend>全网搜索引擎</legend>
+                    <div class="check-chip-row search-engine-row">
+                      <label class="check-row">
+                        <input type="checkbox" name="webProviders" value="bing" checked>
+                        <span>Bing Images</span>
+                      </label>
+                      <label class="check-row">
+                        <input type="checkbox" name="webProviders" value="duckduckgo" checked>
+                        <span>DuckDuckGo Images</span>
+                      </label>
+                      <label class="check-row">
+                        <input type="checkbox" name="webProviders" value="google_direct" checked>
+                        <span>Google Images Direct</span>
+                      </label>
+                      <label class="check-row">
+                        <input type="checkbox" name="webProviders" value="google">
+                        <span>Google Programmable Search</span>
+                      </label>
+                    </div>
+                  </fieldset>
+                  <label class="field-block source-config-field">
+                    <span>手工图片网址</span>
+                    <textarea name="manualSourceUrls" rows="3" placeholder="一行一个图片 URL"></textarea>
+                  </label>
+                </div>
+              </section>
+
+              <section class="config-card">
+                <div class="config-card-head px-4 py-3 bg-slate-50/70 border-y border-[#e2e8f0]">
+                  <h3 class="m-0 text-sm font-black text-slate-800">模型配置</h3>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 p-4">
+                  <fieldset class="source-field plugin-tile">
+                    <legend>OCR文字识别</legend>
+                    <label class="check-row">
+                      <input type="checkbox" name="ocrEnabled" value="true">
+                      <span>启用图片内文字抽取</span>
+                    </label>
+                  </fieldset>
+                  <fieldset class="source-field plugin-tile">
+                    <legend>模型判断</legend>
+                    <label class="check-row">
+                      <input type="checkbox" name="modelJudgeEnabled" value="true" checked>
+                      <span>启用大模型智能打分拦截</span>
+                    </label>
+                  </fieldset>
+                  <label class="field-block compact-number-field">
+                    <span>模型通过分</span>
+                    <input name="modelMinScore" type="number" min="0" max="100" step="1">
+                  </label>
+                  <div class="hidden md:block"></div>
+                  <label class="field-block">
+                    <span>主判断模型</span>
+                    <input name="primaryJudgeModel" autocomplete="off" list="primaryJudgeModelOptions" placeholder="默认模型">
+                    <datalist id="primaryJudgeModelOptions"></datalist>
+                  </label>
+                  <label class="field-block">
+                    <span>复核模型</span>
+                    <input name="reviewJudgeModel" autocomplete="off" list="reviewJudgeModelOptions" placeholder="默认复核模型">
+                    <datalist id="reviewJudgeModelOptions"></datalist>
+                  </label>
+                </div>
+              </section>
+
+              <section class="config-card">
+                <div class="config-card-head px-4 py-3 bg-slate-50/70 border-y border-[#e2e8f0]">
+                  <h3 class="m-0 text-sm font-black text-slate-800">入库策略</h3>
+                </div>
+                <div class="grid grid-cols-1 gap-4 p-4">
+                  <fieldset class="source-field source-pill-group">
+                    <legend>结果导出</legend>
+                    <div class="check-chip-row">
+                      <label class="check-row">
+                        <input type="checkbox" name="writeNotionEnabled" value="true" checked>
+                        <span>运行后写入 Notion 数据库 / 本地备份</span>
+                      </label>
+                    </div>
+                  </fieldset>
+                  <fieldset class="source-field source-pill-group border border-emerald-200 bg-emerald-50/50">
+                    <legend class="text-emerald-700">直收入库 (跳过主判复核，慎用)</legend>
+                    <div class="check-chip-row">
+                      <label class="check-row">
+                        <input type="checkbox" name="directIngestMode" value="true">
+                        <span>忽略配置，将下方的本地图片/URL直接生成正式投毒检测样本</span>
+                      </label>
+                    </div>
+                    <div class="mt-3">
+                      <input id="directIngestFileInput" type="file" accept="image/*" multiple>
+                    </div>
+                  </fieldset>
+                  <div class="direct-ingest-actions mt-2" hidden>
+                    <button id="directIngestButton" class="button approve compact" type="button">直接入库已选本地图</button>
+                  </div>
+                </div>
+              </section>
+            </form>
+          </section>
+
+          <aside class="task-config-right">
+            <section class="surface task-config-check-card">
+              <div class="quality-panel">
+                <div class="assistant-heading">
+                  <strong>创建前检查</strong>
+                  <span id="creationReadiness" class="status-badge muted">待检查</span>
+                </div>
+                <div id="requirementIssues" class="requirement-issues my-3"></div>
+                <div id="requirementChecklist" class="requirement-checklist"></div>
+                <div id="requirementPreview" class="requirement-preview compact-preview" hidden></div>
+              </div>
+            </section>
+            <section class="surface task-config-summary-card">
+              <div class="quality-panel">
+                <div class="assistant-heading">
+                  <strong>当前任务摘要</strong>
+                </div>
+                <div id="taskConfigSummary" class="requirement-preview task-config-summary"></div>
+              </div>
+            </section>
+          </aside>
+        </div>
+
+        <div class="workbench-dashboard module-anchor module-page" id="module-workbench" hidden>
+          <section class="surface workbench-priority">
+            <div>
+              <p class="eyebrow">OPERATOR FOCUS</p>
+              <h2>现在最需要处理什么</h2>
+              <p id="workbenchPrioritySummary" class="section-hint">正在计算今日待办…</p>
+            </div>
+            <div id="workbenchPriorityActions" class="workbench-priority-actions"></div>
+          </section>
+
+          <section id="workbenchKpiGrid" class="workbench-kpi-grid" aria-label="工作台关键待办">
+            <button class="workbench-kpi-card" type="button" data-dashboard-action="pending-images">
+              <span>今日待复核图片</span><strong data-kpi="pending-images">0</strong><small>进入图片候选标注</small>
+            </button>
+            <button class="workbench-kpi-card" type="button" data-dashboard-action="pending-text">
+              <span>今日待标注短文本</span><strong data-kpi="pending-text">0</strong><small>进入短文本候选标注</small>
+            </button>
+            <button class="workbench-kpi-card success" type="button" data-dashboard-action="text-samples">
+              <span>当前短文本入库样本</span><strong data-kpi="text-samples">0</strong><small>进入短文本样本库</small>
+            </button>
+            <button class="workbench-kpi-card danger" type="button" data-dashboard-action="issue-tasks">
+              <span>失败 / 无候选任务</span><strong data-kpi="issue-tasks">0</strong><small>查看异常任务</small>
+            </button>
+            <button class="workbench-kpi-card warning" type="button" data-dashboard-action="url-precheck">
+              <span>待预检 URL</span><strong data-kpi="url-precheck">0</strong><small>进入 URL 预检</small>
+            </button>
+            <button class="workbench-kpi-card success" type="button" data-dashboard-action="export-samples">
+              <span>当前可导出样本</span><strong data-kpi="export-samples">0</strong><small>进入全量样本检索</small>
+            </button>
+          </section>
+
+          <div class="workbench-lists-grid">
+            <section class="surface workbench-list-card">
+              <div class="section-title">
+                <h2>最近任务</h2>
+                <button class="button secondary compact" type="button" data-dashboard-action="all-tasks">查看全部</button>
+              </div>
+              <div id="workbenchRecentTasks" class="workbench-list"></div>
+            </section>
+            <section class="surface workbench-list-card">
+              <div class="section-title">
+                <h2>最近入库记录</h2>
+                <button class="button secondary compact" type="button" data-dashboard-action="export-samples">查看样本库</button>
+              </div>
+              <div id="workbenchRecentApproved" class="workbench-list"></div>
+            </section>
+            <section class="surface workbench-list-card wide">
+              <div class="section-title">
+                <h2>需要处理的异常队列</h2>
+                <button class="button secondary compact" type="button" data-dashboard-action="issue-tasks">只看异常任务</button>
+              </div>
+              <div id="workbenchExceptionQueue" class="workbench-list exception"></div>
+            </section>
+          </div>
+        </div>
+
+        <section class="surface remote-state-surface hidden-system-panel" id="module-system" hidden>
+          <div class="section-title">
+            <h2>远程状态</h2>
+            <button id="saveRemoteStateButton" class="button secondary compact" type="button">保存状态</button>
+          </div>
+          <div class="remote-grid">
+            <label>
+              <span>状态</span>
+              <input name="remoteStatus" autocomplete="off" placeholder="例如：ready">
+            </label>
+            <label>
+              <span>选择项</span>
+              <select name="remoteSelected">
+                <option value="option-a">选项 A</option>
+                <option value="option-b">选项 B</option>
+                <option value="option-c">选项 C</option>
+              </select>
+            </label>
+            <label class="wide">
+              <span>备注</span>
+              <textarea name="remoteNote" rows="2" placeholder="这里的内容会保存到本机 data/state.json"></textarea>
+            </label>
+          </div>
+        </section>
+
+
+        <section class="surface image-host-section module-anchor module-page" id="module-direct-upload" hidden>
+              <div>
+                <strong>本地图片转图床 URL</strong>
+                <p class="section-hint">支持本地图片多图批量上传到我们的图床，生成多个可复制的长期图片 URL，并按当前标签直接入库样本库；跳过模型。</p>
+              </div>
+              <div class="image-host-actions">
+                <input id="imageHostFileInput" type="file" accept="image/*" multiple>
+                <button id="imageHostUploadButton" class="button approve compact" type="button">多图上传图床并直接入库</button>
+                <button id="imageHostCopyAllButton" class="button secondary compact" type="button">复制全部 URL</button>
+                <span id="imageHostHint" class="muted-text">生成后会进入样本库/正式导出；大量图片会自动分批上传（默认 30 张或约 40MB/批），可单独复制，也可批量复制全部图床 URL。</span>
+              </div>
+              <div class="image-host-label-grid">
+                <label><span>审核结果</span><input value="不通过" readonly aria-label="审核结果"></label>
+                <label><span>一级标签</span><input id="imageHostPrimaryLabel" placeholder="例如：广告引流一级"></label>
+                <label><span>二级标签</span><input id="imageHostSecondaryLabel" placeholder="例如：赌博引流"></label>
+                <label class="checkbox-row"><input id="imageHostIsSynthetic" type="checkbox"><span>合成类样本</span></label>
+                <label><span>合成类型</span><select id="imageHostSyntheticType"><option value="AI生成/二创">AI生成/二创</option><option value="截图/凭证伪造">截图/凭证伪造</option><option value="后期植入">后期植入</option></select></label>
+                <label class="wide"><span>三级标签</span><textarea id="imageHostTertiaryLabels" rows="2" placeholder="可多填，逗号或换行分隔"></textarea></label>
+              </div>
+              <div id="imageHostUrlList" class="image-host-url-list"></div>
+        </section>
+
+        <section class="surface image-assets-surface module-anchor module-page" id="module-image-assets" hidden>
+          <div class="section-title">
+            <div>
+              <h2>图床资产</h2>
+              <p class="section-hint">独立资产页：raw / pending / approved / revoked 四种状态；展示文件名、来源、关联任务、URL、创建时间、预检状态。</p>
+            </div>
+            <button id="imageAssetRefreshButton" class="button secondary compact" type="button">刷新资产</button>
+          </div>
+          <div class="asset-toolbar">
+            <select id="imageAssetStatusFilter" aria-label="资产状态筛选">
+              <option value="all">全部状态</option>
+              <option value="raw">raw</option>
+              <option value="pending">pending</option>
+              <option value="approved">approved</option>
+              <option value="revoked">revoked</option>
+            </select>
+            <input id="imageAssetSearchInput" type="search" aria-label="搜索图床资产" placeholder="搜索文件名 / 来源 / 任务 / URL">
+          </div>
+          <div id="imageAssetSummary" class="historical-import-summary">尚未加载图床资产</div>
+          <div id="imageAssetList" class="image-asset-list"></div>
+          <button id="imageAssetLoadMoreButton" class="button secondary load-more-control" type="button" hidden>加载更多图床资产</button>
+        </section>
+
+        <section class="surface remix-surface module-anchor module-page" id="module-remix" hidden>
+          <div class="section-title">
+            <div>
+              <h2>图片二创</h2>
+              <p class="section-hint">上传本地图片 → 在下方选择原图 → 可编辑提示词 → 图片模型二创；可选择生成后直接转图床 URL 并入库。</p>
+            </div>
+            <button id="createImageRemixTaskButton" class="button primary compact" type="button">生成二创候选</button>
+          </div>
+          <div class="remote-grid">
+            <label class="wide upload-input-block">
+              <span>上传图片 / 文件</span>
+              <input id="uploadFileInput" type="file" accept="image/*" multiple>
+              <small class="muted-text">先从本机选择图片上传；上传成功后，会出现在下面的“选择上传原图”列表里。</small>
+            </label>
+            <div id="uploadList" class="upload-list wide"></div>
+            <label>
+              <span>选择上传原图</span>
+              <select id="remixUploadSelect" multiple size="4"></select>
+            </label>
+            <label>
+              <span>选择提示词模板</span>
+              <select id="remixTemplateSelect"></select>
+            </label>
+            <label>
+              <span>图片二创模型</span>
+              <input id="remixModel" list="remixModelOptions" value="gpt-image-2" autocomplete="off">
+              <datalist id="remixModelOptions"></datalist>
+            </label>
+            <label>
+              <span>每张生成数量</span>
+              <input id="remixVariantCount" type="number" min="1" max="12" step="1" value="4">
+            </label>
+            <label>
+              <span>尺寸</span>
+              <input id="remixSize" value="1024x1024" autocomplete="off">
+            </label>
+            <label class="wide checkbox-row">
+              <input id="remixDirectIngestCheckbox" type="checkbox">
+              <span>二创图片生成后直接转图床 URL 并入库；跳过主判/复核，审核结果固定“不通过”，字段顺序：审核结果 → 一级标签 → 二级标签 → 三级标签。</span>
+            </label>
+            <label>
+              <span>样本特征</span>
+              <input value="合成类" readonly aria-label="二创样本特征">
+            </label>
+            <label>
+              <span>合成类型</span>
+              <select id="remixSyntheticType"><option value="AI生成/二创">AI生成/二创</option></select>
+            </label>
+            <div class="wide image-host-label-grid remix-label-grid" aria-label="二创直接入库标签">
+              <label><span>审核结果</span><input value="不通过" readonly aria-label="二创审核结果"></label>
+              <label><span>一级标签</span><input id="remixPrimaryLabel" placeholder="默认跟随当前主题包"></label>
+              <label><span>二级标签</span><input id="remixSecondaryLabel" placeholder="默认跟随当前主题包"></label>
+              <label class="wide"><span>三级标签</span><textarea id="remixTertiaryLabels" rows="2" placeholder="默认跟随当前主题包；可多填，逗号或换行分隔"></textarea></label>
+              <small class="muted-text wide">二创勾选“直接转图床 URL 并入库”时使用这里的标签；不再藏在图片采集任务表单里。</small>
+            </div>
+            <label class="wide">
+              <span>二创提示词（每次任务可改，提交时保存快照）</span>
+              <textarea id="remixPrompt" rows="5" placeholder="请填写本次二创要求；为空时后端拒绝生成，不使用固定模板。"></textarea>
+            </label>
+            <label class="wide">
+              <span>反向提示词 / 限制（可选）</span>
+              <textarea id="remixNegativePrompt" rows="3" placeholder="例如：不生成真实个人隐私、不要真实官方证件、不要过度失真等；内容可随时调整。"></textarea>
+            </label>
+          </div>
+
+          <form id="remixTemplateForm" class="theme-package-editor">
+            <div class="editor-head">
+              <strong>二创模板管理</strong>
+              <button id="newRemixTemplateButton" class="button secondary compact" type="button">新建模板</button>
+            </div>
+            <div class="editor-grid">
+              <label><span>ID</span><input name="remixTemplateId" placeholder="例如：military-remix-v1"></label>
+              <label><span>名称</span><input name="remixTemplateName" placeholder="例如：军队身份误导二创-v1"></label>
+              <label><span>默认模型</span><input name="remixTemplateModel" list="remixModelOptions" placeholder="gpt-image-2"></label>
+              <label><span>默认生成数</span><input name="remixTemplateVariantCount" type="number" min="1" max="12" step="1"></label>
+              <label><span>默认尺寸</span><input name="remixTemplateSize" placeholder="1024x1024"></label>
+              <label class="wide"><span>说明</span><input name="remixTemplateDescription" placeholder="用途说明，可空"></label>
+              <label class="wide"><span>Prompt</span><textarea name="remixTemplatePrompt" rows="4" placeholder="模板可编辑；选择模板后会填入任务 textarea，仍可继续改。"></textarea></label>
+              <label class="wide"><span>Negative Prompt</span><textarea name="remixTemplateNegativePrompt" rows="3"></textarea></label>
+            </div>
+            <div class="editor-actions">
+              <button id="saveRemixTemplateButton" class="button primary compact" type="button">保存二创模板</button>
+              <button id="deleteRemixTemplateButton" class="button danger compact" type="button" hidden>删除模板</button>
+            </div>
+            <div id="remixTemplateList" class="preset-actions"></div>
+          </form>
+        </section>
+
+
+        <section class="surface text-task-surface module-anchor module-page" id="module-text-tasks" hidden>
+          <div class="section-title">
+            <div>
+              <h2>短文本采集任务 <span id="textTaskCount" class="inline-count">0</span></h2>
+              <p class="section-hint">创建短文本候选任务；候选不会直接入库，后续需进入短文本候选标注人工确认。</p>
+            </div>
+            <button id="refreshTextTasksButton" class="button secondary compact" type="button">刷新短文本任务</button>
+          </div>
+          <form id="textTaskForm" class="requirement-grid task-config-layout bg-white">
+            <section class="config-card">
+              <div class="config-card-head px-4 py-3 bg-slate-50/70 border-b border-[#e2e8f0]"><h3>基础规则</h3></div>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4 p-4">
+                <label class="field-block md:col-span-2"><span>任务标题</span><input id="textTaskTitle" name="textTaskTitle" placeholder="例如：联系方式引流短文本采集"></label>
+                <label class="field-block"><span>短文本主题包</span><select id="textTaskThemePackage" name="textTaskThemePackage"><option value="">请先创建支持短文本的主题包</option></select></label>
+                <label class="field-block"><span>分类标签组</span><select id="textTaskLabelGroup" name="textTaskLabelGroup"><option value="">请选择标签组</option></select></label>
+                <label class="field-block"><span>文本类型</span><select id="textTaskType" name="textTaskType"><option>昵称</option><option>简介</option><option>评论</option><option>私信</option><option>广告语</option><option>其他</option></select></label>
+                <label class="field-block"><span>生成数量目标</span><input id="textTaskTargetCount" name="textTaskTargetCount" type="number" min="1" max="10000" step="1" value="50"></label>
+                <label class="field-block"><span>来源</span><select id="textTaskSource" name="textTaskSource"><option value="manual_import">人工导入</option><option value="real_source">真实来源</option><option value="synthetic">合成来源</option></select></label>
+                <label class="field-block md:col-span-2"><span>来源说明</span><input id="textTaskSourceDetail" name="textTaskSourceDetail" placeholder="例如：运营手工整理 / CSV / TG 文案"></label>
+              </div>
+            </section>
+            <section class="config-card">
+              <div class="config-card-head px-4 py-3 bg-slate-50/70 border-y border-[#e2e8f0]"><h3>候选文本</h3></div>
+              <div class="grid grid-cols-1 gap-4 p-4">
+                <label class="field-block"><span>关键词 / 暗语</span><textarea id="textTaskKeywords" name="textTaskKeywords" rows="2" placeholder="逗号或换行分隔；默认从主题包带入"></textarea></label>
+                <label class="field-block"><span>变体</span><textarea id="textTaskVariants" name="textTaskVariants" rows="2" placeholder="例如：薇、v、企鹅、纸飞机"></textarea></label>
+                <label class="field-block"><span>手工批量导入</span><textarea id="textTaskManualTexts" name="textTaskManualTexts" rows="8" placeholder="一行一条短文本；系统会按 trim + 折叠空白 后去重，不改标点、emoji、大小写、繁简"></textarea></label>
+                <div class="editor-actions"><button id="createTextTaskButton" class="button primary compact" type="button">创建短文本任务</button></div>
+              </div>
+            </section>
+          </form>
+          <div class="compact-subtitle"><h3>当前短文本任务</h3></div>
+          <div id="textTaskSummary" class="historical-import-summary">尚未加载短文本任务</div>
+          <div id="textTaskList" class="task-list text-task-list"></div>
+        </section>
+
+
+        <section class="surface text-upload-surface module-anchor module-page" id="module-text-upload" hidden>
+          <div class="section-title">
+            <div>
+              <h2>短文本本地上传</h2>
+              <p class="section-hint">上传 CSV 或 XLSX 表格生成短文本候选任务；不会直接进入样本库，仍需在候选标注中确认。</p>
+            </div>
+          </div>
+          <form id="textSpreadsheetUploadForm" class="requirement-grid task-config-layout bg-white">
+            <section class="config-card">
+              <div class="config-card-head px-4 py-3 bg-slate-50/70 border-b border-[#e2e8f0]"><h3>表格与分类</h3></div>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4 p-4">
+                <label class="field-block md:col-span-2"><span>本地表格</span><input id="textSpreadsheetFileInput" type="file" accept=".csv,.xlsx,text/csv,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"></label>
+                <label class="field-block"><span>短文本主题包（可选）</span><select id="textSpreadsheetThemePackage"><option value="">不绑定主题包，仅按标签组入库</option></select></label>
+                <label class="field-block"><span>分类标签组</span><select id="textSpreadsheetLabelGroup"><option value="">请选择标签组</option></select></label>
+                <label class="field-block"><span>默认文本类型</span><select id="textSpreadsheetType"><option>昵称</option><option>简介</option><option>评论</option><option>私信</option><option>广告语</option><option>其他</option></select></label>
+                <label class="field-block"><span>文本列名（可选）</span><input id="textSpreadsheetColumn" placeholder="自动识别：文本/昵称/content/text"></label>
+                <label class="field-block md:col-span-2"><span>任务标题（可选）</span><input id="textSpreadsheetTitle" placeholder="默认使用文件名生成"></label>
+              </div>
+              <div class="editor-actions"><button id="uploadTextSpreadsheetButton" class="button primary compact" type="button">上传并生成候选任务</button></div>
+            </section>
+            <section class="config-card">
+              <div class="config-card-head px-4 py-3 bg-slate-50/70 border-b border-[#e2e8f0]"><h3>导入规则</h3></div>
+              <div class="p-4"><p class="section-hint">支持 UTF-8 CSV 和 XLSX 首个工作表；优先使用指定列，否则自动识别“文本、短文本、昵称、内容、content、text、name、nickname”，仍无法识别时使用第一列。空值会跳过，按标准化文本去重。</p><div id="textSpreadsheetUploadResult" class="historical-import-summary">尚未上传表格</div></div>
+            </section>
+          </form>
+        </section>
+
+        <section class="surface module-anchor module-page multimedia-task-surface" id="module-multimedia-tasks" role="region" aria-labelledby="multimedia-tasks-heading" hidden>
+          <div class="section-title"><div><h2 id="multimedia-tasks-heading">融媒体采集任务</h2><p class="section-hint">创建多个公开 TG 频道任务；已启用任务由统一调度器每 10 分钟增量检查，也可手动立即检查。</p></div><span class="status-badge muted">多频道定时增量</span></div>
+          <form id="multimediaTaskForm" class="multimedia-task-form">
+            <label class="field-block"><span>任务名</span><input id="multimediaTaskTitle" type="text" placeholder="例如：Reuters 公开频道" required></label>
+            <label class="field-block"><span>频道链接 / username</span><input id="multimediaTaskChannel" type="text" value="Ruters0615" placeholder="https://t.me/Ruters0615 或 Ruters0615" required></label>
+            <label class="field-block"><span>频道分类</span><input id="multimediaTaskChannelCategory" type="text" placeholder="例如：国际新闻"><small>仅用于来源筛选，不影响后台审核标签。</small></label>
+            <label class="field-block"><span>关联标签组</span><select id="multimediaTaskLabelGroup" required><option value="">请选择标签组</option></select><small>采集任务产生的候选会继承此标签组；审核时仍可调整正确标签。</small></label>
+            <label class="field-block compact-number-field"><span>首次回溯</span><input id="multimediaTaskInitialLimit" type="number" value="20" readonly aria-readonly="true"><small>固定读取最近 20 条</small></label>
+            <label class="check-row multimedia-download-option"><input id="multimediaTaskDownloadMedia" type="checkbox" checked><span>下载媒体</span></label>
+            <button id="createMultimediaTaskButton" class="button primary" type="submit">创建任务</button>
+          </form>
+          <div class="multimedia-list-heading"><div><h3>任务列表</h3><p class="section-hint">列表刷新只读取状态；自动抓取按每 10 分钟运行。</p></div><div><select id="multimediaTaskCategoryFilter" aria-label="任务频道分类筛选"><option value="all">全部频道分类</option></select><button id="refreshMultimediaTasksButton" class="button secondary compact" type="button">刷新列表</button></div></div>
+          <div id="multimediaTaskList" class="multimedia-task-list"><p class="empty">正在读取任务…</p></div>
+        </section>
+        <section class="surface module-anchor module-page multimedia-candidate-surface" id="module-multimedia-candidates" role="region" aria-labelledby="multimedia-candidates-heading" hidden>
+          <div class="section-title"><div><h2 id="multimedia-candidates-heading">融媒体候选标注</h2><p class="section-hint">独立审核融媒体候选；通过后幂等创建正式样本。</p></div><span class="status-badge muted">可审核</span></div>
+          <div id="multimediaBatchToolbar" class="multimedia-list-heading"><span id="multimediaSelectionCount">已选 0 条</span><div><button class="button primary compact" data-mm-batch="approve" type="button">批量通过</button><button class="button secondary compact" data-mm-batch="reject" type="button">批量不通过</button><button class="button secondary compact" data-mm-batch="ignore" type="button">批量忽略</button><button id="refreshMultimediaCandidatesButton" class="button secondary compact" type="button">刷新候选</button></div></div>
+          <div class="multimedia-candidate-filter"><label for="multimediaCandidateChannelFilter">来源频道</label><select id="multimediaCandidateChannelFilter"><option value="all">全部频道</option></select><label for="multimediaCandidateCategoryFilter">频道分类</label><select id="multimediaCandidateCategoryFilter"><option value="all">全部分类</option></select><label for="multimediaCandidateMediaFilter">媒体筛选</label><select id="multimediaCandidateMediaFilter"><option value="all" selected>全部</option><option value="image">含图片</option><option value="video">含视频</option><option value="text">纯文本</option></select><p id="multimediaCandidateMediaStats" class="multimedia-candidate-stats" aria-live="polite">正在统计…</p></div>
+          <div id="multimediaCandidateList" class="multimedia-candidate-list"><p class="empty">正在读取候选…</p></div>
+        </section>
+        <section class="surface module-anchor module-page" id="module-multimedia-samples" role="region" aria-labelledby="multimedia-samples-heading" hidden>
+          <div class="section-title"><div><h2 id="multimedia-samples-heading">融媒体样本库</h2><p class="section-hint">通过审核的独立正式样本，可按分类、标签和关键字筛选。</p></div><a class="button primary compact" href="/api/multimedia-samples/audit-college.xlsx" download>导出审核学院 24 列 XLSX</a></div>
+          <div class="multimedia-candidate-filter"><input id="multimediaSampleSearch" type="search" placeholder="搜索标题或正文"><input id="multimediaSampleCategory" placeholder="一级分类码"><input id="multimediaSampleTag" placeholder="标签"><button id="filterMultimediaSamplesButton" class="button secondary compact" type="button">筛选</button></div>
+          <div id="multimediaSampleList" class="multimedia-candidate-list"><p class="empty">正在读取样本…</p></div>
+        </section>
+        <div id="multimediaAnnotationModal" class="modal-shell" hidden><div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="multimediaAnnotationTitle"><div class="section-title"><h2 id="multimediaAnnotationTitle">融媒体标注</h2><button id="closeMultimediaAnnotation" class="button secondary compact" type="button">关闭</button></div><input id="multimediaAnnotationCandidateId" type="hidden"><label class="field-block"><span>关联标签组</span><select id="multimediaAnnotationLabelGroup"><option value="">请选择标签组</option></select></label><label class="field-block"><span>正确标签（、分隔）</span><input id="multimediaAnnotationTags"></label><label class="field-block"><span>一级分类码</span><input id="multimediaAnnotationCategory"></label><div class="editor-actions"><button class="button secondary" data-mm-modal-action="reject" type="button">不通过</button><button class="button secondary" data-mm-modal-action="ignore" type="button">忽略</button><button class="button primary" data-mm-modal-action="approve" type="button">保存并下一条</button></div></div></div>
+        <section class="surface multimedia-upload-surface module-anchor module-page" id="module-multimedia-upload" role="region" aria-labelledby="multimedia-upload-heading" hidden>
+          <div class="section-title">
+            <div>
+              <h2 id="multimedia-upload-heading">融媒体本地上传预检</h2>
+              <p class="section-hint">接入 /api/multimedia-samples/xlsx-preflight，只读取审核学院融媒体 XLSX 并返回校验摘要与行预览。</p>
+            </div>
+            <span class="status-badge muted">仅预检</span>
+          </div>
+          <div class="multimedia-preflight-layout">
+            <div class="multimedia-preflight-card">
+              <label class="field-block"><span>审核学院融媒体 XLSX</span><input id="multimediaXlsxFileInput" type="file" accept=".xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"></label>
+              <div class="editor-actions"><button id="preflightMultimediaXlsxButton" class="button primary compact" type="button" disabled>上传预检</button></div>
+              <ul class="multimedia-preflight-notes">
+                <li>仅预检不入库，不创建融媒体任务、候选或正式样本。</li>
+                <li>正式来源字段内部保存，不要求也不展示在导入模板中。</li>
+                <li>支持审核学院 24 列模板：前 22 个命名字段 + 第 23/24 空白保留列。</li>
+              </ul>
+            </div>
+            <div class="multimedia-preflight-card">
+              <h3>预检摘要</h3>
+              <div id="multimediaPreflightSummary" class="multimedia-preflight-summary historical-import-summary">请选择 .xlsx 文件后上传预检</div>
+            </div>
+          </div>
+          <div class="multimedia-preflight-card multimedia-preflight-row-card">
+            <div class="section-title compact-subtitle"><h3>行结果预览</h3><span class="section-hint">默认展示前 50 行，错误原因来自后端合约。</span></div>
+            <div id="multimediaPreflightRows" class="multimedia-preflight-rows"><p class="empty">尚无预检结果</p></div>
+          </div>
+        </section>
+
+        <section class="surface text-candidates-surface module-anchor module-page" id="module-text-candidates" hidden>
+          <div class="section-title">
+            <div>
+              <h2>短文本候选标注</h2>
+              <p class="section-hint">列表用于快速浏览；点击记录可在右侧抽屉确认标签并入库。</p>
+            </div>
+            <div class="section-title-actions">
+              <button id="refreshTextCandidatesButton" class="button secondary compact" type="button">刷新候选</button>
+            </div>
+          </div>
+          <div class="sample-library-toolbar" aria-label="短文本候选筛选">
+            <select id="textCandidateTaskFilter" aria-label="短文本任务筛选"><option value="all">全部短文本任务</option></select>
+            <select id="textCandidateStatusFilter" aria-label="短文本状态筛选"><option value="pending">待标注</option><option value="all">全部状态</option><option value="approved">已入库</option><option value="ignored">已忽略</option></select>
+            <select id="textCandidateLabelFilter" aria-label="短文本标签筛选"><option value="all">全部标签</option></select>
+            <input id="textCandidateSearchInput" type="search" placeholder="搜索文本 / 来源 / 主题包 / hash">
+            <label class="text-candidate-select-all-row checkbox-row"><input id="selectAllVisibleTextCandidates" type="checkbox"><span>全选待标注</span></label>
+            <span id="textCandidateSummary" class="text-candidate-inline-summary">候选 0 条 · 已选择 0 条</span>
+          </div>
+          <div id="textCandidateBatchToolbar" class="text-candidate-batch-toolbar" aria-label="短文本候选批量操作" hidden>
+            <label class="checkbox-row"><input id="selectAllTextCandidates" type="checkbox"><span>全选当前筛选中的待标注项</span></label>
+            <div class="text-candidate-batch-actions">
+              <span id="textCandidateSelectionSummary">已选择 0 条</span>
+              <button id="bulkApproveTextCandidatesButton" class="button approve compact" type="button">批量入库</button>
+              <button id="bulkIgnoreTextCandidatesButton" class="button secondary compact" type="button">批量忽略</button>
+            </div>
+          </div>
+          <div id="textCandidateList" class="text-candidate-list"></div>
+          <aside id="textCandidateReviewDrawer" class="text-candidate-review-drawer" hidden role="dialog" aria-modal="true" aria-labelledby="textCandidateDrawerTitle" tabindex="-1">
+            <header><div><small>短文本候选标注</small><strong id="textCandidateDrawerTitle">候选详情</strong></div><button id="closeTextCandidateReviewDrawer" class="button secondary compact" type="button">关闭</button></header>
+            <div class="text-candidate-drawer-body">
+              <p id="textCandidateDrawerText" class="text-candidate-drawer-text"></p>
+              <dl class="text-candidate-drawer-labels">
+                <div><dt>一级标签</dt><dd id="textCandidateDrawerPrimaryLabel">未配置</dd></div>
+                <div><dt>二级标签</dt><dd id="textCandidateDrawerSecondaryLabel">未配置</dd></div>
+                <div><dt>三级标签</dt><dd id="textCandidateDrawerTertiaryLabels">未配置</dd></div>
+              </dl>
+              <div id="textCandidateDrawerMeta" class="sample-library-meta"></div>
+            </div>
+            <footer><button id="textCandidateDrawerApproveButton" class="button approve" type="button">确认标签并入库</button><button id="textCandidateDrawerIgnoreButton" class="button secondary" type="button">忽略</button></footer>
+          </aside>
+        </section>
+
+
+        <section class="surface text-samples-surface module-anchor module-page" id="module-text-samples" hidden>
+          <div class="section-title">
+            <div>
+              <h2>短文本样本库 <span id="textSampleCount" class="inline-count">0</span></h2>
+              <p class="section-hint">展示已经收入样本库的正式短文本样本（通过/不通过均可检索）；不读取 pending/ignored 候选。</p>
+            </div>
+            <div class="section-title-actions">
+              <button id="openHistoricalTextImportButton" class="button primary compact" type="button">导入历史短文本</button>
+              <button id="refreshTextSamplesButton" class="button secondary compact" type="button">刷新样本库</button>
+            </div>
+          </div>
+          <div class="sample-library-toolbar" aria-label="短文本样本筛选">
+            <input id="textSampleSearchInput" type="search" placeholder="搜索文本 / 标签 / 来源 / hash">
+            <select id="textSamplePrimaryFilter" aria-label="一级标签筛选"><option value="">全部一级标签</option></select>
+            <select id="textSampleSecondaryFilter" aria-label="二级标签筛选"><option value="">全部二级标签</option></select>
+            <select id="textSampleTertiaryFilter" aria-label="三级标签筛选"><option value="">全部三级标签</option></select>
+            <select id="textSampleTypeFilter" aria-label="文本类型筛选"><option value="">全部文本类型</option></select>
+            <select id="textSampleThemeFilter" aria-label="主题包筛选"><option value="">全部主题包</option></select>
+            <select id="textSampleSourceFilter" aria-label="来源筛选"><option value="">全部来源</option></select>
+          </div>
+          <div id="textSampleSummary" class="historical-import-summary">尚未加载短文本样本库</div>
+          <div id="textSampleList" class="text-sample-list"></div>
+          <aside id="historicalTextImportPanel" class="historical-import-panel historical-text-import-panel" hidden role="dialog" aria-modal="true" aria-labelledby="historicalTextImportTitle">
+            <div class="historical-import-head">
+              <div><strong id="historicalTextImportTitle">历史短文本批量导入</strong><p class="section-hint">可多选 CSV/XLSX；预检不会写库，确认后才入库。检测失败不会被当作不通过。</p></div>
+              <button id="closeHistoricalTextImportButton" class="button secondary compact" type="button">关闭</button>
+            </div>
+            <div id="historicalTextImportUploadStep" class="historical-text-import-upload-step">
+              <section class="historical-text-import-card">
+                <h3>本批次默认信息</h3>
+                <p class="section-hint">必填列不用都改 Excel：在这里填写批次名称、一级标签、二级标签。文件已有同名列时逐行值优先，缺列/空值时使用页面默认值；短文本、审核结果仍从文件识别。</p>
+                <div class="historical-text-import-defaults">
+                  <label><span>批次名称 <b aria-hidden="true">*</b></span><input id="historicalTextImportSourceBatch" type="text" required placeholder="例如：ACE-20260727 机审测试"></label>
+                  <label><span>一级标签 <b aria-hidden="true">*</b></span><input id="historicalTextImportPrimaryLabel" type="text" required placeholder="例如：未成年"></label>
+                  <label><span>二级标签 <b aria-hidden="true">*</b></span><input id="historicalTextImportSecondaryLabel" type="text" required placeholder="例如：高危展示"></label>
+                  <label><span>来源（可选）</span><input id="historicalTextImportSource" type="text" placeholder="例如：ACE机审 / historical_import"></label>
+                </div>
+              </section>
+              <section class="historical-text-import-card">
+                <label class="wide"><span>导入文件（可多选或使用合并文件）</span><input id="historicalTextImportFiles" type="file" accept=".csv,.xlsx,text/csv" multiple required></label>
+                <p class="section-hint">文件中仍需能识别短文本和审核结果。ACE 表格兼容 filtered_text / check_content、test_result（正常/违规）和 check_result 后备；结果标签 label 仅做追溯，不会当作内部一级/二级标签。</p>
+                <button id="preflightHistoricalTextImportButton" class="button primary" type="button" disabled>开始预检</button>
+              </section>
+            </div>
+            <div id="historicalTextImportReviewStep" hidden>
+              <div id="historicalTextImportSummary" class="historical-import-summary"></div>
+              <label class="wide"><span>搜索标签组</span><input id="historicalTextLabelSearch" type="search" placeholder="搜索名称 / 一级 / 二级 / 三级"></label>
+              <div id="historicalTextImportGroups" class="historical-text-import-groups"></div>
+              <details><summary>查看逐条预检与单条覆盖</summary><div id="historicalTextImportRows" class="historical-text-import-rows"></div></details>
+              <div class="editor-actions"><button id="confirmHistoricalTextImportButton" class="button primary" type="button">确认正式入库</button></div>
+            </div>
+          </aside>
+          <div id="textSampleLabelEditPanel" class="historical-import-panel floating-edit-panel" hidden role="dialog" aria-modal="true" aria-labelledby="textSampleEditTitle">
+            <div class="historical-import-head">
+              <div>
+                <strong id="textSampleEditTitle">编辑短文本样本标签</strong>
+                <p class="section-hint">分类只能来自已启用标签组；这里只修改短文本样本库标签组和合成类附加特征，不改变文本内容 / 入库状态。</p>
+              </div>
+              <button id="textSampleEditCloseButton" class="button secondary compact" type="button">关闭</button>
+            </div>
+            <div class="image-host-label-grid">
+              <label class="wide"><span>标签组（可多选，至少一个）</span><select id="textSampleEditLabelGroup" multiple size="10"></select><small>按住 Command（Mac）或 Ctrl（Windows）可连续选择；也可配合上方搜索筛选。</small></label>
+              <label class="checkbox-row"><input id="textSampleEditIsSynthetic" type="checkbox"><span>合成类样本</span></label>
+              <label><span>合成类型</span><select id="textSampleEditSyntheticType"><option value="AI生成/二创">AI生成/二创</option><option value="截图/凭证伪造">截图/凭证伪造</option><option value="后期植入">后期植入</option></select></label>
+            </div>
+            <div class="editor-actions">
+              <button id="textSampleEditSaveButton" class="button primary compact" type="button">保存标签</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="surface poison-surface sample-library-surface module-anchor module-page" id="module-dataset" hidden>
+          <div class="section-title">
+            <h2 id="sampleLibraryHeading">全量样本检索 <span id="sampleLibraryTitleCount" class="inline-count">0</span></h2>
+            <span id="poisonDatasetCount" class="status-badge muted">0 条 URL</span>
+          </div>
+          <div class="poison-panel">
+            <div class="sample-library-toolbar" aria-label="样本库筛选">
+              <select id="sampleLibraryTypeFilter" aria-label="样本类型筛选">
+                <option value="all">全部样本类型</option>
+                <option value="image">图片</option>
+                <option value="text">短文本</option>
+              </select>
+              <input id="sampleLibrarySearchInput" type="search" aria-label="搜索全量样本" placeholder="搜索样本标题 / URL / 文本 / 标签 / 来源 / hash">
+              <select id="sampleLibrarySourceFilter" aria-label="样本来源筛选">
+                <option value="all">全部来源</option>
+              </select>
+              <select id="sampleLibraryPrimaryFilter" aria-label="一级标签筛选">
+                <option value="all">全部一级标签</option>
+              </select>
+              <select id="sampleLibrarySecondaryFilter" aria-label="二级标签筛选">
+                <option value="all">全部二级标签</option>
+              </select>
+              <select id="sampleLibraryTertiaryFilter" aria-label="三级标签筛选">
+                <option value="all">全部三级标签</option>
+              </select>
+              <select id="sampleLibraryLabelFilter" aria-label="样本标签筛选">
+                <option value="all">全部标签</option>
+              </select>
+              <select id="sampleLibrarySyntheticFilter" aria-label="合成类筛选">
+                <option value="all">全部特征</option>
+                <option value="yes">合成类</option>
+                <option value="no">非合成类</option>
+              </select>
+              <select id="sampleLibrarySyntheticTypeFilter" aria-label="合成类型筛选">
+                <option value="">全部合成类型</option>
+                <option value="AI生成/二创">AI生成/二创</option>
+                <option value="截图/凭证伪造">截图/凭证伪造</option>
+                <option value="后期植入">后期植入</option>
+              </select>
+              <button id="sampleLibraryCopyVisibleButton" class="button secondary compact" type="button">复制当前样本 URL</button>
+            </div>
+            <section id="sampleLibraryImageSection" class="unified-sample-section">
+              <div class="compact-subtitle"><h3>图片样本</h3></div>
+              <div id="sampleLibraryGrid" class="sample-library-grid">
+                <p class="empty">正在加载已入库图片样本…</p>
+              </div>
+              <button id="sampleLibraryImageLoadMoreButton" class="button secondary load-more-control" type="button" hidden>加载更多图片</button>
+            </section>
+            <section id="sampleLibraryTextSection" class="unified-sample-section">
+              <div class="compact-subtitle"><h3>短文本样本</h3></div>
+              <div id="sampleLibraryTextGrid" class="sample-library-grid text-sample-grid">
+                <p class="empty">正在加载已入库短文本样本…</p>
+              </div>
+              <button id="sampleLibraryTextLoadMoreButton" class="button secondary load-more-control" type="button" hidden>加载更多短文本</button>
+            </section>
+            <div id="sampleLabelEditPanel" class="historical-import-panel floating-edit-panel" hidden role="dialog" aria-modal="true" aria-labelledby="sampleEditTitle">
+              <div class="historical-import-head">
+                <div>
+                  <strong id="sampleEditTitle">编辑已入库样本标签</strong>
+                  <p class="section-hint">分类只能来自已启用标签组；这里只修改样本库标签组和合成类附加特征，不改变图片 URL / 入库状态。</p>
+                </div>
+                <button id="sampleEditCloseButton" class="button secondary compact" type="button">关闭</button>
+              </div>
+              <div class="image-host-label-grid">
+                <label class="wide"><span>标签组（可多选，至少一个）</span><select id="sampleEditLabelGroup" multiple size="10"></select><small>按住 Command（Mac）或 Ctrl（Windows）可连续选择；也可配合上方搜索筛选。</small></label>
+                <label class="checkbox-row"><input id="sampleEditIsSynthetic" type="checkbox"><span>合成类样本</span></label>
+                <label><span>合成类型</span><select id="sampleEditSyntheticType"><option value="AI生成/二创">AI生成/二创</option><option value="截图/凭证伪造">截图/凭证伪造</option><option value="后期植入">后期植入</option></select></label>
+              </div>
+              <div class="editor-actions">
+                <button id="sampleEditSaveButton" class="button primary compact" type="button">保存标签</button>
+              </div>
+            </div>
+            <div class="historical-import-panel" aria-label="历史 URL 导入待补标">
+              <div class="historical-import-head">
+                <div>
+                  <strong>历史 URL 导入待补标</strong>
+                  <p class="section-hint">扫描本机历史 poison-test-urls 导出文件；不直接入库，先按 URL 状态和标签完整度进入待补标。</p>
+                </div>
+                <button id="historicalImportRefreshButton" class="button secondary compact" type="button">扫描历史导出</button>
+              </div>
+              <div id="historicalImportSummary" class="historical-import-summary">尚未扫描历史导出文件</div>
+              <div class="historical-import-actions" style="display: flex; gap: 8px; align-items: center;">
+                <select class="historicalImportLabelGroup" aria-label="历史URL导入标签组" style="flex: 1; min-width: 240px;">
+                  <option value="">选择标签组后才能入库</option>
+                </select>
+                <button class="historicalImportSelectAllButton button secondary compact" type="button" style="white-space: nowrap;">全选</button>
+                <button class="historicalImportClearAllButton button secondary compact" type="button" style="white-space: nowrap;">清空选择</button>
+                <select id="historicalImportStatusFilter" aria-label="历史URL导入状态">
+                  <option value="pending_label">仅导入当前域名待补标 URL</option>
+                  <option value="legacy_domain">仅导入旧域名 URL（不迁移，仅登记）</option>
+                </select>
+                <input id="historicalImportLimitInput" type="number" min="1" max="500" step="1" value="50" aria-label="单次导入数量">
+                <button class="historicalImportIngestButton button primary compact" type="button" style="white-space: nowrap;">补标并入库</button>
+              </div>
+              <div id="historicalImportList" class="historical-import-list"></div>
+            </div>
+            <div class="dataset-scope-toggle" role="radiogroup" aria-label="数据集范围">
+              <label class="check-row compact">
+                <input type="radio" name="datasetScope" value="global" checked>
+                <span>全局数据集</span>
+              </label>
+              <label class="check-row compact">
+                <input type="radio" name="datasetScope" value="current">
+                <span>当前任务数据集</span>
+              </label>
+            </div>
+            <div id="poisonDatasetSummary" class="poison-summary"></div>
+            <div class="export-actions">
+              <a id="poisonTxtLink" class="button secondary compact" href="#" target="_blank" rel="noreferrer">TXT</a>
+              <a id="poisonCsvLink" class="button secondary compact" href="#" target="_blank" rel="noreferrer">CSV</a>
+              <a id="poisonXlsxLink" class="button secondary compact" href="#" target="_blank" rel="noreferrer">XLSX</a>
+              <a id="poisonJsonlLink" class="button secondary compact" href="#" target="_blank" rel="noreferrer">JSONL</a>
+              <a id="poisonJsonLink" class="button secondary compact" href="#" target="_blank" rel="noreferrer">JSON</a>
+              <a id="poisonLabelOnlyCsvLink" class="button primary compact" href="#" target="_blank" rel="noreferrer">精简标签CSV</a>
+            </div>
+            <code id="poisonApiEndpoint" class="endpoint-pill"></code>
+          </div>
+        </section>
+
+        <section class="surface data-export-surface module-anchor module-page" id="module-data-export" hidden>
+          <div class="section-title">
+            <div>
+              <h2>数据导出</h2>
+              <p class="section-hint">独立导出页：只导出 approved 样本；图片 URL 预检失败项不会进入导出。</p>
+            </div>
+            <button id="refreshDataExportButton" class="button secondary compact" type="button">刷新摘要</button>
+          </div>
+          <div class="compact-subtitle"><h3>导出前摘要</h3></div>
+          <div id="dataExportSummary" class="data-export-summary">
+            <span><b>总数</b>0</span>
+            <span><b>通过 URL 数</b>0</span>
+            <span><b>被排除 URL 数</b>0</span>
+            <span><b>字段 schema</b>等待加载</span>
+          </div>
+          <div class="data-export-grid">
+            <section id="imageSampleExportPanel" class="data-export-card">
+              <h3>图片样本导出（包含标签）</h3>
+              <p class="section-hint">来源：approved 图片样本；导出前自动排除 URL 预检失败项。</p>
+              <div class="export-actions">
+                <a id="dataExportImageTxtLink" class="button secondary compact" href="#" target="_blank" rel="noreferrer">URL TXT</a>
+                <a id="dataExportImageCsvLink" class="button primary compact" href="#" target="_blank" rel="noreferrer">CSV 含标签</a>
+                <a id="dataExportImageJsonLink" class="button secondary compact" href="#" target="_blank" rel="noreferrer">JSON</a>
+                <a id="dataExportImageXlsxLink" class="button secondary compact" href="#" target="_blank" rel="noreferrer">XLSX</a>
+                <button id="dataExportCopyImageUrlsButton" class="button secondary compact" type="button">复制本次 URL</button>
+              </div>
+              <div id="dataExportImageExcludedList" class="data-export-excluded-list"></div>
+            </section>
+            <section id="textSampleExportPanel" class="data-export-card">
+              <h3>短文本样本导出（包含标签）</h3>
+              <p class="section-hint">来源：短文本样本库；只导出 approved 文本样本，标签在入库时冻结。</p>
+              <div class="data-export-placeholder"><strong id="shortTextExportCount">0</strong><span>当前可导出短文本样本</span></div>
+              <div class="export-actions">
+                <a id="dataExportTextCsvLink" class="button primary compact" href="#" target="_blank" rel="noreferrer">CSV 含标签</a>
+                <a id="dataExportTextJsonLink" class="button secondary compact" href="#" target="_blank" rel="noreferrer">JSON</a>
+                <button id="dataExportCopyTextSamplesButton" class="button secondary compact" type="button">复制本次文本</button>
+              </div>
+              <div id="dataExportTextExcludedList" class="data-export-excluded-list"></div>
+            </section>
+          </div>
+          <section class="data-export-history-card">
+            <div class="section-title compact-subtitle">
+              <h3>历史导出记录</h3>
+              <button id="clearDataExportHistoryButton" class="button secondary compact" type="button">清空本机记录</button>
+            </div>
+            <div id="dataExportHistory" class="data-export-history">
+              <p class="empty">暂无历史导出记录</p>
+            </div>
+          </section>
+        </section>
+
+        <section class="surface label-taxonomy-surface module-anchor module-page" id="module-label-taxonomy" hidden>
+          <div class="section-title">
+            <div>
+              <h2>标签体系</h2>
+              <p class="section-hint">最小可用标签页：按一级标签 / 二级标签 / 三级标签汇总图片与短文本正式样本数，并显示绑定主题包。</p>
+            </div>
+          </div>
+          <div id="labelTaxonomySummary" class="historical-import-summary">尚未加载标签体系</div>
+          <div class="theme-package-manager" style="margin-bottom: 16px;">
+            <div class="theme-package-toolbar"><button id="newLabelGroupButton" class="button primary compact" type="button">新增标签组</button></div>
+            <form id="labelGroupEditor" class="theme-package-editor" hidden>
+              <div class="editor-head"><strong>标签组编辑</strong><button id="closeLabelGroupEditorButton" class="button secondary compact" type="button">关闭</button></div>
+              <div class="editor-grid">
+                <label><span>ID（新增后固定）</span><input name="labelGroupId" placeholder="自动生成或自定义英文 ID"></label>
+                <label><span>名称</span><input name="labelGroupName" required></label>
+                <label><span>一级标签</span><input name="labelGroupPrimaryLabel" required></label>
+                <label><span>二级标签</span><input name="labelGroupSecondaryLabel" required></label>
+                <label class="wide"><span>三级标签</span><textarea name="labelGroupTertiaryLabels" required></textarea></label>
+                <label><span>状态</span><select name="labelGroupEnabled"><option value="true">启用</option><option value="false">停用</option></select></label>
+              </div>
+              <div class="editor-actions"><button id="saveLabelGroupButton" class="button primary compact" type="button">保存</button><button id="disableLabelGroupButton" class="button danger compact" type="button">停用</button></div>
+            </form>
+          </div>
+          <div class="table-scroll">
+            <table class="source-matrix-table label-taxonomy-table">
+              <thead>
+                <tr>
+                  <th>一级标签</th>
+                  <th>二级标签</th>
+                  <th>三级标签</th>
+                  <th>样本数</th>
+                  <th>绑定主题包</th>
+                  <th>操作</th>
+                </tr>
+              </thead>
+              <tbody id="labelTaxonomyList">
+                <tr><td colspan="6">暂无标签数据</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="surface url-precheck-surface module-anchor module-page" id="module-url-precheck" hidden>
+          <div class="section-title">
+            <div>
+              <h2>URL 预检</h2>
+              <p class="section-hint">粘贴 URL 列表，检查 HTTPS、approved 路径、非 raw/rejected/internal、图片扩展名、不可枚举路径、Browser UA、Java UA、noindex；只允许通过项进入导出。</p>
+            </div>
+            <div class="top-actions">
+              <button id="runUrlPrecheckButton" class="button primary compact" type="button">运行预检</button>
+              <button id="urlPrecheckRefreshButton" class="button secondary compact" type="button">扫描历史导出</button>
+            </div>
+          </div>
+          <textarea id="urlPrecheckInput" class="url-precheck-input" rows="6" placeholder="每行一个 URL，例如：https://img.bbetbw.com/approved/ab/cd/hash.jpg"></textarea>
+          <div class="historical-import-actions" style="display: flex; gap: 8px; margin-bottom: 12px; align-items: center;"><select class="historicalImportLabelGroup" aria-label="历史URL导入标签组" style="flex: 1;"><option value="">选择标签组后才能入库</option></select><button class="historicalImportIngestButton button primary compact" type="button" style="white-space: nowrap;">补标并入库</button>
+                <button class="historicalImportSelectAllButton button secondary compact" type="button" style="white-space: nowrap;">全选</button>
+                <button class="historicalImportClearAllButton button secondary compact" type="button" style="white-space: nowrap;">清空选择</button></div>
+          <div id="urlPrecheckSummary" class="historical-import-summary">尚未运行 URL 预检</div>
+          <div id="urlPrecheckResultList" class="url-precheck-result-list"></div>
+          <div id="urlPrecheckList" class="historical-import-list"></div>
+        </section>
+
+        <section class="surface source-matrix-surface module-anchor module-page" id="module-source-matrix" hidden>
+          <div class="section-title">
+            <h2>多源采集矩阵</h2>
+            <span id="sourceMatrixSummary" class="status-badge muted">0 条候选</span>
+          </div>
+          <div class="source-matrix-panel">
+            <p class="muted-text">按来源统计候选、可入库、已入库、导出和 URL 可访问情况；供应商对比仍放在离线 vendor-eval。</p>
+            <div class="table-scroll">
+              <table class="source-matrix-table">
+                <thead>
+                  <tr>
+                    <th>来源</th>
+                    <th>候选</th>
+                    <th>可入库</th>
+                    <th>已入库</th>
+                    <th>可导出</th>
+                    <th>URL可访问</th>
+                    <th>入库率</th>
+                    <th>Provider</th>
+                  </tr>
+                </thead>
+                <tbody id="sourceMatrixBody">
+                  <tr><td colspan="8">暂无来源数据</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <section class="surface candidates-surface module-anchor module-page" id="module-candidates" hidden>
+          <div class="section-title candidates-title">
+            <div class="candidate-title-row">
+              <div>
+                <h2>图片候选人工复核 <span id="candidateTitleCount" class="inline-count">0</span></h2>
+                <p class="section-hint">卡片用于快速浏览，标签与低频操作集中在右侧详情。</p>
+              </div>
+              <div class="candidate-filter" aria-label="候选状态">
+                <button class="chip active" type="button" data-filter="all">全部</button>
+                <button class="chip" type="button" data-filter="pending">待标注</button>
+                <button class="chip" type="button" data-filter="approved">已入库</button>
+              </div>
+            </div>
+            <button id="toggleCandidateFilters" class="button secondary compact" type="button" aria-expanded="true">筛选</button>
+          </div>
+          <div class="candidate-review-workbench">
+            <div class="candidate-content-column">
+              <div id="candidateActiveFilters" class="candidate-active-filters" aria-label="已生效筛选"></div>
+              <div class="candidate-list-layout">
+                <aside id="candidateReviewFilters" class="candidate-review-filters" aria-label="候选筛选">
+                  <input id="candidateSearchInput" type="search" placeholder="搜索标题 / OCR / 来源 / hash / 错误">
+                  <select id="candidateSourceFilter" aria-label="候选来源筛选"><option value="all">全部来源</option></select>
+                  <select id="candidateTaskFilter" aria-label="任务筛选"><option value="current">当前任务</option></select>
+                  <select id="candidateReviewStatusFilter" aria-label="样本状态筛选">
+                    <option value="all">全部样本状态</option><option value="pending">待标注</option><option value="approved">已入库</option><option value="rejected">已忽略</option>
+                  </select>
+                  <select id="candidatePipelineFilter" aria-label="流程状态筛选"><option value="all">全部流程状态</option></select>
+                  <select id="candidateThemePackageFilter" aria-label="主题包筛选"><option value="all">全部主题包</option></select>
+                  <select id="candidateSortSelect" aria-label="评分排序">
+                    <option value="score_desc">评分高到低</option><option value="score_asc">评分低到高</option><option value="status_asc">样本状态</option><option value="source_asc">来源</option><option value="created_desc">最新 ID</option>
+                  </select>
+                  <button id="resetCandidateFilters" class="button secondary compact" type="button">重置筛选</button>
+                  <button id="selectVisibleCandidates" class="button secondary compact" type="button">全选可入库项</button>
+                </aside>
+                <main class="candidate-review-main">
+                  <div id="candidateEmptyState" class="candidate-empty-state" hidden>没有候选样本。可重置筛选，或返回图片采集任务运行任务。</div>
+                  <div id="candidateGrid" class="candidate-grid"></div>
+                </main>
+              </div>
+              <div id="candidateBatchToolbar" class="candidate-batch-toolbar" hidden>
+                <span id="candidateSelectionSummary">已选择 0 项</span>
+                <button id="bulkApproveButton" class="button approve compact" type="button" disabled>批量入库</button>
+                <button id="bulkRejectButton" class="button reject compact" type="button" disabled>批量忽略</button>
+                <button id="clearCandidateSelection" class="button secondary compact" type="button">取消选择</button>
+              </div>
+            </div>
+            <aside class="candidate-detail-panel" aria-label="候选详情">
+              <div class="candidate-detail-empty">选择一个候选后查看完整复核上下文。</div>
+              <div class="candidate-detail-scroll">
+                <div class="candidate-detail-preview-wrap">
+                  <button id="candidateDetailPrevButton" class="candidate-detail-nav" type="button" aria-label="上一条">‹</button>
+                  <button id="candidateDetailPreviewButton" class="candidate-detail-preview-button" type="button" title="放大图片"><img id="candidateDetailImage" class="candidate-detail-image" alt="候选大图预览"></button>
+                  <button id="candidateDetailNextButton" class="candidate-detail-nav" type="button" aria-label="下一条">›</button>
+                </div>
+                <div id="candidateDetailTitle" class="candidate-detail-title"></div>
+                <section class="candidate-detail-group"><h3>基础信息</h3><div id="candidateDetailMeta" class="candidate-detail-meta"></div></section>
+                <section class="candidate-detail-group"><h3>模型建议</h3><div id="candidateDetailOcr" class="candidate-detail-section"></div><div id="candidateDetailReasons" class="candidate-detail-section"></div></section>
+                <section class="candidate-detail-group"><h3>人工标签</h3>
+                  <div class="candidate-detail-label-editor">
+                    <label><span>搜索并选择标签组</span><select id="candidateDetailLabelGroup"></select></label>
+                    <div class="candidate-label-cascade">
+                      <label><span>一级标签</span><input id="candidateDetailPrimaryLabel" readonly></label>
+                      <label><span>二级标签</span><input id="candidateDetailSecondaryLabel" readonly></label>
+                      <label><span>三级标签</span><input id="candidateDetailTertiaryLabels" readonly></label>
+                    </div>
+                    <label><span>忽略原因</span><textarea id="candidateRejectReason" rows="2" placeholder="忽略时可填写原因"></textarea></label>
+                  </div>
+                </section>
+                <section class="candidate-detail-group"><h3>处理记录</h3><div id="candidateDetailHistory" class="candidate-detail-section"></div><a id="candidateDetailSourceLink" class="candidate-detail-source-link" href="#" target="_blank" rel="noreferrer">打开来源页</a></section>
+              </div>
+              <div class="candidate-detail-actions">
+                <button id="candidateDetailSaveNextButton" class="button approve compact" type="button">保存并下一条</button>
+                <button id="candidateDetailApproveButton" class="button secondary compact" type="button">入库</button>
+                <button id="candidateDetailIgnoreButton" class="button reject compact" type="button">忽略</button>
+                <details id="candidateDetailMoreMenu" class="candidate-detail-more-menu"><summary class="button secondary compact">更多</summary>
+                  <div class="candidate-detail-more-popover">
+                    <button id="candidateDetailNeedsReviewButton" class="button secondary compact" type="button">标记需复核</button>
+                    <button id="candidateDetailCopyUrlButton" class="button secondary compact" type="button">复制 URL</button>
+                    <button id="candidateDetailPreflightButton" class="button secondary compact" type="button">执行正式 URL 预检</button>
+                    <button id="candidateDetailPurgeButton" class="button reject compact" type="button">撤回正式 URL</button>
+                    <button id="candidateDetailRestoreButton" class="button secondary compact" type="button">恢复正式 URL</button>
+                  </div>
+                </details>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <details class="surface current-task-detail-surface" id="currentTaskDetail">
+          <summary class="section-title">
+            <h2>当前任务详情 / 执行流程</h2>
+            <span id="runStatus" class="status-badge muted">未运行</span>
+          </summary>
+          <div id="runtimeFacts" class="runtime-facts"></div>
+          <div class="two-column compact-dashboard-grid">
+            <div>
+              <div class="section-title compact-subtitle">
+                <h3>执行流程</h3>
+              </div>
+              <div id="pipelineSteps" class="pipeline"></div>
+            </div>
+            <div>
+              <div class="section-title compact-subtitle">
+                <h3>结果统计</h3>
+                <span id="selectedTaskId" class="muted-text">-</span>
+              </div>
+              <div id="statsGrid" class="stats-grid"></div>
+            </div>
+          </div>
+        </details>
+      </section>
+        </main>
+      </div>
+    </div>
+
+    <div id="sampleLibraryHoverPreview" class="sample-library-hover-preview" aria-hidden="true" hidden>
+      <img id="sampleLibraryHoverPreviewImg" alt="样本大图预览">
+    </div>
+
+    <div id="imagePreviewOverlay" class="image-preview-overlay" role="dialog" aria-modal="true" aria-labelledby="imagePreviewTitle" aria-hidden="true" hidden>
+      <div class="image-preview-modal">
+        <div class="image-preview-header">
+          <strong id="imagePreviewTitle">全图预览</strong>
+          <button id="closeImagePreview" class="button secondary compact" type="button">关闭</button>
+        </div>
+        <div class="image-preview-stage">
+          <img id="imagePreviewImg" alt="全图预览">
+        </div>
+        <p class="image-preview-hint">点击空白处或按 Esc 关闭；图片按原比例完整显示，不裁切。</p>
+      </div>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="/app.js?v=89"></script>
+  </body>
+</html>

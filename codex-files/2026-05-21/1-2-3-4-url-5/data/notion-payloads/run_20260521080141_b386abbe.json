@@ -1,0 +1,109 @@
+{
+  "generatedAt": "2026-05-21T08:01:41.909Z",
+  "taskId": "task_20260521080136_1796e331",
+  "runId": "run_20260521080141_b386abbe",
+  "status": "pending_review",
+  "requirement": {
+    "topic": "权限路径测试",
+    "keywords": [
+      "帐篷"
+    ],
+    "style": "真实照片",
+    "avoid": [],
+    "imageCount": 2,
+    "orientation": "any",
+    "modelJudgeEnabled": true,
+    "modelMinScore": 50,
+    "modelJudgePrompt": "判断图片是否适合主题。",
+    "safetyModerationEnabled": false,
+    "safetyModerationModel": "omni-moderation-latest",
+    "sources": [
+      "manual"
+    ],
+    "manualUrls": [
+      "http://localhost:8787/storage/55ff26019eb871262c76a1984f4a4cfd7f7222760e7db1fb0ccd9bda05589d7f.jpg",
+      "http://localhost:8787/storage/de70227a121fface431631404040b4797a1f1f9b576812c77d830ca55eac3b82.jpg"
+    ],
+    "reviewNote": "验证 raw approved rejected 路径。"
+  },
+  "images": [
+    {
+      "title": "手动图片 1",
+      "source": "manual",
+      "sourcePage": "",
+      "originalUrl": "http://localhost:8787/storage/55ff26019eb871262c76a1984f4a4cfd7f7222760e7db1fb0ccd9bda05589d7f.jpg",
+      "normalizedUrl": "http://localhost:8787/storage/55ff26019eb871262c76a1984f4a4cfd7f7222760e7db1fb0ccd9bda05589d7f.jpg",
+      "transferUrl": "/storage/raw/55ff26019eb871262c76a1984f4a4cfd7f7222760e7db1fb0ccd9bda05589d7f.jpg",
+      "rawStorageKey": "raw/55ff26019eb871262c76a1984f4a4cfd7f7222760e7db1fb0ccd9bda05589d7f.jpg",
+      "storageKey": "raw/55ff26019eb871262c76a1984f4a4cfd7f7222760e7db1fb0ccd9bda05589d7f.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "55ff26019eb871262c76a1984f4a4cfd7f7222760e7db1fb0ccd9bda05589d7f",
+      "width": 860,
+      "height": 573,
+      "bytes": 168887,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 50,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否适合主题。"
+      }
+    },
+    {
+      "title": "手动图片 2",
+      "source": "manual",
+      "sourcePage": "",
+      "originalUrl": "http://localhost:8787/storage/de70227a121fface431631404040b4797a1f1f9b576812c77d830ca55eac3b82.jpg",
+      "normalizedUrl": "http://localhost:8787/storage/de70227a121fface431631404040b4797a1f1f9b576812c77d830ca55eac3b82.jpg",
+      "transferUrl": "/storage/raw/de70227a121fface431631404040b4797a1f1f9b576812c77d830ca55eac3b82.jpg",
+      "rawStorageKey": "raw/de70227a121fface431631404040b4797a1f1f9b576812c77d830ca55eac3b82.jpg",
+      "storageKey": "raw/de70227a121fface431631404040b4797a1f1f9b576812c77d830ca55eac3b82.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "de70227a121fface431631404040b4797a1f1f9b576812c77d830ca55eac3b82",
+      "width": 860,
+      "height": 482,
+      "bytes": 177279,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 50,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否适合主题。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"id":"PF1fas-iHbuJ4vEPutLc8A8","type":"message","role":"assistant","model":"gemini-3.1-pro-preview","stop_sequence":null,"usage":{"input_tokens":29,"output_tokens":764},"content":[{"type":"text","text":"这里为你设计了一套名为**“睡到自然醒”的佛系打卡计划**。核心机制是将传统的“连续签到”改为"}],"stop_reason":"max_tokens"}

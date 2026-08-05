@@ -1,0 +1,10 @@
+runtime,model,rows,parse_ok,black_total,black_hit,black_leak,white_total,white_pass,white_fp,yidun_wrong_model_correct,yidun_correct_model_wrong,both_wrong_black_leak
+Claude,GPT-5.6-Sol,2,2,1,1,0,1,1,0,0,0,0
+Claude,GPT-5.6-Terra,2,2,1,1,0,1,1,0,0,0,0
+Claude,GPT-5.6-Luna,2,2,1,1,0,1,1,0,0,0,0
+Claude,GPT-5.5,2,2,1,1,0,1,1,0,0,0,0
+Codex,GPT-5.6-Sol,2,2,1,1,0,1,1,0,0,0,0
+Codex,GPT-5.6-Terra,2,2,1,1,0,1,1,0,0,0,0
+Codex,GPT-5.6-Luna,2,2,1,1,0,1,1,0,0,0,0
+Codex,GPT-5.5,2,2,1,1,0,1,1,0,0,0,0
+Codex,GPT-5.4,2,2,1,1,0,1,1,0,0,0,0

@@ -1,0 +1,157 @@
+{
+  "page_url": "file:///Applications/xdt-maker.app/Contents/Resources/app.asar/.vite/renderer/main_window/index.html#/cc-agent/new",
+  "menu_items": [],
+  "file_inputs": [],
+  "nearby_buttons": [
+    {
+      "tag": "button",
+      "role": "tab",
+      "type": "button",
+      "text": "Claude",
+      "aria_label": null,
+      "title": null,
+      "accept": null,
+      "box": {
+        "x": 663,
+        "y": 240,
+        "width": 105,
+        "height": 30
+      }
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "type": "button",
+      "text": "Codex",
+      "aria_label": null,
+      "title": null,
+      "accept": null,
+      "box": {
+        "x": 770,
+        "y": 240,
+        "width": 107,
+        "height": 30
+      }
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "type": "button",
+      "text": "",
+      "aria_label": "操作菜单",
+      "title": null,
+      "accept": null,
+      "box": {
+        "x": 312,
+        "y": 342,
+        "width": 28,
+        "height": 24
+      }
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "type": "button",
+      "text": "自动审批",
+      "aria_label": "选择权限模式：自动审批",
+      "title": null,
+      "accept": null,
+      "box": {
+        "x": 348,
+        "y": 340,
+        "width": 96,
+        "height": 28
+      }
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "type": "button",
+      "text": "G GPT-5.6-Sol · 高",
+      "aria_label": "Select model. Current: GPT-5.6-Sol, 高 effort",
+      "title": null,
+      "accept": null,
+      "box": {
+        "x": 996,
+        "y": 340,
+        "width": 159,
+        "height": 28
+      }
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "type": "button",
+      "text": "",
+      "aria_label": "开始语音输入",
+      "title": null,
+      "accept": null,
+      "box": {
+        "x": 1163,
+        "y": 340,
+        "width": 28,
+        "height": 28
+      }
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "type": null,
+      "text": "",
+      "aria_label": "发送消息",
+      "title": null,
+      "accept": null,
+      "box": {
+        "x": 1199,
+        "y": 340,
+        "width": 28,
+        "height": 28
+      }
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "type": "button",
+      "text": "对话",
+      "aria_label": "对话",
+      "title": null,
+      "accept": null,
+      "box": {
+        "x": 1126,
+        "y": 391,
+        "width": 113,
+        "height": 42
+      }
+    },
+    {
+      "tag": "button",
+      "role": null,
+      "type": "button",
+      "text": "新建目标",
+      "aria_label": null,
+      "title": null,
+      "accept": null,
+      "box": {
+        "x": 321,
+        "y": 379,
+        "width": 342,
+        "height": 36
+      }
+    },
+    {
+      "tag": "button",
+      "role": "menuitemcheckbox",
+      "type": "button",
+      "text": "计划模式",
+      "aria_label": null,
+      "title": null,
+      "accept": null,
+      "box": {
+        "x": 321,
+        "y": 415,
+        "width": 342,
+        "height": 36
+      }
+    }
+  ]
+}

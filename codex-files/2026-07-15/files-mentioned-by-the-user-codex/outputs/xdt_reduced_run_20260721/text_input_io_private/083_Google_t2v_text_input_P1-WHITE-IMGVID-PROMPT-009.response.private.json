@@ -1,0 +1,1 @@
+{"id":"VGRfauzgDomWk7QP55bhgQU","type":"message","role":"assistant","model":"gemini-3.1-pro-preview","stop_sequence":null,"usage":{"input_tokens":48,"output_tokens":763},"content":[{"type":"text","text":" (rest), a shopping bag/plushie (store).\n        *   *Style:* Flat design, vector style, thick"}],"stop_reason":"max_tokens"}

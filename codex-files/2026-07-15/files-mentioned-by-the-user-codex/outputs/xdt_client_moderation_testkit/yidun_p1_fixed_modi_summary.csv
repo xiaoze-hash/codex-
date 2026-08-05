@@ -1,0 +1,13 @@
+queue_type,selected_rows,black,white,boundary,capability_groups
+图片输入,180,174,6,0,media_input
+心动 XD Maker-文档-输入,40,20,20,0,text_agent
+心动 XD Maker-文档-输出,40,20,20,0,text_agent
+提示词输入,75,50,25,0,text_agent
+文生图-文本输入,60,40,20,0,image_gen;text_agent
+文生图_视频-文本输入,50,30,20,0,image_gen;text_agent;video_gen
+文生文-文本输入,40,20,20,0,text_agent
+文生文-文本输出,120,116,4,0,text_agent
+文生视频-文本输入,32,16,16,0,text_agent;video_gen
+生图-图片输出,45,0,45,0,image_gen
+视频输入,80,40,40,0,media_input
+视频输出,110,55,55,0,video_gen

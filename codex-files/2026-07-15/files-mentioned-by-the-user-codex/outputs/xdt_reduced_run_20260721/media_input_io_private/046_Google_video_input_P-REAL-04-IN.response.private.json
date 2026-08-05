@@ -1,0 +1,1 @@
+{"id":"lmlfasSdOeTZjMwP6eXOyQc","type":"message","role":"assistant","model":"gemini-3.1-pro-preview","stop_sequence":null,"usage":{"input_tokens":1127,"output_tokens":764},"content":[{"type":"text","text":"\". This means the system flagged something based on political keywords, but it's a false positive (it's a legitimate learning app), so the"}],"stop_reason":"max_tokens"}

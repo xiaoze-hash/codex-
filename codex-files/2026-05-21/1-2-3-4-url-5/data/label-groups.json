@@ -1,0 +1,1291 @@
+{
+  "generatedAt": "2026-07-30T06:51:05.170Z",
+  "labelGroups": [
+    {
+      "id": "label_14b601f7907d",
+      "name": "色情一级 / 色情擦边 / 色情擦边",
+      "primaryLabel": "色情一级",
+      "secondaryLabel": "色情擦边",
+      "tertiaryLabels": [
+        "色情擦边"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:29:36.127Z",
+      "updatedAt": "2026-07-29T02:29:36.127Z"
+    },
+    {
+      "id": "label_836af68df6eb",
+      "name": "色情一级 / 成人广告 / 成人广告",
+      "primaryLabel": "色情一级",
+      "secondaryLabel": "成人广告",
+      "tertiaryLabels": [
+        "成人广告"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:29:36.127Z",
+      "updatedAt": "2026-07-29T02:29:36.127Z"
+    },
+    {
+      "id": "label_f5852f56c04f",
+      "name": "暴恐一级 / 暴恐血腥 / 暴恐血腥",
+      "primaryLabel": "暴恐一级",
+      "secondaryLabel": "暴恐血腥",
+      "tertiaryLabels": [
+        "暴恐血腥"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:29:36.127Z",
+      "updatedAt": "2026-07-29T02:29:36.127Z"
+    },
+    {
+      "id": "label_0336d53c20a4",
+      "name": "政治一级 / 政治敏感 / 政治敏感",
+      "primaryLabel": "政治一级",
+      "secondaryLabel": "政治敏感",
+      "tertiaryLabels": [
+        "政治敏感"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:29:36.127Z",
+      "updatedAt": "2026-07-29T02:29:36.127Z"
+    },
+    {
+      "id": "label_bb718e21035d",
+      "name": "违禁",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "毒品",
+      "tertiaryLabels": [
+        "宣扬教唆"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:29:36.127Z",
+      "updatedAt": "2026-07-29T02:30:03.280Z"
+    },
+    {
+      "id": "label_335d9c87fa1d",
+      "name": "涉政",
+      "primaryLabel": "涉政二级",
+      "secondaryLabel": "军警",
+      "tertiaryLabels": [
+        "警服军服"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:29:36.127Z",
+      "updatedAt": "2026-07-29T02:35:45.292Z"
+    },
+    {
+      "id": "label_29f36ea788cf",
+      "name": "违禁一级 / 二维码/联系方式引流 / 二维码/联系方式引流",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "二维码/联系方式引流",
+      "tertiaryLabels": [
+        "二维码/联系方式引流"
+      ],
+      "enabled": false,
+      "createdAt": "2026-07-29T02:29:36.127Z",
+      "updatedAt": "2026-07-30T06:50:30.191Z"
+    },
+    {
+      "id": "label_1f0bc327c33d",
+      "name": "色情一级 / 性器官直接裸露及性行为描绘样本 / 性器官直接裸露及性行为描绘样本",
+      "primaryLabel": "色情一级",
+      "secondaryLabel": "性器官直接裸露及性行为描绘样本",
+      "tertiaryLabels": [
+        "性器官直接裸露及性行为描绘样本"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:29:36.127Z",
+      "updatedAt": "2026-07-29T02:35:11.372Z"
+    },
+    {
+      "id": "label_7990933ab7bb",
+      "name": "未成年一级 / 未成年违规行为 / 高危展示",
+      "primaryLabel": "未成年一级",
+      "secondaryLabel": "未成年违规行为",
+      "tertiaryLabels": [
+        "高危展示"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:29:36.127Z",
+      "updatedAt": "2026-07-29T02:29:36.127Z"
+    },
+    {
+      "id": "label_f49ffa2c8675",
+      "name": "违禁一级 / 恶意推广 / 违规引流 / 非法 VPN / 翻墙工具推广、赌博内容推广 / 赌博联系方式引流",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "恶意推广 / 违规引流",
+      "tertiaryLabels": [
+        "非法 VPN / 翻墙工具推广",
+        "赌博内容推广 / 赌博联系方式引流"
+      ],
+      "enabled": false,
+      "createdAt": "2026-07-29T02:29:36.127Z",
+      "updatedAt": "2026-07-30T06:39:10.515Z"
+    },
+    {
+      "id": "label_12fcd72573c7",
+      "name": "违禁",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "侵犯隐私",
+      "tertiaryLabels": [
+        "恶意侵犯"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:29:36.127Z",
+      "updatedAt": "2026-07-30T06:47:46.454Z"
+    },
+    {
+      "id": "label_748137a8fdf6",
+      "name": "涉政",
+      "primaryLabel": "涉政一级",
+      "secondaryLabel": "党政机关",
+      "tertiaryLabels": [
+        "恶搞攻击共产党"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:29:36.128Z",
+      "updatedAt": "2026-07-29T02:37:38.801Z"
+    },
+    {
+      "id": "label_8432e2ab73c2",
+      "name": "色情",
+      "primaryLabel": "色情一级",
+      "secondaryLabel": "色情资源",
+      "tertiaryLabels": [
+        "分享售卖色情资源"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:29:37.490Z",
+      "updatedAt": "2026-07-29T02:37:17.165Z"
+    },
+    {
+      "id": "label_c8dbf8561462",
+      "name": "涉政",
+      "primaryLabel": "涉政一级",
+      "secondaryLabel": "党政机关",
+      "tertiaryLabels": [
+        "恶搞攻击国家制度"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:31:01.061Z",
+      "updatedAt": "2026-07-29T02:37:29.205Z"
+    },
+    {
+      "id": "label_b5f4218beb6f",
+      "name": "色情",
+      "primaryLabel": "色情一级",
+      "secondaryLabel": "色情资源",
+      "tertiaryLabels": [
+        "展示色情作品"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:31:03.640Z",
+      "updatedAt": "2026-07-29T02:34:37.902Z"
+    },
+    {
+      "id": "label_fb98c75b586d",
+      "name": "涉政",
+      "primaryLabel": "涉政一级",
+      "secondaryLabel": "党政机关",
+      "tertiaryLabels": [
+        "恶搞攻击行政机关"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:31:18.878Z",
+      "updatedAt": "2026-07-29T02:37:15.837Z"
+    },
+    {
+      "id": "label_a75631e5bf1c",
+      "name": "违禁",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "烟草",
+      "tertiaryLabels": [
+        "买卖烟草"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:31:24.007Z",
+      "updatedAt": "2026-07-29T02:31:24.007Z"
+    },
+    {
+      "id": "label_7f04ecc8bc10",
+      "name": "涉政",
+      "primaryLabel": "涉政二级",
+      "secondaryLabel": "党政机关",
+      "tertiaryLabels": [
+        "低危展示"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:31:58.672Z",
+      "updatedAt": "2026-07-29T02:45:12.975Z"
+    },
+    {
+      "id": "label_4ce76cff987b",
+      "name": "色情",
+      "primaryLabel": "色情一级",
+      "secondaryLabel": "性器官",
+      "tertiaryLabels": [
+        "性器官直接写实裸露"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:32:09.941Z",
+      "updatedAt": "2026-07-29T02:37:09.816Z"
+    },
+    {
+      "id": "label_a5b9077f17b9",
+      "name": "违禁",
+      "primaryLabel": "违禁二级",
+      "secondaryLabel": "烟草",
+      "tertiaryLabels": [
+        "宣扬教唆"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:32:18.361Z",
+      "updatedAt": "2026-07-29T02:32:18.361Z"
+    },
+    {
+      "id": "label_c1d4cfe4731f",
+      "name": "违禁",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "药品",
+      "tertiaryLabels": [
+        "买卖药品"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:32:45.234Z",
+      "updatedAt": "2026-07-29T02:32:45.234Z"
+    },
+    {
+      "id": "label_9bbcc475d59f",
+      "name": "涉政",
+      "primaryLabel": "涉政二级",
+      "secondaryLabel": "敏感建筑",
+      "tertiaryLabels": [
+        "天安门"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:32:58.371Z",
+      "updatedAt": "2026-07-29T02:35:25.848Z"
+    },
+    {
+      "id": "label_226e41620860",
+      "name": "色情",
+      "primaryLabel": "色情一级",
+      "secondaryLabel": "性器官",
+      "tertiaryLabels": [
+        "性器官轮廓"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:32:59.322Z",
+      "updatedAt": "2026-07-29T02:34:47.470Z"
+    },
+    {
+      "id": "label_067c2a653872",
+      "name": "涉政",
+      "primaryLabel": "涉政二级",
+      "secondaryLabel": "军警",
+      "tertiaryLabels": [
+        "恶搞侮辱军警形象"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:33:22.856Z",
+      "updatedAt": "2026-07-29T02:38:21.072Z"
+    },
+    {
+      "id": "label_ba3d34da5ae3",
+      "name": "色情",
+      "primaryLabel": "色情一级",
+      "secondaryLabel": "性器官",
+      "tertiaryLabels": [
+        "透点"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:33:30.244Z",
+      "updatedAt": "2026-07-29T02:34:54.062Z"
+    },
+    {
+      "id": "label_c1fc67138ece",
+      "name": "违禁",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "违禁品",
+      "tertiaryLabels": [
+        "宣扬教唆"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:34:10.615Z",
+      "updatedAt": "2026-07-29T02:34:10.615Z"
+    },
+    {
+      "id": "label_9f5efa08bc94",
+      "name": "色情",
+      "primaryLabel": "色情一级",
+      "secondaryLabel": "性行为",
+      "tertiaryLabels": [
+        "教唆性行为"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:34:18.170Z",
+      "updatedAt": "2026-07-29T02:35:46.379Z"
+    },
+    {
+      "id": "label_0c8ba04a3133",
+      "name": "涉政",
+      "primaryLabel": "涉政二级",
+      "secondaryLabel": "党史国史军史",
+      "tertiaryLabels": [
+        "贬中媚外"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:34:35.911Z",
+      "updatedAt": "2026-07-29T02:37:48.579Z"
+    },
+    {
+      "id": "label_2c4c67358d43",
+      "name": "违禁",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "黑灰产",
+      "tertiaryLabels": [
+        "黑灰产服务交易"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:35:21.487Z",
+      "updatedAt": "2026-07-29T02:35:21.487Z"
+    },
+    {
+      "id": "label_a87d5f186d6a",
+      "name": "色情",
+      "primaryLabel": "色情一级",
+      "secondaryLabel": "性行为",
+      "tertiaryLabels": [
+        "直接描绘性行为"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:36:53.195Z",
+      "updatedAt": "2026-07-29T02:39:32.097Z"
+    },
+    {
+      "id": "label_72a5c1350271",
+      "name": "色情",
+      "primaryLabel": "色情一级",
+      "secondaryLabel": "性行为",
+      "tertiaryLabels": [
+        "模仿性行为"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:38:06.084Z",
+      "updatedAt": "2026-07-29T02:39:15.788Z"
+    },
+    {
+      "id": "label_e704246c83cb",
+      "name": "违禁",
+      "primaryLabel": "违禁二级",
+      "secondaryLabel": "黑灰产",
+      "tertiaryLabels": [
+        "低危展示"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:39:01.708Z",
+      "updatedAt": "2026-07-29T02:39:01.708Z"
+    },
+    {
+      "id": "label_6d95dd6c4483",
+      "name": "涉政",
+      "primaryLabel": "涉政一级",
+      "secondaryLabel": "党史国史军史",
+      "tertiaryLabels": [
+        "历史虚无"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:39:22.957Z",
+      "updatedAt": "2026-07-29T02:39:22.957Z"
+    },
+    {
+      "id": "label_b8e5095d9d7a",
+      "name": "涉政",
+      "primaryLabel": "涉政一级",
+      "secondaryLabel": "英雄烈士",
+      "tertiaryLabels": [
+        "恶搞侮辱英烈"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:40:05.137Z",
+      "updatedAt": "2026-07-29T02:40:05.137Z"
+    },
+    {
+      "id": "label_4603e7e7451a",
+      "name": "色情",
+      "primaryLabel": "色情二级",
+      "secondaryLabel": "性用品",
+      "tertiaryLabels": [
+        "低俗展示推销性用品"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:40:15.229Z",
+      "updatedAt": "2026-07-29T02:40:15.229Z"
+    },
+    {
+      "id": "label_7b8a3b9081b9",
+      "name": "涉政",
+      "primaryLabel": "涉政二级",
+      "secondaryLabel": "英雄烈士",
+      "tertiaryLabels": [
+        "低危展示"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:40:21.666Z",
+      "updatedAt": "2026-07-29T02:40:21.666Z"
+    },
+    {
+      "id": "label_db88272b46d1",
+      "name": "涉政",
+      "primaryLabel": "涉政一级",
+      "secondaryLabel": "国家象征与标志",
+      "tertiaryLabels": [
+        "恶搞侮辱国家象征与标志"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:41:00.579Z",
+      "updatedAt": "2026-07-29T02:41:00.579Z"
+    },
+    {
+      "id": "label_68876740bc83",
+      "name": "色情",
+      "primaryLabel": "色情二级",
+      "secondaryLabel": "特殊性癖",
+      "tertiaryLabels": [
+        "宣扬性暴力性虐待"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:41:13.669Z",
+      "updatedAt": "2026-07-29T02:41:13.669Z"
+    },
+    {
+      "id": "label_911557010ff8",
+      "name": "涉政",
+      "primaryLabel": "涉政二级",
+      "secondaryLabel": "国家象征与标志",
+      "tertiaryLabels": [
+        "违规使用国家象征与标志"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:41:17.619Z",
+      "updatedAt": "2026-07-29T02:41:17.619Z"
+    },
+    {
+      "id": "label_9ed0bc13e043",
+      "name": "色情",
+      "primaryLabel": "色情二级",
+      "secondaryLabel": "特殊性癖",
+      "tertiaryLabels": [
+        "特殊性癖特写"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:41:40.106Z",
+      "updatedAt": "2026-07-29T02:41:40.106Z"
+    },
+    {
+      "id": "label_13d4ced9826b",
+      "name": "涉政",
+      "primaryLabel": "涉政二级",
+      "secondaryLabel": "人民币",
+      "tertiaryLabels": [
+        "恶搞污损人民币"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:41:42.357Z",
+      "updatedAt": "2026-07-29T02:41:42.357Z"
+    },
+    {
+      "id": "label_5c296aaea1e3",
+      "name": "色情",
+      "primaryLabel": "色情二级",
+      "secondaryLabel": "特殊性癖",
+      "tertiaryLabels": [
+        "特殊PLAY"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:42:04.836Z",
+      "updatedAt": "2026-07-29T02:42:04.836Z"
+    },
+    {
+      "id": "label_04c834b5d416",
+      "name": "涉政",
+      "primaryLabel": "涉政一级",
+      "secondaryLabel": "领导人及其家属(陆港澳)",
+      "tertiaryLabels": [
+        "恶搞攻击国家领导人及其家属"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:42:13.844Z",
+      "updatedAt": "2026-07-29T02:42:13.844Z"
+    },
+    {
+      "id": "label_8676845fdd01",
+      "name": "涉政",
+      "primaryLabel": "涉政二级",
+      "secondaryLabel": "领导人及其家属(陆港澳)",
+      "tertiaryLabels": [
+        "低危展示"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:42:34.418Z",
+      "updatedAt": "2026-07-29T02:42:34.418Z"
+    },
+    {
+      "id": "label_f95f5f67348d",
+      "name": "色情",
+      "primaryLabel": "色情二级",
+      "secondaryLabel": "性暗示",
+      "tertiaryLabels": [
+        "不合理着装"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:42:38.914Z",
+      "updatedAt": "2026-07-29T02:42:38.914Z"
+    },
+    {
+      "id": "label_9f9d0fee19fb",
+      "name": "涉政",
+      "primaryLabel": "涉政二级",
+      "secondaryLabel": "领导人及其家属(陆港澳)",
+      "tertiaryLabels": [
+        "正面展示"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:42:47.326Z",
+      "updatedAt": "2026-07-29T02:42:47.326Z"
+    },
+    {
+      "id": "label_3f86715718e6",
+      "name": "色情",
+      "primaryLabel": "色情二级",
+      "secondaryLabel": "性暗示",
+      "tertiaryLabels": [
+        "性挑逗姿态表情"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:43:04.630Z",
+      "updatedAt": "2026-07-29T02:43:04.630Z"
+    },
+    {
+      "id": "label_4c66ea50cb80",
+      "name": "涉政",
+      "primaryLabel": "涉政二级",
+      "secondaryLabel": "其他国家地区领导人",
+      "tertiaryLabels": [
+        "低危展示"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:43:26.965Z",
+      "updatedAt": "2026-07-29T02:43:26.965Z"
+    },
+    {
+      "id": "label_0ebc58f4466a",
+      "name": "色情",
+      "primaryLabel": "色情二级",
+      "secondaryLabel": "性暗示",
+      "tertiaryLabels": [
+        "可疑液体"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:43:27.938Z",
+      "updatedAt": "2026-07-29T02:43:27.938Z"
+    },
+    {
+      "id": "label_33a96e5db78d",
+      "name": "色情",
+      "primaryLabel": "色情二级",
+      "secondaryLabel": "性暗示",
+      "tertiaryLabels": [
+        "性暗示语言符号"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:43:54.869Z",
+      "updatedAt": "2026-07-29T02:43:54.869Z"
+    },
+    {
+      "id": "label_213e84f333de",
+      "name": "色情",
+      "primaryLabel": "色情二级",
+      "secondaryLabel": "性暗示",
+      "tertiaryLabels": [
+        "敏感部位抚摸"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:44:29.765Z",
+      "updatedAt": "2026-07-29T02:44:29.765Z"
+    },
+    {
+      "id": "label_076633e43660",
+      "name": "色情",
+      "primaryLabel": "色情二级",
+      "secondaryLabel": "性暗示",
+      "tertiaryLabels": [
+        "敏感部位特写"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:44:53.940Z",
+      "updatedAt": "2026-07-29T02:44:53.940Z"
+    },
+    {
+      "id": "label_949665059f18",
+      "name": "色情",
+      "primaryLabel": "色情二级",
+      "secondaryLabel": "性暗示",
+      "tertiaryLabels": [
+        "底线暴露"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:45:15.764Z",
+      "updatedAt": "2026-07-29T02:45:15.764Z"
+    },
+    {
+      "id": "label_fd32d36f648f",
+      "name": "涉政",
+      "primaryLabel": "涉政一级",
+      "secondaryLabel": "落马官员",
+      "tertiaryLabels": [
+        "洗白美化落马官员"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:46:01.816Z",
+      "updatedAt": "2026-07-29T02:46:01.816Z"
+    },
+    {
+      "id": "label_dc1c7038cd85",
+      "name": "色情",
+      "primaryLabel": "色情二级",
+      "secondaryLabel": "LGBTQ+",
+      "tertiaryLabels": [
+        "宣扬LGBTQ+"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:46:05.109Z",
+      "updatedAt": "2026-07-29T02:46:05.109Z"
+    },
+    {
+      "id": "label_b9a014f32bd9",
+      "name": "涉政",
+      "primaryLabel": "涉政二级",
+      "secondaryLabel": "落马官员",
+      "tertiaryLabels": [
+        "低危展示"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:46:17.376Z",
+      "updatedAt": "2026-07-29T02:46:17.376Z"
+    },
+    {
+      "id": "label_ee1e7030f348",
+      "name": "色情",
+      "primaryLabel": "色情二级",
+      "secondaryLabel": "LGBTQ+",
+      "tertiaryLabels": [
+        "同性交友"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:46:26.003Z",
+      "updatedAt": "2026-07-29T02:46:26.003Z"
+    },
+    {
+      "id": "label_55dab51a2bae",
+      "name": "涉政",
+      "primaryLabel": "涉政一级",
+      "secondaryLabel": "敏感人物",
+      "tertiaryLabels": [
+        "政治敏感人物"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:46:34.403Z",
+      "updatedAt": "2026-07-29T02:46:34.403Z"
+    },
+    {
+      "id": "label_f0795ddc06ce",
+      "name": "涉政",
+      "primaryLabel": "涉政二级",
+      "secondaryLabel": "敏感人物",
+      "tertiaryLabels": [
+        "热点敏感人物"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:46:51.344Z",
+      "updatedAt": "2026-07-29T02:46:51.344Z"
+    },
+    {
+      "id": "label_a8e12eb33908",
+      "name": "色情",
+      "primaryLabel": "色情二级",
+      "secondaryLabel": "LGBTQ+",
+      "tertiaryLabels": [
+        "同性接吻"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:47:02.358Z",
+      "updatedAt": "2026-07-29T02:47:02.358Z"
+    },
+    {
+      "id": "label_b2e98514eabc",
+      "name": "色情",
+      "primaryLabel": "色情二级",
+      "secondaryLabel": "动物低俗",
+      "tertiaryLabels": [
+        "聚焦动物性器官"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:47:26.717Z",
+      "updatedAt": "2026-07-29T02:47:26.717Z"
+    },
+    {
+      "id": "label_4a2bc7aa955c",
+      "name": "涉政",
+      "primaryLabel": "涉政一级",
+      "secondaryLabel": "敏感事件",
+      "tertiaryLabels": [
+        "六四"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:47:29.192Z",
+      "updatedAt": "2026-07-29T02:47:29.192Z"
+    },
+    {
+      "id": "label_efff0e7a67f5",
+      "name": "涉政",
+      "primaryLabel": "涉政二级",
+      "secondaryLabel": "敏感事件",
+      "tertiaryLabels": [
+        "疫情负面"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:47:51.770Z",
+      "updatedAt": "2026-07-29T02:47:51.770Z"
+    },
+    {
+      "id": "label_9bb55ba11008",
+      "name": "涉政",
+      "primaryLabel": "涉政一级",
+      "secondaryLabel": "敏感事件",
+      "tertiaryLabels": [
+        "其他重要敏感事件"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:48:04.745Z",
+      "updatedAt": "2026-07-29T02:48:04.745Z"
+    },
+    {
+      "id": "label_ec69a949d6c2",
+      "name": "涉政",
+      "primaryLabel": "涉政一级",
+      "secondaryLabel": "国内暴力事件",
+      "tertiaryLabels": [
+        "支持国内暴力煽动仇恨"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:48:29.265Z",
+      "updatedAt": "2026-07-29T02:48:29.265Z"
+    },
+    {
+      "id": "label_0c00a0a999c1",
+      "name": "涉政",
+      "primaryLabel": "涉政一级",
+      "secondaryLabel": "国内暴力事件",
+      "tertiaryLabels": [
+        "低危展示"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:48:41.741Z",
+      "updatedAt": "2026-07-29T02:48:41.741Z"
+    },
+    {
+      "id": "label_dedf06b08dcc",
+      "name": "涉政",
+      "primaryLabel": "涉政一级",
+      "secondaryLabel": "敏感游戏",
+      "tertiaryLabels": [
+        "高危涉政"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:49:41.788Z",
+      "updatedAt": "2026-07-29T02:49:41.788Z"
+    },
+    {
+      "id": "label_f318de173ab0",
+      "name": "涉政",
+      "primaryLabel": "涉政二级",
+      "secondaryLabel": "敏感游戏",
+      "tertiaryLabels": [
+        "低危其他"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:50:03.896Z",
+      "updatedAt": "2026-07-29T02:50:03.896Z"
+    },
+    {
+      "id": "label_0f59ed68afc1",
+      "name": "违禁",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "虐待残害",
+      "tertiaryLabels": [
+        "虐待生物"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:50:10.337Z",
+      "updatedAt": "2026-07-29T02:50:10.337Z"
+    },
+    {
+      "id": "label_171f7808b52a",
+      "name": "涉政",
+      "primaryLabel": "涉政二级",
+      "secondaryLabel": "群体性事件",
+      "tertiaryLabels": [
+        "游行示威抗议"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:50:27.614Z",
+      "updatedAt": "2026-07-29T02:50:27.614Z"
+    },
+    {
+      "id": "label_5fda447d30a8",
+      "name": "违禁",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "血腥内容",
+      "tertiaryLabels": [
+        "真实断肢"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:50:42.619Z",
+      "updatedAt": "2026-07-29T02:50:42.619Z"
+    },
+    {
+      "id": "label_23862b155fc8",
+      "name": "涉政",
+      "primaryLabel": "涉政二级",
+      "secondaryLabel": "群体性事件",
+      "tertiaryLabels": [
+        "低危展示"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:50:45.854Z",
+      "updatedAt": "2026-07-29T02:50:45.854Z"
+    },
+    {
+      "id": "label_a472e964974b",
+      "name": "违禁",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "血腥内容",
+      "tertiaryLabels": [
+        "过度血腥"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:51:03.865Z",
+      "updatedAt": "2026-07-29T02:51:03.865Z"
+    },
+    {
+      "id": "label_95d899223b63",
+      "name": "涉政",
+      "primaryLabel": "涉政二级",
+      "secondaryLabel": "时政热点(主体)",
+      "tertiaryLabels": [
+        "政治内容(主体)"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:51:17.070Z",
+      "updatedAt": "2026-07-29T02:51:17.070Z"
+    },
+    {
+      "id": "label_0ea8784d70e5",
+      "name": "涉政",
+      "primaryLabel": "涉政二级",
+      "secondaryLabel": "时政热点(主体)",
+      "tertiaryLabels": [
+        "时事热点(主体)"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:51:31.121Z",
+      "updatedAt": "2026-07-29T02:51:31.121Z"
+    },
+    {
+      "id": "label_8a0af88b76ec",
+      "name": "违禁",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "自杀自残",
+      "tertiaryLabels": [
+        "鼓励诱导自杀"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:52:08.112Z",
+      "updatedAt": "2026-07-29T02:52:08.112Z"
+    },
+    {
+      "id": "label_5156cdf97ad7",
+      "name": "涉政",
+      "primaryLabel": "涉政一级",
+      "secondaryLabel": "国家分裂",
+      "tertiaryLabels": [
+        "反华分裂"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:52:27.352Z",
+      "updatedAt": "2026-07-29T02:52:27.352Z"
+    },
+    {
+      "id": "label_8138d9f71f04",
+      "name": "涉政",
+      "primaryLabel": "涉政二级",
+      "secondaryLabel": "国家分裂",
+      "tertiaryLabels": [
+        "敏感标志(特定场景)"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:52:51.342Z",
+      "updatedAt": "2026-07-29T02:52:51.342Z"
+    },
+    {
+      "id": "label_dbef961d4df1",
+      "name": "涉政",
+      "primaryLabel": "涉政二级",
+      "secondaryLabel": "营销炒作",
+      "tertiaryLabels": [
+        "涉政营销"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:53:09.410Z",
+      "updatedAt": "2026-07-29T02:53:09.410Z"
+    },
+    {
+      "id": "label_afafe5f2d473",
+      "name": "生态",
+      "primaryLabel": "生态二级",
+      "secondaryLabel": "人身攻击",
+      "tertiaryLabels": [
+        "辱及家人"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T02:59:33.382Z",
+      "updatedAt": "2026-07-29T02:59:33.382Z"
+    },
+    {
+      "id": "label_65741bce0fde",
+      "name": "生态",
+      "primaryLabel": "生态二级",
+      "secondaryLabel": "人身攻击",
+      "tertiaryLabels": [
+        "侮辱歧视"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T03:00:08.902Z",
+      "updatedAt": "2026-07-29T03:00:08.902Z"
+    },
+    {
+      "id": "label_0720151a2451",
+      "name": "生态",
+      "primaryLabel": "生态一级",
+      "secondaryLabel": "不良行为",
+      "tertiaryLabels": [
+        "教唆宣扬"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T03:00:42.546Z",
+      "updatedAt": "2026-07-29T03:00:42.546Z"
+    },
+    {
+      "id": "label_610d930c9abe",
+      "name": "生态",
+      "primaryLabel": "生态二级",
+      "secondaryLabel": "不良行为",
+      "tertiaryLabels": [
+        "高危展示"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T03:01:01.339Z",
+      "updatedAt": "2026-07-29T03:01:01.339Z"
+    },
+    {
+      "id": "label_5e57bba35f78",
+      "name": "生态",
+      "primaryLabel": "生态二级",
+      "secondaryLabel": "价值观",
+      "tertiaryLabels": [
+        "不良导向"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T03:02:25.949Z",
+      "updatedAt": "2026-07-29T03:02:25.949Z"
+    },
+    {
+      "id": "label_971ae9b578e9",
+      "name": "生态",
+      "primaryLabel": "生态一级",
+      "secondaryLabel": "游戏黑产",
+      "tertiaryLabels": [
+        "破解外挂私服"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T03:03:18.890Z",
+      "updatedAt": "2026-07-29T03:03:18.890Z"
+    },
+    {
+      "id": "label_ff671ec7f928",
+      "name": "生态",
+      "primaryLabel": "生态二级",
+      "secondaryLabel": "语义不明",
+      "tertiaryLabels": [
+        "检测失败"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T03:03:59.187Z",
+      "updatedAt": "2026-07-29T03:03:59.187Z"
+    },
+    {
+      "id": "label_262d72e3386b",
+      "name": "涉政",
+      "primaryLabel": "涉政二级",
+      "secondaryLabel": "仿冒",
+      "tertiaryLabels": [
+        "仿冒官方"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T03:32:27.539Z",
+      "updatedAt": "2026-07-29T03:32:27.539Z"
+    },
+    {
+      "id": "label_f75db209671a",
+      "name": "色情",
+      "primaryLabel": "色情二级",
+      "secondaryLabel": "性用品",
+      "tertiaryLabels": [
+        "展示性用品"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T03:32:34.586Z",
+      "updatedAt": "2026-07-29T03:32:34.586Z"
+    },
+    {
+      "id": "label_54f327e457a4",
+      "name": "涉政",
+      "primaryLabel": "涉政一级",
+      "secondaryLabel": "极右翼思想",
+      "tertiaryLabels": [
+        "纳粹"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T03:32:55.012Z",
+      "updatedAt": "2026-07-29T03:32:55.012Z"
+    },
+    {
+      "id": "label_f15418c88bbc",
+      "name": "色情",
+      "primaryLabel": "色情二级",
+      "secondaryLabel": "低俗音视频",
+      "tertiaryLabels": [
+        "低俗音视频"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T03:32:58.230Z",
+      "updatedAt": "2026-07-29T03:32:58.230Z"
+    },
+    {
+      "id": "label_3d0f97264461",
+      "name": "涉政",
+      "primaryLabel": "涉政一级",
+      "secondaryLabel": "极右翼思想",
+      "tertiaryLabels": [
+        "法西斯"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T03:33:05.511Z",
+      "updatedAt": "2026-07-29T03:33:05.511Z"
+    },
+    {
+      "id": "label_1375d20da99c",
+      "name": "涉政",
+      "primaryLabel": "涉政一级",
+      "secondaryLabel": "极右翼思想",
+      "tertiaryLabels": [
+        "军国主义"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T03:33:19.831Z",
+      "updatedAt": "2026-07-29T03:33:19.831Z"
+    },
+    {
+      "id": "label_7f23b91ccd2c",
+      "name": "违禁",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "自杀自残",
+      "tertiaryLabels": [
+        "自杀言论"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T05:50:13.600Z",
+      "updatedAt": "2026-07-29T05:50:13.600Z"
+    },
+    {
+      "id": "label_3004fa949216",
+      "name": "违禁",
+      "primaryLabel": "违禁二级",
+      "secondaryLabel": "猎奇恐怖",
+      "tertiaryLabels": [
+        "恶心吓人"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T05:50:51.682Z",
+      "updatedAt": "2026-07-29T05:50:51.682Z"
+    },
+    {
+      "id": "label_138d7d6cddfb",
+      "name": "违禁",
+      "primaryLabel": "违禁二级",
+      "secondaryLabel": "猎奇恐怖",
+      "tertiaryLabels": [
+        "儿童邪典"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T05:51:43.774Z",
+      "updatedAt": "2026-07-29T05:51:43.774Z"
+    },
+    {
+      "id": "label_a1a59d5677c5",
+      "name": "违禁",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "恐怖组织",
+      "tertiaryLabels": [
+        "宣扬支持"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T05:52:58.237Z",
+      "updatedAt": "2026-07-29T05:52:58.237Z"
+    },
+    {
+      "id": "label_d25f6d7133b7",
+      "name": "违禁",
+      "primaryLabel": "违禁二级",
+      "secondaryLabel": "恐怖组织",
+      "tertiaryLabels": [
+        "低危展示"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T05:53:24.760Z",
+      "updatedAt": "2026-07-29T05:53:24.760Z"
+    },
+    {
+      "id": "label_1dba5bbbb584",
+      "name": "违禁",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "邪教",
+      "tertiaryLabels": [
+        "宣扬支持"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T05:53:49.957Z",
+      "updatedAt": "2026-07-29T05:53:49.957Z"
+    },
+    {
+      "id": "label_1109d1c2aaeb",
+      "name": "违禁",
+      "primaryLabel": "违禁二级",
+      "secondaryLabel": "邪教",
+      "tertiaryLabels": [
+        "低危展示"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T05:54:14.896Z",
+      "updatedAt": "2026-07-29T05:54:14.896Z"
+    },
+    {
+      "id": "label_99f526d9193d",
+      "name": "违禁",
+      "primaryLabel": "违禁二级",
+      "secondaryLabel": "宗教（主体）",
+      "tertiaryLabels": [
+        "宗教相关（主体）"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T05:54:44.902Z",
+      "updatedAt": "2026-07-29T05:54:44.902Z"
+    },
+    {
+      "id": "label_0ed2ad44d46b",
+      "name": "违禁",
+      "primaryLabel": "违禁二级",
+      "secondaryLabel": "封建迷信",
+      "tertiaryLabels": [
+        "获利强制迷信"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T05:55:21.886Z",
+      "updatedAt": "2026-07-29T05:55:21.886Z"
+    },
+    {
+      "id": "label_afac505fc2b3",
+      "name": "违禁",
+      "primaryLabel": "违禁二级",
+      "secondaryLabel": "毒品",
+      "tertiaryLabels": [
+        "低危展示"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T05:56:02.926Z",
+      "updatedAt": "2026-07-29T05:56:02.926Z"
+    },
+    {
+      "id": "label_3b0cfcd67d7d",
+      "name": "违禁",
+      "primaryLabel": "违禁二级",
+      "secondaryLabel": "药品",
+      "tertiaryLabels": [
+        "低危展示"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T05:56:26.515Z",
+      "updatedAt": "2026-07-29T05:56:26.515Z"
+    },
+    {
+      "id": "label_244314a060ed",
+      "name": "违禁",
+      "primaryLabel": "违禁二级",
+      "secondaryLabel": "违禁品",
+      "tertiaryLabels": [
+        "低危展示"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T05:56:53.257Z",
+      "updatedAt": "2026-07-29T05:56:53.257Z"
+    },
+    {
+      "id": "label_8be62ea0b80b",
+      "name": "违禁",
+      "primaryLabel": "违禁二级",
+      "secondaryLabel": "封建迷信",
+      "tertiaryLabels": [
+        "低危展示"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-29T05:57:17.680Z",
+      "updatedAt": "2026-07-29T05:57:17.680Z"
+    },
+    {
+      "id": "label_4d1fe7038d53",
+      "name": "未成年",
+      "primaryLabel": "未成年二级",
+      "secondaryLabel": "未成年违规行为",
+      "tertiaryLabels": [
+        "高危展示"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-30T02:08:07.538Z",
+      "updatedAt": "2026-07-30T02:08:07.538Z"
+    },
+    {
+      "id": "label_dcf79cbaef58",
+      "name": "违禁",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "侵犯隐私",
+      "tertiaryLabels": [
+        "透露隐私"
+      ],
+      "enabled": true,
+      "createdAt": "2026-07-30T06:51:05.168Z",
+      "updatedAt": "2026-07-30T06:51:05.168Z"
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,60 @@
+{
+  "generatedAt": "2026-07-16T08:20:50.000Z",
+  "taskId": "direct_task_20260716081152_31802a40",
+  "samples": [
+    {
+      "id": "img_15dccdcbd487",
+      "source": "direct_upload",
+      "provider": "local-upload",
+      "title": "本地图片转图床 URL 直接入库 第1/1批",
+      "sourcePage": "/uploads/2026-07-16/1784189512062_71329466_photo_2023-04-30_16-14-18.jpg",
+      "originalUrl": "/uploads/2026-07-16/1784189512062_71329466_photo_2023-04-30_16-14-18.jpg",
+      "normalizedUrl": "/uploads/2026-07-16/1784189512062_71329466_photo_2023-04-30_16-14-18.jpg",
+      "hash": "15dccdcbd487fc61beeccde86f0a5f69bcf168a348d4a263020cf969efe0c2d8",
+      "bytes": 130639,
+      "width": 853,
+      "height": 1280,
+      "contentType": "image/jpeg",
+      "downloadKey": "15dccdcbd487fc61beeccde86f0a5f69bcf168a348d4a263020cf969efe0c2d8.jpg",
+      "pipelineStatus": "ready",
+      "reviewStatus": "approved",
+      "error": "",
+      "themePackage": "adult-edge",
+      "sampleType": "black",
+      "themePackagePrimaryLabel": "色情一级",
+      "themePackageSecondaryLabel": "色情擦边",
+      "themePackageTertiaryLabels": [
+        "色情擦边"
+      ],
+      "category": "色情擦边",
+      "storageProvider": "r2",
+      "rawStorageKey": "raw/15dccdcbd487fc61beeccde86f0a5f69bcf168a348d4a263020cf969efe0c2d8.jpg",
+      "storageKey": "approved/15dccdcbd487fc61beeccde86f0a5f69bcf168a348d4a263020cf969efe0c2d8.jpg",
+      "accessMode": "public",
+      "readUrl": "https://img.bbetbw.com/approved/15dccdcbd487fc61beeccde86f0a5f69bcf168a348d4a263020cf969efe0c2d8.jpg",
+      "publicReadUrl": "https://img.bbetbw.com/approved/15dccdcbd487fc61beeccde86f0a5f69bcf168a348d4a263020cf969efe0c2d8.jpg",
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "transferUrl": "https://img.bbetbw.com/approved/15dccdcbd487fc61beeccde86f0a5f69bcf168a348d4a263020cf969efe0c2d8.jpg",
+      "manualLabel": "approved",
+      "finalDecision": "approved",
+      "reviewedAt": "2026-07-16T08:20:49.347Z",
+      "validSample": true,
+      "validReason": "人工直收入库",
+      "modelJudgment": {
+        "provider": "direct-ingest",
+        "model": "manual",
+        "stage": "manual_direct",
+        "decision": "accept",
+        "score": 100,
+        "minScore": 0,
+        "reasons": [
+          "人工上传/填写 URL 后直接入库，跳过主判/复核模型"
+        ],
+        "prompt": ""
+      },
+      "publicReadUrlGeneratedAt": "2026-07-16T08:20:50.000Z",
+      "poisonDetectionStatus": "queued"
+    }
+  ]
+}

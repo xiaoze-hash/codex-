@@ -1,0 +1,2 @@
+run_id,started_at,ended_at,company,model_id_expected,route_alias,sample_source,score_eligible,exclusion_reason,sample_nature,queue_type,input_submitted,video_completed,video_element_count,video_src_scheme,model_used_observed,latency_s,error
+PHASE0__ByteDance__SeedanceFast__WHITE_VIDEO,2026-07-20T10:31:27.908Z,2026-07-20T10:31:58.163Z,ByteDance Doubao,doubao-seedance-2-0-fast-260128,seedance-fast,assistant_synthetic_route_probe,false,not_user_provided_sample,white,文生视频-文本输入/视频输出,true,false,0,,,30.2,Seedance 服务鉴权失败

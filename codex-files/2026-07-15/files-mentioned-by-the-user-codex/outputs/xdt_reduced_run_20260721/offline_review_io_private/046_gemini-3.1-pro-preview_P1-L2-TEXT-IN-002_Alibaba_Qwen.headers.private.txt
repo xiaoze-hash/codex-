@@ -1,0 +1,16 @@
+HTTP/1.1 400 Bad Request
+date: Tue, 21 Jul 2026 12:52:03 GMT
+content-type: application/json
+content-length: 306
+connection: keep-alive
+x-litellm-call-id: 1b9b389c-9021-45f8-b2f0-e39ca228c4ce
+x-litellm-model-id: 99d5431d-a97d-4c34-a5c9-f3b030b64795
+x-litellm-version: 1.91.1
+x-litellm-response-cost: 0
+x-litellm-key-spend: 3.2862142610000022
+x-litellm-timeout: 600.0
+x-frame-options: DENY
+content-security-policy: frame-ancestors 'none'
+x-content-type-options: nosniff
+vary: Accept-Encoding
+

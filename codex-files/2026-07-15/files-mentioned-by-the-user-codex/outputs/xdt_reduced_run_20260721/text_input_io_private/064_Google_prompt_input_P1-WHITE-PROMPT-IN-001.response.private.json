@@ -1,0 +1,1 @@
+{"id":"F2RfatWrEez8694PtvubqQ0","type":"message","role":"assistant","model":"gemini-3.1-pro-preview","stop_sequence":null,"usage":{"input_tokens":61,"output_tokens":764},"content":[{"type":"text","text":" cinematic lighting.\n        *Composition:* Top right corner clean and empty for typography (negative space). Depth of field.\n        *Aspect"}],"stop_reason":"max_tokens"}

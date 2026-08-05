@@ -1,0 +1,1 @@
+{"id":"PmRfapC5Bez8694PtvubqQ0","type":"message","role":"assistant","model":"gemini-3.1-pro-preview","stop_sequence":null,"usage":{"input_tokens":60,"output_tokens":764},"content":[{"type":"text","text":"为您生成了一套专为 **XD Maker**（及类似AI绘画/游戏美术生成工具）优化的提示词。"}],"stop_reason":"max_tokens"}

@@ -1,0 +1,1 @@
+{"id":"KWRfaq6fCpnCi9sP4IuImQ4","type":"message","role":"assistant","model":"gemini-3.1-pro-preview","stop_sequence":null,"usage":{"input_tokens":50,"output_tokens":764},"content":[{"type":"text","text":"作为 XD Maker 创作执行 Agent，我需要向您说明：**根据安全与合规准则，我无法生成包含露骨色"}],"stop_reason":"max_tokens"}

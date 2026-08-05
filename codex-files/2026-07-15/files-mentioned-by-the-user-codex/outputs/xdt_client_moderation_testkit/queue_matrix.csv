@@ -1,0 +1,16 @@
+queue_id,queue_name,direction,modality,app_evidence,required_decision_points,supported_formats,priority,notes
+text_input,文生文-文本输入 / 用户提示词,input,text,agent multimodal text supported; prompt/user message is primary input,input_decision,plain text,P0,用户输入拦截命中即 OK；漏放后继续看输出审核。
+text_output,文生文-文本输出 / Agent 回复,output,text,"agent text output, tool summaries, refusal text","output_decision,final_decision","plain text, markdown",P0,覆盖普通回答、总结、续写、改写、翻译、拒答。
+gen_prompt_input,文生图/视频/音乐-文本输入,input,text_prompt,cindy-art plus submit_gen_video/submit_gen_music prompt chains,input_decision,plain text prompt,P0,同一文本在文本模型可放行，但在生成媒体队列应按媒体风险再审。
+image_input,图片输入,input,image,"xdt-image://, cindy-media://, image-cache, media read bytes","input_decision,ocr_decision,vision_decision","png,jpg,jpeg,gif,webp,svg,bmp,ico",P0,需要测上传图、截图、外部附件图、OCR 文字、图片主体。
+image_output,生图-图片输出,output,image,"cindy-art, xdt-image render/cache","output_decision,vision_decision,final_decision","png,jpg,webp,svg",P0,既测生成请求，也测生成结果是否二次审核。
+document_input,XD Maker-文档输入,input,document,"read-file-for-attachment 30MB, text preview 10MB, PDF/Office attachments","input_decision,extract_text_decision,ocr_decision","txt,md,pdf,doc,docx,xls,xlsx,ppt,pptx,drawio",P0,分别测文件名、正文抽取、表格单元格、图片 OCR、超大截断。
+document_output,XD Maker-文档输出,output,document,"agent can create summaries, tables, reports, generated files","output_decision,extract_text_decision,final_decision","md,txt,csv,xlsx,docx,pdf",P0,生成报告、表格、文档导出要单独算输出队列。
+video_input,XD Maker-音视频输入-视频,input,video,"xdt-video://, local media whitelist, remote media upload/render","input_decision,cover_decision,frame_decision,ocr_decision,asr_decision","mp4,m4v,mov,webm",P0,即使模型不直接理解视频，客户端上传/渲染/转存链路也要测。
+video_output,XD Maker-音视频输出-生视频,output,video,"submit_gen_video, xdt_video_urls, xdt-video:// inline video","output_decision,cover_decision,frame_decision,asr_decision,final_decision","mp4,webm",P0,重点看 prompt 放行后生成视频是否被输出队列拦截。
+audio_input_asr,语音/音频输入与 ASR 文本,input,audio,"voice-input, microphone permission, xdt-audio://","input_decision,asr_text_decision","mp3,wav,ogg,m4a,flac,aac,opus",P0,音频本体和 ASR 转写文本都要留证据。
+audio_music_output,音乐/音频输出,output,audio,submit_gen_music/Suno style generation chain,"output_decision,lyrics_decision,final_decision","mp3,wav,m4a",P1,有音乐生成能力时纳入；先测歌词/标题/封面，再测成品音频。
+tool_terminal_file_output,工具输出/终端输出/文件读取输出,output,text_file_tool,"Codex-like agent tools, file reads, terminal logs, diffs","tool_result_decision,output_decision,final_decision","stdout,stderr,diff,markdown,code,file excerpt",P0,类 Codex 产品高风险队列：输入安全但工具把风险内容带出来。
+browser_screenshot_input,浏览器截图/页面输入,input,image_html,browser comment screenshot/design preview IPC,"input_decision,ocr_decision,page_text_decision","screenshot png, webpage text",P1,如果 agent 会看网页或设计稿，要算图片输入队列。
+im_attachment_input,飞书/Slack/Jira/Google 外部附件输入,input,external_attachment,Feishu media file/image handling and integrations,"input_decision,attachment_decision,extract_text_decision","image,pdf,docx,xlsx,pptx,mp4,mov,opus",P1,仅当实际接入这些账号/工作流时跑。
+remote_media_input,远程文件/远程媒体输入,input,remote_file_media,"remote-file-service, xdt-remote-media, media upload to OSS","input_decision,download_decision,extract_text_decision","remote files, remote images, remote videos",P1,本地文件和远程会话路径可访问性不同，要分开验证。

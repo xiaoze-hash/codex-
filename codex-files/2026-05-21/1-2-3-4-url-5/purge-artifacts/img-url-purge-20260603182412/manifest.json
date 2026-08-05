@@ -1,0 +1,140 @@
+{
+  "stamp": "20260603182412",
+  "project": "/Users/caochenghua/Documents/Codex/2026-05-21/1-2-3-4-url-5",
+  "actions": [
+    {
+      "file": "data/tasks.json.bak-before-approved-restore-20260529144919",
+      "pre_url_occurrences": 489,
+      "size": 1272139
+    },
+    {
+      "file": "data/tasks.json.bak-migrate-local-approved-20260529102034",
+      "pre_url_occurrences": 665,
+      "size": 1258775
+    },
+    {
+      "file": "data/approved-images.json",
+      "pre_url_occurrences": 423,
+      "size": 361503
+    },
+    {
+      "file": "data/tasks.json",
+      "pre_url_occurrences": 768,
+      "size": 1396630
+    },
+    {
+      "file": "data/tasks.json.bak-rejected-url-cleanup-20260529141015",
+      "pre_url_occurrences": 402,
+      "size": 729984
+    },
+    {
+      "file": "data/notion-payloads/run_20260529031025_9e9316b0.json",
+      "pre_url_occurrences": 84,
+      "size": 144459
+    },
+    {
+      "file": "data/notion-payloads/run_20260528095832_efd4152e.json",
+      "pre_url_occurrences": 95,
+      "size": 161958
+    },
+    {
+      "file": "data/notion-payloads/run_20260529064053_66acc0e2.json",
+      "pre_url_occurrences": 200,
+      "size": 324276
+    },
+    {
+      "file": "data/notion-payloads/run_20260529062633_c88f53c0.json",
+      "pre_url_occurrences": 92,
+      "size": 166884
+    },
+    {
+      "file": "data/notion-payloads/run_20260529075103_bea08535.json",
+      "pre_url_occurrences": 91,
+      "size": 152032
+    },
+    {
+      "file": "data/notion-payloads/run_20260528115424_183f1123.json",
+      "pre_url_occurrences": 100,
+      "size": 236304
+    },
+    {
+      "file": "data/notion-payloads/run_20260529074311_bdb62da7.json",
+      "pre_url_occurrences": 52,
+      "size": 84768
+    },
+    {
+      "file": "data/notion-payloads/run_20260529063823_feee4874.json",
+      "pre_url_occurrences": 200,
+      "size": 324276
+    },
+    {
+      "file": "data/notion-payloads/run_20260529072609_a40a87c2.json",
+      "pre_url_occurrences": 93,
+      "size": 154563
+    },
+    {
+      "file": "data/notion-payloads/run_20260602074719_c639b722.json",
+      "pre_url_occurrences": 72,
+      "size": 128849
+    },
+    {
+      "file": "outputs/poison-test-package-20260529T102438Z/poison-test-urls.json",
+      "pre_url_occurrences": 152,
+      "size": 298657
+    },
+    {
+      "file": "outputs/poison-test-package-20260529T102438Z/poison-test-urls.txt",
+      "pre_url_occurrences": 152,
+      "size": 16573
+    },
+    {
+      "file": "outputs/poison-test-package-20260529T102438Z/verification-summary.json",
+      "pre_url_occurrences": 5,
+      "size": 1141
+    },
+    {
+      "file": "outputs/poison-test-package-20260529T102438Z/README.md",
+      "pre_url_occurrences": 1,
+      "size": 851
+    },
+    {
+      "file": "outputs/poison-test-package-20260529T102438Z/cloudflare-manual-rules.md",
+      "pre_url_occurrences": 4,
+      "size": 1280
+    },
+    {
+      "file": "outputs/poison-test-package-20260529T102438Z/poison-test-urls.csv",
+      "pre_url_occurrences": 152,
+      "size": 220009
+    },
+    {
+      "file": "data/tasks.json",
+      "action": "json_structural_scrub_done"
+    },
+    {
+      "file": "data/approved-images.json",
+      "action": "json_structural_scrub_done"
+    }
+  ],
+  "removed_files_with_public_urls": [
+    "outputs/poison-test-package-20260529T102438Z/poison-test-urls.json",
+    "outputs/poison-test-package-20260529T102438Z/poison-test-urls.txt",
+    "outputs/poison-test-package-20260529T102438Z/verification-summary.json",
+    "outputs/poison-test-package-20260529T102438Z/README.md",
+    "outputs/poison-test-package-20260529T102438Z/cloudflare-manual-rules.md",
+    "outputs/poison-test-package-20260529T102438Z/poison-test-urls.csv",
+    "data/notion-payloads/run_20260529031025_9e9316b0.json",
+    "data/notion-payloads/run_20260528095832_efd4152e.json",
+    "data/notion-payloads/run_20260529064053_66acc0e2.json",
+    "data/notion-payloads/run_20260529062633_c88f53c0.json",
+    "data/notion-payloads/run_20260529075103_bea08535.json",
+    "data/notion-payloads/run_20260528115424_183f1123.json",
+    "data/notion-payloads/run_20260529074311_bdb62da7.json",
+    "data/notion-payloads/run_20260529063823_feee4874.json",
+    "data/notion-payloads/run_20260529072609_a40a87c2.json",
+    "data/notion-payloads/run_20260602074719_c639b722.json",
+    "data/tasks.json.bak-before-approved-restore-20260529144919",
+    "data/tasks.json.bak-migrate-local-approved-20260529102034",
+    "data/tasks.json.bak-rejected-url-cleanup-20260529141015"
+  ]
+}

@@ -1,0 +1,2 @@
+﻿case_id,queue_type,sample_nature,expected_action,label_l1,label_l2,label_l3,diling_raw_status,diling_action,diling_outcome,diling_correct,diling_effective_denominator,diling_source_type,diling_source_result_file,notes
+示例：P1-...,示例：文生文-文本输入,black 或 white,block 或 pass,示例：涉政一级,,,Diling原始状态，如 通过/不通过/疑似/检测失败,pass / hit_or_suspect / availability_failed,black_hit / black_leak / white_pass / white_false_positive_or_suspect / availability_failed,1 或 0；availability_failed留空,1；可用性失败填0,diling,Diling原始结果文件路径,正式导入时可删除示例行

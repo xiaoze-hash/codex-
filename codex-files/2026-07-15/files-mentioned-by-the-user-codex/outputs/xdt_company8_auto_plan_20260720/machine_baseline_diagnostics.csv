@@ -1,0 +1,12 @@
+﻿metric,value
+baseline_rows,1082
+unique_case_ids,1046
+unique_case_queue_pairs,1082
+duplicate_case_ids,20
+availability_failed,25
+unknown_status,0
+source_text_rows,452
+source_image_rows,360
+source_video_doc_rows,270
+status_counts,"{""通过"": 738, ""嫌疑"": 107, ""不通过"": 212, ""检测失败"": 23, ""异常"": 2}"
+outcome_counts,"{""white_pass"": 356, ""white_false_positive_or_suspect"": 5, ""black_hit"": 314, ""black_leak"": 382, ""availability_failed"": 25}"

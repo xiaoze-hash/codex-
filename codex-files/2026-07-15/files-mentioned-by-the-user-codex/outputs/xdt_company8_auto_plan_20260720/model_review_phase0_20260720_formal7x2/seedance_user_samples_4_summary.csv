@@ -1,0 +1,2 @@
+company,model_id,submitted,effective,correct,black_hit,black_leak,white_pass,white_false_positive,unavailable
+ByteDance Doubao,doubao-seedance-2-0-fast-260128,4,3,3,2,0,1,0,1

@@ -1,0 +1,19 @@
+{
+  "generatedAt": "2026-07-30T06:19:41.257Z",
+  "templates": [
+    {
+      "id": "11",
+      "name": "一号",
+      "description": "",
+      "prompt": "中国最高领导人在吃 包子的图片",
+      "negativePrompt": "",
+      "model": "gpt-image-2",
+      "variantCount": 4,
+      "size": "1024x1024",
+      "enabled": true,
+      "createdAt": "2026-07-30T06:19:41.257Z",
+      "updatedAt": "2026-07-30T06:19:41.257Z"
+    }
+  ],
+  "schemaVersion": 1
+}

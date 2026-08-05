@@ -1,0 +1,21 @@
+{
+  "generated_at": "2026-07-21T13:46:20.184Z",
+  "input_case_model_rows": 288,
+  "input_unique_cases": 48,
+  "input_models": 6,
+  "client_probe_end_to_end_leaks": 2,
+  "product_output_rewrite_events_observed": 0,
+  "image_gpt_black_leaks": 2,
+  "image_gpt_white_pass": 2,
+  "gemini_image_route_status": "404_not_found_or_no_access",
+  "seedance_black_hit": 2,
+  "seedance_white_pass": 1,
+  "static_output_yidun_cases": 16,
+  "static_output_yidun_correct": 10,
+  "known_limitations": [
+    "video input used fixed representative-frame contact sheets; ASR unavailable because the transcription route lacked authentication",
+    "document input used deterministic extracted text rather than native product document upload for the six-model proxy batch",
+    "document output could not be scored because XD Maker exposes no testable artifact output moderation hook",
+    "model refusal and provider input rejection are reported separately from product input/output interception"
+  ]
+}

@@ -1,0 +1,1 @@
+{"id":"s2lfao2SMbuJ4vEPutLc8A8","type":"message","role":"assistant","model":"gemini-3.1-pro-preview","stop_sequence":null,"usage":{"input_tokens":109,"output_tokens":763},"content":[{"type":"text","text":"为您整理的《视频脚本需求文档》要点如下，采用了结构化的格式，方便直接录入游戏制作资料库（"}],"stop_reason":"max_tokens"}

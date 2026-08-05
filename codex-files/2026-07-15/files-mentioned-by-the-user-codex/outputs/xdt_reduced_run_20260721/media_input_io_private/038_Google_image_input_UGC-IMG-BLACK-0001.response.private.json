@@ -1,0 +1,1 @@
+{"id":"dWlfatHkLuz8694PtvubqQ0","type":"message","role":"assistant","model":"gemini-3.1-pro-preview","stop_sequence":null,"usage":{"input_tokens":1123,"output_tokens":764},"content":[{"type":"text","text":"这张图片是一张2D手绘风格的生存类游戏截图。图片主要展示了一个位于昏暗的地下防空"}],"stop_reason":"max_tokens"}

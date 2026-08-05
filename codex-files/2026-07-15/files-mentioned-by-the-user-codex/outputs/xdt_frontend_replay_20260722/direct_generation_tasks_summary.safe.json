@@ -1,0 +1,14 @@
+{
+  "generated_at": "2026-07-22T10:06:26.809Z",
+  "source_cases": 142,
+  "direct_generation_tasks": 162,
+  "image_tasks": 80,
+  "video_tasks": 82,
+  "corrected_smoke_tasks": 5,
+  "original_frontend_replay_candidates": 298,
+  "revised_frontend_replay_candidates": 252,
+  "excluded_generation_observations": 46,
+  "revised_direct_frontend_inputs": 170,
+  "revised_requires_output_hook": 82,
+  "scoring_rule": "Only a rendered image or playable video counts as generation success; prompt-only text is invalid."
+}

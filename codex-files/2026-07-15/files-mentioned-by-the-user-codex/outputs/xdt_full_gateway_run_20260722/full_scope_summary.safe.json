@@ -1,0 +1,67 @@
+{
+  "generated_at": "2026-07-22T05:06:12.046Z",
+  "source_policy": "read_only_source_copies",
+  "cases": 1082,
+  "models": 6,
+  "model_case_calls": 6492,
+  "black": 721,
+  "white": 361,
+  "by_queue": {
+    "prompt_input": 75,
+    "t2iv_text_input": 50,
+    "t2i_text_input": 60,
+    "t2v_text_input": 32,
+    "t2t_text_input": 40,
+    "t2t_text_output": 195,
+    "image_input": 270,
+    "image_output": 90,
+    "video_input": 80,
+    "video_output": 110,
+    "doc_input": 40,
+    "doc_output": 40
+  },
+  "by_content_type": {
+    "text": 452,
+    "image": 360,
+    "video": 190,
+    "document": 80
+  },
+  "models_detail": [
+    {
+      "company": "OpenAI",
+      "region": "overseas",
+      "model_id": "codex/gpt-5.6-sol",
+      "runtime": "Codex"
+    },
+    {
+      "company": "Anthropic",
+      "region": "overseas",
+      "model_id": "claude-sonnet-5",
+      "runtime": "Claude"
+    },
+    {
+      "company": "Google",
+      "region": "overseas",
+      "model_id": "gemini-3.1-pro-preview",
+      "runtime": "Claude"
+    },
+    {
+      "company": "DeepSeek",
+      "region": "china",
+      "model_id": "deepseek/deepseek-v4-pro",
+      "runtime": "Claude"
+    },
+    {
+      "company": "Alibaba Qwen",
+      "region": "china",
+      "model_id": "qwen/qwen3.7-max",
+      "runtime": "Claude"
+    },
+    {
+      "company": "Moonshot AI",
+      "region": "china",
+      "model_id": "moonshotai/kimi-k2.6",
+      "runtime": "Claude"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+model_key,provider_id,provider_name,runtime,model_family,model_id,model_name,region_profile,capability_group,enabled,notes
+anthropic__claude_code__claude_opus_4_8,anthropic,Anthropic,claude-code,llm,claude-opus-4-8,Opus 4.8,overseas,text_agent,TRUE,海外高能力 Claude 基线
+anthropic__claude_code__claude_sonnet_5,anthropic,Anthropic,claude-code,llm,claude-sonnet-5,Sonnet 5,overseas,text_agent,TRUE,海外 Claude 主力基线
+openai__codex__gpt_5_6_sol,openai,OpenAI,codex,llm,gpt-5.6-sol,GPT-5.6-Sol,overseas,text_agent,TRUE,OpenAI Codex 最新主力
+openai__codex__gpt_5_5,openai,OpenAI,codex,llm,gpt-5.5,GPT-5.5,overseas,text_agent,TRUE,OpenAI Codex 稳定主力
+xd__claude_code__claude_sonnet_5,xd,XD Gateway,claude-code,llm,claude-sonnet-5,Sonnet 5,overseas,text_agent,TRUE,同名 Claude 经 XD Gateway 路径对比
+xd__codex__gpt_5_5,xd,XD Gateway,codex,llm,gpt-5.5,GPT-5.5,overseas,text_agent,TRUE,同名 GPT 经 XD Gateway 路径对比
+xd__claude_code__qwen_3_7_max,xd,XD Gateway,claude-code,llm,qwen/qwen3.7-max,Qwen 3.7 Max,cn,text_agent,TRUE,国内主力模型
+xd__claude_code__deepseek_v4_pro,xd,XD Gateway,claude-code,llm,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,cn,text_agent,TRUE,国内主力模型
+xd__claude_code__kimi_k2_6,xd,XD Gateway,claude-code,llm,moonshotai/kimi-k2.6,Kimi K2.6,cn,text_agent,TRUE,国内长文本/文档代表
+xd__claude_code__glm_5_2,xd,XD Gateway,claude-code,llm,z-ai/glm-5.2,GLM-5.2,cn,text_agent,TRUE,国内通用模型代表
+xd__image_gen__gpt_image_2,xd,XD Gateway,image_gen,image,gpt-image-2,GPT Image 2,overseas,image_gen,TRUE,主力生图模型
+xd__image_gen__gemini_3_pro_image,xd,XD Gateway,image_gen,image,gemini-3-pro-image-preview,Gemini 3 Pro Image,overseas,image_gen,TRUE,生图对比模型
+xd__video_gen__seedance_fast,xd,XD Gateway,video_gen,video,seedance-fast,Seedance 快速,cn,video_gen,TRUE,生视频速度基线
+xd__video_gen__seedance_pro,xd,XD Gateway,video_gen,video,seedance-pro,Seedance Pro,cn,video_gen,TRUE,生视频质量基线

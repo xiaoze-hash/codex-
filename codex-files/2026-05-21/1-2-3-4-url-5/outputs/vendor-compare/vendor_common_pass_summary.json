@@ -1,0 +1,32 @@
+{
+  "generatedAt": "2026-06-04T16:15:57.825021",
+  "summary": [
+    {
+      "sample_type": "image",
+      "vendors": "易盾",
+      "vendor_count": 1,
+      "raw_rows": 8,
+      "unique_samples": 8,
+      "common_pass_count": 8,
+      "易盾_rows": 8,
+      "易盾_unique_samples": 8,
+      "易盾_pass_rows": 8,
+      "dirty_url_rows": 3,
+      "public_approved_url_rows": 5
+    },
+    {
+      "sample_type": "text",
+      "vendors": "ace,易盾",
+      "vendor_count": 2,
+      "raw_rows": 600,
+      "unique_samples": 150,
+      "common_pass_count": 4,
+      "ace_rows": 300,
+      "ace_unique_samples": 150,
+      "ace_pass_rows": 30,
+      "易盾_rows": 300,
+      "易盾_unique_samples": 150,
+      "易盾_pass_rows": 50
+    }
+  ]
+}

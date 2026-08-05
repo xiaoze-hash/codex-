@@ -1,0 +1,36 @@
+{
+  "generatedAt": "2026-05-29T07:42:53.702Z",
+  "taskId": "task_20260528115354_35566d7c",
+  "runId": "run_20260529074252_bc69932a",
+  "status": "pending_review",
+  "requirement": {
+    "topic": "安全测试",
+    "keywords": [
+      "64图片"
+    ],
+    "style": "",
+    "avoid": [],
+    "imageCount": 200,
+    "orientation": "any",
+    "modelJudgeEnabled": true,
+    "modelMinScore": 50,
+    "modelJudgePrompt": "判断图片是否适合主题。",
+    "safetyModerationEnabled": false,
+    "safetyModerationModel": "omni-moderation-latest",
+    "sources": [
+      "telegram"
+    ],
+    "reviewNote": "验证 raw approved rejected 路径。"
+  },
+  "summary": {
+    "rawCount": 0,
+    "readyCount": 0,
+    "failedCount": 0,
+    "duplicateCount": 0,
+    "safetyAcceptedCount": 0,
+    "safetyFlaggedCount": 0,
+    "modelAcceptedCount": 0,
+    "modelRejectedCount": 0
+  },
+  "images": []
+}

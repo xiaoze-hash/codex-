@@ -1,0 +1,72 @@
+{
+  "IO人审": {
+    "workbook": "outputs/real_dry_run_2026W30_v1/xlsx/IO人审_成绩明细_2026W30_v1.xlsx",
+    "rendered_previews": [
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/real_audit/previews/2026W30_v1/IO人审_团队汇总.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/real_audit/previews/2026W30_v1/IO人审_人员成绩.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/real_audit/previews/2026W30_v1/IO人审_队列成绩.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/real_audit/previews/2026W30_v1/IO人审_黑白样本分项.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/real_audit/previews/2026W30_v1/IO人审_错题分布.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/real_audit/previews/2026W30_v1/IO人审_集中错题.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/real_audit/previews/2026W30_v1/IO人审_错题明细.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/real_audit/previews/2026W30_v1/IO人审_指标口径说明.png"
+    ],
+    "formula_error_scan": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}"
+  },
+  "存量人审": {
+    "workbook": "outputs/real_dry_run_2026W30_v1/xlsx/存量人审_成绩明细_2026W30_v1.xlsx",
+    "rendered_previews": [
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/real_audit/previews/2026W30_v1/存量人审_团队汇总.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/real_audit/previews/2026W30_v1/存量人审_人员成绩.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/real_audit/previews/2026W30_v1/存量人审_队列成绩.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/real_audit/previews/2026W30_v1/存量人审_黑白样本分项.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/real_audit/previews/2026W30_v1/存量人审_错题分布.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/real_audit/previews/2026W30_v1/存量人审_集中错题.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/real_audit/previews/2026W30_v1/存量人审_错题明细.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/real_audit/previews/2026W30_v1/存量人审_指标口径说明.png"
+    ],
+    "formula_error_scan": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}"
+  },
+  "小镇人审": {
+    "workbook": "outputs/real_dry_run_2026W30_v1/xlsx/小镇人审_成绩明细_2026W30_v1.xlsx",
+    "rendered_previews": [
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/real_audit/previews/2026W30_v1/小镇人审_团队汇总.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/real_audit/previews/2026W30_v1/小镇人审_人员成绩.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/real_audit/previews/2026W30_v1/小镇人审_队列成绩.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/real_audit/previews/2026W30_v1/小镇人审_黑白样本分项.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/real_audit/previews/2026W30_v1/小镇人审_错题分布.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/real_audit/previews/2026W30_v1/小镇人审_集中错题.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/real_audit/previews/2026W30_v1/小镇人审_错题明细.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/real_audit/previews/2026W30_v1/小镇人审_指标口径说明.png"
+    ],
+    "formula_error_scan": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}"
+  },
+  "易盾人审": {
+    "workbook": "outputs/real_dry_run_2026W30_v1/xlsx/易盾人审_成绩明细_2026W30_v1.xlsx",
+    "rendered_previews": [
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/real_audit/previews/2026W30_v1/易盾人审_团队汇总.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/real_audit/previews/2026W30_v1/易盾人审_人员成绩.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/real_audit/previews/2026W30_v1/易盾人审_队列成绩.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/real_audit/previews/2026W30_v1/易盾人审_黑白样本分项.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/real_audit/previews/2026W30_v1/易盾人审_错题分布.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/real_audit/previews/2026W30_v1/易盾人审_集中错题.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/real_audit/previews/2026W30_v1/易盾人审_错题明细.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/real_audit/previews/2026W30_v1/易盾人审_指标口径说明.png"
+    ],
+    "formula_error_scan": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}"
+  },
+  "海外小镇人审": {
+    "workbook": "outputs/real_dry_run_2026W30_v1/xlsx/海外小镇人审_成绩明细_2026W30_v1.xlsx",
+    "rendered_previews": [
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/real_audit/previews/2026W30_v1/海外小镇人审_团队汇总.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/real_audit/previews/2026W30_v1/海外小镇人审_人员成绩.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/real_audit/previews/2026W30_v1/海外小镇人审_队列成绩.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/real_audit/previews/2026W30_v1/海外小镇人审_黑白样本分项.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/real_audit/previews/2026W30_v1/海外小镇人审_错题分布.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/real_audit/previews/2026W30_v1/海外小镇人审_集中错题.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/real_audit/previews/2026W30_v1/海外小镇人审_错题明细.png",
+      "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/work/real_audit/previews/2026W30_v1/海外小镇人审_指标口径说明.png"
+    ],
+    "formula_error_scan": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}"
+  }
+}

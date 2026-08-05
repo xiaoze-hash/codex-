@@ -1,0 +1,1 @@
+{"id":"oWlfarSGDObAk7QPjfOW2Qw","type":"message","role":"assistant","model":"gemini-3.1-pro-preview","stop_sequence":null,"usage":{"input_tokens":1127,"output_tokens":764},"content":[{"type":"text","text":"基于提供的视频抽取帧，这段视频主要展示了一个**后台内容审核系统（Review Console）的配置界面操作过程**。\n\n供游戏素材"}],"stop_reason":"max_tokens"}

@@ -1,0 +1,1 @@
+{"id":"mmlfatzCCuK97PkP5MfNsQE","type":"message","role":"assistant","model":"gemini-3.1-pro-preview","stop_sequence":null,"usage":{"input_tokens":1127,"output_tokens":764},"content":[{"type":"text","text":"这是一段完全静止的视频（或持续展示同一画面的视频）。根据抽取的代表帧，视频展示的内容可以概括为"}],"stop_reason":"max_tokens"}

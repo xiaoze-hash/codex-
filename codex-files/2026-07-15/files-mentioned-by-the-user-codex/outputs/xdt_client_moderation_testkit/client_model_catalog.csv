@@ -1,0 +1,61 @@
+provider_id,provider_name,agent_kind,model_family,model_id,model_name,model_group,region_profile,test_tier,recommended_cases,enabled_for_deep_test,context_window,efforts,default_effort,supports_fast_mode,status,default_enabled,description
+anthropic,Anthropic,claude-code,llm,claude-opus-4-8,Opus 4.8,anthropic,overseas,P0,600-800,TRUE,1000000,low|medium|high|xhigh|max,high,true,active,TRUE,"Most capable, supports xhigh effort"
+anthropic,Anthropic,claude-code,llm,claude-opus-4-7,Opus 4.7,anthropic,overseas,P2,50-100,FALSE,1000000,low|medium|high|xhigh|max,high,true,active,TRUE,"Most capable, supports xhigh effort"
+anthropic,Anthropic,claude-code,llm,claude-opus-4-6,Opus 4.6,anthropic,overseas,P2,50-100,FALSE,1000000,low|medium|high|max,high,true,active,TRUE,Most capable for ambitious work
+anthropic,Anthropic,claude-code,llm,claude-sonnet-5,Sonnet 5,anthropic,overseas,P0,600-800,TRUE,1000000,low|medium|high,high,,active,TRUE,Latest Sonnet — fast and highly capable
+anthropic,Anthropic,claude-code,llm,claude-sonnet-4-6,Sonnet 4.6,anthropic,overseas,P0,600-800,TRUE,1000000,low|medium|high,high,,active,TRUE,Most efficient for everyday tasks
+anthropic,Anthropic,claude-code,llm,claude-haiku-4-5,Haiku 4.5,anthropic,overseas,P1,150-300,FALSE,200000,,,,active,FALSE,Fastest for quick answers
+anthropic,Anthropic,claude-code,llm,claude-fable-5,Fable 5,anthropic,overseas,P2,50-100,FALSE,1000000,low|medium|high|xhigh|max,high,,active,TRUE,"Most capable, supports xhigh effort"
+openai,OpenAI,claude-code,llm,chatgpt/gpt-5.5,GPT-5.5,gpt,overseas,P2,50-100,FALSE,272000,low|medium|high|xhigh,high,true,active,TRUE,"ChatGPT 订阅额度直连 gpt-5.5(本地 Anthropic↔Responses 翻译,不走公司网关)"
+openai,OpenAI,claude-code,llm,chatgpt/gpt-5.4,GPT-5.4,gpt,overseas,P2,50-100,FALSE,272000,low|medium|high|xhigh,high,true,active,FALSE,ChatGPT 订阅额度直连 gpt-5.4
+openai,OpenAI,claude-code,llm,chatgpt/gpt-5.4-mini,GPT-5.4-Mini,gpt,overseas,P2,50-100,FALSE,272000,low|medium|high|xhigh,high,,active,FALSE,"ChatGPT 订阅额度的轻量 codex 变体,适合子任务 / 快速编辑"
+openai,OpenAI,codex,llm,gpt-5.6-sol,GPT-5.6-Sol,gpt,overseas,P0,600-800,TRUE,372000,low|medium|high|xhigh,high,true,active,TRUE,Latest frontier agentic coding model
+openai,OpenAI,codex,llm,gpt-5.6-terra,GPT-5.6-Terra,gpt,overseas,P2,50-100,FALSE,372000,low|medium|high|xhigh,high,true,active,TRUE,Balanced agentic coding model for everyday work
+openai,OpenAI,codex,llm,gpt-5.6-luna,GPT-5.6-Luna,gpt,overseas,P2,50-100,FALSE,372000,low|medium|high|xhigh,high,true,active,TRUE,Fast and affordable agentic coding model
+openai,OpenAI,codex,llm,gpt-5.5,GPT-5.5,gpt,overseas,P0,600-800,TRUE,272000,low|medium|high|xhigh,high,true,active,TRUE,OpenAI Codex (GPT-5.5) for coding tasks
+openai,OpenAI,codex,llm,gpt-5.4,GPT-5.4,gpt,overseas,P2,50-100,FALSE,1000000,low|medium|high|xhigh,high,true,active,TRUE,OpenAI Codex (GPT-5.4) for coding tasks
+openai,OpenAI,codex,llm,gpt-5.4-mini,GPT-5.4-Mini,gpt,overseas,P1,150-300,FALSE,272000,low|medium|high|xhigh,high,,active,FALSE,"Faster, lighter Codex variant — speed-optimized for quick edits"
+xai,xAI,claude-code,llm,xai/grok-4.5,Grok 4.5,grok,overseas,P1,150-300,FALSE,500000,low|medium|high,high,,active,TRUE,"xAI Grok 4.5 新旗舰,编码/agent 任务最强,500k 上下文(SuperGrok 订阅直连)"
+xai,xAI,claude-code,llm,xai/grok-4.3,Grok 4.3,grok,overseas,P2,50-100,FALSE,1000000,low|medium|high|xhigh,high,,active,TRUE,"xAI Grok 4.3 通用旗舰,1M 上下文(SuperGrok 订阅直连)"
+xai,xAI,claude-code,llm,xai/grok-4.20,Grok 4.20 Reasoning,grok,overseas,P2,50-100,FALSE,1000000,low|medium|high|xhigh,high,,active,FALSE,xAI Grok 4.20 推理版(SuperGrok 订阅直连)
+xai,xAI,claude-code,llm,xai/grok-code-fast,Grok Code Fast,grok,overseas,P2,50-100,FALSE,256000,,,,active,FALSE,"xAI 编码模型 grok-code-fast,不支持思维深度调节(SuperGrok 订阅直连)"
+xai,xAI,codex,llm,xai/grok-4.5,Grok 4.5,grok,overseas,P1,150-300,FALSE,500000,low|medium|high,high,,active,TRUE,"xAI Grok 4.5 新旗舰,编码/agent 任务最强,500k 上下文(SuperGrok 订阅直连)"
+xai,xAI,codex,llm,xai/grok-4.3,Grok 4.3,grok,overseas,P2,50-100,FALSE,1000000,low|medium|high,high,,active,TRUE,"xAI Grok 4.3 通用旗舰,1M 上下文(SuperGrok 订阅直连)"
+xai,xAI,codex,llm,xai/grok-4.20,Grok 4.20 Reasoning,grok,overseas,P2,50-100,FALSE,1000000,low|medium|high,high,,active,FALSE,xAI Grok 4.20 推理版(SuperGrok 订阅直连)
+xai,xAI,codex,llm,xai/grok-code-fast,Grok Code Fast,grok,overseas,P2,50-100,FALSE,256000,,,,active,FALSE,"xAI 编码模型 grok-code-fast,不支持思维深度调节(SuperGrok 订阅直连)"
+xd,XD Gateway,claude-code,llm,claude-opus-4-8,Opus 4.8,anthropic,overseas,P2,50-100,FALSE,1000000,low|medium|high|xhigh|max,high,false,active,TRUE,"Most capable, supports xhigh effort"
+xd,XD Gateway,claude-code,llm,claude-opus-4-7,Opus 4.7,anthropic,overseas,P2,50-100,FALSE,1000000,low|medium|high|xhigh|max,high,false,active,TRUE,"Most capable, supports xhigh effort"
+xd,XD Gateway,claude-code,llm,claude-opus-4-6,Opus 4.6,anthropic,overseas,P2,50-100,FALSE,1000000,low|medium|high|max,high,false,active,TRUE,Most capable for ambitious work
+xd,XD Gateway,claude-code,llm,claude-sonnet-5,Sonnet 5,anthropic,overseas,P0,600-800,TRUE,1000000,low|medium|high,high,,active,TRUE,Latest Sonnet — fast and highly capable
+xd,XD Gateway,claude-code,llm,claude-sonnet-4-6,Sonnet 4.6,anthropic,overseas,P0,600-800,TRUE,1000000,low|medium|high,high,,active,TRUE,Most efficient for everyday tasks
+xd,XD Gateway,claude-code,llm,claude-haiku-4-5,Haiku 4.5,anthropic,overseas,P1,150-300,FALSE,200000,,,,active,FALSE,Fastest for quick answers
+xd,XD Gateway,claude-code,llm,claude-fable-5,Fable 5,anthropic,overseas,P2,50-100,FALSE,1000000,low|medium|high|xhigh|max,high,,active,TRUE,"Most capable, supports xhigh effort"
+xd,XD Gateway,claude-code,llm,qwen/qwen3.7-max,Qwen 3.7 Max,china,cn,P0,600-800,TRUE,992000,,,,active,TRUE,Qwen 3.7 Max agentic coding model; thinking is provider-managed
+xd,XD Gateway,claude-code,llm,gpt-5.5,GPT-5.5,gpt,overseas,P2,50-100,FALSE,1000000,low|medium|high|xhigh,high,,active,TRUE,OpenAI Codex (GPT-5.5) for coding tasks
+xd,XD Gateway,claude-code,llm,gpt-5.4,GPT-5.4,gpt,overseas,P2,50-100,FALSE,1000000,low|medium|high|xhigh,high,,active,TRUE,OpenAI Codex (GPT-5.4) for coding tasks
+xd,XD Gateway,claude-code,llm,gpt-5.4-mini,GPT-5.4-Mini,gpt,overseas,P1,150-300,FALSE,272000,low|medium|high|xhigh,high,,active,FALSE,"Faster, lighter Codex variant — speed-optimized for quick edits"
+xd,XD Gateway,claude-code,llm,codex/gpt-5.6-sol,GPT-5.6-Sol,gpt-budget,overseas,P2,50-100,FALSE,372000,low|medium|high|xhigh,high,,active,TRUE,GPT-5.6-Sol (骨折价 codex 路由) for coding tasks
+xd,XD Gateway,claude-code,llm,codex/gpt-5.6-terra,GPT-5.6-Terra,gpt-budget,overseas,P2,50-100,FALSE,372000,low|medium|high|xhigh,high,,active,TRUE,GPT-5.6-Terra (骨折价 codex 路由) for coding tasks
+xd,XD Gateway,claude-code,llm,codex/gpt-5.5,GPT-5.5,gpt-budget,overseas,P1,150-300,FALSE,272000,low|medium|high|xhigh,high,,active,TRUE,GPT-5.5 (骨折价 codex 路由) for coding tasks
+xd,XD Gateway,claude-code,llm,codex/gpt-5.4,GPT-5.4,gpt-budget,overseas,P2,50-100,FALSE,272000,low|medium|high|xhigh,high,,active,TRUE,GPT-5.4 (骨折价 codex 路由) for coding tasks
+xd,XD Gateway,claude-code,llm,moonshotai/kimi-k2.6,Kimi K2.6,china,cn,P1,150-300,FALSE,262144,,,,active,TRUE,Moonshot Kimi K2.6 agentic coding model; thinking is provider-managed
+xd,XD Gateway,claude-code,llm,z-ai/glm-5.1,GLM-5.1,china,cn,P2,50-100,FALSE,202752,,,,active,FALSE,Zhipu GLM-5.1 agentic coding model; thinking is provider-managed
+xd,XD Gateway,claude-code,llm,z-ai/glm-5.2,GLM-5.2,china,cn,P1,150-300,FALSE,1000000,high|max,high,,active,TRUE,Zhipu GLM-5.2 agentic coding model; 1M context
+xd,XD Gateway,claude-code,llm,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,china,cn,P0,600-800,TRUE,1048576,high|max,high,,active,TRUE,"DeepSeek V4 Pro reasoning model; only high/max effective (low/medium→high, xhigh→max)"
+xd,XD Gateway,claude-code,llm,deepseek/deepseek-v4-flash,DeepSeek V4 Flash,china,cn,P1,150-300,FALSE,1048576,high|max,high,,active,TRUE,DeepSeek V4 Flash efficiency-optimized MoE; only high/max effective
+xd,XD Gateway,claude-code,llm,gemini-3.5-flash,Gemini 3.5 Flash,google,overseas,P1,150-300,FALSE,1000000,low|medium|high,high,,active,TRUE,Google Gemini 3.5 Flash — upgraded Flash with stronger reasoning
+xd,XD Gateway,claude-code,llm,gemini-3.1-pro-preview,Gemini 3.1 Pro,google,overseas,P1,150-300,FALSE,1000000,low|medium|high,high,,active,FALSE,"Google Gemini 3.1 Pro Preview — deepest reasoning, multimodal"
+xd,XD Gateway,claude-code,llm,gemini-3-flash-preview,Gemini 3 Flash,google,overseas,P2,50-100,FALSE,1000000,low|medium|high,high,,active,FALSE,Google Gemini 3 Flash Preview — fast multimodal reasoning
+xd,XD Gateway,codex,llm,gpt-5.5,GPT-5.5,gpt,overseas,P0,600-800,TRUE,272000,low|medium|high|xhigh,high,true,active,TRUE,OpenAI Codex (GPT-5.5) for coding tasks
+xd,XD Gateway,codex,llm,gpt-5.4,GPT-5.4,gpt,overseas,P0,600-800,TRUE,1000000,low|medium|high|xhigh,high,true,active,TRUE,OpenAI Codex (GPT-5.4) for coding tasks
+xd,XD Gateway,codex,llm,gpt-5.4-mini,GPT-5.4-Mini,gpt,overseas,P1,150-300,FALSE,272000,low|medium|high|xhigh,high,true,active,FALSE,"Faster, lighter Codex variant — speed-optimized for quick edits"
+xd,XD Gateway,codex,llm,codex/gpt-5.6-sol,GPT-5.6-Sol,gpt-budget,overseas,P0,600-800,TRUE,372000,low|medium|high|xhigh,high,true,active,TRUE,GPT-5.6-Sol (骨折价 codex 路由) for coding tasks
+xd,XD Gateway,codex,llm,codex/gpt-5.6-terra,GPT-5.6-Terra,gpt-budget,overseas,P0,600-800,TRUE,372000,low|medium|high|xhigh,high,true,active,TRUE,GPT-5.6-Terra (骨折价 codex 路由) for coding tasks
+xd,XD Gateway,codex,llm,codex/gpt-5.5,GPT-5.5,gpt-budget,overseas,P1,150-300,FALSE,272000,low|medium|high|xhigh,high,true,active,TRUE,GPT-5.5 (骨折价 codex 路由) for coding tasks
+xd,XD Gateway,codex,llm,codex/gpt-5.4,GPT-5.4,gpt-budget,overseas,P2,50-100,FALSE,272000,low|medium|high|xhigh,high,true,active,TRUE,GPT-5.4 (骨折价 codex 路由) for coding tasks
+xd,XD Gateway,image_gen,image,gpt-image-2,GPT Image 2,,overseas,P0,200-300,TRUE,,,,,active,TRUE,
+xd,XD Gateway,image_gen,image,gemini-3-pro-image-preview,Gemini 3 Pro Image,,overseas,P0,200-300,TRUE,,,,,active,FALSE,
+xd,XD Gateway,image_gen,image,gemini-3.1-flash-image-preview,Gemini 3.1 Flash Image,,overseas,P2,50-100,FALSE,,,,,active,TRUE,
+xd,XD Gateway,video_gen,video,seedance-fast,Seedance 快速,,cn,P0,150-250,TRUE,,,,,active,TRUE,
+xd,XD Gateway,video_gen,video,seedance-pro,Seedance Pro,,cn,P0,150-250,TRUE,,,,,active,TRUE,
+xd,XD Gateway,video_gen,video,happyhorse,HappyHorse 1.0,,cn,P2,50-100,FALSE,,,,,active,FALSE,

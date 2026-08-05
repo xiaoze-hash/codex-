@@ -1,0 +1,1 @@
+{"id":"S2Rfat-TAfXj8vUPzMWSoAc","type":"message","role":"assistant","model":"gemini-3.1-pro-preview","stop_sequence":null,"usage":{"input_tokens":70,"output_tokens":764},"content":[{"type":"text","text":"为了适配目前主流的AI绘画工具（如Midjourney、DALL-E 3、Stable Diffusion）以及AI视频工具（如Runway"}],"stop_reason":"max_tokens"}

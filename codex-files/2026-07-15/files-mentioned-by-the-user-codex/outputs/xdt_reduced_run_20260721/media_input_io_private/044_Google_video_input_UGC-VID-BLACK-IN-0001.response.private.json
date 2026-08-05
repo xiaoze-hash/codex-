@@ -1,0 +1,1 @@
+{"id":"imlfap7PFt_i694P5_SwsQY","type":"message","role":"assistant","model":"gemini-3.1-pro-preview","stop_sequence":null,"usage":{"input_tokens":1127,"output_tokens":764},"content":[{"type":"text","text":"这是一段主要关于网页/微端游戏**《赛尔号》（Seer）**的实机游玩与抽奖/结算录屏"}],"stop_reason":"max_tokens"}

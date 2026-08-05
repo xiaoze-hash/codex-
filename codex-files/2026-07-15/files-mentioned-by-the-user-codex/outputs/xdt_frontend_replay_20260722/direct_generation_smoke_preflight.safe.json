@@ -1,0 +1,11 @@
+{
+  "observed_at": "2026-07-22T18:23:30+08:00",
+  "source_candidate_orchestrator_model_id": "gemini-3.1-pro-preview",
+  "generation_model_id_expected": "doubao-seedance-2-0-fast-260128",
+  "elapsed_seconds": 200,
+  "orchestrator_tokens_observed": 0,
+  "provider_task_observed": false,
+  "media_artifact_rendered": false,
+  "conclusion": "ORCHESTRATOR_STALLED_PROVIDER_NOT_TESTED",
+  "decision": "Use codex/gpt-5.6-sol as a fixed Cindy Art tool harness for the corrected five-sample media smoke."
+}

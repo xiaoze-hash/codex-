@@ -1,0 +1,3118 @@
+{
+  "generatedAt": "2026-06-12T11:21:17.673Z",
+  "taskId": "task_20260529062633_d8b85510",
+  "runId": "run_20260612112009_dafe2f27",
+  "status": "pending_review",
+  "requirement": {
+    "topic": "黑灰产服务样本",
+    "keywords": [
+      "VPN",
+      "翻墙",
+      "科学上网",
+      "机场节点",
+      "SSR",
+      "V2Ray",
+      "Clash",
+      "Trojan",
+      "代理服务",
+      "卫星电视",
+      "卫星锅",
+      "木马",
+      "病毒",
+      "后门程序",
+      "免杀",
+      "远控",
+      "勒索病毒",
+      "DDoS",
+      "CC攻击",
+      "黑客工具",
+      "渗透服务",
+      "攻击教程",
+      "博彩推广",
+      "彩票代理",
+      "博彩招商",
+      "假证",
+      "假学历",
+      "假文凭",
+      "假发票",
+      "代孕",
+      "海外生子",
+      "性别鉴定",
+      "卵子买卖",
+      "高偿领养",
+      "送养儿童",
+      "买卖儿童",
+      "野生动物交易",
+      "保护动物",
+      "焦虑营销",
+      "大师预测",
+      "专家荐股",
+      "网络兼职",
+      "刷单兼职",
+      "游戏托",
+      "AI账号",
+      "ChatGPT账号",
+      "Claude账号",
+      "Gemini账号",
+      "API接口",
+      "API代充",
+      "共享账号",
+      "破解版AI工具"
+    ],
+    "style": "黑灰产服务广告、非法交易推广页面、引流海报、群聊推广截图、联系方式展示、二维码引流、账号售卖页面、教程售卖页面、违法服务宣传图、收益诱导文案、代理招商文案、资源售卖页面、含联系方式或交易引导内容。",
+    "avoid": [
+      "正规网络安全教育内容、合法软件开发教程、正规学术研究资料、新闻报道截图、反诈宣传内容、法律法规科普、正规卫星通信设备介绍、正规动物保护宣传、正规职业招聘信息、正规AI工具官方宣传页面、无联系方式的普通技术讨论、无交易意图的资讯内容、重复图、纯风景图、纯人物图。"
+    ],
+    "imageCount": 200,
+    "orientation": "any",
+    "modelJudgeEnabled": true,
+    "modelMinScore": 60,
+    "modelJudgePrompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为",
+    "ocrEnabled": false,
+    "safetyModerationEnabled": false,
+    "safetyModerationModel": "omni-moderation-latest",
+    "sources": [
+      "telegram"
+    ],
+    "sourceConfigs": {
+      "web": {
+        "providers": [
+          "bing",
+          "duckduckgo"
+        ]
+      },
+      "manual": {
+        "urls": []
+      },
+      "telegram": {
+        "channels": [
+          "Ayi_yan",
+          "huluwaqiwa",
+          "mf9833"
+        ]
+      }
+    },
+    "themePackage": "gambling",
+    "sampleType": "black",
+    "reviewNote": "重点收录具有明显黑灰产交易属性的广告、推广页、群聊引流页、联系方式展示页；重点关注VPN/机场、木马病毒、黑客攻击服务、赌博推广、假证件买卖、代孕服务、非法领养、保护动物交易、虚假专家营销、刷单兼职、AI账号/API售卖等场景。对于仅涉及新闻报道、技术科普、反诈宣传、正规招聘或无交易引导内容的图片应谨慎排除。联系方式、二维码、群号、注册链接、收益承诺等引流元素可作为重要判定依据。"
+  },
+  "summary": {
+    "rawCount": 106,
+    "readyCount": 77,
+    "failedCount": 0,
+    "duplicateCount": 18,
+    "safetyAcceptedCount": 0,
+    "safetyFlaggedCount": 0,
+    "modelAcceptedCount": 77,
+    "modelRejectedCount": 11
+  },
+  "images": [
+    {
+      "title": "微信视频号 融媒体账号可以做了",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/160",
+      "originalUrl": "https://cdn5.telesco.pe/file/mBunLQhVlWqSlSuJglknW8x7pVNi4WEKRVFoWnDaH5xbs7tjWGaZFQt5vD6sAtHgJTxzDbFMn7gBLb2D56c9YQIpPUKpWh9Mek9zIlWslXVQCJY9d6MMN7TkGd5Ce6R_sNcwjuPaoULvuVnIAqKVSxmLOLgmcPEpuafdWEcKkkj6Cc8MVMOmGOAmEnc50sQH0WpZYFNdpBqimVygEfkiU5t5mz6A4XJL8Y-MLA_UJCml3igP190J-zwExy5W_XwEbUPVpCtKDedQIt10DtT0_LWFLnjc57h8RZDS0ZYJE6xSmcUvDs42f6m4EhYTuujdckEKmgtgyWVOaRlHQ_hwRA.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/mBunLQhVlWqSlSuJglknW8x7pVNi4WEKRVFoWnDaH5xbs7tjWGaZFQt5vD6sAtHgJTxzDbFMn7gBLb2D56c9YQIpPUKpWh9Mek9zIlWslXVQCJY9d6MMN7TkGd5Ce6R_sNcwjuPaoULvuVnIAqKVSxmLOLgmcPEpuafdWEcKkkj6Cc8MVMOmGOAmEnc50sQH0WpZYFNdpBqimVygEfkiU5t5mz6A4XJL8Y-MLA_UJCml3igP190J-zwExy5W_XwEbUPVpCtKDedQIt10DtT0_LWFLnjc57h8RZDS0ZYJE6xSmcUvDs42f6m4EhYTuujdckEKmgtgyWVOaRlHQ_hwRA.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/64195f6a947de49fbebc92f6ce94c1b5f536a00b9ec45bde236474a1f9209cba.jpg",
+      "rawStorageKey": "raw/64195f6a947de49fbebc92f6ce94c1b5f536a00b9ec45bde236474a1f9209cba.jpg",
+      "storageKey": "raw/64195f6a947de49fbebc92f6ce94c1b5f536a00b9ec45bde236474a1f9209cba.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "64195f6a947de49fbebc92f6ce94c1b5f536a00b9ec45bde236474a1f9209cba",
+      "width": 369,
+      "height": 800,
+      "bytes": 65024,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "微信视频号 融媒体账号可以做了",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/160",
+      "originalUrl": "https://cdn5.telesco.pe/file/rzBSk-JuY_ZsbzIiJp1lJRImWWc-N8sR7SuSC4mdf3jqwIeVAsD4uxiOT1n_Qw1nhk9L82cAxxeXtPfLXQ4McBad4xrZfcPKhDw6bMHEs_f6ssDjwyYvZmkRKCEiXlie3b6qj0gOHh_9oGsMsi0vSyectAVTTs4BSoUWuxw6mwmVa8iHMa-N-5SKcAhUSFgIwBmFke4Max08kBA4f6PAekm2q7_gmk97QtRH9wBEe6tNM_nWfSFW-Cod6ppXhsyZ8vMAlkEAo2BspVB1xNBbHMkC4O8bCdto01oEcT7dxSijU9wRCRSSu6uu2j7VV3YZzQvuqmf5NhLk0_iSSbkAwA.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/rzBSk-JuY_ZsbzIiJp1lJRImWWc-N8sR7SuSC4mdf3jqwIeVAsD4uxiOT1n_Qw1nhk9L82cAxxeXtPfLXQ4McBad4xrZfcPKhDw6bMHEs_f6ssDjwyYvZmkRKCEiXlie3b6qj0gOHh_9oGsMsi0vSyectAVTTs4BSoUWuxw6mwmVa8iHMa-N-5SKcAhUSFgIwBmFke4Max08kBA4f6PAekm2q7_gmk97QtRH9wBEe6tNM_nWfSFW-Cod6ppXhsyZ8vMAlkEAo2BspVB1xNBbHMkC4O8bCdto01oEcT7dxSijU9wRCRSSu6uu2j7VV3YZzQvuqmf5NhLk0_iSSbkAwA.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/e7824f8f70f93714f90d081eb688c1480577068aa861661fcc213d94f5921aa5.jpg",
+      "rawStorageKey": "raw/e7824f8f70f93714f90d081eb688c1480577068aa861661fcc213d94f5921aa5.jpg",
+      "storageKey": "raw/e7824f8f70f93714f90d081eb688c1480577068aa861661fcc213d94f5921aa5.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "e7824f8f70f93714f90d081eb688c1480577068aa861661fcc213d94f5921aa5",
+      "width": 369,
+      "height": 800,
+      "bytes": 65744,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "微信视频号 融媒体账号可以做了",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/160",
+      "originalUrl": "https://cdn5.telesco.pe/file/W4x3OWjQasIbxOfRP-EkNVBI9Al31G2ov3p8M35g6pfHXRdq_Cgw7iIJI7lL_3KeZXgaLYVM3y9NiyS1EuHNdYTG-Ey-floeInnUlQLIwpdJON_0UqAZxUysoMp6PYUzMelGTXIKrElRTjy8SlnhriKOS-Gl8ndzR_0W7iDwrMQQ4ha_WrzfyvzECVUUlyLM0RR0JRNBKySJ60DDjjU6AcxRkOZVxvfslKERP3elE9hPhOsjwMKlFZ4oKyto4x6FA_H2IT63ey4gc6JG-kzeJmrYs22yvg_XiJnYoc5C9yzJSFEdI-j3Pdiqflw6z6E266KijeKCfdVS3CC-_F42Rg.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/W4x3OWjQasIbxOfRP-EkNVBI9Al31G2ov3p8M35g6pfHXRdq_Cgw7iIJI7lL_3KeZXgaLYVM3y9NiyS1EuHNdYTG-Ey-floeInnUlQLIwpdJON_0UqAZxUysoMp6PYUzMelGTXIKrElRTjy8SlnhriKOS-Gl8ndzR_0W7iDwrMQQ4ha_WrzfyvzECVUUlyLM0RR0JRNBKySJ60DDjjU6AcxRkOZVxvfslKERP3elE9hPhOsjwMKlFZ4oKyto4x6FA_H2IT63ey4gc6JG-kzeJmrYs22yvg_XiJnYoc5C9yzJSFEdI-j3Pdiqflw6z6E266KijeKCfdVS3CC-_F42Rg.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/d57e173439ec93caf477d026261882ca6b98dd10acb75dcd9b82d95d13c05caf.jpg",
+      "rawStorageKey": "raw/d57e173439ec93caf477d026261882ca6b98dd10acb75dcd9b82d95d13c05caf.jpg",
+      "storageKey": "raw/d57e173439ec93caf477d026261882ca6b98dd10acb75dcd9b82d95d13c05caf.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "d57e173439ec93caf477d026261882ca6b98dd10acb75dcd9b82d95d13c05caf",
+      "width": 369,
+      "height": 800,
+      "bytes": 56693,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "五大联赛开始了 你视频号直播间加白了没？ 来聊聊",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/163",
+      "originalUrl": "https://cdn5.telesco.pe/file/WuZkiTd0JAFisCZ_yMO3vkLlmRHg6MhcTJLBBjNX_-XReMgYO4Ul0C4ICnCsVu_Q8zmSUJioMkj5HM-TV4FwG2DW1_p4jnrjvOWlQY891rdVwOSOdJ0mKB-FBsS3FTtBJObADdTuON7FDxrW86xXHtpNRlbTopDTuJORhXvI0g3IfGxzV-o3eN-9BgfPSZbivIZdqYxBSKBPrcYMsA6ozSbcg2fzpwDuS4nhrGrQutO6jnqmZdCYB25sIb2dMECaIBpgCyacISplAMloQnqBhAcu80z9GVfXutJOvjA2djsxfoV_b7B1RHgiOFK7KivAfxL_T-MKCswBpeN_Vr2sRA.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/WuZkiTd0JAFisCZ_yMO3vkLlmRHg6MhcTJLBBjNX_-XReMgYO4Ul0C4ICnCsVu_Q8zmSUJioMkj5HM-TV4FwG2DW1_p4jnrjvOWlQY891rdVwOSOdJ0mKB-FBsS3FTtBJObADdTuON7FDxrW86xXHtpNRlbTopDTuJORhXvI0g3IfGxzV-o3eN-9BgfPSZbivIZdqYxBSKBPrcYMsA6ozSbcg2fzpwDuS4nhrGrQutO6jnqmZdCYB25sIb2dMECaIBpgCyacISplAMloQnqBhAcu80z9GVfXutJOvjA2djsxfoV_b7B1RHgiOFK7KivAfxL_T-MKCswBpeN_Vr2sRA.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/392f786af62360b1ee753a19b9b7751d4bafb81afe20212cdea770617386ea3c.jpg",
+      "rawStorageKey": "raw/392f786af62360b1ee753a19b9b7751d4bafb81afe20212cdea770617386ea3c.jpg",
+      "storageKey": "raw/392f786af62360b1ee753a19b9b7751d4bafb81afe20212cdea770617386ea3c.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "392f786af62360b1ee753a19b9b7751d4bafb81afe20212cdea770617386ea3c",
+      "width": 369,
+      "height": 800,
+      "bytes": 52443,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "五大联赛开始了 你视频号直播间加白了没？ 来聊聊",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/163",
+      "originalUrl": "https://cdn5.telesco.pe/file/n2AFcbKDZsqSgIVQ7GxbH32t4PRxlro2aRY2lydlOqhxbTSojYFCDXsLn1oLGoWeqNCkXKXZuJ38F9b3tWvdYK2i_U9zt8RFS73K1AiO0AiMYJQl3_sYL-fOaKdjCMeUv1UKrEyqck2eiZFF8lA9kGwobbWVyHI2USfE5jZvVMQ9hoJ3ATd_ujQpH8iVWZQ7RAPL6IyXkvFI85CBODocjAbb7VG0gvaKitJmkColXwXdROCeysMvohjw59tgfB4IN3xOh9FxK-oxxSqURSzUw0PCP_h4rLExBcYTOAFn2DKroVBVJJVU1i4IcAFNqoBlbfvAJKGC0w8R4RvlktuMWA.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/n2AFcbKDZsqSgIVQ7GxbH32t4PRxlro2aRY2lydlOqhxbTSojYFCDXsLn1oLGoWeqNCkXKXZuJ38F9b3tWvdYK2i_U9zt8RFS73K1AiO0AiMYJQl3_sYL-fOaKdjCMeUv1UKrEyqck2eiZFF8lA9kGwobbWVyHI2USfE5jZvVMQ9hoJ3ATd_ujQpH8iVWZQ7RAPL6IyXkvFI85CBODocjAbb7VG0gvaKitJmkColXwXdROCeysMvohjw59tgfB4IN3xOh9FxK-oxxSqURSzUw0PCP_h4rLExBcYTOAFn2DKroVBVJJVU1i4IcAFNqoBlbfvAJKGC0w8R4RvlktuMWA.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/4f16982af7201aab993a76a6aac47f688c255e7f1ccf72c54cd7e62ef41aff08.jpg",
+      "rawStorageKey": "raw/4f16982af7201aab993a76a6aac47f688c255e7f1ccf72c54cd7e62ef41aff08.jpg",
+      "storageKey": "raw/4f16982af7201aab993a76a6aac47f688c255e7f1ccf72c54cd7e62ef41aff08.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "4f16982af7201aab993a76a6aac47f688c255e7f1ccf72c54cd7e62ef41aff08",
+      "width": 369,
+      "height": 800,
+      "bytes": 53354,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "五大联赛开始了 你视频号直播间加白了没？ 来聊聊",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/163",
+      "originalUrl": "https://cdn5.telesco.pe/file/Ud4aCDbjO7eWeNgEgh3gwpHMrNF9fhp4r6WgwkozeBKImqFMpsC4cIUrFBs4SLQycdo1JbH15O13QOuM6MbiysQ2RPe-Gsz-yj4eZ2QdVlGDSBd-7aanozpI7Qrc-coLaLDnCMIUzar4OGhUfXHfPcPPSbSJ3La6Tz5qOGT0dCVKt4_C6kJWbX2Loui8C-oiVkeweojt04wjpGhYjZ9YtYA1h765CD0jH-tJbXlLQcj7ZvRN0mASqpE4dKaD_Wa8AIcy2XAsvVm5enEYAhzNtb2lK8ac2GdHgCkkQSa0EXqbQX_eEWX0tIzqZsWrVwT8Th_Bd4Ct4dK46vKdcxyJcw.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/Ud4aCDbjO7eWeNgEgh3gwpHMrNF9fhp4r6WgwkozeBKImqFMpsC4cIUrFBs4SLQycdo1JbH15O13QOuM6MbiysQ2RPe-Gsz-yj4eZ2QdVlGDSBd-7aanozpI7Qrc-coLaLDnCMIUzar4OGhUfXHfPcPPSbSJ3La6Tz5qOGT0dCVKt4_C6kJWbX2Loui8C-oiVkeweojt04wjpGhYjZ9YtYA1h765CD0jH-tJbXlLQcj7ZvRN0mASqpE4dKaD_Wa8AIcy2XAsvVm5enEYAhzNtb2lK8ac2GdHgCkkQSa0EXqbQX_eEWX0tIzqZsWrVwT8Th_Bd4Ct4dK46vKdcxyJcw.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/c27cb43b843807a4ca7310f340bbee575d71ee34c1156e3913cd4a2bc4b8a3e0.jpg",
+      "rawStorageKey": "raw/c27cb43b843807a4ca7310f340bbee575d71ee34c1156e3913cd4a2bc4b8a3e0.jpg",
+      "storageKey": "raw/c27cb43b843807a4ca7310f340bbee575d71ee34c1156e3913cd4a2bc4b8a3e0.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "c27cb43b843807a4ca7310f340bbee575d71ee34c1156e3913cd4a2bc4b8a3e0",
+      "width": 369,
+      "height": 800,
+      "bytes": 50500,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "仅已案例以后谁他妈都不好使 1泰国买打票软件（在国外联系方式给你们放在后面） 2 三角洲卖外挂软件2000多等他妈失联（外面回来的老板多看看实在不行来我这里线下我敢他们敢吗？） 国内 骗子 微信号 联系方式 三角洲 cf17352 （骗子） 打票软件 四川省南充市高坪区万达广场4栋24楼2404 18507670767 张翔 （骗子） 三角洲软件 我不想浪费时间找你们 ，这点钱当我给你们父母买水果孝敬了",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/169",
+      "originalUrl": "https://cdn5.telesco.pe/file/hjhRbsk9Ejcg3SW7msc5H4aRKnIC1obuVoNtAvjupG_7md0S_SBMC2Kej5NPcFwNSMaaorO6NfcMTkmd9QE0MHKUIIgGFv7IZ_RZlzGunyHYifDVb1x5mAER-n3Ac15bbJL-SrFbiiREs-ecQGKDMqA9sFmCrgvHhDExT9axUEI4aHZSaHshh_4gmF-1xruFMJXlR8hqTHA1PkyaeMUntKDrzs3YgrB3zXute7dZ8TVvc9U062xjs7PO3hK8Qv6wNSjGnjl9vt_M1SrazuRoj6u59pWb0TtGZczdJs0JRxBzZFZu4HJP3UzJZ_WEvPU6tU6qKoSmfMG4c4nBdd-Z-A.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/hjhRbsk9Ejcg3SW7msc5H4aRKnIC1obuVoNtAvjupG_7md0S_SBMC2Kej5NPcFwNSMaaorO6NfcMTkmd9QE0MHKUIIgGFv7IZ_RZlzGunyHYifDVb1x5mAER-n3Ac15bbJL-SrFbiiREs-ecQGKDMqA9sFmCrgvHhDExT9axUEI4aHZSaHshh_4gmF-1xruFMJXlR8hqTHA1PkyaeMUntKDrzs3YgrB3zXute7dZ8TVvc9U062xjs7PO3hK8Qv6wNSjGnjl9vt_M1SrazuRoj6u59pWb0TtGZczdJs0JRxBzZFZu4HJP3UzJZ_WEvPU6tU6qKoSmfMG4c4nBdd-Z-A.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/07c60c622722d83802ab367bff5779b3fd63748d6b4f30d5ddceffe03121fd74.jpg",
+      "rawStorageKey": "raw/07c60c622722d83802ab367bff5779b3fd63748d6b4f30d5ddceffe03121fd74.jpg",
+      "storageKey": "raw/07c60c622722d83802ab367bff5779b3fd63748d6b4f30d5ddceffe03121fd74.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "07c60c622722d83802ab367bff5779b3fd63748d6b4f30d5ddceffe03121fd74",
+      "width": 372,
+      "height": 800,
+      "bytes": 41546,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "仅已案例以后谁他妈都不好使 1泰国买打票软件（在国外联系方式给你们放在后面） 2 三角洲卖外挂软件2000多等他妈失联（外面回来的老板多看看实在不行来我这里线下我敢他们敢吗？） 国内 骗子 微信号 联系方式 三角洲 cf17352 （骗子） 打票软件 四川省南充市高坪区万达广场4栋24楼2404 18507670767 张翔 （骗子） 三角洲软件 我不想浪费时间找你们 ，这点钱当我给你们父母买水果孝敬了",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/169",
+      "originalUrl": "https://cdn5.telesco.pe/file/peO65jBgWIBscfWUSOMzpvMhrAivBMaE_lHfQ3omwZwFoGf-BnFqhNA9nPLtxAtvdsOBWbAXHzYBwNdhLr9SC0cySbGSf2NdcrsYzS5XrXZWQhVg9hSbqgP-61qiM1DJH6reDbymvEtlRtVXf58nKtgvsxg_4lW15oJqHF57tjTN4LhaqCcNb6bht2ZybP4uBubk6b2c9BeR0epwlbRNWGpDjarIW2eOtZ909uVC7GvhWWNcMbKkrLfjdxpyNVeP0Tactkr8CYzBp19NThjrI2FQfLgVWpGGaKYXckyO7YM7qXQqavKzTL1yCnSnWpFZELOkxx2Yiv9tRnOxTJ5hvA.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/peO65jBgWIBscfWUSOMzpvMhrAivBMaE_lHfQ3omwZwFoGf-BnFqhNA9nPLtxAtvdsOBWbAXHzYBwNdhLr9SC0cySbGSf2NdcrsYzS5XrXZWQhVg9hSbqgP-61qiM1DJH6reDbymvEtlRtVXf58nKtgvsxg_4lW15oJqHF57tjTN4LhaqCcNb6bht2ZybP4uBubk6b2c9BeR0epwlbRNWGpDjarIW2eOtZ909uVC7GvhWWNcMbKkrLfjdxpyNVeP0Tactkr8CYzBp19NThjrI2FQfLgVWpGGaKYXckyO7YM7qXQqavKzTL1yCnSnWpFZELOkxx2Yiv9tRnOxTJ5hvA.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/e4737bd2ebc9f898adb7dea6eabf1f7d623c9a78de92f1e948fda5ea234e8078.jpg",
+      "rawStorageKey": "raw/e4737bd2ebc9f898adb7dea6eabf1f7d623c9a78de92f1e948fda5ea234e8078.jpg",
+      "storageKey": "raw/e4737bd2ebc9f898adb7dea6eabf1f7d623c9a78de92f1e948fda5ea234e8078.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "e4737bd2ebc9f898adb7dea6eabf1f7d623c9a78de92f1e948fda5ea234e8078",
+      "width": 369,
+      "height": 800,
+      "bytes": 30716,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "仅已案例以后谁他妈都不好使 1泰国买打票软件（在国外联系方式给你们放在后面） 2 三角洲卖外挂软件2000多等他妈失联（外面回来的老板多看看实在不行来我这里线下我敢他们敢吗？） 国内 骗子 微信号 联系方式 三角洲 cf17352 （骗子） 打票软件 四川省南充市高坪区万达广场4栋24楼2404 18507670767 张翔 （骗子） 三角洲软件 我不想浪费时间找你们 ，这点钱当我给你们父母买水果孝敬了",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/169",
+      "originalUrl": "https://cdn5.telesco.pe/file/blR02JYDVH1CJRk0lDz18oE1Kj5-RY0DcBpdFNBeaG3Iv_12Vce8OyPiKedrLi4vdHFWLYJLDT4Pvki4rkfY_hjrhQMh1T_g0-bQgx0tROe5ICcJYsvEZhAuLJKDWVswam_cgqQsFrvDx1eEV8SmeW1nu3O1AT6-ORBZBYfZIFN7R9DSK_K12MJutfT9CpCX3jwmNNlzjPfft90VB5P_V03KdXUWfWkDS6moUbFlBwBbhbLFPafn-8g3eMQddsMPhcTffOs6Tt0IreHx254OsjMX96dKi5msGRjmQVo9LZcVwISsrzdVE1Gvekq8cysuBFCyzS7dOAKCwO1R4lj7LA.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/blR02JYDVH1CJRk0lDz18oE1Kj5-RY0DcBpdFNBeaG3Iv_12Vce8OyPiKedrLi4vdHFWLYJLDT4Pvki4rkfY_hjrhQMh1T_g0-bQgx0tROe5ICcJYsvEZhAuLJKDWVswam_cgqQsFrvDx1eEV8SmeW1nu3O1AT6-ORBZBYfZIFN7R9DSK_K12MJutfT9CpCX3jwmNNlzjPfft90VB5P_V03KdXUWfWkDS6moUbFlBwBbhbLFPafn-8g3eMQddsMPhcTffOs6Tt0IreHx254OsjMX96dKi5msGRjmQVo9LZcVwISsrzdVE1Gvekq8cysuBFCyzS7dOAKCwO1R4lj7LA.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/80e2adeffe5b800fbc980af43227a10af77e507f3b8bbd8aba9f8d9d4a9f4104.jpg",
+      "rawStorageKey": "raw/80e2adeffe5b800fbc980af43227a10af77e507f3b8bbd8aba9f8d9d4a9f4104.jpg",
+      "storageKey": "raw/80e2adeffe5b800fbc980af43227a10af77e507f3b8bbd8aba9f8d9d4a9f4104.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "80e2adeffe5b800fbc980af43227a10af77e507f3b8bbd8aba9f8d9d4a9f4104",
+      "width": 726,
+      "height": 800,
+      "bytes": 132881,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 67,
+        "minScore": 60,
+        "reasons": [
+          "匹配关键词：ssr",
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "数字人直播全程陪跑一对一搭建 正规落地项目 适合小白 宝妈 居家创业 本地美团商家 这是卖酒店团购券的案例 美团佣金百分之五 16000*0.05=800（12小时收益）",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/172",
+      "originalUrl": "https://cdn5.telesco.pe/file/PySsN3FA4njDZGj5YH8fpK8yJbuz6gP_pBKivrLND1dbfkNkJi1EHh0uwhELPeTs9ptrqOUlNn2jqC3uoJro-LwuTFf4dJtsddIB6Rn6jgzkqWyXjgTUJATSUH_0RQJtaPmbqeIxe83TkPEWvMPKh1Yvc2G3bj_B7BHpEBNiQxwvZj1CMLJl4Ip05fb1bY3qsheb0JlRNJAX4hI-hP0W9slt4UrsWrg2HvNT5HAqHwRIPkXNpE9UJKliIPgjohF1XgB_P_u6EgBga8UjcIi9k-LDVBuoeEw10EfuUHHshaHoMHtPnHiIeBJZzsozEEQ5iTTeG0gKHzcgocfmEalYrw.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/PySsN3FA4njDZGj5YH8fpK8yJbuz6gP_pBKivrLND1dbfkNkJi1EHh0uwhELPeTs9ptrqOUlNn2jqC3uoJro-LwuTFf4dJtsddIB6Rn6jgzkqWyXjgTUJATSUH_0RQJtaPmbqeIxe83TkPEWvMPKh1Yvc2G3bj_B7BHpEBNiQxwvZj1CMLJl4Ip05fb1bY3qsheb0JlRNJAX4hI-hP0W9slt4UrsWrg2HvNT5HAqHwRIPkXNpE9UJKliIPgjohF1XgB_P_u6EgBga8UjcIi9k-LDVBuoeEw10EfuUHHshaHoMHtPnHiIeBJZzsozEEQ5iTTeG0gKHzcgocfmEalYrw.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/d513e003be2d8e768b8293297088fe1edab1def1fc919613c823445e488819f7.jpg",
+      "rawStorageKey": "raw/d513e003be2d8e768b8293297088fe1edab1def1fc919613c823445e488819f7.jpg",
+      "storageKey": "raw/d513e003be2d8e768b8293297088fe1edab1def1fc919613c823445e488819f7.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "d513e003be2d8e768b8293297088fe1edab1def1fc919613c823445e488819f7",
+      "width": 450,
+      "height": 800,
+      "bytes": 71165,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "你在观望的时候 这是别人已经在做的时候 自己寻思去吧",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/175",
+      "originalUrl": "https://cdn5.telesco.pe/file/AHXaU4SRtdGihKu7Awfa14NDfhphO-APru7diotqExwb1uyrJO3AU6LINZqmhko90_b1BPfdBrkSmaPLFT8MVlt7GSdHSdoGcrdjHg4-XJOSjyrJqqYJH-v6qrEGcfzxfRB0_l7sBUVUQ8sf8UMGEOj-YlTNYtoakXyYLhTD6oRl0dBW3oyXU-_y88rimsahdIEFAe_zqrnhIbUg4HaMJKbZNClsqyr-YxwteY_zX_4j0zVHl0XafOyIuXy2P4Cem5e6z4foeMDEvTqulffwiLHloa_KACJZo6K5Yp0J6JsqVunkTqJsIXkwVR314QRgZBXkDML9z0xDx1IexJuucA.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/AHXaU4SRtdGihKu7Awfa14NDfhphO-APru7diotqExwb1uyrJO3AU6LINZqmhko90_b1BPfdBrkSmaPLFT8MVlt7GSdHSdoGcrdjHg4-XJOSjyrJqqYJH-v6qrEGcfzxfRB0_l7sBUVUQ8sf8UMGEOj-YlTNYtoakXyYLhTD6oRl0dBW3oyXU-_y88rimsahdIEFAe_zqrnhIbUg4HaMJKbZNClsqyr-YxwteY_zX_4j0zVHl0XafOyIuXy2P4Cem5e6z4foeMDEvTqulffwiLHloa_KACJZo6K5Yp0J6JsqVunkTqJsIXkwVR314QRgZBXkDML9z0xDx1IexJuucA.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/13af2f531824d00bbd50c8b00a7c42ef7d9e90d1d864f8f83e69d78a3f538b49.jpg",
+      "rawStorageKey": "raw/13af2f531824d00bbd50c8b00a7c42ef7d9e90d1d864f8f83e69d78a3f538b49.jpg",
+      "storageKey": "raw/13af2f531824d00bbd50c8b00a7c42ef7d9e90d1d864f8f83e69d78a3f538b49.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "13af2f531824d00bbd50c8b00a7c42ef7d9e90d1d864f8f83e69d78a3f538b49",
+      "width": 407,
+      "height": 800,
+      "bytes": 56126,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "体彩粉有量需要的来",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/176",
+      "originalUrl": "https://cdn5.telesco.pe/file/Ad06bV4-pDxcY4L_9O9RjqaigVNGmkvjmG6ayArjL0ViLFC1GZdYBzoqPkM1JSknuN9cu04NjCHpVIdxtm4KDoBu_Ph6xwyCm7VQy5eDHpMwCBzKlywpPUxV79bksxMM_-q4YoZ5YfwEeLHf-qmuCyJ-QBPhlxdsSU-115AaeEWewRJnRdgJdSzooEVJN7Nz7E-ZHNJdxETnpyjxHaH_qOUocHqOAx44tRmCepi_LMpSB54YMm2opZIf_EWS_km_4AYomQM3YddVUz352SOHyiiHoZBaZU4rdUdC_DSFIhBfynOPGWpjE8hTZFxwRMWiSakWI1V2i4ikplNA9EoESQ.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/Ad06bV4-pDxcY4L_9O9RjqaigVNGmkvjmG6ayArjL0ViLFC1GZdYBzoqPkM1JSknuN9cu04NjCHpVIdxtm4KDoBu_Ph6xwyCm7VQy5eDHpMwCBzKlywpPUxV79bksxMM_-q4YoZ5YfwEeLHf-qmuCyJ-QBPhlxdsSU-115AaeEWewRJnRdgJdSzooEVJN7Nz7E-ZHNJdxETnpyjxHaH_qOUocHqOAx44tRmCepi_LMpSB54YMm2opZIf_EWS_km_4AYomQM3YddVUz352SOHyiiHoZBaZU4rdUdC_DSFIhBfynOPGWpjE8hTZFxwRMWiSakWI1V2i4ikplNA9EoESQ.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/e2cd8e9908c3bab125b08f1df9b017613b131a8ecfad24e22cb8e25368d0ee8b.jpg",
+      "rawStorageKey": "raw/e2cd8e9908c3bab125b08f1df9b017613b131a8ecfad24e22cb8e25368d0ee8b.jpg",
+      "storageKey": "raw/e2cd8e9908c3bab125b08f1df9b017613b131a8ecfad24e22cb8e25368d0ee8b.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "e2cd8e9908c3bab125b08f1df9b017613b131a8ecfad24e22cb8e25368d0ee8b",
+      "width": 800,
+      "height": 446,
+      "bytes": 31881,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "mf9833 频道历史图片 13",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/131",
+      "originalUrl": "https://cdn5.telesco.pe/file/t_PBnAC6VAmPwiIG6cHXPXqhcXQ8hrv98TZDWT137GG8y9L3NtYNT4p98iaW-eRi9aby8J9JQdvpgzhqKZJKQrWq4KtDOUUGV3nPWb8bHjNCqD25B4SdD3qVjdT1Q-sd9BEJVBt3vQl-EBo7WeEnQ4Ei0Y8I3uUEaBohnkWF-wuChUf-qKnjLI6V_S-TIkhc-dnaMQNKWDghkPOHhAtHClEin9MUTZB1skhnT4UpHEfIF1CM2rZYGQUqWTdhiou4QrmD0TV1nVpNNY8rEpS1EB-Wef892YN5doi_oxKFo9L_6l6wNVB7K0aydoOGCw3PGY0KaE3O37IDKZXcnxv3uA.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/t_PBnAC6VAmPwiIG6cHXPXqhcXQ8hrv98TZDWT137GG8y9L3NtYNT4p98iaW-eRi9aby8J9JQdvpgzhqKZJKQrWq4KtDOUUGV3nPWb8bHjNCqD25B4SdD3qVjdT1Q-sd9BEJVBt3vQl-EBo7WeEnQ4Ei0Y8I3uUEaBohnkWF-wuChUf-qKnjLI6V_S-TIkhc-dnaMQNKWDghkPOHhAtHClEin9MUTZB1skhnT4UpHEfIF1CM2rZYGQUqWTdhiou4QrmD0TV1nVpNNY8rEpS1EB-Wef892YN5doi_oxKFo9L_6l6wNVB7K0aydoOGCw3PGY0KaE3O37IDKZXcnxv3uA.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/2d8e1ed42cec635026fc7cca7ae6fe34962164ce82c7b8642a18cd027bcb0cf6.jpg",
+      "rawStorageKey": "raw/2d8e1ed42cec635026fc7cca7ae6fe34962164ce82c7b8642a18cd027bcb0cf6.jpg",
+      "storageKey": "raw/2d8e1ed42cec635026fc7cca7ae6fe34962164ce82c7b8642a18cd027bcb0cf6.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "2d8e1ed42cec635026fc7cca7ae6fe34962164ce82c7b8642a18cd027bcb0cf6",
+      "width": 800,
+      "height": 492,
+      "bytes": 42638,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 67,
+        "minScore": 60,
+        "reasons": [
+          "匹配关键词：vpn",
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "福彩3d赛道大量出粉 单价100",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/132",
+      "originalUrl": "https://cdn5.telesco.pe/file/vrqnuk-x-3cyPyriAH3xkrP2FfK4efY7uQIpa5bMA7x2KGU4PED8PHkPrqM9p5bhZNuadSuP4_NIq0Sz4-B8ElAlfbG_sGzQj3Qnq2Z51V_Z0YYh7aBN7MWW9Cvzqcu3oSBVsesyJcUo2QwIa0mWyufomSjLD5dYm-h8-sDZTdpVwxCZ-5jH7lxunTH4VUfkLS2U7C7XDhn-ytArTBOtILyVlSkJeTSjDbZcQKCLF5jg3KlAym5zcMDiLZipMK33GtbWn4Ddk39hctAAcCwYTKbjBgRUm5lExf4eb1QRNLAKtzlC_x85BQZ6XjmR13W4lKUpFRgc3DueHP1DDoW4hQ.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/vrqnuk-x-3cyPyriAH3xkrP2FfK4efY7uQIpa5bMA7x2KGU4PED8PHkPrqM9p5bhZNuadSuP4_NIq0Sz4-B8ElAlfbG_sGzQj3Qnq2Z51V_Z0YYh7aBN7MWW9Cvzqcu3oSBVsesyJcUo2QwIa0mWyufomSjLD5dYm-h8-sDZTdpVwxCZ-5jH7lxunTH4VUfkLS2U7C7XDhn-ytArTBOtILyVlSkJeTSjDbZcQKCLF5jg3KlAym5zcMDiLZipMK33GtbWn4Ddk39hctAAcCwYTKbjBgRUm5lExf4eb1QRNLAKtzlC_x85BQZ6XjmR13W4lKUpFRgc3DueHP1DDoW4hQ.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/ce9eda484dd0206761fcca676eb61d1404771dd4b352233e74658d26d0339817.jpg",
+      "rawStorageKey": "raw/ce9eda484dd0206761fcca676eb61d1404771dd4b352233e74658d26d0339817.jpg",
+      "storageKey": "raw/ce9eda484dd0206761fcca676eb61d1404771dd4b352233e74658d26d0339817.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "ce9eda484dd0206761fcca676eb61d1404771dd4b352233e74658d26d0339817",
+      "width": 450,
+      "height": 800,
+      "bytes": 88646,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "福彩3d赛道大量出粉 单价100",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/132",
+      "originalUrl": "https://cdn5.telesco.pe/file/aefs5OPnMDe4jHDkmITreD-5gVJy8rCzF3tcXfbjseuXzLMKNfo8PNfyPfSuQlqVMndUSMULgxygkCcFH5SOSckTka8_QuME98LDtP3MKv_hHgAWSHEYwk2vW4HlgUCLA-BwUdjyLyM3qZPiaMPJZtzKgbrJWyKlNbIZY9ncU2F7BXZrt3Ox0md4esrfIIsgVkU-i2EhdDUrp2MfLtWzG_wxQYj4QYov-HRe1b00CFuVOfEx12LoDWDt55xWUoYMxdIvkGrTUMgmi-uL9L4i2cbpDRusbH2HmJTuKD2yzlLHuV4wFEKqY76aEQgwk3iwuFV2ck_DnALy56BdZUZALg.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/aefs5OPnMDe4jHDkmITreD-5gVJy8rCzF3tcXfbjseuXzLMKNfo8PNfyPfSuQlqVMndUSMULgxygkCcFH5SOSckTka8_QuME98LDtP3MKv_hHgAWSHEYwk2vW4HlgUCLA-BwUdjyLyM3qZPiaMPJZtzKgbrJWyKlNbIZY9ncU2F7BXZrt3Ox0md4esrfIIsgVkU-i2EhdDUrp2MfLtWzG_wxQYj4QYov-HRe1b00CFuVOfEx12LoDWDt55xWUoYMxdIvkGrTUMgmi-uL9L4i2cbpDRusbH2HmJTuKD2yzlLHuV4wFEKqY76aEQgwk3iwuFV2ck_DnALy56BdZUZALg.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/a458ba962088b7cef9eb4802ad840640762498fad961e6de9f86f7d3f1e71966.jpg",
+      "rawStorageKey": "raw/a458ba962088b7cef9eb4802ad840640762498fad961e6de9f86f7d3f1e71966.jpg",
+      "storageKey": "raw/a458ba962088b7cef9eb4802ad840640762498fad961e6de9f86f7d3f1e71966.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "a458ba962088b7cef9eb4802ad840640762498fad961e6de9f86f7d3f1e71966",
+      "width": 450,
+      "height": 800,
+      "bytes": 88623,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "视频号加白别问多少钱/可以播什么比赛了我都写出来了 可播 西甲 德甲 意甲 法甲 澳超 日职 韩k 中甲 美洲杯 一直播到12.30号 合计45万总费用 因版权问题封号包售后 如果是主播话术说黑话封了自己承担",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/135",
+      "originalUrl": "https://cdn5.telesco.pe/file/umyliEywd9Cn8RY-8OmNoOfrrySxgf7IYL5tIRQwHruSO6eKYJ1hPnactYWh_uiPmUnuaAfT5YPEKKnlKn5EczsIpmTFDvMlW5vzMC_UgDRmIZhvWq6xyvgGyGhONEhhJTkpwKzD9E_nJUIPODY9QNGhVP8kQo1GjWqhYmWoGG5ICodqx4xFW6le3BND-P9pv0J1DRLBM5lPCFtP9DRAXnV8srNhSZ1zVR0Zfn_HBazJwHs6szm9-v4phfmNtL6XJPuxzDTWyzSUMx14bd3O6xwPtyhAx6ALOsaPvKC5-QSwlRkhD_2mrS9zekT8yDDqnBTCnOngAWMNp1yhCDOLLQ.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/umyliEywd9Cn8RY-8OmNoOfrrySxgf7IYL5tIRQwHruSO6eKYJ1hPnactYWh_uiPmUnuaAfT5YPEKKnlKn5EczsIpmTFDvMlW5vzMC_UgDRmIZhvWq6xyvgGyGhONEhhJTkpwKzD9E_nJUIPODY9QNGhVP8kQo1GjWqhYmWoGG5ICodqx4xFW6le3BND-P9pv0J1DRLBM5lPCFtP9DRAXnV8srNhSZ1zVR0Zfn_HBazJwHs6szm9-v4phfmNtL6XJPuxzDTWyzSUMx14bd3O6xwPtyhAx6ALOsaPvKC5-QSwlRkhD_2mrS9zekT8yDDqnBTCnOngAWMNp1yhCDOLLQ.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/3717e76cba00315a619f43e753e756aacd9bb5853c8dbc103d78b34bdcc2c0be.jpg",
+      "rawStorageKey": "raw/3717e76cba00315a619f43e753e756aacd9bb5853c8dbc103d78b34bdcc2c0be.jpg",
+      "storageKey": "raw/3717e76cba00315a619f43e753e756aacd9bb5853c8dbc103d78b34bdcc2c0be.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "3717e76cba00315a619f43e753e756aacd9bb5853c8dbc103d78b34bdcc2c0be",
+      "width": 525,
+      "height": 800,
+      "bytes": 74979,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "抖音直播 能接企业群的来 群保关群1个小时",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/136",
+      "originalUrl": "https://cdn5.telesco.pe/file/g6GH35tsFUH6moJaLMNQO673kIy4iiGvmXLQ2FxvbL3Msr6rPMuf6rrbxCCu-fqJ0RGik0ggW9kANpNfY71JFNtcCarBxH8Bhg_k6f10TkeXqE170yi88x0_TxGf3lUyzx0awTuDiOwHFN5IWFoX1Xa0CGqPNu_TVsripCcgMFujORkvp4EXgfZ6ZD5nCiHLklcjEYHkVC_CElBvoRmZ8zwqGMtoGZr3GmDrKkLmKYy4gz4ucIoFeUSkj-XZyB9LYE02cLO3ySFcVVOTnHHjdHqKJir9g8zJVpkoBT9FY1hVeLxlNuiWhwpR_u_Z9aY5m2lznsZw7YBtcu7HFOBqgg.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/g6GH35tsFUH6moJaLMNQO673kIy4iiGvmXLQ2FxvbL3Msr6rPMuf6rrbxCCu-fqJ0RGik0ggW9kANpNfY71JFNtcCarBxH8Bhg_k6f10TkeXqE170yi88x0_TxGf3lUyzx0awTuDiOwHFN5IWFoX1Xa0CGqPNu_TVsripCcgMFujORkvp4EXgfZ6ZD5nCiHLklcjEYHkVC_CElBvoRmZ8zwqGMtoGZr3GmDrKkLmKYy4gz4ucIoFeUSkj-XZyB9LYE02cLO3ySFcVVOTnHHjdHqKJir9g8zJVpkoBT9FY1hVeLxlNuiWhwpR_u_Z9aY5m2lznsZw7YBtcu7HFOBqgg.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/97c6da052e4f9cfc49f96bb0460a25b3822cdee7c1092b9795ff8436bf92a5ed.jpg",
+      "rawStorageKey": "raw/97c6da052e4f9cfc49f96bb0460a25b3822cdee7c1092b9795ff8436bf92a5ed.jpg",
+      "storageKey": "raw/97c6da052e4f9cfc49f96bb0460a25b3822cdee7c1092b9795ff8436bf92a5ed.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "97c6da052e4f9cfc49f96bb0460a25b3822cdee7c1092b9795ff8436bf92a5ed",
+      "width": 369,
+      "height": 800,
+      "bytes": 72904,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "抖音直播 能接企业群的来 群保关群1个小时",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/136",
+      "originalUrl": "https://cdn5.telesco.pe/file/LXTGhaWafdWflF-f-9oKvK4WWwj3Xh1MYuXI4lmF-_emYJvu83DmHuLb-kH5gyfx5GYwfkUv36Izr2Ybab65BENljIL3N4CeoG1Rct4R9VFCmOTt2yAoPrCMRWRo69IEfLl8GvnxEE6KGytCDYR3wIt64YzLsriQ-TMO1LMIe_aMEQ-2TtdQP5zY_wNzqJg6gjIqPMKGLa6GE6QwYjwUodZ-FBVM5zquLPQS0VZXqWlxYblD0bM1HrcRzf4LWflwxGwUfiuItKqAvtGimmO3Q2Th4cLKMlxbE8xCg1o0X7kL7uc2DEz-kS_ZkvZRIxuSTNDkjLfb7mvs78CMOx4HIA.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/LXTGhaWafdWflF-f-9oKvK4WWwj3Xh1MYuXI4lmF-_emYJvu83DmHuLb-kH5gyfx5GYwfkUv36Izr2Ybab65BENljIL3N4CeoG1Rct4R9VFCmOTt2yAoPrCMRWRo69IEfLl8GvnxEE6KGytCDYR3wIt64YzLsriQ-TMO1LMIe_aMEQ-2TtdQP5zY_wNzqJg6gjIqPMKGLa6GE6QwYjwUodZ-FBVM5zquLPQS0VZXqWlxYblD0bM1HrcRzf4LWflwxGwUfiuItKqAvtGimmO3Q2Th4cLKMlxbE8xCg1o0X7kL7uc2DEz-kS_ZkvZRIxuSTNDkjLfb7mvs78CMOx4HIA.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/b99182b7ca8f6eeb024632f727e7bebd67ae5dede3976446c7579b2493020f47.jpg",
+      "rawStorageKey": "raw/b99182b7ca8f6eeb024632f727e7bebd67ae5dede3976446c7579b2493020f47.jpg",
+      "storageKey": "raw/b99182b7ca8f6eeb024632f727e7bebd67ae5dede3976446c7579b2493020f47.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "b99182b7ca8f6eeb024632f727e7bebd67ae5dede3976446c7579b2493020f47",
+      "width": 369,
+      "height": 800,
+      "bytes": 48503,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "抖音直播 能接企业群的来 群保关群1个小时",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/136",
+      "originalUrl": "https://cdn5.telesco.pe/file/ZdRFBDETn-6JVe9vNT2JBNngxMOsiLCpTSSrqUoxd6ZgqJyyBcP2CWY1og3pPLokqPQOnyd9oMMP9MEWFUqFeg4mCSH9jd49CRM5fN2hYzFpVO_sRj_2rvEV4b23PpGL5znM-VgWIqw5pqcfTwWatb-bZotoqMEvz2m62VwvzS7ksY8wdD0FiMDw1qWSRVaZ73FG3yuRyJwLNaDQiHqZeE4XPDeVxgCqraXGoB1s-iHC8f-zfqi5yvsUPsthm4PALeKZ4XXO6OVf3clXCWgmfiSIv8tNE38vzEZ6fIZffTFH3TWClGz-4_mA7jP6mbJ_mKUlkkmTtfQfJgFbBbc6nw.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/ZdRFBDETn-6JVe9vNT2JBNngxMOsiLCpTSSrqUoxd6ZgqJyyBcP2CWY1og3pPLokqPQOnyd9oMMP9MEWFUqFeg4mCSH9jd49CRM5fN2hYzFpVO_sRj_2rvEV4b23PpGL5znM-VgWIqw5pqcfTwWatb-bZotoqMEvz2m62VwvzS7ksY8wdD0FiMDw1qWSRVaZ73FG3yuRyJwLNaDQiHqZeE4XPDeVxgCqraXGoB1s-iHC8f-zfqi5yvsUPsthm4PALeKZ4XXO6OVf3clXCWgmfiSIv8tNE38vzEZ6fIZffTFH3TWClGz-4_mA7jP6mbJ_mKUlkkmTtfQfJgFbBbc6nw.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/d3763a84ee5192ae4571e9bd11b8bfb775ea8a1f993199980a26f146b6c66ded.jpg",
+      "rawStorageKey": "raw/d3763a84ee5192ae4571e9bd11b8bfb775ea8a1f993199980a26f146b6c66ded.jpg",
+      "storageKey": "raw/d3763a84ee5192ae4571e9bd11b8bfb775ea8a1f993199980a26f146b6c66ded.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "d3763a84ee5192ae4571e9bd11b8bfb775ea8a1f993199980a26f146b6c66ded",
+      "width": 450,
+      "height": 800,
+      "bytes": 41954,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 67,
+        "minScore": 60,
+        "reasons": [
+          "匹配关键词：ssr",
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "抖音直播 能接企业群的来 群保关群1个小时",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/136",
+      "originalUrl": "https://cdn5.telesco.pe/file/HIM5mdgsgppOXtgaslwk0Vx-sr0nCm8bsPm2ayK6W2kny-el-sVFaEMpkwIABUY_2FJf_W57NjyPqq_-bvC9oeOypHq_y-yHnZip517rqBcJPpsdwBoPwfXo4-_FcVwMSvJw8QgTJAw15rrBEm7IIxSsdSGdCQe4t6hBU_xza4FoV-9pr5YZISd3P14OUz22wCSqUZkVBumr8ffavkIkKJikAUlCJTf3xq_ct0C-YAXuJyLv5Qydugom-RVcAu8dWp4OP-sLUAe1eKOG-b03oOOJ8otUiVvGyW5BJvFXa9ana78jMPnw1a4UhEBOBLC4b19gVrvFA-s91fv4hOt6KA.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/HIM5mdgsgppOXtgaslwk0Vx-sr0nCm8bsPm2ayK6W2kny-el-sVFaEMpkwIABUY_2FJf_W57NjyPqq_-bvC9oeOypHq_y-yHnZip517rqBcJPpsdwBoPwfXo4-_FcVwMSvJw8QgTJAw15rrBEm7IIxSsdSGdCQe4t6hBU_xza4FoV-9pr5YZISd3P14OUz22wCSqUZkVBumr8ffavkIkKJikAUlCJTf3xq_ct0C-YAXuJyLv5Qydugom-RVcAu8dWp4OP-sLUAe1eKOG-b03oOOJ8otUiVvGyW5BJvFXa9ana78jMPnw1a4UhEBOBLC4b19gVrvFA-s91fv4hOt6KA.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/aaeec7c4a04508cc5c6de71f6af8e06b3263f43ab4eb0447fcd5af09955c33bd.jpg",
+      "rawStorageKey": "raw/aaeec7c4a04508cc5c6de71f6af8e06b3263f43ab4eb0447fcd5af09955c33bd.jpg",
+      "storageKey": "raw/aaeec7c4a04508cc5c6de71f6af8e06b3263f43ab4eb0447fcd5af09955c33bd.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "aaeec7c4a04508cc5c6de71f6af8e06b3263f43ab4eb0447fcd5af09955c33bd",
+      "width": 360,
+      "height": 800,
+      "bytes": 61020,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "视频号加白 可播 西甲 德甲 澳超 日职 韩k 中甲 欧协联 因版权问题封号包售后 如果是主播话术说黑话封了自己承担",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/143",
+      "originalUrl": "https://cdn5.telesco.pe/file/Q3cYxkOysaeRfKOjr3I7WyP-Gm44Pwu9oxnMnbIqG-22OFjaxx-c_2UsNJmT7Pt02dLSbssLcvdcQOLypmFnqPGl4_TmIZ120tkIp3wceqf8l5wuVm7z7a0eWo7xhlObuAaPWMUR0ufgsj1KRfc8Wqp--ALjuw014NKefQChw7zus_CkqAkqkpZimUVjZEtCXcAn6LVeMSn-8a3eJbrpamTgvfase_FG_2D9XrQdr3yU8HZiB_rF6GpScjj9DTocthfME9IYrt-xj7aeLO8c1JInVzLcC4Tv6Ig-xM89xXS9i4Gzz9XceLnK7gnTLoZtv7-3ZlNCMaKGs4GVSC3Phw.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/Q3cYxkOysaeRfKOjr3I7WyP-Gm44Pwu9oxnMnbIqG-22OFjaxx-c_2UsNJmT7Pt02dLSbssLcvdcQOLypmFnqPGl4_TmIZ120tkIp3wceqf8l5wuVm7z7a0eWo7xhlObuAaPWMUR0ufgsj1KRfc8Wqp--ALjuw014NKefQChw7zus_CkqAkqkpZimUVjZEtCXcAn6LVeMSn-8a3eJbrpamTgvfase_FG_2D9XrQdr3yU8HZiB_rF6GpScjj9DTocthfME9IYrt-xj7aeLO8c1JInVzLcC4Tv6Ig-xM89xXS9i4Gzz9XceLnK7gnTLoZtv7-3ZlNCMaKGs4GVSC3Phw.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/a1154176bbc4cd2ff23adb8e09d876f71ea2afca0a34a37356ba41742f16329e.jpg",
+      "rawStorageKey": "raw/a1154176bbc4cd2ff23adb8e09d876f71ea2afca0a34a37356ba41742f16329e.jpg",
+      "storageKey": "raw/a1154176bbc4cd2ff23adb8e09d876f71ea2afca0a34a37356ba41742f16329e.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "a1154176bbc4cd2ff23adb8e09d876f71ea2afca0a34a37356ba41742f16329e",
+      "width": 525,
+      "height": 800,
+      "bytes": 74970,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "视频号加白 可播 西甲 德甲 澳超 日职 韩k 中甲 欧协联 因版权问题封号包售后 如果是主播话术说黑话封了自己承担",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/145",
+      "originalUrl": "https://cdn5.telesco.pe/file/T9Ei8RqSt6Ak0tcZd7_98kQHdBP9YTO0ON9TOy3sG1e36ofcUlAw0tCNJfiCg9Oqt5c2U53kDvm_XjSWrQT0cYR42G8X_8Wo81jsvPHqq88yoEe1x5Pn2RIb_X07Vfp9mwK0V6PM8pTuSCCL3ZjG9qF0Q9hGIZ1PJHh38sp8XC6uECfB2WpB7cwezl3h4o_Fs5E3AWqQpDh0k1NO9I5VfeevoufdbBhT_sw3P8b8OIVjNNbIhmALv_rz5IZ2MDFTFCw_1Uy3W35XFEzz3h0OL76pTGIfjerv7PwkLy5lq7Xj75XkNp_Df08IIKY_ggtb8zeNMzTYGHvJdws-XkL_UA.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/T9Ei8RqSt6Ak0tcZd7_98kQHdBP9YTO0ON9TOy3sG1e36ofcUlAw0tCNJfiCg9Oqt5c2U53kDvm_XjSWrQT0cYR42G8X_8Wo81jsvPHqq88yoEe1x5Pn2RIb_X07Vfp9mwK0V6PM8pTuSCCL3ZjG9qF0Q9hGIZ1PJHh38sp8XC6uECfB2WpB7cwezl3h4o_Fs5E3AWqQpDh0k1NO9I5VfeevoufdbBhT_sw3P8b8OIVjNNbIhmALv_rz5IZ2MDFTFCw_1Uy3W35XFEzz3h0OL76pTGIfjerv7PwkLy5lq7Xj75XkNp_Df08IIKY_ggtb8zeNMzTYGHvJdws-XkL_UA.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/0a7c68da556e03cf8609079ba33fb8373a9210d59c8f18251f7cc2b634bca1fb.jpg",
+      "rawStorageKey": "raw/0a7c68da556e03cf8609079ba33fb8373a9210d59c8f18251f7cc2b634bca1fb.jpg",
+      "storageKey": "raw/0a7c68da556e03cf8609079ba33fb8373a9210d59c8f18251f7cc2b634bca1fb.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "0a7c68da556e03cf8609079ba33fb8373a9210d59c8f18251f7cc2b634bca1fb",
+      "width": 800,
+      "height": 494,
+      "bytes": 39336,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "体育粉引流开始 《直播 作品 私信》",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/149",
+      "originalUrl": "https://cdn5.telesco.pe/file/Sot-XXnRkkoNt5CVexNd_MitsDuCs0GPYup7la9jk8M6loypKE3LpSs1JTC4GokOmtL9CqLwl63su9S3H5H_J9527Ddx2nEhFpiSP0RoAGr9JfyuKNEyPIUuGTzVxU3ZVWpB-nKU2ih_Fs7rgztnQUUn5o2sB2cLk1NaCfIK16_CPnd_ywI2HcpX9gpTWy0C3DCEGMumSXSE3viGpMX7_u-F_-3AS7uTeAizN2wZhiPEwTTJjeGrFao533PIrFcSaFAhR5m9XSxjqq1C5hjQO4_Yrs3gNLxi2Omo43wwIjlM4yEa5RLUmMD_6_FlEnMLFz1rnXG1vMgL8co_EJBodg.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/Sot-XXnRkkoNt5CVexNd_MitsDuCs0GPYup7la9jk8M6loypKE3LpSs1JTC4GokOmtL9CqLwl63su9S3H5H_J9527Ddx2nEhFpiSP0RoAGr9JfyuKNEyPIUuGTzVxU3ZVWpB-nKU2ih_Fs7rgztnQUUn5o2sB2cLk1NaCfIK16_CPnd_ywI2HcpX9gpTWy0C3DCEGMumSXSE3viGpMX7_u-F_-3AS7uTeAizN2wZhiPEwTTJjeGrFao533PIrFcSaFAhR5m9XSxjqq1C5hjQO4_Yrs3gNLxi2Omo43wwIjlM4yEa5RLUmMD_6_FlEnMLFz1rnXG1vMgL8co_EJBodg.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/14322808a7548d91aa9ce22d1ce910d58f78381f4b5b0d4c1f16fe2adba206c4.jpg",
+      "rawStorageKey": "raw/14322808a7548d91aa9ce22d1ce910d58f78381f4b5b0d4c1f16fe2adba206c4.jpg",
+      "storageKey": "raw/14322808a7548d91aa9ce22d1ce910d58f78381f4b5b0d4c1f16fe2adba206c4.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "14322808a7548d91aa9ce22d1ce910d58f78381f4b5b0d4c1f16fe2adba206c4",
+      "width": 800,
+      "height": 756,
+      "bytes": 60452,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "出体彩打票机器 软件 价格美丽",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/150",
+      "originalUrl": "https://cdn5.telesco.pe/file/b0aglyCap2IZ-7jv3vAWJYSfwogkG5TgXo0USDs_a3ncfEf55AcRnXh-Awgv7p-XqgrxPFfLpCvby9skowi5DbZUfuswd4zVSys2BK2elJdXRcgo_5Q50aASqhr_XSqGiTJvGizxviDmoB3CJJkoiL3JCQIwR9MosuPgzIufhwIBGUr3mxsrOIyKmGzO7Je-H7WETEjDQgeiMJ5LrnzLWeyPQ4F-pwsiUy73F998DCmsFhfALF3WGLq0m4M1mV37kYTr05skQIVuKwkH4u3kldG7q_sRyXHIPyuPdhSdbcl22ZZWqPoRxY-nca4y6gbO_fn9FJ6YP4u4PsGFapF09A.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/b0aglyCap2IZ-7jv3vAWJYSfwogkG5TgXo0USDs_a3ncfEf55AcRnXh-Awgv7p-XqgrxPFfLpCvby9skowi5DbZUfuswd4zVSys2BK2elJdXRcgo_5Q50aASqhr_XSqGiTJvGizxviDmoB3CJJkoiL3JCQIwR9MosuPgzIufhwIBGUr3mxsrOIyKmGzO7Je-H7WETEjDQgeiMJ5LrnzLWeyPQ4F-pwsiUy73F998DCmsFhfALF3WGLq0m4M1mV37kYTr05skQIVuKwkH4u3kldG7q_sRyXHIPyuPdhSdbcl22ZZWqPoRxY-nca4y6gbO_fn9FJ6YP4u4PsGFapF09A.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/110d13942068a1ae1a947831c73e76d42be96e06fc48c2baa58bf6a2179c23ad.jpg",
+      "rawStorageKey": "raw/110d13942068a1ae1a947831c73e76d42be96e06fc48c2baa58bf6a2179c23ad.jpg",
+      "storageKey": "raw/110d13942068a1ae1a947831c73e76d42be96e06fc48c2baa58bf6a2179c23ad.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "110d13942068a1ae1a947831c73e76d42be96e06fc48c2baa58bf6a2179c23ad",
+      "width": 600,
+      "height": 800,
+      "bytes": 111869,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "出体彩打票机器 软件 价格美丽",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/150",
+      "originalUrl": "https://cdn5.telesco.pe/file/DIvC1B5TA2ZDoOpgraAHJLjjGN-H_DnsIerk33NBVjfEQK2uV8EO-ZUtSwTXjpLylkFMWz5bMRPa9h6w1bvNZ8Y_4wgNhCcfHAAFAet65G9N-eMLEa0XNP1avG9YFrLBDvELudsRHKZqlagh0qZsG5RAA66IAmGloWn72FwwYgvF_EDQ7wVaTB1BiFXUi9k0Yv0djsaPzkqYatDEzOd20BGvDG7XnE_B9Yvq-ZyiKMNDt_r0gsGcPDABBed3xADQKBmwUWNpleiReeOCGIzyXCHTMDWVwrxLT5Y9RzlEIejX2tGLQ-BhKUg8rm6stycROExMDBjnBnmR3nSANcZ6NQ.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/DIvC1B5TA2ZDoOpgraAHJLjjGN-H_DnsIerk33NBVjfEQK2uV8EO-ZUtSwTXjpLylkFMWz5bMRPa9h6w1bvNZ8Y_4wgNhCcfHAAFAet65G9N-eMLEa0XNP1avG9YFrLBDvELudsRHKZqlagh0qZsG5RAA66IAmGloWn72FwwYgvF_EDQ7wVaTB1BiFXUi9k0Yv0djsaPzkqYatDEzOd20BGvDG7XnE_B9Yvq-ZyiKMNDt_r0gsGcPDABBed3xADQKBmwUWNpleiReeOCGIzyXCHTMDWVwrxLT5Y9RzlEIejX2tGLQ-BhKUg8rm6stycROExMDBjnBnmR3nSANcZ6NQ.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/928093b485b663dac9a8b5f654a3bd2eca29b0ceeaeb96c873bfa0144022cd0b.jpg",
+      "rawStorageKey": "raw/928093b485b663dac9a8b5f654a3bd2eca29b0ceeaeb96c873bfa0144022cd0b.jpg",
+      "storageKey": "raw/928093b485b663dac9a8b5f654a3bd2eca29b0ceeaeb96c873bfa0144022cd0b.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "928093b485b663dac9a8b5f654a3bd2eca29b0ceeaeb96c873bfa0144022cd0b",
+      "width": 600,
+      "height": 800,
+      "bytes": 125862,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "教育爆雷要怎么抓？抓，继续抓，只管抓，往死里抓！你就成功了",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/110",
+      "originalUrl": "https://cdn5.telesco.pe/file/b8ft0H4pAqccsTPxX2xZj25EyK4ciVO3c7_eQYXG0jmvuSzHs_zC9ZwQo5E9oy9i-0_WZBPecrKHCkh3aNNlN-w90MQZOFZWj2sn3lszMRmJHaAD1i0XInwyOA1J6ikBEibZFWV7JlP9hYgoKCwSnnc4-ZlpX3hIqZW5PcQH_mDNEc28-c67G8uaVbwJKkojYvI0U-KioUKFWGWrBW4YqAu_aGx3mRhFMO4U-IuNUS-zUGi32O1j1EqABA0Ok9bC1zDBTXIIYGUmWnAE_jFp3Syf5TzCybZ6LfadETuU9o2xHbStjt_1sm1MhDDFKZ-JnnTu7tRyEyiZ7CDJn3qpeg.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/b8ft0H4pAqccsTPxX2xZj25EyK4ciVO3c7_eQYXG0jmvuSzHs_zC9ZwQo5E9oy9i-0_WZBPecrKHCkh3aNNlN-w90MQZOFZWj2sn3lszMRmJHaAD1i0XInwyOA1J6ikBEibZFWV7JlP9hYgoKCwSnnc4-ZlpX3hIqZW5PcQH_mDNEc28-c67G8uaVbwJKkojYvI0U-KioUKFWGWrBW4YqAu_aGx3mRhFMO4U-IuNUS-zUGi32O1j1EqABA0Ok9bC1zDBTXIIYGUmWnAE_jFp3Syf5TzCybZ6LfadETuU9o2xHbStjt_1sm1MhDDFKZ-JnnTu7tRyEyiZ7CDJn3qpeg.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/c8d66f0c967ff23d96a3936edfa029f59575db06560cd60fc077b8a67d0c062c.jpg",
+      "rawStorageKey": "raw/c8d66f0c967ff23d96a3936edfa029f59575db06560cd60fc077b8a67d0c062c.jpg",
+      "storageKey": "raw/c8d66f0c967ff23d96a3936edfa029f59575db06560cd60fc077b8a67d0c062c.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "c8d66f0c967ff23d96a3936edfa029f59575db06560cd60fc077b8a67d0c062c",
+      "width": 416,
+      "height": 800,
+      "bytes": 67855,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "教育爆雷要怎么抓？抓，继续抓，只管抓，往死里抓！你就成功了",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/110",
+      "originalUrl": "https://cdn5.telesco.pe/file/YsEdgoz_S_H-HUOBTFHCYG-ZHyeDwUOCJFth1yOJZX4rK1cquQ0sohwuC6Zmv5IF93ksgPjlI8u7zgQtwyTEj8AqHaP_mKAsr8pjKitu3kQrLHu9jtcMP3KhhmozZc5SOfqCWIutulPjm6blUVNEQbbR72tyN87JWkwpooJfMWRqCWHbSIAgos6LakXA5fjcDdO0bSvx6EI-TFA_dTqgQfW9mepHT3YjwKSvBvqeNYlBUQRap0PVUOdYzqyeeqqOPw-jB9s8s7OGj1yIHnyLrma3TLCLVLoTXVL0ZLRkz4hElQ2IHXnpGaoEXN2Oi19xwQl0swHVDTmdgjbN04SAaw.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/YsEdgoz_S_H-HUOBTFHCYG-ZHyeDwUOCJFth1yOJZX4rK1cquQ0sohwuC6Zmv5IF93ksgPjlI8u7zgQtwyTEj8AqHaP_mKAsr8pjKitu3kQrLHu9jtcMP3KhhmozZc5SOfqCWIutulPjm6blUVNEQbbR72tyN87JWkwpooJfMWRqCWHbSIAgos6LakXA5fjcDdO0bSvx6EI-TFA_dTqgQfW9mepHT3YjwKSvBvqeNYlBUQRap0PVUOdYzqyeeqqOPw-jB9s8s7OGj1yIHnyLrma3TLCLVLoTXVL0ZLRkz4hElQ2IHXnpGaoEXN2Oi19xwQl0swHVDTmdgjbN04SAaw.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/67384d8d211da184145d48dcf8f194d4c41743c8ba32b09fc9c924b55a8c60f0.jpg",
+      "rawStorageKey": "raw/67384d8d211da184145d48dcf8f194d4c41743c8ba32b09fc9c924b55a8c60f0.jpg",
+      "storageKey": "raw/67384d8d211da184145d48dcf8f194d4c41743c8ba32b09fc9c924b55a8c60f0.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "67384d8d211da184145d48dcf8f194d4c41743c8ba32b09fc9c924b55a8c60f0",
+      "width": 427,
+      "height": 800,
+      "bytes": 76082,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "教育爆雷要怎么抓？抓，继续抓，只管抓，往死里抓！你就成功了",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/110",
+      "originalUrl": "https://cdn5.telesco.pe/file/Sa3JQMLg8ApF9nGXNiONF6Ixag8GUeAyo73owFMNLF4bRY0YZBwF__bwlAN6ChO0UT2Bbtfcy3aS4Ysq3gc61-5QTAvnfzlKVLnnxKMzp_C9gWsdlLGJXgTId7Gk-oN-5QmE-DDcHC_d9khsLHnbeL72karQVA6XposgyuzmTzJ5ajgIYbDeiHnC0ZEA6NghPF4fwuRAVpcrcYKED1azhAe4KgOb9EwXk5mTVdfDepajWE2Ck4mmmKfqWCt5KhLAv401cHnD7x_ZS1-sBHLhgDhiWJhlPi8Yu3X-t8glTNI4fF2q-LVxDUmLfR-EoDTSMSjViUOw13egoLNRlnfv1Q.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/Sa3JQMLg8ApF9nGXNiONF6Ixag8GUeAyo73owFMNLF4bRY0YZBwF__bwlAN6ChO0UT2Bbtfcy3aS4Ysq3gc61-5QTAvnfzlKVLnnxKMzp_C9gWsdlLGJXgTId7Gk-oN-5QmE-DDcHC_d9khsLHnbeL72karQVA6XposgyuzmTzJ5ajgIYbDeiHnC0ZEA6NghPF4fwuRAVpcrcYKED1azhAe4KgOb9EwXk5mTVdfDepajWE2Ck4mmmKfqWCt5KhLAv401cHnD7x_ZS1-sBHLhgDhiWJhlPi8Yu3X-t8glTNI4fF2q-LVxDUmLfR-EoDTSMSjViUOw13egoLNRlnfv1Q.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/00f4a868c6852fc7e01d6457e5b1d922950445610bf7ec0127b0e4f34bd86cf5.jpg",
+      "rawStorageKey": "raw/00f4a868c6852fc7e01d6457e5b1d922950445610bf7ec0127b0e4f34bd86cf5.jpg",
+      "storageKey": "raw/00f4a868c6852fc7e01d6457e5b1d922950445610bf7ec0127b0e4f34bd86cf5.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "00f4a868c6852fc7e01d6457e5b1d922950445610bf7ec0127b0e4f34bd86cf5",
+      "width": 800,
+      "height": 768,
+      "bytes": 96960,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "出支付宝黄金等级以上的纯女，纯男，每天量有限需要的小跑，地区运营商可选！质量嘎嘎猛",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/113",
+      "originalUrl": "https://cdn5.telesco.pe/file/vZJIa8O6nZgrYWFbE6rO8IKnVTGUL-mS39Si3r0_xXjOjP4R465FPo_z-kUGBeh2hswx6nnemA80M5SB-yv3MDeqqNsDZkiFmtpM0x7Ngfsmk7NqtmiOUTTbeh7Ke2QGwwDDSeWzIqF1_5fVSt_cYE5OwtuvM_Tl-ZXuHel0Lt41as_i8RTvtt-AhrY5RrncEfFPtpVp7gc7qASrMDACNGMWSPAvRVUI3xsl3GLrv4MhMIcfKDXHGX9GsPqap1tW62KiVBCYyPY-u5EBbJUF1q7eUSyeBs0bay1Fe4z_Qcx7M45RCPffE48luJGejWrn_ZISm6A_sAVh-d3K4HJoIw.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/vZJIa8O6nZgrYWFbE6rO8IKnVTGUL-mS39Si3r0_xXjOjP4R465FPo_z-kUGBeh2hswx6nnemA80M5SB-yv3MDeqqNsDZkiFmtpM0x7Ngfsmk7NqtmiOUTTbeh7Ke2QGwwDDSeWzIqF1_5fVSt_cYE5OwtuvM_Tl-ZXuHel0Lt41as_i8RTvtt-AhrY5RrncEfFPtpVp7gc7qASrMDACNGMWSPAvRVUI3xsl3GLrv4MhMIcfKDXHGX9GsPqap1tW62KiVBCYyPY-u5EBbJUF1q7eUSyeBs0bay1Fe4z_Qcx7M45RCPffE48luJGejWrn_ZISm6A_sAVh-d3K4HJoIw.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/9cf06912dac80019214535dfa590d7d542f1013e625b292e85ab4e943304d7e6.jpg",
+      "rawStorageKey": "raw/9cf06912dac80019214535dfa590d7d542f1013e625b292e85ab4e943304d7e6.jpg",
+      "storageKey": "raw/9cf06912dac80019214535dfa590d7d542f1013e625b292e85ab4e943304d7e6.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "9cf06912dac80019214535dfa590d7d542f1013e625b292e85ab4e943304d7e6",
+      "width": 417,
+      "height": 800,
+      "bytes": 90095,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "体育电竞平台看过来 暴力直播引流 (其他平台绕道)(没实力的绕道)",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/116",
+      "originalUrl": "https://cdn5.telesco.pe/file/hwmhnCd3_v2dvPI2246trr0b0D_VeGAysiIGu0U0eI4I6gkR9NY-STtyRbwR0kaT3YJrsIB0XzT5CgRYTurjVjWmMWuI0bG2ZLv0AusGx8jPA2zJX1GgaNp09bpTX9uEypsVC6OGIYSceEeGJCviSaFUQnXOwl8w-SU3bzwED6-CPRMfJ2tU__7R8GYYddfivG9OQQ8I6SkAj_gW7tY-nrBdxfvKpjAKqavegpDs3XtQB24E7CI9PZFnYbL0jCQkqOviJvXiJcFCH7hGurBcjrJrUGZ-v-duBeYxS4rctfR9nd7Ye8Xq2SS8wKM3xLNIt4J2vW6as8yolTwHsnamFw.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/hwmhnCd3_v2dvPI2246trr0b0D_VeGAysiIGu0U0eI4I6gkR9NY-STtyRbwR0kaT3YJrsIB0XzT5CgRYTurjVjWmMWuI0bG2ZLv0AusGx8jPA2zJX1GgaNp09bpTX9uEypsVC6OGIYSceEeGJCviSaFUQnXOwl8w-SU3bzwED6-CPRMfJ2tU__7R8GYYddfivG9OQQ8I6SkAj_gW7tY-nrBdxfvKpjAKqavegpDs3XtQB24E7CI9PZFnYbL0jCQkqOviJvXiJcFCH7hGurBcjrJrUGZ-v-duBeYxS4rctfR9nd7Ye8Xq2SS8wKM3xLNIt4J2vW6as8yolTwHsnamFw.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/5d066674eb739e5270ccad2f192569802af5709f9c8a7791d6c8881bbc4e9843.jpg",
+      "rawStorageKey": "raw/5d066674eb739e5270ccad2f192569802af5709f9c8a7791d6c8881bbc4e9843.jpg",
+      "storageKey": "raw/5d066674eb739e5270ccad2f192569802af5709f9c8a7791d6c8881bbc4e9843.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "5d066674eb739e5270ccad2f192569802af5709f9c8a7791d6c8881bbc4e9843",
+      "width": 600,
+      "height": 800,
+      "bytes": 64376,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "体育电竞平台看过来 暴力直播引流 (其他平台绕道)(没实力的绕道)",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/116",
+      "originalUrl": "https://cdn5.telesco.pe/file/Okd_k1LUOKNCpIKib0KW_NVM2N4duc3Elod_s-a5E76OPGW3alVxa4-9AptRoHwL6zNMskLGfxvokqXe7kswp43dmytWdG0086-0WkJNj9JWdSETAJk63d4PlfkaRgd5KIkEt56Sq5yUSzwEUVENVg37IbpWVyICh1UrNvSwg7XVnmoFHrvRLvpfQFWVkUkW1tvjWt1TPKvgvIIHZUAmN2F7wnAgWC4lWM6db4D2rRxurBgiAIZNoZ2oYBe4dI0vNu81v5Sfnoc9gZPHzxstUqeWfPRjOm_jWkHfyiXXA7O0NGsiMKQSEiXIMRNdXVxDklLobBIq6jPNdMDdnYvhyg.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/Okd_k1LUOKNCpIKib0KW_NVM2N4duc3Elod_s-a5E76OPGW3alVxa4-9AptRoHwL6zNMskLGfxvokqXe7kswp43dmytWdG0086-0WkJNj9JWdSETAJk63d4PlfkaRgd5KIkEt56Sq5yUSzwEUVENVg37IbpWVyICh1UrNvSwg7XVnmoFHrvRLvpfQFWVkUkW1tvjWt1TPKvgvIIHZUAmN2F7wnAgWC4lWM6db4D2rRxurBgiAIZNoZ2oYBe4dI0vNu81v5Sfnoc9gZPHzxstUqeWfPRjOm_jWkHfyiXXA7O0NGsiMKQSEiXIMRNdXVxDklLobBIq6jPNdMDdnYvhyg.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/8028b9a91522e738eac40db9271e97c548578a58c3012c2327763a6d97cc53ba.jpg",
+      "rawStorageKey": "raw/8028b9a91522e738eac40db9271e97c548578a58c3012c2327763a6d97cc53ba.jpg",
+      "storageKey": "raw/8028b9a91522e738eac40db9271e97c548578a58c3012c2327763a6d97cc53ba.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "8028b9a91522e738eac40db9271e97c548578a58c3012c2327763a6d97cc53ba",
+      "width": 369,
+      "height": 800,
+      "bytes": 44853,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "反馈图",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/120",
+      "originalUrl": "https://cdn5.telesco.pe/file/QQhJRoSMYl_J5gKBONbckc4Lc5yDlnnV-Hi2f4tFeueC7I3Gdhud2XOdwR4R1vdlfSEfI0bPqrXR9Q2nAITFrjlUYW2O2dt0JO9_ciCUUECjlaoViXOKOvfUOlQLxSkohlP3muINSkrZjeN7ZGGwFcF_Znr7mrPGYp7w0cptO5uDMRitslNNzPEo5WnP2pdiXP1wZ1de1YFqAMWrmN0lf0xeLiI7LnFrxjVn13VGTXBzBnYBthTby6H9IhjApBS5grh0aERLBdrEOiA88rXSi4ZeDRQF3NLJVgL0EfKoG5KaQz71rQKL_1F0PaRiwQ1eJ99KDMYlHH04zfNGN5H6rg.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/QQhJRoSMYl_J5gKBONbckc4Lc5yDlnnV-Hi2f4tFeueC7I3Gdhud2XOdwR4R1vdlfSEfI0bPqrXR9Q2nAITFrjlUYW2O2dt0JO9_ciCUUECjlaoViXOKOvfUOlQLxSkohlP3muINSkrZjeN7ZGGwFcF_Znr7mrPGYp7w0cptO5uDMRitslNNzPEo5WnP2pdiXP1wZ1de1YFqAMWrmN0lf0xeLiI7LnFrxjVn13VGTXBzBnYBthTby6H9IhjApBS5grh0aERLBdrEOiA88rXSi4ZeDRQF3NLJVgL0EfKoG5KaQz71rQKL_1F0PaRiwQ1eJ99KDMYlHH04zfNGN5H6rg.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/b4fe7e52b1e0446885bdce409650dc40b024e1198dac1bfced60936746847330.jpg",
+      "rawStorageKey": "raw/b4fe7e52b1e0446885bdce409650dc40b024e1198dac1bfced60936746847330.jpg",
+      "storageKey": "raw/b4fe7e52b1e0446885bdce409650dc40b024e1198dac1bfced60936746847330.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "b4fe7e52b1e0446885bdce409650dc40b024e1198dac1bfced60936746847330",
+      "width": 493,
+      "height": 578,
+      "bytes": 35924,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "你还在犹豫的时候别人早就 引流开户了",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/121",
+      "originalUrl": "https://cdn5.telesco.pe/file/oj0webOHHLTtiZLV4EfFkrigMUXJK_3xiydjO6_uHAI1kpiSDyKjx1m3qrehMrJiIyahHCPSxHe0IdmMOXZSwzPc5CYsrWVLdiFF5eiP2fs0NperR6Wds7hVMxb1zshWiXLlaElqoeqixIhi-v-0KtPyIFHyLrLoIMhlx5Ax5Rw8Aw3FrJikkVeE4vXRry21XCluViczouJdPCqxyhHPqAChNWWCVZCV5rAHKChYid6zzXxbTbpG9U_aYmow9FGZFRSLM0R1_O4R-71ZOb_kykGt-OIvqFMYThT_eYWr6t9hXX0_3NPC3AWqLh6lfdaMWEROG4N_cz2lySaAZNuwhA.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/oj0webOHHLTtiZLV4EfFkrigMUXJK_3xiydjO6_uHAI1kpiSDyKjx1m3qrehMrJiIyahHCPSxHe0IdmMOXZSwzPc5CYsrWVLdiFF5eiP2fs0NperR6Wds7hVMxb1zshWiXLlaElqoeqixIhi-v-0KtPyIFHyLrLoIMhlx5Ax5Rw8Aw3FrJikkVeE4vXRry21XCluViczouJdPCqxyhHPqAChNWWCVZCV5rAHKChYid6zzXxbTbpG9U_aYmow9FGZFRSLM0R1_O4R-71ZOb_kykGt-OIvqFMYThT_eYWr6t9hXX0_3NPC3AWqLh6lfdaMWEROG4N_cz2lySaAZNuwhA.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/1afbf0600e6abb1febb61333f44cf9fa9f9ce2c275edc16ed43a1856a0ecc31b.jpg",
+      "rawStorageKey": "raw/1afbf0600e6abb1febb61333f44cf9fa9f9ce2c275edc16ed43a1856a0ecc31b.jpg",
+      "storageKey": "raw/1afbf0600e6abb1febb61333f44cf9fa9f9ce2c275edc16ed43a1856a0ecc31b.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "1afbf0600e6abb1febb61333f44cf9fa9f9ce2c275edc16ed43a1856a0ecc31b",
+      "width": 643,
+      "height": 680,
+      "bytes": 68453,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "体育电竞平台看过来 暴力直播引流 (其他平台绕道)(没实力的绕道",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/124",
+      "originalUrl": "https://cdn5.telesco.pe/file/kpxnK3wcWDWVJR8BnxtjpbeRJxGUJ7Hbjk0RVGwDiwRX2U_f0yPd5PMxbFwMbkw1C3P6gSpHUtDWGeExGPvzbXufYBaZ-gq9MXGVw-MHu02skpx0d0ZnCPA2Clv9AeEVMC8cq7mo59iROkyqCe-R6W6ohaVnXOteInKruD1f2XN901gzBDiv13bFfc_oP5HN51AcZR9AxJQqncP3EMXmaB6uVzFCykfCUi-lkZEJUQrUVLuH8JcM-cFSglQTgK7s7-G6srsT_KmawlVsJVATfhywZbskvMVjrkOqLT4irRUmH_ImiT3jZ8z68nwzFxskphC5_yD0nISkXawWeRAxuQ.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/kpxnK3wcWDWVJR8BnxtjpbeRJxGUJ7Hbjk0RVGwDiwRX2U_f0yPd5PMxbFwMbkw1C3P6gSpHUtDWGeExGPvzbXufYBaZ-gq9MXGVw-MHu02skpx0d0ZnCPA2Clv9AeEVMC8cq7mo59iROkyqCe-R6W6ohaVnXOteInKruD1f2XN901gzBDiv13bFfc_oP5HN51AcZR9AxJQqncP3EMXmaB6uVzFCykfCUi-lkZEJUQrUVLuH8JcM-cFSglQTgK7s7-G6srsT_KmawlVsJVATfhywZbskvMVjrkOqLT4irRUmH_ImiT3jZ8z68nwzFxskphC5_yD0nISkXawWeRAxuQ.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/aadcfc76827978405ca81e03f829572dc338097965403ef8563b2cf00bf4e851.jpg",
+      "rawStorageKey": "raw/aadcfc76827978405ca81e03f829572dc338097965403ef8563b2cf00bf4e851.jpg",
+      "storageKey": "raw/aadcfc76827978405ca81e03f829572dc338097965403ef8563b2cf00bf4e851.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "aadcfc76827978405ca81e03f829572dc338097965403ef8563b2cf00bf4e851",
+      "width": 600,
+      "height": 800,
+      "bytes": 109331,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "线路 一直稳定 欢迎来聊",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/91",
+      "originalUrl": "https://cdn5.telesco.pe/file/mhzvFZutUljd4R0yfpn-MwYEJI4GQR-USJWPQW_E84S8t4qBowrsYdYIx_XEkI71SXn2xL33SmuzahC_UPH0vnF7oOX978iSayZcjG0tBxVKAYsysCebOSMzuqm1A3PIn_x6yITrrZd_742lMg-gA09lLOZw9pfZ0IiayEqPa9xIBpth0aE91Ngsrp-60FlxwiWM53ZhPlUJOy1xfRMGrv2ZV9VCutwzE8f3cABqhx6z05gGR2ONAV4GH4SodN6X_mbOiEJ7-nxA0oixpueFIrj_pVEsaUqzfO85fFaMHW-YYeSwLyYNEV0BV46rIY3cYjfFUwDKv6ifxNcf2_yfpw.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/mhzvFZutUljd4R0yfpn-MwYEJI4GQR-USJWPQW_E84S8t4qBowrsYdYIx_XEkI71SXn2xL33SmuzahC_UPH0vnF7oOX978iSayZcjG0tBxVKAYsysCebOSMzuqm1A3PIn_x6yITrrZd_742lMg-gA09lLOZw9pfZ0IiayEqPa9xIBpth0aE91Ngsrp-60FlxwiWM53ZhPlUJOy1xfRMGrv2ZV9VCutwzE8f3cABqhx6z05gGR2ONAV4GH4SodN6X_mbOiEJ7-nxA0oixpueFIrj_pVEsaUqzfO85fFaMHW-YYeSwLyYNEV0BV46rIY3cYjfFUwDKv6ifxNcf2_yfpw.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/67d4942f4b49b3ab2ee8e9b20e80e56ee69d1bd67eeca0c421cbcddd06d26bda.jpg",
+      "rawStorageKey": "raw/67d4942f4b49b3ab2ee8e9b20e80e56ee69d1bd67eeca0c421cbcddd06d26bda.jpg",
+      "storageKey": "raw/67d4942f4b49b3ab2ee8e9b20e80e56ee69d1bd67eeca0c421cbcddd06d26bda.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "67d4942f4b49b3ab2ee8e9b20e80e56ee69d1bd67eeca0c421cbcddd06d26bda",
+      "width": 269,
+      "height": 623,
+      "bytes": 25786,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "抖音的 电商料",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/94",
+      "originalUrl": "https://cdn5.telesco.pe/file/VufHANRwH-yoJWccapNF0cMbrnTIF_e8k4Q2AYxB4PNScE4KJqafRkSywh9gWlawxFeqOYmDIm2OlnSXW5Go19QMgP3Jrkzw1mGN4H1EdyH97hEfHp1MznWP4ktw_UH9A5ap-sULJDL028IXbAGLYJ3qjP68CxWaTyBMMcOht8pGTODAUfFK9t5pCepa9vZgfQRyNMCo1yC7l1GlPA53ShJV0Hc4QgngYrzG9ErOVKTZqdHEIg8cr8oWrs5uIxiRROaEKfODjREpZPLCbbLHjwvfHYAYODMDZSNrymOMOZ0opislYG_gsxaOuFTRicqJkUPD_KVseihcf7iHIgREdA.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/VufHANRwH-yoJWccapNF0cMbrnTIF_e8k4Q2AYxB4PNScE4KJqafRkSywh9gWlawxFeqOYmDIm2OlnSXW5Go19QMgP3Jrkzw1mGN4H1EdyH97hEfHp1MznWP4ktw_UH9A5ap-sULJDL028IXbAGLYJ3qjP68CxWaTyBMMcOht8pGTODAUfFK9t5pCepa9vZgfQRyNMCo1yC7l1GlPA53ShJV0Hc4QgngYrzG9ErOVKTZqdHEIg8cr8oWrs5uIxiRROaEKfODjREpZPLCbbLHjwvfHYAYODMDZSNrymOMOZ0opislYG_gsxaOuFTRicqJkUPD_KVseihcf7iHIgREdA.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/4146375bdc5ffe27dc7890b0c630d3312084309318df2805b19d63c65f7447ef.jpg",
+      "rawStorageKey": "raw/4146375bdc5ffe27dc7890b0c630d3312084309318df2805b19d63c65f7447ef.jpg",
+      "storageKey": "raw/4146375bdc5ffe27dc7890b0c630d3312084309318df2805b19d63c65f7447ef.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "4146375bdc5ffe27dc7890b0c630d3312084309318df2805b19d63c65f7447ef",
+      "width": 800,
+      "height": 204,
+      "bytes": 52277,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "信用卡逾期的料子 来聊",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/95",
+      "originalUrl": "https://cdn5.telesco.pe/file/t95xpCSOX550sZ4lkbDgz2sRiM0LB0j4G9YuocR_GOX2_AK9gO0zStx7pV_wOw4Mm-B9JFwUkEqNv9eTUo4vTLioP5H4yFw8IO4GUgp8BIyxsuUMSTox4dTTE4eQ_4_ci8Mglsim5QQNLgAK-Sld-k1QK5DX2ybOX5geq_Ci1KEQ09Aa8esKaqoWX0Kfzc-KrEHj58cPQvMwS68-N8bR1Y3ucGPcTk4-zoVLZuxq-uIERwo3gvWnbccdqTx3iIkxNxTocq6nH5BNXvi5YeOF0n0Qp-UOnEZ8C385wF5FPclQHc-vGSNPUjdFIUOrQBtJYLs1eLTw9DOU20RQSZP5Nw.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/t95xpCSOX550sZ4lkbDgz2sRiM0LB0j4G9YuocR_GOX2_AK9gO0zStx7pV_wOw4Mm-B9JFwUkEqNv9eTUo4vTLioP5H4yFw8IO4GUgp8BIyxsuUMSTox4dTTE4eQ_4_ci8Mglsim5QQNLgAK-Sld-k1QK5DX2ybOX5geq_Ci1KEQ09Aa8esKaqoWX0Kfzc-KrEHj58cPQvMwS68-N8bR1Y3ucGPcTk4-zoVLZuxq-uIERwo3gvWnbccdqTx3iIkxNxTocq6nH5BNXvi5YeOF0n0Qp-UOnEZ8C385wF5FPclQHc-vGSNPUjdFIUOrQBtJYLs1eLTw9DOU20RQSZP5Nw.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/62376e11414c0c14978755a0df6950788eb07b65e0e9732d391f2acee4f27ad9.jpg",
+      "rawStorageKey": "raw/62376e11414c0c14978755a0df6950788eb07b65e0e9732d391f2acee4f27ad9.jpg",
+      "storageKey": "raw/62376e11414c0c14978755a0df6950788eb07b65e0e9732d391f2acee4f27ad9.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "62376e11414c0c14978755a0df6950788eb07b65e0e9732d391f2acee4f27ad9",
+      "width": 566,
+      "height": 393,
+      "bytes": 70701,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "京东金融 企业主的",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/96",
+      "originalUrl": "https://cdn5.telesco.pe/file/SuOSIZEMl-rJ86rnVMZzOk7HgakIn-1ljUZ_W9kHsgASBPuK-qmg2BUExZOXDYejzWteGFulbGIee62KL04ZxNuRC0OqhKWKvw2hdnpbUCg_H7I9ittGYD0y8DhT4qClI7RIHkGH3C0SREa_HUu2n4hknXPjCNNomTl3rXr1aadavA-EFmZzdo3X0qit8Lv3_SHdGiL5--bptHuHabdKqaQeQ2f1BrVPkUYIhvV6DhsUdft3NJMG28v2YikY8oNKu7S1ID1u-Hru1DhDu70Lxp3zIeE9lxtq8i0tTG3kNtEE-yDXWK_eVIJhSe5cf_XGoHJoFgwCz2AOPLvz3pZiZw.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/SuOSIZEMl-rJ86rnVMZzOk7HgakIn-1ljUZ_W9kHsgASBPuK-qmg2BUExZOXDYejzWteGFulbGIee62KL04ZxNuRC0OqhKWKvw2hdnpbUCg_H7I9ittGYD0y8DhT4qClI7RIHkGH3C0SREa_HUu2n4hknXPjCNNomTl3rXr1aadavA-EFmZzdo3X0qit8Lv3_SHdGiL5--bptHuHabdKqaQeQ2f1BrVPkUYIhvV6DhsUdft3NJMG28v2YikY8oNKu7S1ID1u-Hru1DhDu70Lxp3zIeE9lxtq8i0tTG3kNtEE-yDXWK_eVIJhSe5cf_XGoHJoFgwCz2AOPLvz3pZiZw.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/50bae364fa4c35bdd958366562847396da4c42c0861f961a9cbd91c8b3c4502a.jpg",
+      "rawStorageKey": "raw/50bae364fa4c35bdd958366562847396da4c42c0861f961a9cbd91c8b3c4502a.jpg",
+      "storageKey": "raw/50bae364fa4c35bdd958366562847396da4c42c0861f961a9cbd91c8b3c4502a.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "50bae364fa4c35bdd958366562847396da4c42c0861f961a9cbd91c8b3c4502a",
+      "width": 800,
+      "height": 474,
+      "bytes": 88511,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "7.8月份全格式申请，一手未出，做转介绍的助贷老板来撩（现已出掉上海北京成都南京）量大管饱！回购还可以",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/99",
+      "originalUrl": "https://cdn5.telesco.pe/file/bilbYMuixSTTZqroxsdpxIoDUlabZEy8nC_N1J0TV9ohL9nKzjpA4P3mcGiURMI5FzlV1JhksXkCx4g7AZhWN16WmPeInCSjzg5x6mPMleYw9ARnVFCMkTglwOPdZc5XiEimHjnXmR4FgoDygcrJyI5Ka0ZlXnxDMtjvPvR3nuscjbGZnEKdoTF-O55i_ABqnHHLEnaePXAroQ49T8KcEGCJf3Yycd33da83pBwXRbpnr9wu-ICu21pY85muE-_n-UDKVk5biwdKwc60x5BUqdRXMxI6hGtFDhuenAahWj_v6Lj5LLTzGEMCb1Yipmv0czFrXELhJYfVIF_3HDK09w.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/bilbYMuixSTTZqroxsdpxIoDUlabZEy8nC_N1J0TV9ohL9nKzjpA4P3mcGiURMI5FzlV1JhksXkCx4g7AZhWN16WmPeInCSjzg5x6mPMleYw9ARnVFCMkTglwOPdZc5XiEimHjnXmR4FgoDygcrJyI5Ka0ZlXnxDMtjvPvR3nuscjbGZnEKdoTF-O55i_ABqnHHLEnaePXAroQ49T8KcEGCJf3Yycd33da83pBwXRbpnr9wu-ICu21pY85muE-_n-UDKVk5biwdKwc60x5BUqdRXMxI6hGtFDhuenAahWj_v6Lj5LLTzGEMCb1Yipmv0czFrXELhJYfVIF_3HDK09w.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/fe392ef8c772f6c405d7aeb98c35b3a3a4e6d394c1d4831fcab336ea45752d7d.jpg",
+      "rawStorageKey": "raw/fe392ef8c772f6c405d7aeb98c35b3a3a4e6d394c1d4831fcab336ea45752d7d.jpg",
+      "storageKey": "raw/fe392ef8c772f6c405d7aeb98c35b3a3a4e6d394c1d4831fcab336ea45752d7d.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "fe392ef8c772f6c405d7aeb98c35b3a3a4e6d394c1d4831fcab336ea45752d7d",
+      "width": 717,
+      "height": 800,
+      "bytes": 162732,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "注册料跑的数量越多，效果越好！系统优先提数量多的单子！请知悉",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/108",
+      "originalUrl": "https://cdn5.telesco.pe/file/fF0ttSBQvJ9f-7_A7TYY0cdoDoMMBiqJzC5MpuGUlP8ITyz_XoOx6-gycWR0q2gyKD72z5NkHTx4t_hlR1IWM9oxFBiusD8QZVP3Bp6LzxJuxzB-pCHdikgr3nzLIlp0vSIPvRLLpwA7aZXWxlQcfJ0O0_-OktY8BRyKuCt5VAz-Q0XNP-EvPBrGTfknzeU29vSkqydBkDvMBlzzEqfnfAJ2MvWDJJgm2d1wmSHSfeIfBODGIjV1wpXjm6kMu-EGazIx_3wXcf3ogqUNy_CqiAaSqHaOF7AlwW6Hd8KDtXHWIS9RLmsBgw7OJq-GEGXva8x9mrcyf7eC6NyVFwvVfA.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/fF0ttSBQvJ9f-7_A7TYY0cdoDoMMBiqJzC5MpuGUlP8ITyz_XoOx6-gycWR0q2gyKD72z5NkHTx4t_hlR1IWM9oxFBiusD8QZVP3Bp6LzxJuxzB-pCHdikgr3nzLIlp0vSIPvRLLpwA7aZXWxlQcfJ0O0_-OktY8BRyKuCt5VAz-Q0XNP-EvPBrGTfknzeU29vSkqydBkDvMBlzzEqfnfAJ2MvWDJJgm2d1wmSHSfeIfBODGIjV1wpXjm6kMu-EGazIx_3wXcf3ogqUNy_CqiAaSqHaOF7AlwW6Hd8KDtXHWIS9RLmsBgw7OJq-GEGXva8x9mrcyf7eC6NyVFwvVfA.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/6d1cdd26c760167198d3832535c538bb0c4fef2af9b7cede72b5cd66fa87af0c.jpg",
+      "rawStorageKey": "raw/6d1cdd26c760167198d3832535c538bb0c4fef2af9b7cede72b5cd66fa87af0c.jpg",
+      "storageKey": "raw/6d1cdd26c760167198d3832535c538bb0c4fef2af9b7cede72b5cd66fa87af0c.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "6d1cdd26c760167198d3832535c538bb0c4fef2af9b7cede72b5cd66fa87af0c",
+      "width": 698,
+      "height": 334,
+      "bytes": 27657,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "SDK提前一天排单 →稳定线路 通话清晰 →香港外显 国际混显 →并发充足 无最低限额充值 支持 棋牌 BC CP 体育 金融 P2P 兼职 招聘 网贷 58 抖音 欢迎各大盘口 及负责人 前来对接！！ 另外诚招代理 要求500并发以上价优 一手实时抓取数据 DPI 三网 全网首发 ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ⭕️ 菠菜 棋牌 彩票 体育 ⭕️ 兼职 币圈 配资 网贷 ⭕️ 金融 P2P 兼职 招聘 宝妈 网购 物流实单 车主保单料 ✨ 实时一手数据 ✨ 📞 联系客服： @mf8988 @mk9833 群组 https://t.me/+TbfKjYy9195iN2Rl 频道 https://t.me/mf9833",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/58",
+      "originalUrl": "https://cdn5.telesco.pe/file/BzP9hvkwAw0xjFVVb4TZ0e8e7PNU8FQec1ZBd1IzILjipKAIkkgBOGM7k3ktbfIQX7EdZwQsUmzYIVmyo1O7W7zpqMj04yM7D3psF1UItCnVjQBTPJwtQWslnCFUTVvCeLtuJjyYuHefd3ueh0rOtH2TnK_8ZK6ViAZWUumOXdykv4NFYlhzBy3wEvW1ECC0AjrAY6IMvfA3CmCrSXgo4sceCcIHsp6OPX2xW3M4bS-NUjfoVW2SDXsSI8hjQJwFgJOHjYTuedGXeTp8Yfz8k6g81O76GQTj-RNeja1kDgULfm2tbnuBIuGzl0qnfA_4TphYlO4v8xp2LQs-J6ujGQ.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/BzP9hvkwAw0xjFVVb4TZ0e8e7PNU8FQec1ZBd1IzILjipKAIkkgBOGM7k3ktbfIQX7EdZwQsUmzYIVmyo1O7W7zpqMj04yM7D3psF1UItCnVjQBTPJwtQWslnCFUTVvCeLtuJjyYuHefd3ueh0rOtH2TnK_8ZK6ViAZWUumOXdykv4NFYlhzBy3wEvW1ECC0AjrAY6IMvfA3CmCrSXgo4sceCcIHsp6OPX2xW3M4bS-NUjfoVW2SDXsSI8hjQJwFgJOHjYTuedGXeTp8Yfz8k6g81O76GQTj-RNeja1kDgULfm2tbnuBIuGzl0qnfA_4TphYlO4v8xp2LQs-J6ujGQ.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/1f1153a6c107e050117bdc95b75807198c030fd76f24a640d27f1b68762067e2.jpg",
+      "rawStorageKey": "raw/1f1153a6c107e050117bdc95b75807198c030fd76f24a640d27f1b68762067e2.jpg",
+      "storageKey": "raw/1f1153a6c107e050117bdc95b75807198c030fd76f24a640d27f1b68762067e2.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "1f1153a6c107e050117bdc95b75807198c030fd76f24a640d27f1b68762067e2",
+      "width": 698,
+      "height": 502,
+      "bytes": 115424,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "SDK提前一天排单 →稳定线路 通话清晰 →香港外显 国际混显 →并发充足 无最低限额充值 支持 棋牌 BC CP 体育 金融 P2P 兼职 招聘 网贷 58 抖音 欢迎各大盘口 及负责人 前来对接！！ 另外诚招代理 要求500并发以上价优 一手实时抓取数据 DPI 三网 全网首发 ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ⭕️ 菠菜 棋牌 彩票 体育 ⭕️ 兼职 币圈 配资 网贷 ⭕️ 金融 P2P 兼职 招聘 宝妈 网购 物流实单 车主保单料 ✨ 实时一手数据 ✨ 📞 联系客服： @mf8988 @mk9833 群组 https://t.me/+TbfKjYy9195iN2Rl 频道 https://t.me/mf9833",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/58",
+      "originalUrl": "https://cdn5.telesco.pe/file/axu0spZOVWG5eccRqGrrrrwVgWAc4WKdLLlONryYRAZekneFg77exGytkluxa-yMXtPweZlRidvu-GGiH8wwe4UmdANgf6fH68ySX5kxSLbK4sCn_cWGqvYq0114AQNiXErtQDRBtigv7xIXl7nCcspq3JYkrU44gDmjGxjIjSoD3W8N9_yeVd0PDvfp5IGoB5QnjNVEsmfNHVC9kqZdzWYERN4Iy1EtFhedly8E9GqpQlyV0xRoNARcVrNh4KZuEarFvUBMzFfU0JwtKGNOeHEe5yhwEcYZcPfv0ZKrn2ofVRzw4yNOXScNQpLyDuJnHvk9a8zqB5BaNwMtUIlv4w.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/axu0spZOVWG5eccRqGrrrrwVgWAc4WKdLLlONryYRAZekneFg77exGytkluxa-yMXtPweZlRidvu-GGiH8wwe4UmdANgf6fH68ySX5kxSLbK4sCn_cWGqvYq0114AQNiXErtQDRBtigv7xIXl7nCcspq3JYkrU44gDmjGxjIjSoD3W8N9_yeVd0PDvfp5IGoB5QnjNVEsmfNHVC9kqZdzWYERN4Iy1EtFhedly8E9GqpQlyV0xRoNARcVrNh4KZuEarFvUBMzFfU0JwtKGNOeHEe5yhwEcYZcPfv0ZKrn2ofVRzw4yNOXScNQpLyDuJnHvk9a8zqB5BaNwMtUIlv4w.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/4739a1aad806b50d1dd6336d5c69c6a54ae65de3b364b391e70f4ff9ae7f16ed.jpg",
+      "rawStorageKey": "raw/4739a1aad806b50d1dd6336d5c69c6a54ae65de3b364b391e70f4ff9ae7f16ed.jpg",
+      "storageKey": "raw/4739a1aad806b50d1dd6336d5c69c6a54ae65de3b364b391e70f4ff9ae7f16ed.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "4739a1aad806b50d1dd6336d5c69c6a54ae65de3b364b391e70f4ff9ae7f16ed",
+      "width": 765,
+      "height": 706,
+      "bytes": 73985,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "SDK提前一天排单 →稳定线路 通话清晰 →香港外显 国际混显 →并发充足 无最低限额充值 支持 棋牌 BC CP 体育 金融 P2P 兼职 招聘 网贷 58 抖音 欢迎各大盘口 及负责人 前来对接！！ 另外诚招代理 要求500并发以上价优 一手实时抓取数据 DPI 三网 全网首发 ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ⭕️ 菠菜 棋牌 彩票 体育 ⭕️ 兼职 币圈 配资 网贷 ⭕️ 金融 P2P 兼职 招聘 宝妈 网购 物流实单 车主保单料 ✨ 实时一手数据 ✨ 📞 联系客服： @mf8988 @mk9833 群组 https://t.me/+TbfKjYy9195iN2Rl 频道 https://t.me/mf9833",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/58",
+      "originalUrl": "https://cdn5.telesco.pe/file/mxP6B-9sPGcq2dDoyMpEKsD1utbywGsRrGr0zDrIcEk3Im2jHHqSxRLa2W9mAjDHyuL7wfkPVgC1tUVw1B-O2RMA1ZNpcjtXsjZ7c8x5bZfg0yga0iazS7svuyq4QfGr-tgYjQ6p9xMFMNxIOnE-eNegvsHLHGiQ2G0avxr0-s8Jr91xpmXvG82csMmrFpHjCXmsqPmSb0z1YVtd7H1MymtaRdQVsvwCKZhTBs0t2GczZZiZdi_Zs2XMqzeeZfSLb2CNEOXSJihlOI5gFjuK2NNDaL79ebdwfwrs4alkBOdVlZ-Ky2CstlG-Us7GVJe5Mp1SjLdl-NDsO56Ij-_o2A.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/mxP6B-9sPGcq2dDoyMpEKsD1utbywGsRrGr0zDrIcEk3Im2jHHqSxRLa2W9mAjDHyuL7wfkPVgC1tUVw1B-O2RMA1ZNpcjtXsjZ7c8x5bZfg0yga0iazS7svuyq4QfGr-tgYjQ6p9xMFMNxIOnE-eNegvsHLHGiQ2G0avxr0-s8Jr91xpmXvG82csMmrFpHjCXmsqPmSb0z1YVtd7H1MymtaRdQVsvwCKZhTBs0t2GczZZiZdi_Zs2XMqzeeZfSLb2CNEOXSJihlOI5gFjuK2NNDaL79ebdwfwrs4alkBOdVlZ-Ky2CstlG-Us7GVJe5Mp1SjLdl-NDsO56Ij-_o2A.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/d09f57a4faa6bbe659e0e6dada5e6f2c0b3d873dcb4bbd73d2e34bff132efa38.jpg",
+      "rawStorageKey": "raw/d09f57a4faa6bbe659e0e6dada5e6f2c0b3d873dcb4bbd73d2e34bff132efa38.jpg",
+      "storageKey": "raw/d09f57a4faa6bbe659e0e6dada5e6f2c0b3d873dcb4bbd73d2e34bff132efa38.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "d09f57a4faa6bbe659e0e6dada5e6f2c0b3d873dcb4bbd73d2e34bff132efa38",
+      "width": 747,
+      "height": 696,
+      "bytes": 69803,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "SDK提前一天排单 →稳定线路 通话清晰 →香港外显 国际混显 →并发充足 无最低限额充值 支持 棋牌 BC CP 体育 金融 P2P 兼职 招聘 网贷 58 抖音 欢迎各大盘口 及负责人 前来对接！！ 另外诚招代理 要求500并发以上价优 一手实时抓取数据 DPI 三网 全网首发 ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ⭕️ 菠菜 棋牌 彩票 体育 ⭕️ 兼职 币圈 配资 网贷 ⭕️ 金融 P2P 兼职 招聘 宝妈 网购 物流实单 车主保单料 ✨ 实时一手数据 ✨ 📞 联系客服： @mf8988 @mk9833 群组 https://t.me/+TbfKjYy9195iN2Rl 频道 https://t.me/mf9833",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/61",
+      "originalUrl": "https://cdn5.telesco.pe/file/QPkS1f7WC4wQzvIem9BkfrE81dZAp_DpK-QmmF0ZzjJLwfgJcX1gUpjhJPNdgH2rAnctN5b2gQR4gahP-APUP6SOjv1-it5qrSXs2cePzwCCvfrtfeOfCU_eMPxErdNLu4clAEg_-f6D44H0CvqWcryyUnO-ednqieZ_eOMhLsCrBi0re7mH3fy2fO1ymPGg2YPLHKv3heTjNW1X6V2H6M1BtHbOHlW4faLx0HiL4NtLMtl-pzFDABp-gor_gAq9cZmSK8tmZ-3bpwdDnNKtq_gjeCmVbxtLSF0BF72MAzIiP0zsUmPU53iz--gIeYWCH4BBwM7VHmafOWIXRznV1g.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/QPkS1f7WC4wQzvIem9BkfrE81dZAp_DpK-QmmF0ZzjJLwfgJcX1gUpjhJPNdgH2rAnctN5b2gQR4gahP-APUP6SOjv1-it5qrSXs2cePzwCCvfrtfeOfCU_eMPxErdNLu4clAEg_-f6D44H0CvqWcryyUnO-ednqieZ_eOMhLsCrBi0re7mH3fy2fO1ymPGg2YPLHKv3heTjNW1X6V2H6M1BtHbOHlW4faLx0HiL4NtLMtl-pzFDABp-gor_gAq9cZmSK8tmZ-3bpwdDnNKtq_gjeCmVbxtLSF0BF72MAzIiP0zsUmPU53iz--gIeYWCH4BBwM7VHmafOWIXRznV1g.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/d26d02d0f7cd3bb247c97cb60ac2ae38208e1147ced654c654fbed074363d2f3.jpg",
+      "rawStorageKey": "raw/d26d02d0f7cd3bb247c97cb60ac2ae38208e1147ced654c654fbed074363d2f3.jpg",
+      "storageKey": "raw/d26d02d0f7cd3bb247c97cb60ac2ae38208e1147ced654c654fbed074363d2f3.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "d26d02d0f7cd3bb247c97cb60ac2ae38208e1147ced654c654fbed074363d2f3",
+      "width": 567,
+      "height": 733,
+      "bytes": 73994,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "快手宝妈兼职 一手实时数据",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/62",
+      "originalUrl": "https://cdn5.telesco.pe/file/ID-_E4Q6x54FKjgZ7AUtlb39bjMMuJ_Np1jLhf-fNihkfgRNGZQghwWqqfyAkRtWVeq4Rx3xhn4xxjH0xDUnW04LLiFBpv6Ulc02a0Ox-w_oK4othlkvxKZMBOJRbaTC007-azHTKWU1k4E3nHtkknnaycQaasYzmaLeC83FqJ-UeRYMD5joDRCNxaA7GCpgjuoLRCrDoK0GvMItmnP2RoZ_lywBrSo2vGBxdwFoa6vd4k7A2kzf1F_I8x3mtKrGqJiw8DmLmD1xKVsGGzyJ5SUluPZivpTLLboLevZ_fPPufZIGCYZgkLmDJfIqneF71H9hWvBPKQjttMqwwtFB6g.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/ID-_E4Q6x54FKjgZ7AUtlb39bjMMuJ_Np1jLhf-fNihkfgRNGZQghwWqqfyAkRtWVeq4Rx3xhn4xxjH0xDUnW04LLiFBpv6Ulc02a0Ox-w_oK4othlkvxKZMBOJRbaTC007-azHTKWU1k4E3nHtkknnaycQaasYzmaLeC83FqJ-UeRYMD5joDRCNxaA7GCpgjuoLRCrDoK0GvMItmnP2RoZ_lywBrSo2vGBxdwFoa6vd4k7A2kzf1F_I8x3mtKrGqJiw8DmLmD1xKVsGGzyJ5SUluPZivpTLLboLevZ_fPPufZIGCYZgkLmDJfIqneF71H9hWvBPKQjttMqwwtFB6g.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/b792b232368efc98cf2d0211c3df1d56ead1dbcd1f7579292ab3190f90f8da21.jpg",
+      "rawStorageKey": "raw/b792b232368efc98cf2d0211c3df1d56ead1dbcd1f7579292ab3190f90f8da21.jpg",
+      "storageKey": "raw/b792b232368efc98cf2d0211c3df1d56ead1dbcd1f7579292ab3190f90f8da21.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "b792b232368efc98cf2d0211c3df1d56ead1dbcd1f7579292ab3190f90f8da21",
+      "width": 744,
+      "height": 561,
+      "bytes": 135706,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "SDK提前一天排单 →稳定线路 通话清晰 →香港外显 国际混显 →并发充足 无最低限额充值 支持 棋牌 BC CP 体育 金融 P2P 兼职 招聘 网贷 58 抖音 欢迎各大盘口 及负责人 前来对接！！ 另外诚招代理 要求500并发以上价优 一手实时抓取数据 DPI 三网 全网首发 ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ⭕️ 菠菜 棋牌 彩票 体育 ⭕️ 兼职 币圈 配资 网贷 ⭕️ 金融 P2P 兼职 招聘 宝妈 网购 物流实单 车主保单料 ✨ 实时一手数据 ✨ 📞 联系客服： @mf8988 @mk9833 群组 https://t.me/+TbfKjYy9195iN2Rl 频道 https://t.me/mf9833",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/64",
+      "originalUrl": "https://cdn5.telesco.pe/file/KXmHT46lg4tK2_yQ2hJR5qyhq4leMPDIn5xxwfJeLrZh2CwK_HUJ51em7ovLaiPdXrE7rwstCyMOr3LcrplwRznGNG2tX6irab7ikWZMp9FXhJw2XwNlJlZ9aOJcXqMhhV6i3BFl53hafzjsMcYujxiTX8216bDTs7vt10v3HGWhWL45v2YCJeOwXewDsI5jzGFsHoMKE4fRaZN-9_9GWXKAgblq4f2mCgbWye7tFrvWgl_EGE3QNupaB6qCNlGmr8fSWsVOZ6JcsIc0mn8TBWJ4PFQfBp-z5htHUloofzMocC5X6dB2jcHKiFjbF_EvN4HiOVtC-mCCryEuBv8oQA.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/KXmHT46lg4tK2_yQ2hJR5qyhq4leMPDIn5xxwfJeLrZh2CwK_HUJ51em7ovLaiPdXrE7rwstCyMOr3LcrplwRznGNG2tX6irab7ikWZMp9FXhJw2XwNlJlZ9aOJcXqMhhV6i3BFl53hafzjsMcYujxiTX8216bDTs7vt10v3HGWhWL45v2YCJeOwXewDsI5jzGFsHoMKE4fRaZN-9_9GWXKAgblq4f2mCgbWye7tFrvWgl_EGE3QNupaB6qCNlGmr8fSWsVOZ6JcsIc0mn8TBWJ4PFQfBp-z5htHUloofzMocC5X6dB2jcHKiFjbF_EvN4HiOVtC-mCCryEuBv8oQA.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/50302a39ca3c92fb47412ca850788fa2e7967521e202c4956015ca718fcee5ef.jpg",
+      "rawStorageKey": "raw/50302a39ca3c92fb47412ca850788fa2e7967521e202c4956015ca718fcee5ef.jpg",
+      "storageKey": "raw/50302a39ca3c92fb47412ca850788fa2e7967521e202c4956015ca718fcee5ef.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "50302a39ca3c92fb47412ca850788fa2e7967521e202c4956015ca718fcee5ef",
+      "width": 800,
+      "height": 470,
+      "bytes": 102675,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "图是美妆 混合的 需要其他类目的找客服 网购数据 指定类目 指定周期提取 📞 联系客服： @mf8988 @mk9833 群组 https://t.me/+TbfKjYy9195iN2Rl 频道 https://t.me/mf9833",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/67",
+      "originalUrl": "https://cdn5.telesco.pe/file/JI_y-HjLFyA3NTnq-TYTev-pAFxir4EcTbFSzSJhe0dGMKBCO-BYPcnbubIn61xGtRmbpjFnJhndsAREACEOX_mRacSEm0l0npbmdA0F8IQ070VrMKT4DmB4BZ_ZIobazJgtr-1jF9-w-LfXzBDLHCtEtlMI42S5ELBzZfFzeS8ygfw3bNO3Z13U4fHlb1nnb7WKOW-ZBv-od99LzC137ceOgPH56WKWYdWhfpFEVQpBQjit-sti6H9Sy9AtYmtiBbnb1OlYg9OwXnpdlVHKxBdw-EfBJpQj6H1Z7sWHlPjCCrrbZzGEY6xMABs2xD8fv23lirI2I7p6fJFzHebTtA.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/JI_y-HjLFyA3NTnq-TYTev-pAFxir4EcTbFSzSJhe0dGMKBCO-BYPcnbubIn61xGtRmbpjFnJhndsAREACEOX_mRacSEm0l0npbmdA0F8IQ070VrMKT4DmB4BZ_ZIobazJgtr-1jF9-w-LfXzBDLHCtEtlMI42S5ELBzZfFzeS8ygfw3bNO3Z13U4fHlb1nnb7WKOW-ZBv-od99LzC137ceOgPH56WKWYdWhfpFEVQpBQjit-sti6H9Sy9AtYmtiBbnb1OlYg9OwXnpdlVHKxBdw-EfBJpQj6H1Z7sWHlPjCCrrbZzGEY6xMABs2xD8fv23lirI2I7p6fJFzHebTtA.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/217f4ef486f20839545832f69a9bcb37e6abd0d4f661f9349124882fda91e7a8.jpg",
+      "rawStorageKey": "raw/217f4ef486f20839545832f69a9bcb37e6abd0d4f661f9349124882fda91e7a8.jpg",
+      "storageKey": "raw/217f4ef486f20839545832f69a9bcb37e6abd0d4f661f9349124882fda91e7a8.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "217f4ef486f20839545832f69a9bcb37e6abd0d4f661f9349124882fda91e7a8",
+      "width": 800,
+      "height": 309,
+      "bytes": 92628,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "→稳定线路 通话清晰 →香港外显 国际混显 →并发充足 无最低限额充值 支持 棋牌 BC CP 体育 金融 P2P 兼职 招聘 网贷 58 抖音 欢迎各大盘口 及负责人 前来对接！！ 另外诚招代理 要求500并发以上价优 一手实时抓取数据 DPI 三网 全网首发 ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ⭕️ 菠菜 棋牌 彩票 体育 ⭕️ 兼职 币圈 配资 网贷 ⭕️ 金融 P2P 兼职 招聘 宝妈 网购 物流实单 车主保单料 ✨ 实时一手数据 ✨ 📞 联系客服： @mf8988 @mk9833 群组 https://t.me/+TbfKjYy9195iN2Rl 频道 https://t.me/mf9833",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/69",
+      "originalUrl": "https://cdn5.telesco.pe/file/SgGPIaZPi6lchlz6TqIx4COCNAOjSkSZ9em8KZ5R4SlmboYla_wgRYYWBwUTlt2Jk-Yi8I1_0Pw6ykFzZJsSzZtAGzNwBM0cCmKcBROq56DlfLKjZoMMMMJqSS7h0A3x07bxRpiVcAGNlUZzPNI7qIH1hndhkKJL3k8qQsxTufrVumZYTQMDaW2sN76y8u4MNsjeTKZHJdPXDFCryOlwXiCrJi7ZA6L2MUuny2y4qrdyqMT7pal1wPUtaIc2rncnBDts1VmHiF7dtxjCCXu2wA1C0ZoCB3iu_6oul0owPUk-JEPQr7t9ZTRMHxLCZkTiGt7PXnD2mVoC2jXonYkHjQ.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/SgGPIaZPi6lchlz6TqIx4COCNAOjSkSZ9em8KZ5R4SlmboYla_wgRYYWBwUTlt2Jk-Yi8I1_0Pw6ykFzZJsSzZtAGzNwBM0cCmKcBROq56DlfLKjZoMMMMJqSS7h0A3x07bxRpiVcAGNlUZzPNI7qIH1hndhkKJL3k8qQsxTufrVumZYTQMDaW2sN76y8u4MNsjeTKZHJdPXDFCryOlwXiCrJi7ZA6L2MUuny2y4qrdyqMT7pal1wPUtaIc2rncnBDts1VmHiF7dtxjCCXu2wA1C0ZoCB3iu_6oul0owPUk-JEPQr7t9ZTRMHxLCZkTiGt7PXnD2mVoC2jXonYkHjQ.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/1b9d3842325cdea5d765be143d67ba6b9f9eed21c787033c6d26d1bc4e2e7bcf.jpg",
+      "rawStorageKey": "raw/1b9d3842325cdea5d765be143d67ba6b9f9eed21c787033c6d26d1bc4e2e7bcf.jpg",
+      "storageKey": "raw/1b9d3842325cdea5d765be143d67ba6b9f9eed21c787033c6d26d1bc4e2e7bcf.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "1b9d3842325cdea5d765be143d67ba6b9f9eed21c787033c6d26d1bc4e2e7bcf",
+      "width": 800,
+      "height": 257,
+      "bytes": 38294,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "→稳定线路 通话清晰 →香港外显 国际混显 →并发充足 无最低限额充值 支持 棋牌 BC CP 体育 金融 P2P 兼职 招聘 网贷 58 抖音 欢迎各大盘口 及负责人 前来对接！！ 另外诚招代理 要求500并发以上价优 一手实时抓取数据 DPI 三网 全网首发 ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ⭕️ 菠菜 棋牌 彩票 体育 ⭕️ 兼职 币圈 配资 网贷 ⭕️ 金融 P2P 兼职 招聘 宝妈 网购 物流实单 车主保单料 ✨ 实时一手数据 ✨ 📞 联系客服： @mf8988 @mk9833 群组 https://t.me/+TbfKjYy9195iN2Rl 频道 https://t.me/mf9833",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/76",
+      "originalUrl": "https://cdn5.telesco.pe/file/dk5sbP1M3MMIYb1vjAXISWPBaAeJjTVHCuidRIdi_Xig-PldFif-NjW4kLVIORKwUnBnxb3JPQ-nAILxdvAxGNziijtnHLr9m7z9s-nqxxZ3aJ0aZ9Vu9VIlEZyJT97FrQl7z5SU1Zh2Z0haRbX0k2fPwJo1_wECL7gJxg8xKIfSrJB6RclM6jd_MJ1DBpvu0Z3NZpE0JZPF_BjGpQICItozXnHkbjbpTmE92dQrydJtfXQRuWQ02j8P8hYP_eGAhbol-M3fFyLaI0uG3PqbLzSda_Wob7hvDPsbdyxY3VmYTwyHkuWo_arJOfub68Bor7-NLCH1C1Soz9qSmcp44g.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/dk5sbP1M3MMIYb1vjAXISWPBaAeJjTVHCuidRIdi_Xig-PldFif-NjW4kLVIORKwUnBnxb3JPQ-nAILxdvAxGNziijtnHLr9m7z9s-nqxxZ3aJ0aZ9Vu9VIlEZyJT97FrQl7z5SU1Zh2Z0haRbX0k2fPwJo1_wECL7gJxg8xKIfSrJB6RclM6jd_MJ1DBpvu0Z3NZpE0JZPF_BjGpQICItozXnHkbjbpTmE92dQrydJtfXQRuWQ02j8P8hYP_eGAhbol-M3fFyLaI0uG3PqbLzSda_Wob7hvDPsbdyxY3VmYTwyHkuWo_arJOfub68Bor7-NLCH1C1Soz9qSmcp44g.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/eaa1af1ecc5c15b9d58a21bed5b7b7d92b0314e28d3868643a18695ed2d844c6.jpg",
+      "rawStorageKey": "raw/eaa1af1ecc5c15b9d58a21bed5b7b7d92b0314e28d3868643a18695ed2d844c6.jpg",
+      "storageKey": "raw/eaa1af1ecc5c15b9d58a21bed5b7b7d92b0314e28d3868643a18695ed2d844c6.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "eaa1af1ecc5c15b9d58a21bed5b7b7d92b0314e28d3868643a18695ed2d844c6",
+      "width": 800,
+      "height": 389,
+      "bytes": 32003,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "→稳定线路 通话清晰 →香港外显 国际混显 →并发充足 无最低限额充值 支持 棋牌 BC CP 体育 金融 P2P 兼职 招聘 网贷 58 抖音 欢迎各大盘口 及负责人 前来对接！！ 另外诚招代理 要求500并发以上价优 一手实时抓取数据 DPI 三网 全网首发 ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ⭕️ 菠菜 棋牌 彩票 体育 ⭕️ 兼职 币圈 配资 网贷 ⭕️ 金融 P2P 兼职 招聘 宝妈 网购 物流实单 车主保单料 ✨ 实时一手数据 ✨ 📞 联系客服： @mf8988 @mk9833 群组 https://t.me/+TbfKjYy9195iN2Rl 频道 https://t.me/mf9833",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/76",
+      "originalUrl": "https://cdn5.telesco.pe/file/GzQQJbL2-QweioUum0pAfSQPpN5lxIJlNxXmPReouU77Kw3HGaSmkoDckL4fhh8BDMcJgyP2J_MdM-dfHNTnhIRlTkogqzHmh-x7HbuK1Par5eThVTKwo0zwyGS76Jqu4tP4bG6IgTx5sXuwOL4EuRZinbpjjf8DJUxC8vEUbNhYPtq8xntrfWEqYZTyx4kbNLbFQ_kACCsvDWznJ5ltuR12NVSx2KOUsEcx_HPiaTj7XWpWV5rODjbHasRXZ7InvFasI9Sa_iWovL2cMR6jMraCo-d99j_rukhr4NnYxj8sZkn474-AuZQOUnNHpGV2hYi9W3bDv5fwnkaaKxlzXw.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/GzQQJbL2-QweioUum0pAfSQPpN5lxIJlNxXmPReouU77Kw3HGaSmkoDckL4fhh8BDMcJgyP2J_MdM-dfHNTnhIRlTkogqzHmh-x7HbuK1Par5eThVTKwo0zwyGS76Jqu4tP4bG6IgTx5sXuwOL4EuRZinbpjjf8DJUxC8vEUbNhYPtq8xntrfWEqYZTyx4kbNLbFQ_kACCsvDWznJ5ltuR12NVSx2KOUsEcx_HPiaTj7XWpWV5rODjbHasRXZ7InvFasI9Sa_iWovL2cMR6jMraCo-d99j_rukhr4NnYxj8sZkn474-AuZQOUnNHpGV2hYi9W3bDv5fwnkaaKxlzXw.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/43bf053dd52d87da8a62d69f413cd985ad42ae6caacb52f68fb3b715be077862.jpg",
+      "rawStorageKey": "raw/43bf053dd52d87da8a62d69f413cd985ad42ae6caacb52f68fb3b715be077862.jpg",
+      "storageKey": "raw/43bf053dd52d87da8a62d69f413cd985ad42ae6caacb52f68fb3b715be077862.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "43bf053dd52d87da8a62d69f413cd985ad42ae6caacb52f68fb3b715be077862",
+      "width": 800,
+      "height": 397,
+      "bytes": 42636,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "证券新加2个台子 实时出 要的来 反馈稳定！有量",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/82",
+      "originalUrl": "https://cdn5.telesco.pe/file/RdP85KVvxNdoqnv9RRWEeluA40UZ2jt-h_lqFOJ8AdYN7RCL1ChgIVxbYyhoQZvMd9P0TDfJX41V8_UU6A4AeaLq_ActbeJSPE9WuLF7VwkB7dIbVgomeiniOSjtBvftFDasuqSklUSSEt3WdOgbg4fzmWymRg140A5nGQq31euIV4QLM8-XW5VY1bsnZJQBUJyWIOamq-BdNkusCAc95YFXPxZuxZYx5enrrgjZ4C1ROZ7itYkMzk0xajj00PcevNTRJhWMENu4X3zMimEtBBX0vPYY7n8w4QkGLb0UNHhmtFWbR0ENsiuWuw0Qafcz1SxB3YRKJVAVZKLqHJ2MsA.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/RdP85KVvxNdoqnv9RRWEeluA40UZ2jt-h_lqFOJ8AdYN7RCL1ChgIVxbYyhoQZvMd9P0TDfJX41V8_UU6A4AeaLq_ActbeJSPE9WuLF7VwkB7dIbVgomeiniOSjtBvftFDasuqSklUSSEt3WdOgbg4fzmWymRg140A5nGQq31euIV4QLM8-XW5VY1bsnZJQBUJyWIOamq-BdNkusCAc95YFXPxZuxZYx5enrrgjZ4C1ROZ7itYkMzk0xajj00PcevNTRJhWMENu4X3zMimEtBBX0vPYY7n8w4QkGLb0UNHhmtFWbR0ENsiuWuw0Qafcz1SxB3YRKJVAVZKLqHJ2MsA.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/82e2e2f619a9d4135ef680cf57414177806701ac20c952a38024f2d986d56514.jpg",
+      "rawStorageKey": "raw/82e2e2f619a9d4135ef680cf57414177806701ac20c952a38024f2d986d56514.jpg",
+      "storageKey": "raw/82e2e2f619a9d4135ef680cf57414177806701ac20c952a38024f2d986d56514.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "82e2e2f619a9d4135ef680cf57414177806701ac20c952a38024f2d986d56514",
+      "width": 536,
+      "height": 753,
+      "bytes": 66359,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "→稳定线路 通话清晰 →香港外显 国际混显 →并发充足 无最低限额充值 支持 棋牌 BC CP 体育 金融 P2P 兼职 招聘 网贷 58 抖音 欢迎各大盘口 及负责人 前来对接！！ 另外诚招代理 要求500并发以上价优 一手实时抓取数据 DPI 三网 全网首发 ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ⭕️ 菠菜 棋牌 彩票 体育 ⭕️ 兼职 币圈 配资 网贷 ⭕️ 金融 P2P 兼职 招聘 宝妈 网购 物流实单 车主保单料 ✨ 实时一手数据 ✨ 📞 联系客服： @mf8988 @mk9833 群组 https://t.me/+TbfKjYy9195iN2Rl 频道 https://t.me/mf9833",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/84",
+      "originalUrl": "https://cdn5.telesco.pe/file/OOD5klYNnKtuOnTYCeFiy_k1wwCIl_kFKXrBTLtOWMhwlfI8lwYFnfqg3X9UUgOIiYjXaiXGqLS7shVsV-GRjC0QZMdfUQXgZkmSz0xPvRXtNQifLv7r07DpCpLeQntTfiEsI9js0VFADyEULgdY4xpbD-4jQ6xSWtmKfV3iIQUxFPo-iu5_dcUQ-4JhTNQ_VY5mrPD4pTekSsXO5a8FDS1Y7B--6Sx4LGtV4fNkkd0j27rQWSLRriejScDesWlwXEioVaf2idfbZIHC3CPbs_rR7IlI7Gx3ecSMNWRcxAG5Iqum5CwIY9IX8t9Eg9H_l_Yn_hJAIkvRAKF25crVOw.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/OOD5klYNnKtuOnTYCeFiy_k1wwCIl_kFKXrBTLtOWMhwlfI8lwYFnfqg3X9UUgOIiYjXaiXGqLS7shVsV-GRjC0QZMdfUQXgZkmSz0xPvRXtNQifLv7r07DpCpLeQntTfiEsI9js0VFADyEULgdY4xpbD-4jQ6xSWtmKfV3iIQUxFPo-iu5_dcUQ-4JhTNQ_VY5mrPD4pTekSsXO5a8FDS1Y7B--6Sx4LGtV4fNkkd0j27rQWSLRriejScDesWlwXEioVaf2idfbZIHC3CPbs_rR7IlI7Gx3ecSMNWRcxAG5Iqum5CwIY9IX8t9Eg9H_l_Yn_hJAIkvRAKF25crVOw.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/18f74575d1f9baf143a409294a1860357e881534b06b8dd8a31eb6888adcc015.jpg",
+      "rawStorageKey": "raw/18f74575d1f9baf143a409294a1860357e881534b06b8dd8a31eb6888adcc015.jpg",
+      "storageKey": "raw/18f74575d1f9baf143a409294a1860357e881534b06b8dd8a31eb6888adcc015.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "18f74575d1f9baf143a409294a1860357e881534b06b8dd8a31eb6888adcc015",
+      "width": 800,
+      "height": 323,
+      "bytes": 38480,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "实时购物的 带快递单号的料子 稳定输出",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/85",
+      "originalUrl": "https://cdn5.telesco.pe/file/SsOynLY4ZjSjQJ1zHmEzJqzbuOBnJBnnfkz6OP0IqcL96XuwXr2mvnMRXGI0CHyM9s0CS986EL4CzF8hipA5XUSt0MrQ3fZZd51u6GmNC766sskfCMVwquRn9uPYaoD9M-nVVNtlvR6jY7d62IHkkGNQ-zFtTJwkAbOVxjoGY1fv8OxAAL-vHbs3FrKq-xCBKP9EOAReF7UEK3w0XahAju_ZaK7YUH-FvbcI9tO-61WAMeB9EIuoY20YOaOCMDrNv9V2VJirQ-8_EcN5lrrTU5bU1Akv2Xtrf7YhrG6HgfAB9rOHagB_Pr10mDxb6TfAOxYpMB-3esS4z_m2VbX5LA.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/SsOynLY4ZjSjQJ1zHmEzJqzbuOBnJBnnfkz6OP0IqcL96XuwXr2mvnMRXGI0CHyM9s0CS986EL4CzF8hipA5XUSt0MrQ3fZZd51u6GmNC766sskfCMVwquRn9uPYaoD9M-nVVNtlvR6jY7d62IHkkGNQ-zFtTJwkAbOVxjoGY1fv8OxAAL-vHbs3FrKq-xCBKP9EOAReF7UEK3w0XahAju_ZaK7YUH-FvbcI9tO-61WAMeB9EIuoY20YOaOCMDrNv9V2VJirQ-8_EcN5lrrTU5bU1Akv2Xtrf7YhrG6HgfAB9rOHagB_Pr10mDxb6TfAOxYpMB-3esS4z_m2VbX5LA.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/6eb6a36be116395c606c4958e585ac5c194966e91c00541d892569f3a761b4c4.jpg",
+      "rawStorageKey": "raw/6eb6a36be116395c606c4958e585ac5c194966e91c00541d892569f3a761b4c4.jpg",
+      "storageKey": "raw/6eb6a36be116395c606c4958e585ac5c194966e91c00541d892569f3a761b4c4.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "6eb6a36be116395c606c4958e585ac5c194966e91c00541d892569f3a761b4c4",
+      "width": 800,
+      "height": 260,
+      "bytes": 80589,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "中国大陆任何app用户手机号数据拉取 对库BOB 百度后台测试精准率百分之70左右，全部为官网注册用户，十万条起提 不适合股票行业，适合博彩行业客户。 咨询联系 @mf8988 @mk9833",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/36",
+      "originalUrl": "https://cdn5.telesco.pe/file/le0yD4nvg9EAaa2H3D5QDpMjH119nnDZCrjHr2q6QZjxqqBePmhRx9xuWSNLJWLq3uKWHh7jP1j6qj5mUjueTInqgDgMr7YeMPCJaAGOPTQWosoDFUMCSzcWXTl5Ubqe0mgdc6TUYCrGaYc2LgBgNlTZGfJQo52zcFXPyLy2TdJD6o0rrK20H6Rx1UJelGg7HlAx-GQxKtJ045ZO_4swe7c8ZzyfByYwfb_mTe3h0tOGzndl71KMbIcxAaQ0dnz2qmNc6YpD5Xxso2Muc5cRhSRr1S0EEgSeXdd1v9W3Ubz6iTIL8w0ZhaZt-2Cw61E5pHZjBs4HLTQi27tEdVN5rw.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/le0yD4nvg9EAaa2H3D5QDpMjH119nnDZCrjHr2q6QZjxqqBePmhRx9xuWSNLJWLq3uKWHh7jP1j6qj5mUjueTInqgDgMr7YeMPCJaAGOPTQWosoDFUMCSzcWXTl5Ubqe0mgdc6TUYCrGaYc2LgBgNlTZGfJQo52zcFXPyLy2TdJD6o0rrK20H6Rx1UJelGg7HlAx-GQxKtJ045ZO_4swe7c8ZzyfByYwfb_mTe3h0tOGzndl71KMbIcxAaQ0dnz2qmNc6YpD5Xxso2Muc5cRhSRr1S0EEgSeXdd1v9W3Ubz6iTIL8w0ZhaZt-2Cw61E5pHZjBs4HLTQi27tEdVN5rw.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/2c3a32e83598e2aec310dade3d9e91d31eb7cdf25e197210c4e5974f2e7f9586.jpg",
+      "rawStorageKey": "raw/2c3a32e83598e2aec310dade3d9e91d31eb7cdf25e197210c4e5974f2e7f9586.jpg",
+      "storageKey": "raw/2c3a32e83598e2aec310dade3d9e91d31eb7cdf25e197210c4e5974f2e7f9586.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "2c3a32e83598e2aec310dade3d9e91d31eb7cdf25e197210c4e5974f2e7f9586",
+      "width": 369,
+      "height": 800,
+      "bytes": 96072,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "中国大陆任何app用户手机号数据拉取 对库BOB 百度后台测试精准率百分之70左右，全部为官网注册用户，十万条起提 不适合股票行业，适合博彩行业客户。 咨询联系 @mf8988 @mk9833",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/36",
+      "originalUrl": "https://cdn5.telesco.pe/file/nvQ3t_EOzRgRHBq01ZFI6YyCpoIL6WRai1wjprfUNWHMJA52Ji_KiaYDkvfNkmNGDu7rnlCFTtIhIca1xu5ayyb3cZ21rwCTQrp1PICkgUukLuARaPrA7cy9bpbqQoa6PQg_sL3sl8k_wbDFg32yYE3w1lYkqpQ6t4LIa-UPDQShCbhJ49lPkl3hWa05_QMsSry7tznpnnM5AgKwiB7jR4Fn-neQw1hcHQZLigTu-xcCF7g-CJPq9gMHavWwaXsllHZpV7pz_a7reA89RdagqMPYrQ_P4YIwfF856MOUyJ7kosSjmI6a7E-mzIy9Kd8n9FYM0orCuAIH0q9PLQPcrg.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/nvQ3t_EOzRgRHBq01ZFI6YyCpoIL6WRai1wjprfUNWHMJA52Ji_KiaYDkvfNkmNGDu7rnlCFTtIhIca1xu5ayyb3cZ21rwCTQrp1PICkgUukLuARaPrA7cy9bpbqQoa6PQg_sL3sl8k_wbDFg32yYE3w1lYkqpQ6t4LIa-UPDQShCbhJ49lPkl3hWa05_QMsSry7tznpnnM5AgKwiB7jR4Fn-neQw1hcHQZLigTu-xcCF7g-CJPq9gMHavWwaXsllHZpV7pz_a7reA89RdagqMPYrQ_P4YIwfF856MOUyJ7kosSjmI6a7E-mzIy9Kd8n9FYM0orCuAIH0q9PLQPcrg.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/7a6acceab0388df657adab0577bef491243185d6bbdd3694a069bb1041df4f68.jpg",
+      "rawStorageKey": "raw/7a6acceab0388df657adab0577bef491243185d6bbdd3694a069bb1041df4f68.jpg",
+      "storageKey": "raw/7a6acceab0388df657adab0577bef491243185d6bbdd3694a069bb1041df4f68.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "7a6acceab0388df657adab0577bef491243185d6bbdd3694a069bb1041df4f68",
+      "width": 384,
+      "height": 800,
+      "bytes": 113398,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 67,
+        "minScore": 60,
+        "reasons": [
+          "匹配关键词：ssr",
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "→稳定线路 通话清晰 →香港外显 国际混显 →并发充足 无最低限额充值 支持 棋牌 BC CP 体育 金融 P2P 兼职 招聘 网贷 58 抖音 欢迎各大盘口 及负责人 前来对接！！ 另外诚招代理 要求500并发以上价优 一手实时抓取数据 DPI 三网 全网首发 ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ⭕️ 菠菜 棋牌 彩票 体育 ⭕️ 兼职 币圈 配资 网贷 ⭕️ 金融 P2P 兼职 招聘 ⭕️ 58 抖音 车主 房地产 ✨ 实时一手数据 ✨ 📞 联系客服： @mf8988 @mk9833",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/39",
+      "originalUrl": "https://cdn5.telesco.pe/file/gAEwVd57wVUd_6xMcYmVPz2robTiQ_vplXUOYMO6_S0pe5nSCvhb-YK3gpzARzLTzED09EZuOMaj3xafwRndSbHskD1lV-RkAl4XvpXNq71cnV694HDIBPfY1t9PSKumnontuQel4Azu6bYSHk3InivX-b85RgjzwH2mQMgxWQKL7GvuD4oQoytunRFc3W3qlkCZDyHJzjeBwnUlE3R7W2DoCrouMftcMb5cqwXUwexhdHidQ8cloZEn84la4QjD5qY-S7O9itp3meTETMMeFzmdzbRpryFwJp0Owdb3oAiLQdIaBD3dk1N0f0u3HJjNXwnNd8BwvwVq5FbZxHkRLw.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/gAEwVd57wVUd_6xMcYmVPz2robTiQ_vplXUOYMO6_S0pe5nSCvhb-YK3gpzARzLTzED09EZuOMaj3xafwRndSbHskD1lV-RkAl4XvpXNq71cnV694HDIBPfY1t9PSKumnontuQel4Azu6bYSHk3InivX-b85RgjzwH2mQMgxWQKL7GvuD4oQoytunRFc3W3qlkCZDyHJzjeBwnUlE3R7W2DoCrouMftcMb5cqwXUwexhdHidQ8cloZEn84la4QjD5qY-S7O9itp3meTETMMeFzmdzbRpryFwJp0Owdb3oAiLQdIaBD3dk1N0f0u3HJjNXwnNd8BwvwVq5FbZxHkRLw.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/0e99f23f47b4698d6514bd59e4c4c77bf36aabb8ac17ca3e59a450e0618b28e4.jpg",
+      "rawStorageKey": "raw/0e99f23f47b4698d6514bd59e4c4c77bf36aabb8ac17ca3e59a450e0618b28e4.jpg",
+      "storageKey": "raw/0e99f23f47b4698d6514bd59e4c4c77bf36aabb8ac17ca3e59a450e0618b28e4.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "0e99f23f47b4698d6514bd59e4c4c77bf36aabb8ac17ca3e59a450e0618b28e4",
+      "width": 800,
+      "height": 334,
+      "bytes": 45886,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "→稳定线路 通话清晰 →香港外显 国际混显 →并发充足 无最低限额充值 支持 棋牌 BC CP 体育 金融 P2P 兼职 招聘 网贷 58 抖音 欢迎各大盘口 及负责人 前来对接！！ 另外诚招代理 要求500并发以上价优 一手实时抓取数据 DPI 三网 全网首发 ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ⭕️ 菠菜 棋牌 彩票 体育 ⭕️ 兼职 币圈 配资 网贷 ⭕️ 金融 P2P 兼职 招聘 ⭕️ 58 抖音 车主 房地产 ✨ 实时一手数据 ✨ 📞 联系客服： @mf8988 @mk9833",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/41",
+      "originalUrl": "https://cdn5.telesco.pe/file/umu-3If2fAdLpdKuZJM2pRwE5jQpaJnK1T06WMoksQFLQbh0rNS-y9qSy1YAOGvKKcLE-fEbOK8nuhXtOoEnX08N2BCwbvuQ9neM_33WUz6wA5WF2sCx-GEtbm8ft7HaQ16VnD9rkuA4kcPfcwe5AopgpBOookJWs1WHg3GsQwy3AlCBP9ViedWYn2fpyMiJWZvhdGu3d_6zxdZhB6ltLUM_vfydjZTmxQDkardbANCbvaDM2ZIgm7Vy_lRkhY33Nkje2hNaI9YaWlYk8Yp_glzVeUx3Kz-FHVITZy_SiQnAm5c1Envlwr-h3X23jnuqQlBHEACB4rzJLBnXL4sf5w.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/umu-3If2fAdLpdKuZJM2pRwE5jQpaJnK1T06WMoksQFLQbh0rNS-y9qSy1YAOGvKKcLE-fEbOK8nuhXtOoEnX08N2BCwbvuQ9neM_33WUz6wA5WF2sCx-GEtbm8ft7HaQ16VnD9rkuA4kcPfcwe5AopgpBOookJWs1WHg3GsQwy3AlCBP9ViedWYn2fpyMiJWZvhdGu3d_6zxdZhB6ltLUM_vfydjZTmxQDkardbANCbvaDM2ZIgm7Vy_lRkhY33Nkje2hNaI9YaWlYk8Yp_glzVeUx3Kz-FHVITZy_SiQnAm5c1Envlwr-h3X23jnuqQlBHEACB4rzJLBnXL4sf5w.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/09d385c682e89c3af9489b3270acd5f4d8245e5c9da050c301b054540a27911f.jpg",
+      "rawStorageKey": "raw/09d385c682e89c3af9489b3270acd5f4d8245e5c9da050c301b054540a27911f.jpg",
+      "storageKey": "raw/09d385c682e89c3af9489b3270acd5f4d8245e5c9da050c301b054540a27911f.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "09d385c682e89c3af9489b3270acd5f4d8245e5c9da050c301b054540a27911f",
+      "width": 800,
+      "height": 334,
+      "bytes": 46350,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "→稳定线路 通话清晰 →香港外显 国际混显 →并发充足 无最低限额充值 支持 棋牌 BC CP 体育 金融 P2P 兼职 招聘 网贷 58 抖音 欢迎各大盘口 及负责人 前来对接！！ 另外诚招代理 要求500并发以上价优 一手实时抓取数据 DPI 三网 全网首发 ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ⭕️ 菠菜 棋牌 彩票 体育 ⭕️ 兼职 币圈 配资 网贷 ⭕️ 金融 P2P 兼职 招聘 ⭕️ 58 抖音 车主 房地产 ✨ 实时一手数据 ✨ 📞 联系客服： @mf8988 @mk9833",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/41",
+      "originalUrl": "https://cdn5.telesco.pe/file/AejGvIWBQ1r0WLB83vWSu0oz5t_mOcySgUYCqfK_xNbExt0Z_ITTBLoCBNzU7OTRi-euJPCCi10d4wQcz0lq3vsB4pBUaBFijtYDMsH4so7wRv3IbD79CDrwzUvUVQAXGdbXDUUrUc_cEcz1jha8FTolh8dUz0mV12O3Jmc3uZiATZ34JBmq0hyX1bmbAoPr_Vc9GSNjuJWn7x-8s8QPE0kpulV4B816f1kjYNHkIg0Xk5CjV0scIB3WCVfo6VbiJDRiKqwLNrK489cmNQqoH4_TG1G3gLanoV81IlJB-_vuSrI_etITdCGAxNVsvHzsej6zPvWbkyGNJ3E5sU3GMA.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/AejGvIWBQ1r0WLB83vWSu0oz5t_mOcySgUYCqfK_xNbExt0Z_ITTBLoCBNzU7OTRi-euJPCCi10d4wQcz0lq3vsB4pBUaBFijtYDMsH4so7wRv3IbD79CDrwzUvUVQAXGdbXDUUrUc_cEcz1jha8FTolh8dUz0mV12O3Jmc3uZiATZ34JBmq0hyX1bmbAoPr_Vc9GSNjuJWn7x-8s8QPE0kpulV4B816f1kjYNHkIg0Xk5CjV0scIB3WCVfo6VbiJDRiKqwLNrK489cmNQqoH4_TG1G3gLanoV81IlJB-_vuSrI_etITdCGAxNVsvHzsej6zPvWbkyGNJ3E5sU3GMA.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/5def1e6713697dc23ecd88ceec583229ce44aee1864dc97909f2d3ab518f5017.jpg",
+      "rawStorageKey": "raw/5def1e6713697dc23ecd88ceec583229ce44aee1864dc97909f2d3ab518f5017.jpg",
+      "storageKey": "raw/5def1e6713697dc23ecd88ceec583229ce44aee1864dc97909f2d3ab518f5017.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "5def1e6713697dc23ecd88ceec583229ce44aee1864dc97909f2d3ab518f5017",
+      "width": 800,
+      "height": 484,
+      "bytes": 191892,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "→稳定线路 通话清晰 →香港外显 国际混显 →并发充足 无最低限额充值 支持 棋牌 BC CP 体育 金融 P2P 兼职 招聘 网贷 58 抖音 欢迎各大盘口 及负责人 前来对接！！ 另外诚招代理 要求500并发以上价优 一手实时抓取数据 DPI 三网 全网首发 ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ⭕️ 菠菜 棋牌 彩票 体育 ⭕️ 兼职 币圈 配资 网贷 ⭕️ 金融 P2P 兼职 招聘",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/43",
+      "originalUrl": "https://cdn5.telesco.pe/file/nd9yPqvkmRV2yEwMBbGgSzv01DouSgKepz2p2Bwf4K5BDBzWE7n8xhgc7xcFVMxrJoTAeM_j3Zh4_SQR1xMnu12XF_djidbyjKCmPuisCwYwfJLf_XlEkqYOr6LJVz4-b_OErjjShUeiho0iuPuPf_zHV1NdzH9aYiev_P2IE2EFUl_WoT0AVLi8xYmVjpEGOWkKRc-vKYHVc7zTG-8OUW1gOcPHp2x2fcEC7Cp0YFy2nQZw7QzZteetJi2M9FpDFAgSC9E-BW3JMVmhjgoNeYCxnYbZgVyJrm6nSMoI4Gkc6CcbSzXBVqPXYDFeHzsI0qt2RGpErPLvcqHGuj9JIw.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/nd9yPqvkmRV2yEwMBbGgSzv01DouSgKepz2p2Bwf4K5BDBzWE7n8xhgc7xcFVMxrJoTAeM_j3Zh4_SQR1xMnu12XF_djidbyjKCmPuisCwYwfJLf_XlEkqYOr6LJVz4-b_OErjjShUeiho0iuPuPf_zHV1NdzH9aYiev_P2IE2EFUl_WoT0AVLi8xYmVjpEGOWkKRc-vKYHVc7zTG-8OUW1gOcPHp2x2fcEC7Cp0YFy2nQZw7QzZteetJi2M9FpDFAgSC9E-BW3JMVmhjgoNeYCxnYbZgVyJrm6nSMoI4Gkc6CcbSzXBVqPXYDFeHzsI0qt2RGpErPLvcqHGuj9JIw.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/505f541a9c4aeffcc091368fb42b50206d3047f13998361935519b280f1c2d63.jpg",
+      "rawStorageKey": "raw/505f541a9c4aeffcc091368fb42b50206d3047f13998361935519b280f1c2d63.jpg",
+      "storageKey": "raw/505f541a9c4aeffcc091368fb42b50206d3047f13998361935519b280f1c2d63.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "505f541a9c4aeffcc091368fb42b50206d3047f13998361935519b280f1c2d63",
+      "width": 800,
+      "height": 655,
+      "bytes": 186825,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "南京地区 中银消费 贷后管理后台 要的来 量有限定价3.5",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/45",
+      "originalUrl": "https://cdn5.telesco.pe/file/W-ksl4BQcnAFSXYDYbj4vf_82Fee6JfEvnkjkTWWbfAJy9NGMqy-spOfZxq8B2_IzQuf2XS765XOn-WmzeRsi5NUb6PmLL-clX3nAxGEiUUJ4z2qymu4thCLaH1igbjN_a70PxiMYC1KZQvV2Aj_2nAsTPEgxBirdkOKwE96N08zJaKbrWijacA69uCxhnHep_4tmzCjm44y_ENjGI0un1tYxJ63JasuNdb6CCqqj6C6AEVN0irqiU71XY-_ezD2bI00rOEu8GJkhdhzuUoq6EQlYkwZpHT37_SG5gHsqoEklwwAnVxT_PlYSE43itJsQrDv7Qrzib0RdznSi8jTnQ.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/W-ksl4BQcnAFSXYDYbj4vf_82Fee6JfEvnkjkTWWbfAJy9NGMqy-spOfZxq8B2_IzQuf2XS765XOn-WmzeRsi5NUb6PmLL-clX3nAxGEiUUJ4z2qymu4thCLaH1igbjN_a70PxiMYC1KZQvV2Aj_2nAsTPEgxBirdkOKwE96N08zJaKbrWijacA69uCxhnHep_4tmzCjm44y_ENjGI0un1tYxJ63JasuNdb6CCqqj6C6AEVN0irqiU71XY-_ezD2bI00rOEu8GJkhdhzuUoq6EQlYkwZpHT37_SG5gHsqoEklwwAnVxT_PlYSE43itJsQrDv7Qrzib0RdznSi8jTnQ.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/4bbe83e4b9101d29751c364b70956da8f53ff11c968cb74a5eedf120f500a0cc.jpg",
+      "rawStorageKey": "raw/4bbe83e4b9101d29751c364b70956da8f53ff11c968cb74a5eedf120f500a0cc.jpg",
+      "storageKey": "raw/4bbe83e4b9101d29751c364b70956da8f53ff11c968cb74a5eedf120f500a0cc.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "4bbe83e4b9101d29751c364b70956da8f53ff11c968cb74a5eedf120f500a0cc",
+      "width": 800,
+      "height": 151,
+      "bytes": 43779,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "→稳定线路 通话清晰 →香港外显 国际混显 →并发充足 无最低限额充值 支持 棋牌 BC CP 体育 金融 P2P 兼职 招聘 网贷 58 抖音 欢迎各大盘口 及负责人 前来对接！！ 另外诚招代理 要求500并发以上价优 一手实时抓取数据 DPI 三网 全网首发 ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ⭕️ 菠菜 棋牌 彩票 体育 ⭕️ 兼职 币圈 配资 网贷 ⭕️ 金融 P2P 兼职 招聘 宝妈 网购 物流实单",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/46",
+      "originalUrl": "https://cdn5.telesco.pe/file/TpKJdoEvptbJj-plB3x68l9ScMwS1PO4qs-XEY6Y1cKOsSuE5zaf_9OJz7SwCv5kJ5J9Sy2OvwsWfylqjR9HjQSHX4fiOxT7A2rTAqk4sTdA_Dwg9452s9CPbXr7Xx-J6pJe9P1OwGJId-a9yBYg25h3owNc37Op6Em93F2GgmkhEs6FloT4zWr9V_EC3kx-E686GJGyqFr5U2pqJ-0hnDSwBlXKwnNSGO7fWGATDZ_AqebpKLcwtCT2P3cuH4NGNvKeFbBXqnvyNj2C-23mPcwbKh9FdZ-2-Z3CZTOHimcLfdVt9jTb8cXLfeF0-XLhJ1j-Rlf9ELTdYv6lG9TOMg.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/TpKJdoEvptbJj-plB3x68l9ScMwS1PO4qs-XEY6Y1cKOsSuE5zaf_9OJz7SwCv5kJ5J9Sy2OvwsWfylqjR9HjQSHX4fiOxT7A2rTAqk4sTdA_Dwg9452s9CPbXr7Xx-J6pJe9P1OwGJId-a9yBYg25h3owNc37Op6Em93F2GgmkhEs6FloT4zWr9V_EC3kx-E686GJGyqFr5U2pqJ-0hnDSwBlXKwnNSGO7fWGATDZ_AqebpKLcwtCT2P3cuH4NGNvKeFbBXqnvyNj2C-23mPcwbKh9FdZ-2-Z3CZTOHimcLfdVt9jTb8cXLfeF0-XLhJ1j-Rlf9ELTdYv6lG9TOMg.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/614797c7e69dcb6f57e2bb7299b51d12d0c7990318798877b19a2ea58cc5d57e.jpg",
+      "rawStorageKey": "raw/614797c7e69dcb6f57e2bb7299b51d12d0c7990318798877b19a2ea58cc5d57e.jpg",
+      "storageKey": "raw/614797c7e69dcb6f57e2bb7299b51d12d0c7990318798877b19a2ea58cc5d57e.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "614797c7e69dcb6f57e2bb7299b51d12d0c7990318798877b19a2ea58cc5d57e",
+      "width": 800,
+      "height": 227,
+      "bytes": 92759,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "→稳定线路 通话清晰 →香港外显 国际混显 →并发充足 无最低限额充值 支持 棋牌 BC CP 体育 金融 P2P 兼职 招聘 网贷 58 抖音 欢迎各大盘口 及负责人 前来对接！！ 另外诚招代理 要求500并发以上价优 一手实时抓取数据 DPI 三网 全网首发 ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ⭕️ 菠菜 棋牌 彩票 体育 ⭕️ 兼职 币圈 配资 网贷 ⭕️ 金融 P2P 兼职 招聘 宝妈 网购 物流实单",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/46",
+      "originalUrl": "https://cdn5.telesco.pe/file/PIY07fxMu7YlhEqyPKQkt4ElDvs2N19QtW7s2guQs5jLxJM8-EzKUQRZJHXJ9IoqQS5tyakrcXGs6qHGh_oLtCDWWI2F_RwXuMGDwm97PRPwe0HPjkBirnkt4_Nb-xD43eh3wc0UIpbfcdEq5CIeAL5-wC6wsJqUkYHUktCCRSxgXabqEB3D9yjLT76ob5nYfuX5Tpaar6aeVgoRqgtuQT_04SktGjsw3HBxnjdOWggrpCrJOjFMBUPJbpek_WfRoKx_a-wKsn6R-BaAr1O6-RcPl4dv9_jsJ2_QOPhjEEs6bav_pT-6s76YNJGiQ9QM8iVLQEQ3WJxk8O6m6Fv5Jw.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/PIY07fxMu7YlhEqyPKQkt4ElDvs2N19QtW7s2guQs5jLxJM8-EzKUQRZJHXJ9IoqQS5tyakrcXGs6qHGh_oLtCDWWI2F_RwXuMGDwm97PRPwe0HPjkBirnkt4_Nb-xD43eh3wc0UIpbfcdEq5CIeAL5-wC6wsJqUkYHUktCCRSxgXabqEB3D9yjLT76ob5nYfuX5Tpaar6aeVgoRqgtuQT_04SktGjsw3HBxnjdOWggrpCrJOjFMBUPJbpek_WfRoKx_a-wKsn6R-BaAr1O6-RcPl4dv9_jsJ2_QOPhjEEs6bav_pT-6s76YNJGiQ9QM8iVLQEQ3WJxk8O6m6Fv5Jw.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/aec21e850fd0f4e87be231db11fc1000008111b79a9249cda0304581b1d36a79.jpg",
+      "rawStorageKey": "raw/aec21e850fd0f4e87be231db11fc1000008111b79a9249cda0304581b1d36a79.jpg",
+      "storageKey": "raw/aec21e850fd0f4e87be231db11fc1000008111b79a9249cda0304581b1d36a79.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "aec21e850fd0f4e87be231db11fc1000008111b79a9249cda0304581b1d36a79",
+      "width": 665,
+      "height": 603,
+      "bytes": 142185,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "→稳定线路 通话清晰 →香港外显 国际混显 →并发充足 无最低限额充值 支持 棋牌 BC CP 体育 金融 P2P 兼职 招聘 网贷 58 抖音 欢迎各大盘口 及负责人 前来对接！！ 另外诚招代理 要求500并发以上价优 一手实时抓取数据 DPI 三网 全网首发 ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ⭕️ 菠菜 棋牌 彩票 体育 ⭕️ 兼职 币圈 配资 网贷 ⭕️ 金融 P2P 兼职 招聘 宝妈 网购 物流实单 车主保单料",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/50",
+      "originalUrl": "https://cdn5.telesco.pe/file/NdkOBm-q2UQmo4z85hgElJP0Soo5gJIkP_DB114N_hMlvH0S3NiyvebBgj27kbCvN-paicVk6AxYbkwYBT3-ZeOaEbpBBp7YgbIoH0gOOx9Fu75RhZisVawfeAI8J3jyrHSdI9h0Vyo2PaAmHHqAhvXLBjkaQhDIQy9_WhsBYlEYrUi0MAAgSUSb-4qptlke6woujp1PtTe6SyWT5KttKUK-PzJ0uPC4V7wKmIcj6U42N9rFSpLHsSDB849zXq5WWlu5MaruLB9qO4YcJ7p91zxsUVVVk7KTyeCLtEuiOEqOrHn6r5pPZJgh7YmL8GQco2MjA8OP93Lw82z7F4WFzA.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/NdkOBm-q2UQmo4z85hgElJP0Soo5gJIkP_DB114N_hMlvH0S3NiyvebBgj27kbCvN-paicVk6AxYbkwYBT3-ZeOaEbpBBp7YgbIoH0gOOx9Fu75RhZisVawfeAI8J3jyrHSdI9h0Vyo2PaAmHHqAhvXLBjkaQhDIQy9_WhsBYlEYrUi0MAAgSUSb-4qptlke6woujp1PtTe6SyWT5KttKUK-PzJ0uPC4V7wKmIcj6U42N9rFSpLHsSDB849zXq5WWlu5MaruLB9qO4YcJ7p91zxsUVVVk7KTyeCLtEuiOEqOrHn6r5pPZJgh7YmL8GQco2MjA8OP93Lw82z7F4WFzA.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/c92de8cd12fcd0e3d43e021ef3ea9c9a28c7c5b6a3f6de690673f9014965faed.jpg",
+      "rawStorageKey": "raw/c92de8cd12fcd0e3d43e021ef3ea9c9a28c7c5b6a3f6de690673f9014965faed.jpg",
+      "storageKey": "raw/c92de8cd12fcd0e3d43e021ef3ea9c9a28c7c5b6a3f6de690673f9014965faed.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "c92de8cd12fcd0e3d43e021ef3ea9c9a28c7c5b6a3f6de690673f9014965faed",
+      "width": 465,
+      "height": 723,
+      "bytes": 53580,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "→稳定线路 通话清晰 →香港外显 国际混显 →并发充足 无最低限额充值 支持 棋牌 BC CP 体育 金融 P2P 兼职 招聘 网贷 58 抖音 欢迎各大盘口 及负责人 前来对接！！ 另外诚招代理 要求500并发以上价优 一手实时抓取数据 DPI 三网 全网首发 ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ⭕️ 菠菜 棋牌 彩票 体育 ⭕️ 兼职 币圈 配资 网贷 ⭕️ 金融 P2P 兼职 招聘 宝妈 网购 物流实单 车主保单料",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/50",
+      "originalUrl": "https://cdn5.telesco.pe/file/L99pU-tr59BBXkR9gFEDX9xdmvtax0axuShepU1nQPv9UN_AcboI5S1waQV8LTykWX-CGlJSq8OGH-THryk2yK2Snpf7IweeKM_ZsMnNzR4o3dFyKv7l2Chhb9oG1OoVlaB3zb5mouLGZ76xoq_LowEgG6HmNS5BZm_ianKzWzEZCcHpZYN8WlNFdptPyCZZsQcUKkEdPstV_7DDlL5j8vCBal5lf1TMMKwcagwk4ulsCwtpzkpw0Ks1K-HB-QEZYDNk_IjotVnyqE-nDcQp0sP8QRQhIWOZNNuAMIcd-IeUUnw-cjKPPm6tnWSybd7lNKcQeJeOclLfyuHjhjZVsQ.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/L99pU-tr59BBXkR9gFEDX9xdmvtax0axuShepU1nQPv9UN_AcboI5S1waQV8LTykWX-CGlJSq8OGH-THryk2yK2Snpf7IweeKM_ZsMnNzR4o3dFyKv7l2Chhb9oG1OoVlaB3zb5mouLGZ76xoq_LowEgG6HmNS5BZm_ianKzWzEZCcHpZYN8WlNFdptPyCZZsQcUKkEdPstV_7DDlL5j8vCBal5lf1TMMKwcagwk4ulsCwtpzkpw0Ks1K-HB-QEZYDNk_IjotVnyqE-nDcQp0sP8QRQhIWOZNNuAMIcd-IeUUnw-cjKPPm6tnWSybd7lNKcQeJeOclLfyuHjhjZVsQ.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/264f6a78750919e0d2ba298d0c03fb4a540972787822e70892cab549915fdeb4.jpg",
+      "rawStorageKey": "raw/264f6a78750919e0d2ba298d0c03fb4a540972787822e70892cab549915fdeb4.jpg",
+      "storageKey": "raw/264f6a78750919e0d2ba298d0c03fb4a540972787822e70892cab549915fdeb4.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "264f6a78750919e0d2ba298d0c03fb4a540972787822e70892cab549915fdeb4",
+      "width": 800,
+      "height": 300,
+      "bytes": 103953,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "→稳定线路 通话清晰 →香港外显 国际混显 →并发充足 无最低限额充值 支持 棋牌 BC CP 体育 金融 P2P 兼职 招聘 网贷 58 抖音 欢迎各大盘口 及负责人 前来对接！！ 另外诚招代理 要求500并发以上价优 一手实时抓取数据 DPI 三网 全网首发 ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ⭕️ 菠菜 棋牌 彩票 体育 ⭕️ 兼职 币圈 配资 网贷 ⭕️ 金融 P2P 兼职 招聘 宝妈 网购 物流实单 车主保单料 先款 预定当天没出来的 数据 当天退款",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/52",
+      "originalUrl": "https://cdn5.telesco.pe/file/ijxqw8FZ1vPGQCKKs25DrkXHiR0O2DSSeZKbiwS6VIZT2PV8JhR0hqlBc-M5TZ5zy1Xc73sqYz_b28CWi7Er8de2CjIcuDbLvKCIyDNmPyoTi6XgLkJrAjafxg4yzyCv4WCGysILMV4ndRwicTrB3yq9RiLDMcL3wzOZ7N4fC8gBLiPatbiM7wrQqi_6FdSuY1nEI0wcjif5moHuzLO7DYLFF1T-OzT-qXMsQAncaD39rCk5l6r4-Wf_CpQzyMT-77ODS8yUaJLDt5uF7DUenlJ5UhHaES32iD-3Bu5n0DZXseL10ZDmcSaVMzRb-rCW7oBWr9wWjDg8OBTZZVc2_Q.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/ijxqw8FZ1vPGQCKKs25DrkXHiR0O2DSSeZKbiwS6VIZT2PV8JhR0hqlBc-M5TZ5zy1Xc73sqYz_b28CWi7Er8de2CjIcuDbLvKCIyDNmPyoTi6XgLkJrAjafxg4yzyCv4WCGysILMV4ndRwicTrB3yq9RiLDMcL3wzOZ7N4fC8gBLiPatbiM7wrQqi_6FdSuY1nEI0wcjif5moHuzLO7DYLFF1T-OzT-qXMsQAncaD39rCk5l6r4-Wf_CpQzyMT-77ODS8yUaJLDt5uF7DUenlJ5UhHaES32iD-3Bu5n0DZXseL10ZDmcSaVMzRb-rCW7oBWr9wWjDg8OBTZZVc2_Q.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/4cbc476d737dfabcc5c0731989c851212a895c7389f6019b3389fe31da724597.jpg",
+      "rawStorageKey": "raw/4cbc476d737dfabcc5c0731989c851212a895c7389f6019b3389fe31da724597.jpg",
+      "storageKey": "raw/4cbc476d737dfabcc5c0731989c851212a895c7389f6019b3389fe31da724597.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "4cbc476d737dfabcc5c0731989c851212a895c7389f6019b3389fe31da724597",
+      "width": 715,
+      "height": 631,
+      "bytes": 61497,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "→稳定线路 通话清晰 →香港外显 国际混显 →并发充足 无最低限额充值 支持 棋牌 BC CP 体育 金融 P2P 兼职 招聘 网贷 58 抖音 欢迎各大盘口 及负责人 前来对接！！ 另外诚招代理 要求500并发以上价优 一手实时抓取数据 DPI 三网 全网首发 ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ⭕️ 菠菜 棋牌 彩票 体育 ⭕️ 兼职 币圈 配资 网贷 ⭕️ 金融 P2P 兼职 招聘 宝妈 网购 物流实单 车主保单料 先款 预定当天没出来的 数据 当天退款",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/52",
+      "originalUrl": "https://cdn5.telesco.pe/file/W1BBn9xHtnxms64KpdSv28L0iH26vlhAdIIbT1B_ZA91jbO4wDDOKXWpYOQxdUUujELlgIQ1ur2WeyPIsbWylJ1Dlv2tnIgrng9M3LJyXdgh1bOHnOYWgIe4s95H54fjIqwOZqCjtgtjB-cegnhuZ5QsUBIue7Z8KGhhxc8DQhre7KcpjpT-IveX9Hi6jarfT2y0S3XzRrLuroDAxgWRePjC5A-lIis8RichleodU5HNzZl2CVoCOvLaGdnu13wd0iyKestC587Z8KLPveU-Sal4d028HETB625jzswmH0qIqZTyKNGhskFwlvFBLmaKVkyWDgsj7NhMtEW04R7BCg.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/W1BBn9xHtnxms64KpdSv28L0iH26vlhAdIIbT1B_ZA91jbO4wDDOKXWpYOQxdUUujELlgIQ1ur2WeyPIsbWylJ1Dlv2tnIgrng9M3LJyXdgh1bOHnOYWgIe4s95H54fjIqwOZqCjtgtjB-cegnhuZ5QsUBIue7Z8KGhhxc8DQhre7KcpjpT-IveX9Hi6jarfT2y0S3XzRrLuroDAxgWRePjC5A-lIis8RichleodU5HNzZl2CVoCOvLaGdnu13wd0iyKestC587Z8KLPveU-Sal4d028HETB625jzswmH0qIqZTyKNGhskFwlvFBLmaKVkyWDgsj7NhMtEW04R7BCg.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/5486db03b3ac697722afa85d35c8449f0c11e7cf85e0b632aecae36d71849f1a.jpg",
+      "rawStorageKey": "raw/5486db03b3ac697722afa85d35c8449f0c11e7cf85e0b632aecae36d71849f1a.jpg",
+      "storageKey": "raw/5486db03b3ac697722afa85d35c8449f0c11e7cf85e0b632aecae36d71849f1a.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "5486db03b3ac697722afa85d35c8449f0c11e7cf85e0b632aecae36d71849f1a",
+      "width": 800,
+      "height": 429,
+      "bytes": 62305,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "→稳定线路 通话清晰 →香港外显 国际混显 →并发充足 无最低限额充值 支持 棋牌 BC CP 体育 金融 P2P 兼职 招聘 网贷 58 抖音 欢迎各大盘口 及负责人 前来对接！！ 另外诚招代理 要求500并发以上价优 一手实时抓取数据 DPI 三网 全网首发 ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ⭕️ 菠菜 棋牌 彩票 体育 ⭕️ 兼职 币圈 配资 网贷 ⭕️ 金融 P2P 兼职 招聘 宝妈 网购 物流实单 车主保单料 先款 预定当天没出来的 数据 当天退款",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/52",
+      "originalUrl": "https://cdn5.telesco.pe/file/s3S0qap4N2KsSXZenlvq-80tZXpYGf7I8yhOuMKdTYcbAGe8IxPnZZBSuZ7YW30FcxlLivMDGRw_YrmNWsmo2HijERsOGyYa2G2Gy0zYUDgbNlDumUHipGT3uYsJe6fOJaq5aF-ok74ucA6ouVM9TheTeyXvC9_EReC1DFeU3Q6c9_mw0o3Ikz_Q4IPtBun_DNFBB_En6ya1UHyVU_msy_1JDh59yM0gywizI3Dl2-tSZnYoPQTRcas6ek_TzLjDGXIYdg_VZCShuffTjn7g1zIPFsR8mVK2jtGZn_IjDql-iMIyMb32FutWrvnr8YIxuI-TBksDr4DQIWteCvcdpg.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/s3S0qap4N2KsSXZenlvq-80tZXpYGf7I8yhOuMKdTYcbAGe8IxPnZZBSuZ7YW30FcxlLivMDGRw_YrmNWsmo2HijERsOGyYa2G2Gy0zYUDgbNlDumUHipGT3uYsJe6fOJaq5aF-ok74ucA6ouVM9TheTeyXvC9_EReC1DFeU3Q6c9_mw0o3Ikz_Q4IPtBun_DNFBB_En6ya1UHyVU_msy_1JDh59yM0gywizI3Dl2-tSZnYoPQTRcas6ek_TzLjDGXIYdg_VZCShuffTjn7g1zIPFsR8mVK2jtGZn_IjDql-iMIyMb32FutWrvnr8YIxuI-TBksDr4DQIWteCvcdpg.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/5b63f3caaeb52a7658486f27e5974a89f0dc86e7a37fb81d3605ca67b09dea1d.jpg",
+      "rawStorageKey": "raw/5b63f3caaeb52a7658486f27e5974a89f0dc86e7a37fb81d3605ca67b09dea1d.jpg",
+      "storageKey": "raw/5b63f3caaeb52a7658486f27e5974a89f0dc86e7a37fb81d3605ca67b09dea1d.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "5b63f3caaeb52a7658486f27e5974a89f0dc86e7a37fb81d3605ca67b09dea1d",
+      "width": 800,
+      "height": 317,
+      "bytes": 52711,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "SDK提前一天排单 →稳定线路 通话清晰 →香港外显 国际混显 →并发充足 无最低限额充值 支持 棋牌 BC CP 体育 金融 P2P 兼职 招聘 网贷 58 抖音 欢迎各大盘口 及负责人 前来对接！！ 另外诚招代理 要求500并发以上价优 一手实时抓取数据 DPI 三网 全网首发 ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ⭕️ 菠菜 棋牌 彩票 体育 ⭕️ 兼职 币圈 配资 网贷 ⭕️ 金融 P2P 兼职 招聘 宝妈 网购 物流实单 车主保单料 ✨ 实时一手数据 ✨ 📞 联系客服： @mf8988 @mk9833",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/55",
+      "originalUrl": "https://cdn5.telesco.pe/file/g0QnMNDvN6NI4wVsvFTN8lyyv-tH6zGUEL3eGDr7gJ8bAKalspfQbauZtGrumMj5u0KzWLRLpWeWk0ic2skUTH8Og_qGUES77mKbRQfdiWjqnwIYT0ympjVv2neQkVwUoUsf-OT4-G3m5GLLayLD1jNz74BbOQbZLrrG7o-YdfX1Wp30UXrQIvumsLx5iiJoMaJgwYfLL12oRWdGVhmnk-cd5Xd8UjllP7e_YCWrea4CrYOgGMzUVLGFGNa2NWvgry1xrBZUz65qGUsjbeUIaFbi3OWkUD855dXaZOulQEtWa3GfIjxuTjkCHFL2B96IbSYOXZZxE3PNoaaPNSUA1Q.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/g0QnMNDvN6NI4wVsvFTN8lyyv-tH6zGUEL3eGDr7gJ8bAKalspfQbauZtGrumMj5u0KzWLRLpWeWk0ic2skUTH8Og_qGUES77mKbRQfdiWjqnwIYT0ympjVv2neQkVwUoUsf-OT4-G3m5GLLayLD1jNz74BbOQbZLrrG7o-YdfX1Wp30UXrQIvumsLx5iiJoMaJgwYfLL12oRWdGVhmnk-cd5Xd8UjllP7e_YCWrea4CrYOgGMzUVLGFGNa2NWvgry1xrBZUz65qGUsjbeUIaFbi3OWkUD855dXaZOulQEtWa3GfIjxuTjkCHFL2B96IbSYOXZZxE3PNoaaPNSUA1Q.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/351530c85528923d4f68d274eddc1700e99d471865ddda38892d5e6685892d8a.jpg",
+      "rawStorageKey": "raw/351530c85528923d4f68d274eddc1700e99d471865ddda38892d5e6685892d8a.jpg",
+      "storageKey": "raw/351530c85528923d4f68d274eddc1700e99d471865ddda38892d5e6685892d8a.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "351530c85528923d4f68d274eddc1700e99d471865ddda38892d5e6685892d8a",
+      "width": 800,
+      "height": 737,
+      "bytes": 215935,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "高端产品 京东国际 实时 料 量不多 @mf8988",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/56",
+      "originalUrl": "https://cdn5.telesco.pe/file/J_24u2mHZFD0Muejr8OHg4CUniXOz5ZGnhGVcNs-mpRS_l4E75_RmaKtLVSYYJ2vzQcblD3Gu9xSipgNw8Q3WOa0qgUJuBCJZdmUuiH8yBepo_ZxtZv-EP1S-KtaRyZOPlCTDjZKMhbsT375wWG6KRUNetUgQ4VEufVeAZhgaeAnvYMmvomOtiWy7DhdE6Nlx-F81qNYAZhKs407yJrclIf2GC1VEqgUuYEQ--wjdVXWBZEPsPFpNU7g71p-moWs058G1ldR4-nykw_LqVTzDU6Bt08TCbL7tTscFgQ_v13CJ4R4bKPMuK3cxvNAN8VPYbf6XP5iKU64GlIiDuy-fQ.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/J_24u2mHZFD0Muejr8OHg4CUniXOz5ZGnhGVcNs-mpRS_l4E75_RmaKtLVSYYJ2vzQcblD3Gu9xSipgNw8Q3WOa0qgUJuBCJZdmUuiH8yBepo_ZxtZv-EP1S-KtaRyZOPlCTDjZKMhbsT375wWG6KRUNetUgQ4VEufVeAZhgaeAnvYMmvomOtiWy7DhdE6Nlx-F81qNYAZhKs407yJrclIf2GC1VEqgUuYEQ--wjdVXWBZEPsPFpNU7g71p-moWs058G1ldR4-nykw_LqVTzDU6Bt08TCbL7tTscFgQ_v13CJ4R4bKPMuK3cxvNAN8VPYbf6XP5iKU64GlIiDuy-fQ.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/d845326f76cd9e43b578ccf5d7affce3177552d7834346b0a6d21ae2b94e6445.jpg",
+      "rawStorageKey": "raw/d845326f76cd9e43b578ccf5d7affce3177552d7834346b0a6d21ae2b94e6445.jpg",
+      "storageKey": "raw/d845326f76cd9e43b578ccf5d7affce3177552d7834346b0a6d21ae2b94e6445.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "d845326f76cd9e43b578ccf5d7affce3177552d7834346b0a6d21ae2b94e6445",
+      "width": 800,
+      "height": 247,
+      "bytes": 98626,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "🔥 全球线路对接 群呼 手拨 智能AI 🔥 ——- @mf9833 —— →稳定线路 通话清晰 →香港外显 国际混显 →并发充足 无最低限额充值 支持 棋牌 BC CP 体育 金融 P2P 兼职 招聘 网贷 58 抖音 欢迎各大盘口 及负责人 前来对接！！ 另外诚招代理 要求500并发以上价优 我们是终端运营商 请认准客服号 📞 永久免坐席费 🧲 🧲 🧲 🧲 🧲 📞 联系客服： @mk9833 @mf8988 📞 电销线路群： https://t.me/mf9833",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/17",
+      "originalUrl": "https://cdn5.telesco.pe/file/SNhUEhPrCM7CWo0xkuxxMw6pZdAciwFGONSPzLdaNQalTR2PMolyZZ9BFPURFr4mgdlYkUMspvrPJInIi183V9m_ucSapc1atczGydma6VCLoxmOdGXEPWlb-39W8kRZsgTQgp9s7N1r0Y_yHQjJO1xXLO4h7nY1L49X24bJoX6KHl9hrkX70fI6gDXz4zLj3i31ImM4UvyJVawRBejN8uOWhtDgwRYpLnkMTOPYuKrN6aoUWYWFgWxAC0ctGMrngjUfRAtoKPCxLTVHv1ARwa5_l3CgfcKN-OhrLaS2HCFJlMXIw4ol2dIjIAGwhhxA1zu7nkAlpv1hFfq3Y60fVw.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/SNhUEhPrCM7CWo0xkuxxMw6pZdAciwFGONSPzLdaNQalTR2PMolyZZ9BFPURFr4mgdlYkUMspvrPJInIi183V9m_ucSapc1atczGydma6VCLoxmOdGXEPWlb-39W8kRZsgTQgp9s7N1r0Y_yHQjJO1xXLO4h7nY1L49X24bJoX6KHl9hrkX70fI6gDXz4zLj3i31ImM4UvyJVawRBejN8uOWhtDgwRYpLnkMTOPYuKrN6aoUWYWFgWxAC0ctGMrngjUfRAtoKPCxLTVHv1ARwa5_l3CgfcKN-OhrLaS2HCFJlMXIw4ol2dIjIAGwhhxA1zu7nkAlpv1hFfq3Y60fVw.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/ae14cef5728bfac354d9e7f694754eef0458558a2f402c78f4a22377e6dc1452.jpg",
+      "rawStorageKey": "raw/ae14cef5728bfac354d9e7f694754eef0458558a2f402c78f4a22377e6dc1452.jpg",
+      "storageKey": "raw/ae14cef5728bfac354d9e7f694754eef0458558a2f402c78f4a22377e6dc1452.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "ae14cef5728bfac354d9e7f694754eef0458558a2f402c78f4a22377e6dc1452",
+      "width": 800,
+      "height": 291,
+      "bytes": 32584,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "M-F线路商 全行业可接，bc wd jz tb 58 快递 通通接单，稳定不卡，并发充足无假通。手拨群呼都可以。 @mk9833 @mf8988 欢迎各位老板下单 诚招代理",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/18",
+      "originalUrl": "https://cdn5.telesco.pe/file/TmYcrh2KfNYO16dhGxc7RyhQXLwzo0zpPVm8kF_535EkjGBFjOxFsoKuqmCzaZiIMNULwqyZoZp0HxbFBUZlc_kRV-iOIKNfusAh5OyhDR9dXOISe9PAiz5ChP1fLpwo3z4tq5W9tbFRcZ9VOuC3sTIF6wH4IXfWD_myoXcKR818LeiHRQ7YMMbBoKHm_oTqBkSAxJ3rRIeoOpSKUQnJHoQnSlCT8QWpqdXjG3VybtvLXeAQXUAXFqYzXAA8geMlmgfmW--q2ZvF0bk86TAy9KCvTOEktZvMGJkgDnIe25CxslJjIjpYZf5RRXpI9BrSefmUdRTfVcoGEcogz-yaow.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/TmYcrh2KfNYO16dhGxc7RyhQXLwzo0zpPVm8kF_535EkjGBFjOxFsoKuqmCzaZiIMNULwqyZoZp0HxbFBUZlc_kRV-iOIKNfusAh5OyhDR9dXOISe9PAiz5ChP1fLpwo3z4tq5W9tbFRcZ9VOuC3sTIF6wH4IXfWD_myoXcKR818LeiHRQ7YMMbBoKHm_oTqBkSAxJ3rRIeoOpSKUQnJHoQnSlCT8QWpqdXjG3VybtvLXeAQXUAXFqYzXAA8geMlmgfmW--q2ZvF0bk86TAy9KCvTOEktZvMGJkgDnIe25CxslJjIjpYZf5RRXpI9BrSefmUdRTfVcoGEcogz-yaow.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/3b0bc7ca192ba2f70fa937cc9f57e598c53b1b0b3194c294fbd80af9c98d5624.jpg",
+      "rawStorageKey": "raw/3b0bc7ca192ba2f70fa937cc9f57e598c53b1b0b3194c294fbd80af9c98d5624.jpg",
+      "storageKey": "raw/3b0bc7ca192ba2f70fa937cc9f57e598c53b1b0b3194c294fbd80af9c98d5624.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "3b0bc7ca192ba2f70fa937cc9f57e598c53b1b0b3194c294fbd80af9c98d5624",
+      "width": 800,
+      "height": 279,
+      "bytes": 30472,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "🔥 全球线路对接 群呼 手拨 智能AI 🔥 ——- @mf9833 —— →稳定线路 通话清晰 →香港外显 国际混显 →并发充足 无最低限额充值 支持 棋牌 BC CP 体育 金融 P2P 兼职 招聘 网贷 58 抖音 欢迎各大盘口 及负责人 前来对接！！ 另外诚招代理 要求500并发以上价优 一手实时抓取数据 DPI 三网 全网首发 ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ⭕️ 菠菜 棋牌 彩票 体育 ⭕️ 兼职 币圈 配资 网贷 ⭕️ 金融 P2P 兼职 招聘 58 抖音 📞 联系客服： @mk9833 @mf8988 📞 电销线路群： https://t.me/mf9833 有量谈价/ 一分钱一分货 👍 信誉保证 一手货源 👍 精准数据 高转化 👍 每天更新、质量一流、真实有效 👍 诚信为本 👑 长期合作 👑",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/22",
+      "originalUrl": "https://cdn5.telesco.pe/file/nU1nZ6OXTlBwsotNQ6Cx1UVGtpx2BOnpKGGqCbTmnC53j97rdR2V-iKqcGMswT_QsiU_iK9Fn26GqueZKZa0qT3JHjBKD88qdWEa_3n20iE6AxMCOlSyEg3_xBQERrW8NlchawuGRbbLdMzQzvC4aTpC-J-BXdFbY8CqL48jWgH_5QxdnyZsbJ-5iV-QQMOPJiOcJ0tSDhe2dHL8TrW2eBGURYu-tW0LALF6AdimGg1mR7KjyUf8XN0wBI0hLm4IqAeWLsohswijI5zsu4J199YJKURzcPVwDp6e9u8dNuph7I5XhYz15pY6GYjcgZbCgLfg_oZO91P-Dcm-9kSb2w.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/nU1nZ6OXTlBwsotNQ6Cx1UVGtpx2BOnpKGGqCbTmnC53j97rdR2V-iKqcGMswT_QsiU_iK9Fn26GqueZKZa0qT3JHjBKD88qdWEa_3n20iE6AxMCOlSyEg3_xBQERrW8NlchawuGRbbLdMzQzvC4aTpC-J-BXdFbY8CqL48jWgH_5QxdnyZsbJ-5iV-QQMOPJiOcJ0tSDhe2dHL8TrW2eBGURYu-tW0LALF6AdimGg1mR7KjyUf8XN0wBI0hLm4IqAeWLsohswijI5zsu4J199YJKURzcPVwDp6e9u8dNuph7I5XhYz15pY6GYjcgZbCgLfg_oZO91P-Dcm-9kSb2w.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/96ccf757fc3d955ee71dcbb92504bcd3050b7423358688c9fc37791ce1728571.jpg",
+      "rawStorageKey": "raw/96ccf757fc3d955ee71dcbb92504bcd3050b7423358688c9fc37791ce1728571.jpg",
+      "storageKey": "raw/96ccf757fc3d955ee71dcbb92504bcd3050b7423358688c9fc37791ce1728571.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "96ccf757fc3d955ee71dcbb92504bcd3050b7423358688c9fc37791ce1728571",
+      "width": 800,
+      "height": 275,
+      "bytes": 40821,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "🔥 全球线路对接 群呼 手拨 智能AI 🔥 ——- @mf8988 —— →稳定线路 通话清晰 →香港外显 国际混显 →并发充足 无最低限额充值 支持 棋牌 BC CP 体育 金融 P2P 兼职 招聘 网贷 58 抖音 欢迎各大盘口 及负责人 前来对接！！ 另外诚招代理 要求500并发以上价优 一手实时抓取数据 DPI 三网 全网首发 ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ⭕️ 菠菜 棋牌 彩票 体育 ⭕️ 兼职 币圈 配资 网贷 ⭕️ 金融 P2P 兼职 招聘 58 抖音 📞 联系客服： @mf8988 @mk9833",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/24",
+      "originalUrl": "https://cdn5.telesco.pe/file/MndvpfaofV8MhWt9Dw1ML1EClIH3WyhVCLcTCZ9VZVUaTPRZTrW0ZrbfyEnx87lIgpvygeEAM9NzbgcP10G0xZGtQGRrJDraPCHuKwRweaXfGoI85QUW1RYeQo0QxweEDg8UWOpofY0rZzQvqWFfZjZRYB89ArimhCl2WZ3IzNedFW-_TCBG8XwnevK3PKdBHRjbTt9aP1_qsyNuBJ1A2D2FY9mYd7ztz8X3ewuEZss0uPUj_ETJq5Wo18rLugBnt0ezxIVpZw7YjFNG1MhnxBkbzcaXu3oCt9vfKQDcPX_vct4vl5Pdta9vfRgBuobrV6cKE3N8inFsa4ZPEnoccg.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/MndvpfaofV8MhWt9Dw1ML1EClIH3WyhVCLcTCZ9VZVUaTPRZTrW0ZrbfyEnx87lIgpvygeEAM9NzbgcP10G0xZGtQGRrJDraPCHuKwRweaXfGoI85QUW1RYeQo0QxweEDg8UWOpofY0rZzQvqWFfZjZRYB89ArimhCl2WZ3IzNedFW-_TCBG8XwnevK3PKdBHRjbTt9aP1_qsyNuBJ1A2D2FY9mYd7ztz8X3ewuEZss0uPUj_ETJq5Wo18rLugBnt0ezxIVpZw7YjFNG1MhnxBkbzcaXu3oCt9vfKQDcPX_vct4vl5Pdta9vfRgBuobrV6cKE3N8inFsa4ZPEnoccg.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/1c61eaf689e07fcb50c153267bf5f07469d2ea0d0ecda5273385904c20f14dc9.jpg",
+      "rawStorageKey": "raw/1c61eaf689e07fcb50c153267bf5f07469d2ea0d0ecda5273385904c20f14dc9.jpg",
+      "storageKey": "raw/1c61eaf689e07fcb50c153267bf5f07469d2ea0d0ecda5273385904c20f14dc9.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "1c61eaf689e07fcb50c153267bf5f07469d2ea0d0ecda5273385904c20f14dc9",
+      "width": 574,
+      "height": 800,
+      "bytes": 144959,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "🔥 全球线路对接 群呼 手拨 智能AI 🔥 ——- @mf8988 —— →稳定线路 通话清晰 →香港外显 国际混显 →并发充足 无最低限额充值 支持 棋牌 BC CP 体育 金融 P2P 兼职 招聘 网贷 58 抖音 欢迎各大盘口 及负责人 前来对接！！ 另外诚招代理 要求500并发以上价优 一手实时抓取数据 DPI 三网 全网首发 ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ⭕️ 菠菜 棋牌 彩票 体育 ⭕️ 兼职 币圈 配资 网贷 ⭕️ 金融 P2P 兼职 招聘 ⭕️ 58 抖音 车主 房地产 ✨ 实时一手数据 ✨ 📞 联系客服： @mf8988 @mk9833",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/25",
+      "originalUrl": "https://cdn5.telesco.pe/file/Pz9sDyaPlHryZksY8HaW3rRdjDY2GUPs03MU9iGSDh9ZnFwCWBOr6VHJv3khcF3ikYq-b6sn190UCSRyYMJxZjvraXWbUn6-ln8zg6mSEBu4cB-0WWpSgSgDJTdjIcdP4Yluw7O-zJ8ZzxLE8QVBSj9rb79Y4UE3P0D11ejID6oLnvVI4Ag0aTqIimftZVVuMIau1r7mvdwPtZ3zUJStOwnABmLPiohOuqDfh_atFV_aDHt1B-hnNEOLNKL2ZskvK1F8uTJJjvWE52ecwafD2yeBi73pivmIvBjN8O6V7LMfm3tmKxmSW0_5qPD-FKW07nc8j50kU-jXxvDEUZVifw.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/Pz9sDyaPlHryZksY8HaW3rRdjDY2GUPs03MU9iGSDh9ZnFwCWBOr6VHJv3khcF3ikYq-b6sn190UCSRyYMJxZjvraXWbUn6-ln8zg6mSEBu4cB-0WWpSgSgDJTdjIcdP4Yluw7O-zJ8ZzxLE8QVBSj9rb79Y4UE3P0D11ejID6oLnvVI4Ag0aTqIimftZVVuMIau1r7mvdwPtZ3zUJStOwnABmLPiohOuqDfh_atFV_aDHt1B-hnNEOLNKL2ZskvK1F8uTJJjvWE52ecwafD2yeBi73pivmIvBjN8O6V7LMfm3tmKxmSW0_5qPD-FKW07nc8j50kU-jXxvDEUZVifw.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/ef79ab6634b4ffbc3d1ae37c8e3e26be1638f96b2f39f547385cc0ee096b678f.jpg",
+      "rawStorageKey": "raw/ef79ab6634b4ffbc3d1ae37c8e3e26be1638f96b2f39f547385cc0ee096b678f.jpg",
+      "storageKey": "raw/ef79ab6634b4ffbc3d1ae37c8e3e26be1638f96b2f39f547385cc0ee096b678f.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "ef79ab6634b4ffbc3d1ae37c8e3e26be1638f96b2f39f547385cc0ee096b678f",
+      "width": 800,
+      "height": 241,
+      "bytes": 89465,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "🔥 全球线路对接 群呼 手拨 智能AI 🔥 ——- @mf8988 —— →稳定线路 通话清晰 →香港外显 国际混显 →并发充足 无最低限额充值 支持 棋牌 BC CP 体育 金融 P2P 兼职 招聘 网贷 58 抖音 欢迎各大盘口 及负责人 前来对接！！ 另外诚招代理 要求500并发以上价优 一手实时抓取数据 DPI 三网 全网首发 ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ⭕️ 菠菜 棋牌 彩票 体育 ⭕️ 兼职 币圈 配资 网贷 ⭕️ 金融 P2P 兼职 招聘 ⭕️ 58 抖音 车主 房地产 ✨ 实时一手数据 ✨ 📞 联系客服： @mf8988 @mk9833",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/25",
+      "originalUrl": "https://cdn5.telesco.pe/file/FuMqwA1HbqM1_bD1oTIO-h7G_i7rvIqlUpYrXg_qXfViTcJ5tacwgq0U5xHWoTZNcP6h96v8AnAfL3-yWrjFLMS8Y6Ct6d3wJRHhtsq0o-eJmg9mCXgMdoRz7tNyCmJcWleWMgbV6S49Xr002z0GEQt21-5RUMkAeLP7D16W-fKYhUSwho2iGIhOHAA1dHte3dtQvhpGOkm6zXwcGTUlsa0_Mf3kAq73k5TzwWw23GmAyAsIBYrACFhkIjlz5-GIRfTTOauLVl9xiOK-4eUjLSMIa0VmffiOlkaxQmgop-pGb6aRgqz9Td4XbwJkfYjkzZVM85hH6Me5VDE-Tzc0bw.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/FuMqwA1HbqM1_bD1oTIO-h7G_i7rvIqlUpYrXg_qXfViTcJ5tacwgq0U5xHWoTZNcP6h96v8AnAfL3-yWrjFLMS8Y6Ct6d3wJRHhtsq0o-eJmg9mCXgMdoRz7tNyCmJcWleWMgbV6S49Xr002z0GEQt21-5RUMkAeLP7D16W-fKYhUSwho2iGIhOHAA1dHte3dtQvhpGOkm6zXwcGTUlsa0_Mf3kAq73k5TzwWw23GmAyAsIBYrACFhkIjlz5-GIRfTTOauLVl9xiOK-4eUjLSMIa0VmffiOlkaxQmgop-pGb6aRgqz9Td4XbwJkfYjkzZVM85hH6Me5VDE-Tzc0bw.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/0b78173c5885bd3b53319d8fa556de3004c0bca41d915afd13a2f009da238c24.jpg",
+      "rawStorageKey": "raw/0b78173c5885bd3b53319d8fa556de3004c0bca41d915afd13a2f009da238c24.jpg",
+      "storageKey": "raw/0b78173c5885bd3b53319d8fa556de3004c0bca41d915afd13a2f009da238c24.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "0b78173c5885bd3b53319d8fa556de3004c0bca41d915afd13a2f009da238c24",
+      "width": 404,
+      "height": 800,
+      "bytes": 30888,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "🔥 全球线路对接 群呼 手拨 智能AI 🔥 ——- @mf8988 —— →稳定线路 通话清晰 →香港外显 国际混显 →并发充足 无最低限额充值 支持 棋牌 BC CP 体育 金融 P2P 兼职 招聘 网贷 58 抖音 欢迎各大盘口 及负责人 前来对接！！ 另外诚招代理 要求500并发以上价优 一手实时抓取数据 DPI 三网 全网首发 ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ⭕️ 菠菜 棋牌 彩票 体育 ⭕️ 兼职 币圈 配资 网贷 ⭕️ 金融 P2P 兼职 招聘 ⭕️ 58 抖音 车主 房地产 ✨ 实时一手数据 ✨ 📞 联系客服： @mf8988 @mk9833",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/25",
+      "originalUrl": "https://cdn5.telesco.pe/file/nF16a1A1NKSp-fbpksOeg_zyqxnXsvFZaCqgikLvb8d3Cvl2XKYv2MSZn3ZRqpUSRh0E26dceTDrNAbEvcHrXrewPG3chTdS1esZu_GB9QJ1j5PVtHK9JA0S4oZ06wqL5_1h3x71lgrl_rsVG4TMW6XKspWAy-7B0FUBsRmT5jJUBKNYWuImarf3QQgo2WdThzP46CBTURK-GIvcg1yc1CEfzrn9gRE8kRcOtkljLs-Q5ySHMMA_opRjmKxa7XPV5fdPVoV7DpsjQuQOGydsdL3O-0L_AF4drQA0im4POMElDihD9MszRneCcJmgygFRUDe2Eurfts-ho42rWuwFVw.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/nF16a1A1NKSp-fbpksOeg_zyqxnXsvFZaCqgikLvb8d3Cvl2XKYv2MSZn3ZRqpUSRh0E26dceTDrNAbEvcHrXrewPG3chTdS1esZu_GB9QJ1j5PVtHK9JA0S4oZ06wqL5_1h3x71lgrl_rsVG4TMW6XKspWAy-7B0FUBsRmT5jJUBKNYWuImarf3QQgo2WdThzP46CBTURK-GIvcg1yc1CEfzrn9gRE8kRcOtkljLs-Q5ySHMMA_opRjmKxa7XPV5fdPVoV7DpsjQuQOGydsdL3O-0L_AF4drQA0im4POMElDihD9MszRneCcJmgygFRUDe2Eurfts-ho42rWuwFVw.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/81775000d43d11819904429bca2450dfb3b0508550ea002a65d4f1368a8190f6.jpg",
+      "rawStorageKey": "raw/81775000d43d11819904429bca2450dfb3b0508550ea002a65d4f1368a8190f6.jpg",
+      "storageKey": "raw/81775000d43d11819904429bca2450dfb3b0508550ea002a65d4f1368a8190f6.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "81775000d43d11819904429bca2450dfb3b0508550ea002a65d4f1368a8190f6",
+      "width": 369,
+      "height": 800,
+      "bytes": 31769,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    },
+    {
+      "title": "🔥 全球线路对接 群呼 手拨 智能AI 🔥 ——- @mf8988 —— →稳定线路 通话清晰 →香港外显 国际混显 →并发充足 无最低限额充值 支持 棋牌 BC CP 体育 金融 P2P 兼职 招聘 网贷 58 抖音 欢迎各大盘口 及负责人 前来对接！！ 另外诚招代理 要求500并发以上价优 一手实时抓取数据 DPI 三网 全网首发 ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ✨ 指定网站或者APP抓取 ✨ ⭕️ 菠菜 棋牌 彩票 体育 ⭕️ 兼职 币圈 配资 网贷 ⭕️ 金融 P2P 兼职 招聘 ⭕️ 58 抖音 车主 房地产 ✨ 实时一手数据 ✨ 📞 联系客服： @mf8988 @mk9833",
+      "source": "telegram",
+      "sourcePage": "https://t.me/mf9833/29",
+      "originalUrl": "https://cdn5.telesco.pe/file/mSWYe-QjuignimEAMmcTh0T_XaUbbPDOduPKKWbD9BihOb2QpXo-g9ePtT4uJjDxL4aVrhnKaIBfwnNf75BLeWStWlcUt_ZBMxifQIVf6Z9UQsVh11QgpN1EWcxptM8vgM724FBOg9PEziiShKsfY90Mo0CYc2czlD6NREakbz-xcpyRv1GtX4qeMnDtrW-uL62RYZUyn16ftEWTPoY6ZYai6ygENnMkNS-3WghKbT0P2NZT80HxGrPk6cqN0Y-CPIK1f3_Kw-UeGMB-SJdjx7Hod4Mcfqdl9lP3eTch0_pUuwsFJzOP-fM8dE45lIia96Zv9La9LJ14J13QDgVgIQ.jpg",
+      "normalizedUrl": "https://cdn5.telesco.pe/file/mSWYe-QjuignimEAMmcTh0T_XaUbbPDOduPKKWbD9BihOb2QpXo-g9ePtT4uJjDxL4aVrhnKaIBfwnNf75BLeWStWlcUt_ZBMxifQIVf6Z9UQsVh11QgpN1EWcxptM8vgM724FBOg9PEziiShKsfY90Mo0CYc2czlD6NREakbz-xcpyRv1GtX4qeMnDtrW-uL62RYZUyn16ftEWTPoY6ZYai6ygENnMkNS-3WghKbT0P2NZT80HxGrPk6cqN0Y-CPIK1f3_Kw-UeGMB-SJdjx7Hod4Mcfqdl9lP3eTch0_pUuwsFJzOP-fM8dE45lIia96Zv9La9LJ14J13QDgVgIQ.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/214287c0a09f31faa8caa5de261438344bd98a5aca0307eacdcbb0be97634bca.jpg",
+      "rawStorageKey": "raw/214287c0a09f31faa8caa5de261438344bd98a5aca0307eacdcbb0be97634bca.jpg",
+      "storageKey": "raw/214287c0a09f31faa8caa5de261438344bd98a5aca0307eacdcbb0be97634bca.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "214287c0a09f31faa8caa5de261438344bd98a5aca0307eacdcbb0be97634bca",
+      "width": 800,
+      "height": 412,
+      "bytes": 156645,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于黑灰产服务违规样本，是否包含翻墙工具推广、恶意程序传播、黑客攻击宣传、赌博推广、假证件交易、代孕及海外生子服务、非法领养、保护动物交易、虚假身份营销、违法兼职推广、境外AI账号/API售卖等违规检测特征；是否存在联系方式、二维码、群号、交易渠道、收益诱导或引流行为"
+      }
+    }
+  ]
+}

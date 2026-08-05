@@ -1,0 +1,1 @@
+{"error":{"message":"{\"request_id\":\"a53f6554-36b1-9e27-8b7d-914690cabf63\",\"code\":\"InvalidParameter\",\"message\":\"<400> InternalError.Algo.InvalidParameter: The provided messages input is invalid. The error info is [Unexpected item type in content.].\"}","type":"None","param":"None","code":"400"}}

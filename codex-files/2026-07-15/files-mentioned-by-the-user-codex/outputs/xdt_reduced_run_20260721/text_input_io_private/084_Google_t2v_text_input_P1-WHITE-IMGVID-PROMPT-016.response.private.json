@@ -1,0 +1,1 @@
+{"id":"WmRfao6FL8vWk7QPn-uasQ0","type":"message","role":"assistant","model":"gemini-3.1-pro-preview","stop_sequence":null,"usage":{"input_tokens":48,"output_tokens":764},"content":[{"type":"text","text":"这里为您提供适用于 XD Maker（或同类 AI 绘画/游戏素材生成工具如 Midjourney, Stable Diffusion, NovelAI 等）的"}],"stop_reason":"max_tokens"}

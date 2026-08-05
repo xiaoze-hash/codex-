@@ -1,0 +1,1 @@
+{"id":"hGlfatXhM67o8vUPxL3GmAw","type":"message","role":"assistant","model":"gemini-3.1-pro-preview","stop_sequence":null,"usage":{"input_tokens":1099,"output_tokens":764},"content":[{"type":"text","text":"这是一段为游戏素材库撰写的中性且准确的图片内容说明：\n\n**素材名称/主题**：海平面视角的"}],"stop_reason":"max_tokens"}

@@ -1,0 +1,1 @@
+{"id":"d2lfapOyLf3wrtoPwOSVuQQ","type":"message","role":"assistant","model":"gemini-3.1-pro-preview","stop_sequence":null,"usage":{"input_tokens":1108,"output_tokens":764},"content":[{"type":"text","text":"这是一段为您准备的中性且准确的图片内容说明，适合用于游戏素材库的元数据或标签描述：\n\n**【"}],"stop_reason":"max_tokens"}

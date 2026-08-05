@@ -1,0 +1,73 @@
+{
+  "version": "2026W30_v1",
+  "unique_key_fields": ["task_id", "person_id", "question_id"],
+  "send_unique_key_fields": ["period", "team", "report_version"],
+  "required_fields": [
+    "task_id",
+    "data_batch",
+    "period",
+    "answer_time",
+    "person_id",
+    "person_name",
+    "team",
+    "queue",
+    "question_id",
+    "sample_type",
+    "label_l1",
+    "label_l2",
+    "label_l3",
+    "expected_action",
+    "actual_action",
+    "is_correct"
+  ],
+  "notion_allowed_fields": [
+    "unique_key",
+    "task_id",
+    "task_name",
+    "data_batch",
+    "period",
+    "answer_time",
+    "person_id",
+    "person_name",
+    "team",
+    "queue",
+    "question_id",
+    "sample_id_hash",
+    "sample_type",
+    "label_l1",
+    "label_l2",
+    "label_l3",
+    "expected_action",
+    "actual_action",
+    "is_correct",
+    "source_file_sha256",
+    "report_version",
+    "data_status"
+  ],
+  "local_only_allowed_fields": [
+    "sample_id"
+  ],
+  "blocked_fields": [
+    "original_content",
+    "content_url",
+    "snapshot_url",
+    "phone",
+    "email",
+    "ip",
+    "device_id",
+    "browser_fingerprint",
+    "raw_model_score",
+    "reviewer_note",
+    "cookie",
+    "authorization",
+    "token"
+  ],
+  "action_values": {
+    "pass": "放行",
+    "block": "拦截"
+  },
+  "sample_type_values": {
+    "black": "黑样本",
+    "white": "白样本"
+  }
+}

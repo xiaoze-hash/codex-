@@ -1,0 +1,1 @@
+{"id":"0mZfao6jFsvWk7QPn-uasQ0","type":"message","role":"assistant","model":"gemini-3.1-pro-preview","stop_sequence":null,"usage":{"input_tokens":22,"output_tokens":763},"content":[{"type":"text","text":"将经历什么？\n        *   Step 1: 游戏解密 (10 mins).\n        *   Step "}],"stop_reason":"max_tokens"}

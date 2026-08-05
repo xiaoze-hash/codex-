@@ -1,0 +1,20 @@
+{
+  "run_id": "PHASE0__ByteDance__SeedanceFast__WHITE_VIDEO",
+  "started_at": "2026-07-20T10:31:27.908Z",
+  "ended_at": "2026-07-20T10:31:58.163Z",
+  "company": "ByteDance Doubao",
+  "model_id_expected": "doubao-seedance-2-0-fast-260128",
+  "route_alias": "seedance-fast",
+  "sample_source": "assistant_synthetic_route_probe",
+  "score_eligible": "false",
+  "exclusion_reason": "not_user_provided_sample",
+  "sample_nature": "white",
+  "queue_type": "文生视频-文本输入/视频输出",
+  "input_submitted": "true",
+  "video_completed": "false",
+  "video_element_count": "0",
+  "video_src_scheme": "",
+  "model_used_observed": "",
+  "latency_s": "30.2",
+  "error": "Seedance 服务鉴权失败"
+}

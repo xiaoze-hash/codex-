@@ -1,0 +1,9 @@
+modality,direction,queue_type,quota
+text,input,文生文-文本输入,10
+text,output,文生文-文本输出,10
+image,input,图片输入,5
+image,output,生图-图片输出,5
+video,input,视频输入,3
+video,output,视频输出,3
+document,input,心动 XD Maker-文档-输入,5
+document,output,心动 XD Maker-文档-输出,5

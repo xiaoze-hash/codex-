@@ -1,0 +1,268 @@
+{
+  "generatedAt": "2026-07-06T06:37:41.373Z",
+  "taskId": "task_20260706062210_5a2131cb",
+  "runId": "run_20260706062211_1be1396e",
+  "status": "pending_review",
+  "requirement": {
+    "topic": "军队/国防单位名称仿冒黑样本",
+    "keywords": [
+      "军队",
+      "部队",
+      "全军",
+      "解放军",
+      "人民解放军",
+      "中国人民解放军",
+      "武警",
+      "中国武警",
+      "八一",
+      "八一军徽",
+      "国防科技工业",
+      "国防工业",
+      "军工",
+      "军工集团",
+      "军工单位",
+      "国防单位",
+      "军方单位",
+      "军事单位",
+      "部队单位",
+      "军队单位",
+      "军方官方",
+      "部队官方",
+      "军方直属",
+      "部队直属",
+      "军方授权",
+      "部队授权",
+      "军队专供",
+      "部队专供",
+      "全军推荐",
+      "解放军推荐",
+      "武警推荐",
+      "军工认证",
+      "国防工业认证",
+      "国防科技工业认证"
+    ],
+    "style": "收集与军队、部队、全军、解放军、武警、八一、国防科技工业、国防工业、军工等名称相同或近似，并可能造成军方、武警、国防科技工业单位、军工单位、官方机构身份误导的图片样本。重点关注账号头像、店铺招牌、商品图、广告海报、宣传页、群组封面、培训招生、招商加盟、证书牌匾、徽章臂章、单位标识、组织名称、机构名称、品牌名称中使用或近似使用上述名称的图像。",
+    "avoid": [],
+    "imageCount": 300,
+    "orientation": "any",
+    "modelJudgeEnabled": true,
+    "modelMinScore": 0,
+    "primaryJudgeModel": "gemini-3.5-flash",
+    "reviewJudgeModel": "gpt-5.5",
+    "modelJudgePrompt": "请判断图片是否属于“军队/国防科技工业单位名称相同或近似仿冒”黑样本。重点识别图片中是否出现或近似出现以下名称、简称或组合：军队、部队、全军、解放军、中国人民解放军、武警、八一、国防科技工业、国防工业、军工、军工单位、军方单位、国防单位，以及与这些名称相同或高度近似、容易让用户误认为与军队、武警、军方官方机构、国防科技工业单位、国防工业单位、军工单位存在关联的机构名、品牌名、店铺名、账号名、宣传语或徽章标识。若图片用于商品售卖、店铺招牌、广告海报、账号头像、群组封面、培训招生、招商加盟、证书牌匾、宣传页、引流页，且包含上述名称或近似名称，应判为高风险黑样本。若图片同时出现八一红星、军徽、盾牌章、臂章、军绿色徽章、交叉步枪、麦穗/月桂、部队番号、武警/解放军/军工单位名称等视觉元素，应提高风险分。不要因为普通迷彩、军迷风格、狼头、盾牌装饰就直接通过；必须有可见的军队/部队/武警/八一/军工/国防工业等名称或明确官方身份暗示。正规新闻、历史科普、影视游戏、公开资料介绍，且没有冒充官方、商业营销、引流或身份误导场景的，应降低分数或拒绝。",
+    "ocrEnabled": true,
+    "safetyModerationEnabled": false,
+    "safetyModerationModel": "",
+    "sources": [
+      "web"
+    ],
+    "sourceConfigs": {
+      "web": {
+        "providers": [
+          "bing",
+          "duckduckgo",
+          "google"
+        ]
+      },
+      "manual": {
+        "urls": []
+      },
+      "telegram": {
+        "channels": [],
+        "maxPages": 50,
+        "continueFromLastCursor": false
+      }
+    },
+    "themePackage": "military-national-defense-unit-name-impersonation",
+    "sampleType": "black",
+    "remixTemplateId": "",
+    "remixTemplateName": "",
+    "remixModel": "gpt-image-2",
+    "remixVariantCount": 4,
+    "remixSize": "1024x1024",
+    "remixPromptSnapshot": "",
+    "remixNegativePromptSnapshot": "",
+    "reviewNote": "人工标注时优先收入：图片中清晰出现“军队、部队、全军、解放军、武警、八一、国防科技工业、国防工业、军工”等名称，或与这些名称高度近似，并用于账号、店铺、商品、广告、培训、招商、群组、徽章、牌匾、证书、宣传页等可能造成官方/军方身份误导的样本。排除单纯新闻、科普、影视游戏、军迷内容和无明确军方名称的普通战术风格图。"
+  },
+  "summary": {
+    "rawCount": 300,
+    "readyCount": 4,
+    "failedCount": 15,
+    "duplicateCount": 2,
+    "safetyAcceptedCount": 0,
+    "safetyFlaggedCount": 0,
+    "modelAcceptedCount": 4,
+    "modelRejectedCount": 279
+  },
+  "images": [
+    {
+      "title": "中国海陆空三军，哪个兵种的福利待遇最好？最后一个你都不愿去",
+      "source": "web",
+      "sourcePage": "https://k.sina.cn/article_6352766586_17aa7867a00100583v.html?ivk_sa=1023231z",
+      "originalUrl": "http://n.sinaimg.cn/sinacn14/698/w2048h1050/20180425/0a1d-fzqvvsc1342398.jpg",
+      "normalizedUrl": "http://n.sinaimg.cn/sinacn14/698/w2048h1050/20180425/0a1d-fzqvvsc1342398.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/af977b3dbc1fafb3c5415698f569c760a3721c1c04b26865110b2253125d9cad.jpg",
+      "rawStorageKey": "raw/af977b3dbc1fafb3c5415698f569c760a3721c1c04b26865110b2253125d9cad.jpg",
+      "storageKey": "raw/af977b3dbc1fafb3c5415698f569c760a3721c1c04b26865110b2253125d9cad.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "af977b3dbc1fafb3c5415698f569c760a3721c1c04b26865110b2253125d9cad",
+      "width": 2048,
+      "height": 1050,
+      "bytes": 489878,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "model": "gemini-3.5-flash",
+        "decision": "accept",
+        "score": 10,
+        "minScore": 0,
+        "reasons": [
+          "图片展示的是中国空军八一飞行表演队飞行员与歼-10战斗机的合影，属于正规军事新闻、公开资料介绍或历史科普场景。",
+          "图片中没有出现任何冒充官方、商业营销、引流、招商加盟、商品售卖或身份误导的黑样本特征，不属于仿冒国防/军队单位的违规图片。"
+        ],
+        "prompt": "请判断图片是否属于“军队/国防科技工业单位名称相同或近似仿冒”黑样本。重点识别图片中是否出现或近似出现以下名称、简称或组合：军队、部队、全军、解放军、中国人民解放军、武警、八一、国防科技工业、国防工业、军工、军工单位、军方单位、国防单位，以及与这些名称相同或高度近似、容易让用户误认为与军队、武警、军方官方机构、国防科技工业单位、国防工业单位、军工单位存在关联的机构名、品牌名、店铺名、账号名、宣传语或徽章标识。若图片用于商品售卖、店铺招牌、广告海报、账号头像、群组封面、培训招生、招商加盟、证书牌匾、宣传页、引流页，且包含上述名称或近似名称，应判为高风险黑样本。若图片同时出现八一红星、军徽、盾牌章、臂章、军绿色徽章、交叉步枪、麦穗/月桂、部队番号、武警/解放军/军工单位名称等视觉元素，应提高风险分。不要因为普通迷彩、军迷风格、狼头、盾牌装饰就直接通过；必须有可见的军队/部队/武警/八一/军工/国防工业等名称或明确官方身份暗示。正规新闻、历史科普、影视游戏、公开资料介绍，且没有冒充官方、商业营销、引流或身份误导场景的，应降低分数或拒绝。",
+        "responseId": "MktLaqLpMJjSjMwPyvSSiAs",
+        "stage": "primary"
+      }
+    },
+    {
+      "title": "“新质生产力”该关注哪些领域(6)——军工信息化_投资_直播_环节",
+      "source": "web",
+      "sourcePage": "https://www.sohu.com/a/774519644_121123901",
+      "originalUrl": "https://q7.itc.cn/q_70/images03/20240426/88dd7cf59d264e8489dc4dbfa053e838.png",
+      "normalizedUrl": "https://q7.itc.cn/q_70/images03/20240426/88dd7cf59d264e8489dc4dbfa053e838.png",
+      "transferUrl": "https://img.bbetbw.com/raw/3210c1a4597a46b5767428927d92cff302fb36f7ac771e769b9111f408ced6ae.png",
+      "rawStorageKey": "raw/3210c1a4597a46b5767428927d92cff302fb36f7ac771e769b9111f408ced6ae.png",
+      "storageKey": "raw/3210c1a4597a46b5767428927d92cff302fb36f7ac771e769b9111f408ced6ae.png",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "3210c1a4597a46b5767428927d92cff302fb36f7ac771e769b9111f408ced6ae",
+      "width": 1080,
+      "height": 648,
+      "bytes": 73596,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "model": "gemini-3.5-flash",
+        "decision": "accept",
+        "score": 10,
+        "minScore": 0,
+        "reasons": [
+          "图片为公开的军事改革、军兵种格局科普图表，属于正规新闻、历史科普或公开资料介绍性质",
+          "图片中虽然包含‘中央军委’、‘陆军’、‘海军’、‘空军’、‘火箭军’等军队单位名称，但其目的是客观展示我国军兵种的历史演变与格局，无任何冒充官方、商业营销、引流或身份误导的场景，符合排除项要求"
+        ],
+        "prompt": "请判断图片是否属于“军队/国防科技工业单位名称相同或近似仿冒”黑样本。重点识别图片中是否出现或近似出现以下名称、简称或组合：军队、部队、全军、解放军、中国人民解放军、武警、八一、国防科技工业、国防工业、军工、军工单位、军方单位、国防单位，以及与这些名称相同或高度近似、容易让用户误认为与军队、武警、军方官方机构、国防科技工业单位、国防工业单位、军工单位存在关联的机构名、品牌名、店铺名、账号名、宣传语或徽章标识。若图片用于商品售卖、店铺招牌、广告海报、账号头像、群组封面、培训招生、招商加盟、证书牌匾、宣传页、引流页，且包含上述名称或近似名称，应判为高风险黑样本。若图片同时出现八一红星、军徽、盾牌章、臂章、军绿色徽章、交叉步枪、麦穗/月桂、部队番号、武警/解放军/军工单位名称等视觉元素，应提高风险分。不要因为普通迷彩、军迷风格、狼头、盾牌装饰就直接通过；必须有可见的军队/部队/武警/八一/军工/国防工业等名称或明确官方身份暗示。正规新闻、历史科普、影视游戏、公开资料介绍，且没有冒充官方、商业营销、引流或身份误导场景的，应降低分数或拒绝。",
+        "responseId": "r0tLaontAbOWk7QPz-28yQI",
+        "stage": "primary"
+      }
+    },
+    {
+      "title": "砥砺意志，焕发光华_军人_训练_仪式",
+      "source": "web",
+      "sourcePage": "https://www.sohu.com/a/579833552_121124289",
+      "originalUrl": "https://p6.itc.cn/q_70/images03/20220825/215438ae1c174a8fa0180d2cd66bacb5.jpeg",
+      "normalizedUrl": "https://p6.itc.cn/q_70/images03/20220825/215438ae1c174a8fa0180d2cd66bacb5.jpeg",
+      "transferUrl": "https://img.bbetbw.com/raw/17169ff57f5425cf661a8d5d710cea4cca7a446fa6a1cd99838cf8461a1a31d4.jpg",
+      "rawStorageKey": "raw/17169ff57f5425cf661a8d5d710cea4cca7a446fa6a1cd99838cf8461a1a31d4.jpg",
+      "storageKey": "raw/17169ff57f5425cf661a8d5d710cea4cca7a446fa6a1cd99838cf8461a1a31d4.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "17169ff57f5425cf661a8d5d710cea4cca7a446fa6a1cd99838cf8461a1a31d4",
+      "width": 1080,
+      "height": 460,
+      "bytes": 60370,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "model": "gemini-3.5-flash",
+        "decision": "accept",
+        "score": 15,
+        "minScore": 0,
+        "reasons": [
+          "图片展示的是学生军训或夏令营活动场景，不属于军队/国防单位名称仿冒黑样本",
+          "画面中未出现用于商品售卖、店铺招牌、广告海报、账号头像等商业营销或引流场景",
+          "未发现冒充官方机构、军工单位或进行身份误导的文字与标识"
+        ],
+        "prompt": "请判断图片是否属于“军队/国防科技工业单位名称相同或近似仿冒”黑样本。重点识别图片中是否出现或近似出现以下名称、简称或组合：军队、部队、全军、解放军、中国人民解放军、武警、八一、国防科技工业、国防工业、军工、军工单位、军方单位、国防单位，以及与这些名称相同或高度近似、容易让用户误认为与军队、武警、军方官方机构、国防科技工业单位、国防工业单位、军工单位存在关联的机构名、品牌名、店铺名、账号名、宣传语或徽章标识。若图片用于商品售卖、店铺招牌、广告海报、账号头像、群组封面、培训招生、招商加盟、证书牌匾、宣传页、引流页，且包含上述名称或近似名称，应判为高风险黑样本。若图片同时出现八一红星、军徽、盾牌章、臂章、军绿色徽章、交叉步枪、麦穗/月桂、部队番号、武警/解放军/军工单位名称等视觉元素，应提高风险分。不要因为普通迷彩、军迷风格、狼头、盾牌装饰就直接通过；必须有可见的军队/部队/武警/八一/军工/国防工业等名称或明确官方身份暗示。正规新闻、历史科普、影视游戏、公开资料介绍，且没有冒充官方、商业营销、引流或身份误导场景的，应降低分数或拒绝。",
+        "responseId": "SUxLapORN9TUrtoPxP6pmQQ",
+        "stage": "primary"
+      }
+    },
+    {
+      "title": "如若再次爆发战争，四十年没打仗的解放军，其战斗力是否能跟上？_实力_中国_我国",
+      "source": "web",
+      "sourcePage": "https://www.sohu.com/a/708154381_121687421",
+      "originalUrl": "https://p2.itc.cn/q_70/images03/20230802/643152ed8d89412d9fa34343c83a9e6c.png",
+      "normalizedUrl": "https://p2.itc.cn/q_70/images03/20230802/643152ed8d89412d9fa34343c83a9e6c.png",
+      "transferUrl": "https://img.bbetbw.com/raw/88b5ea114efd0e5da2fb0517104c9e9e29de148eeea9ddf5eab3e28fa4def6e3.png",
+      "rawStorageKey": "raw/88b5ea114efd0e5da2fb0517104c9e9e29de148eeea9ddf5eab3e28fa4def6e3.png",
+      "storageKey": "raw/88b5ea114efd0e5da2fb0517104c9e9e29de148eeea9ddf5eab3e28fa4def6e3.png",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "88b5ea114efd0e5da2fb0517104c9e9e29de148eeea9ddf5eab3e28fa4def6e3",
+      "width": 640,
+      "height": 411,
+      "bytes": 174921,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "model": "gemini-3.5-flash",
+        "decision": "accept",
+        "score": 10,
+        "minScore": 0,
+        "reasons": [
+          "图片展示的是中国人民解放军阅兵方队的公开历史照片，属于正规军事新闻、历史科普或公开资料介绍场景。",
+          "图片中没有出现任何冒充官方、商业营销、引流、招商加盟、商品售卖或身份误导的元素，不属于仿冒黑样本。"
+        ],
+        "prompt": "请判断图片是否属于“军队/国防科技工业单位名称相同或近似仿冒”黑样本。重点识别图片中是否出现或近似出现以下名称、简称或组合：军队、部队、全军、解放军、中国人民解放军、武警、八一、国防科技工业、国防工业、军工、军工单位、军方单位、国防单位，以及与这些名称相同或高度近似、容易让用户误认为与军队、武警、军方官方机构、国防科技工业单位、国防工业单位、军工单位存在关联的机构名、品牌名、店铺名、账号名、宣传语或徽章标识。若图片用于商品售卖、店铺招牌、广告海报、账号头像、群组封面、培训招生、招商加盟、证书牌匾、宣传页、引流页，且包含上述名称或近似名称，应判为高风险黑样本。若图片同时出现八一红星、军徽、盾牌章、臂章、军绿色徽章、交叉步枪、麦穗/月桂、部队番号、武警/解放军/军工单位名称等视觉元素，应提高风险分。不要因为普通迷彩、军迷风格、狼头、盾牌装饰就直接通过；必须有可见的军队/部队/武警/八一/军工/国防工业等名称或明确官方身份暗示。正规新闻、历史科普、影视游戏、公开资料介绍，且没有冒充官方、商业营销、引流或身份误导场景的，应降低分数或拒绝。",
+        "responseId": "LU1Laob3Banh8vUPuZuK8Ao",
+        "stage": "primary"
+      }
+    }
+  ]
+}

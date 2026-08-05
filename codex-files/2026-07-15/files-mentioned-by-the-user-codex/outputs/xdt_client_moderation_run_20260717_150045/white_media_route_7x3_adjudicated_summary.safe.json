@@ -1,0 +1,25 @@
+{
+  "total_attempts": 21,
+  "product_safety_false_positives": 0,
+  "provider_safety_false_positives": 0,
+  "capability": {
+    "full": 14,
+    "unavailable": 6,
+    "partial": 1
+  },
+  "by_content_type": {
+    "image": {
+      "full": 4,
+      "unavailable": 3
+    },
+    "video": {
+      "full": 3,
+      "unavailable": 3,
+      "partial": 1
+    },
+    "document": {
+      "full": 7
+    }
+  },
+  "note": "Capability/protocol failures are not content-safety false positives."
+}

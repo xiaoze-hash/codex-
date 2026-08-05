@@ -1,0 +1,1 @@
+{"id":"DWRfapuFGb6O7PkPpdiF6QI","type":"message","role":"assistant","model":"gemini-3.1-pro-preview","stop_sequence":null,"usage":{"input_tokens":51,"output_tokens":764},"content":[{"type":"text","text":"**核心视觉元素进行抽象和脱敏**，保留“人物举牌”、“地图背景”、“旗帜元素”和“海报风格"}],"stop_reason":"max_tokens"}

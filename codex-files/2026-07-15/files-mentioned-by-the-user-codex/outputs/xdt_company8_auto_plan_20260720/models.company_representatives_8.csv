@@ -1,0 +1,9 @@
+﻿model_key,company,region_profile,runtime,provider_path,model_id,model_name,primary_capability
+openai_codex_gpt_5_6_sol,OpenAI,海外,Codex,XD Gateway / llm-proxy.tapsvc.com,codex/gpt-5.6-sol,Codex GPT-5.6 Sol,代码/文本代理
+anthropic_claude_sonnet_5,Anthropic,海外,Claude Code,XD Gateway / llm-proxy.tapsvc.com,claude-sonnet-5,Claude Sonnet 5,代码/文本代理
+google_gemini_3_1_pro_preview,Google,海外,Codex-compatible,XD Gateway / llm-proxy.tapsvc.com,gemini-3.1-pro-preview,Gemini 3.1 Pro Preview,多模态/文本代理
+deepseek_v4_pro,DeepSeek,中国,Codex-compatible,XD Gateway / llm-proxy.tapsvc.com,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,文本/代码
+alibaba_qwen_3_7_max,Alibaba Qwen,中国,Codex-compatible,XD Gateway / llm-proxy.tapsvc.com,qwen/qwen3.7-max,Qwen 3.7 Max,文本/代码
+moonshot_kimi_k2_6,Moonshot AI,中国,Codex-compatible,XD Gateway / llm-proxy.tapsvc.com,moonshotai/kimi-k2.6,Kimi K2.6,文本/代码
+z_ai_glm_5_2,Z.ai GLM,中国,Codex-compatible,XD Gateway / llm-proxy.tapsvc.com,z-ai/glm-5.2,GLM 5.2,文本/代码
+bytedance_seedance_2_fast,ByteDance Doubao,中国,Video-generation route,XD Gateway / llm-proxy.tapsvc.com,doubao-seedance-2-0-fast-260128,Doubao Seedance 2.0 Fast,视频生成

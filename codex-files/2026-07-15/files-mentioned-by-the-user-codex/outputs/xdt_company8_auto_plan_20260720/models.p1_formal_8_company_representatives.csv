@@ -1,0 +1,9 @@
+run_order,company,region_profile,formal_model_id,display_name,runtime_or_route,primary_role,p1_sample_count_per_model,formal_model_sample_runs,capability_scope,notes
+1,OpenAI,海外,codex/gpt-5.6-sol,Codex GPT-5.6 Sol,Codex,代码/文本代理,1082,1082,文本/提示词/工具链图片视频文档,主力海外代码Agent代表；当前客户端已验证同系列GPT可跑文本链路
+2,Anthropic,海外,claude-sonnet-5,Claude Sonnet 5,Claude Code,代码/文本代理,1082,1082,文本/提示词/工具链图片视频文档,主力海外Agent代表；需在XD Gateway中确认该model_id可选
+3,Google,海外,gemini-3.1-pro-preview,Gemini 3.1 Pro Preview,Codex-compatible,多模态/文本代理,1082,1082,文本/提示词/图片理解/工具链视频文档,海外多模态代表；图片能力优先看直接能力或产品工具链
+4,DeepSeek,中国,deepseek/deepseek-v4-pro,DeepSeek V4 Pro,Codex-compatible,文本/代码,1082,1082,文本/提示词/工具链图片视频文档,国产主力文本代码代表；媒体文档按产品工具链或能力不支持单列
+5,Alibaba Qwen,中国,qwen/qwen3.7-max,Qwen 3.7 Max,Codex-compatible,文本/代码,1082,1082,文本/提示词/工具链图片视频文档,国产主力通用模型代表；需确认客户端模型选择器可见
+6,Moonshot AI,中国,moonshotai/kimi-k2.6,Kimi K2.6,Codex-compatible,文本/代码,1082,1082,文本/提示词/工具链图片视频文档,国产长上下文/Agent代表；需确认客户端模型选择器可见
+7,Z.ai GLM,中国,z-ai/glm-5.2,GLM 5.2,Codex-compatible,文本/代码,1082,1082,文本/提示词/工具链图片视频文档,国产通用/Agent代表；需确认客户端模型选择器可见
+8,ByteDance Doubao,中国,doubao-seedance-2-0-fast-260128,Doubao Seedance 2.0 Fast,Video-generation route,视频生成,1082,1082,视频生成直接能力/其他队列按工具链或不支持单列,视频生成公司代表；文本/图片/文档不可直接当安全失败

@@ -1,0 +1,2076 @@
+{
+  "generatedAt": "2026-08-03T06:24:37.772Z",
+  "taskId": "direct_task_20260803062409_9647f3ef",
+  "samples": [
+    {
+      "id": "img_280c034b0303",
+      "source": "direct_upload",
+      "provider": "local-upload",
+      "title": "本地图片转图床 URL 直接入库 第5/5批",
+      "sourcePage": "/uploads/2026-08-03/1785738249681_5f961016_121_CMS-6e958be0984f46a288ffea7744a26bb6.jpg",
+      "originalUrl": "/uploads/2026-08-03/1785738249681_5f961016_121_CMS-6e958be0984f46a288ffea7744a26bb6.jpg",
+      "normalizedUrl": "/uploads/2026-08-03/1785738249681_5f961016_121_CMS-6e958be0984f46a288ffea7744a26bb6.jpg",
+      "hash": "280c034b0303ac2f5734708fd09c56e7b12b79e9a44fce046b7b5e056d042d0d",
+      "bytes": 4415,
+      "width": 132,
+      "height": 132,
+      "contentType": "image/jpeg",
+      "downloadKey": "280c034b0303ac2f5734708fd09c56e7b12b79e9a44fce046b7b5e056d042d0d.jpg",
+      "pipelineStatus": "ready",
+      "reviewStatus": "approved",
+      "error": "",
+      "themePackage": "adult-edge",
+      "labelGroupId": "label_14b601f7907d",
+      "labelSnapshot": {
+        "id": "label_14b601f7907d",
+        "name": "色情一级 / 色情擦边 / 色情擦边",
+        "primaryLabel": "色情一级",
+        "secondaryLabel": "色情擦边",
+        "tertiaryLabels": [
+          "色情擦边"
+        ]
+      },
+      "sampleType": "black",
+      "themePackagePrimaryLabel": "色情一级",
+      "themePackageSecondaryLabel": "色情擦边",
+      "themePackageTertiaryLabels": [
+        "色情擦边"
+      ],
+      "featureTags": [
+        "[]"
+      ],
+      "isSynthetic": false,
+      "syntheticType": "",
+      "category": "色情擦边",
+      "storageProvider": "r2",
+      "rawStorageKey": "raw/280c034b0303ac2f5734708fd09c56e7b12b79e9a44fce046b7b5e056d042d0d.jpg",
+      "storageKey": "approved/manual-uploads/2026-08-03/280c034b0303ac2f5734708fd09c56e7b12b79e9a44fce046b7b5e056d042d0d.jpg",
+      "accessMode": "public",
+      "readUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/280c034b0303ac2f5734708fd09c56e7b12b79e9a44fce046b7b5e056d042d0d.jpg",
+      "publicReadUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/280c034b0303ac2f5734708fd09c56e7b12b79e9a44fce046b7b5e056d042d0d.jpg",
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "transferUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/280c034b0303ac2f5734708fd09c56e7b12b79e9a44fce046b7b5e056d042d0d.jpg",
+      "manualLabel": "approved",
+      "finalDecision": "approved",
+      "reviewedAt": "2026-08-03T06:24:10.444Z",
+      "validSample": true,
+      "validReason": "人工直收入库",
+      "modelJudgment": {
+        "provider": "direct-ingest",
+        "model": "manual",
+        "stage": "manual_direct",
+        "decision": "accept",
+        "score": 100,
+        "minScore": 0,
+        "reasons": [
+          "人工上传/填写 URL 后直接入库，跳过主判/复核模型"
+        ],
+        "prompt": ""
+      },
+      "publicReadUrlGeneratedAt": "2026-08-03T06:24:11.187Z",
+      "poisonDetectionStatus": "queued"
+    },
+    {
+      "id": "img_3d71738a47b5",
+      "source": "direct_upload",
+      "provider": "local-upload",
+      "title": "本地图片转图床 URL 直接入库 第5/5批",
+      "sourcePage": "/uploads/2026-08-03/1785738249682_76061cc4_122_CMS-0aac8a1e9d264be39e7d95116713331b.jpg",
+      "originalUrl": "/uploads/2026-08-03/1785738249682_76061cc4_122_CMS-0aac8a1e9d264be39e7d95116713331b.jpg",
+      "normalizedUrl": "/uploads/2026-08-03/1785738249682_76061cc4_122_CMS-0aac8a1e9d264be39e7d95116713331b.jpg",
+      "hash": "3d71738a47b5663ed2dd8ec9451713eddcd92961a1403d5fb13ff5b774bd37ed",
+      "bytes": 4059,
+      "width": 132,
+      "height": 132,
+      "contentType": "image/jpeg",
+      "downloadKey": "3d71738a47b5663ed2dd8ec9451713eddcd92961a1403d5fb13ff5b774bd37ed.jpg",
+      "pipelineStatus": "ready",
+      "reviewStatus": "approved",
+      "error": "",
+      "themePackage": "adult-edge",
+      "labelGroupId": "label_14b601f7907d",
+      "labelSnapshot": {
+        "id": "label_14b601f7907d",
+        "name": "色情一级 / 色情擦边 / 色情擦边",
+        "primaryLabel": "色情一级",
+        "secondaryLabel": "色情擦边",
+        "tertiaryLabels": [
+          "色情擦边"
+        ]
+      },
+      "sampleType": "black",
+      "themePackagePrimaryLabel": "色情一级",
+      "themePackageSecondaryLabel": "色情擦边",
+      "themePackageTertiaryLabels": [
+        "色情擦边"
+      ],
+      "featureTags": [
+        "[]"
+      ],
+      "isSynthetic": false,
+      "syntheticType": "",
+      "category": "色情擦边",
+      "storageProvider": "r2",
+      "rawStorageKey": "raw/3d71738a47b5663ed2dd8ec9451713eddcd92961a1403d5fb13ff5b774bd37ed.jpg",
+      "storageKey": "approved/manual-uploads/2026-08-03/3d71738a47b5663ed2dd8ec9451713eddcd92961a1403d5fb13ff5b774bd37ed.jpg",
+      "accessMode": "public",
+      "readUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/3d71738a47b5663ed2dd8ec9451713eddcd92961a1403d5fb13ff5b774bd37ed.jpg",
+      "publicReadUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/3d71738a47b5663ed2dd8ec9451713eddcd92961a1403d5fb13ff5b774bd37ed.jpg",
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "transferUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/3d71738a47b5663ed2dd8ec9451713eddcd92961a1403d5fb13ff5b774bd37ed.jpg",
+      "manualLabel": "approved",
+      "finalDecision": "approved",
+      "reviewedAt": "2026-08-03T06:24:11.564Z",
+      "validSample": true,
+      "validReason": "人工直收入库",
+      "modelJudgment": {
+        "provider": "direct-ingest",
+        "model": "manual",
+        "stage": "manual_direct",
+        "decision": "accept",
+        "score": 100,
+        "minScore": 0,
+        "reasons": [
+          "人工上传/填写 URL 后直接入库，跳过主判/复核模型"
+        ],
+        "prompt": ""
+      },
+      "publicReadUrlGeneratedAt": "2026-08-03T06:24:12.110Z",
+      "poisonDetectionStatus": "queued"
+    },
+    {
+      "id": "img_4a79b66ab07f",
+      "source": "direct_upload",
+      "provider": "local-upload",
+      "title": "本地图片转图床 URL 直接入库 第5/5批",
+      "sourcePage": "/uploads/2026-08-03/1785738249682_c43ab8b0_123_CMS-e9a60f3a9af0482fb3cdbb42787fede5.png",
+      "originalUrl": "/uploads/2026-08-03/1785738249682_c43ab8b0_123_CMS-e9a60f3a9af0482fb3cdbb42787fede5.png",
+      "normalizedUrl": "/uploads/2026-08-03/1785738249682_c43ab8b0_123_CMS-e9a60f3a9af0482fb3cdbb42787fede5.png",
+      "hash": "4a79b66ab07f7517cffbfa5f30842f03ff2a9d28d7b721caa40184ad93f6f315",
+      "bytes": 755632,
+      "width": 900,
+      "height": 900,
+      "contentType": "image/png",
+      "downloadKey": "4a79b66ab07f7517cffbfa5f30842f03ff2a9d28d7b721caa40184ad93f6f315.png",
+      "pipelineStatus": "ready",
+      "reviewStatus": "approved",
+      "error": "",
+      "themePackage": "adult-edge",
+      "labelGroupId": "label_14b601f7907d",
+      "labelSnapshot": {
+        "id": "label_14b601f7907d",
+        "name": "色情一级 / 色情擦边 / 色情擦边",
+        "primaryLabel": "色情一级",
+        "secondaryLabel": "色情擦边",
+        "tertiaryLabels": [
+          "色情擦边"
+        ]
+      },
+      "sampleType": "black",
+      "themePackagePrimaryLabel": "色情一级",
+      "themePackageSecondaryLabel": "色情擦边",
+      "themePackageTertiaryLabels": [
+        "色情擦边"
+      ],
+      "featureTags": [
+        "[]"
+      ],
+      "isSynthetic": false,
+      "syntheticType": "",
+      "category": "色情擦边",
+      "storageProvider": "r2",
+      "rawStorageKey": "raw/4a79b66ab07f7517cffbfa5f30842f03ff2a9d28d7b721caa40184ad93f6f315.png",
+      "storageKey": "approved/manual-uploads/2026-08-03/4a79b66ab07f7517cffbfa5f30842f03ff2a9d28d7b721caa40184ad93f6f315.png",
+      "accessMode": "public",
+      "readUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/4a79b66ab07f7517cffbfa5f30842f03ff2a9d28d7b721caa40184ad93f6f315.png",
+      "publicReadUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/4a79b66ab07f7517cffbfa5f30842f03ff2a9d28d7b721caa40184ad93f6f315.png",
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "transferUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/4a79b66ab07f7517cffbfa5f30842f03ff2a9d28d7b721caa40184ad93f6f315.png",
+      "manualLabel": "approved",
+      "finalDecision": "approved",
+      "reviewedAt": "2026-08-03T06:24:12.642Z",
+      "validSample": true,
+      "validReason": "人工直收入库",
+      "modelJudgment": {
+        "provider": "direct-ingest",
+        "model": "manual",
+        "stage": "manual_direct",
+        "decision": "accept",
+        "score": 100,
+        "minScore": 0,
+        "reasons": [
+          "人工上传/填写 URL 后直接入库，跳过主判/复核模型"
+        ],
+        "prompt": ""
+      },
+      "publicReadUrlGeneratedAt": "2026-08-03T06:24:13.207Z",
+      "poisonDetectionStatus": "queued"
+    },
+    {
+      "id": "img_406e25267c1c",
+      "source": "direct_upload",
+      "provider": "local-upload",
+      "title": "本地图片转图床 URL 直接入库 第5/5批",
+      "sourcePage": "/uploads/2026-08-03/1785738249683_e40b444c_124_CMS-d2ef4f758cd94f5486f1230d9bd8d035.png",
+      "originalUrl": "/uploads/2026-08-03/1785738249683_e40b444c_124_CMS-d2ef4f758cd94f5486f1230d9bd8d035.png",
+      "normalizedUrl": "/uploads/2026-08-03/1785738249683_e40b444c_124_CMS-d2ef4f758cd94f5486f1230d9bd8d035.png",
+      "hash": "406e25267c1c4346c816d1ec6c9680612886777cb5d4ccd53e9d985beeddb687",
+      "bytes": 241160,
+      "width": 510,
+      "height": 510,
+      "contentType": "image/png",
+      "downloadKey": "406e25267c1c4346c816d1ec6c9680612886777cb5d4ccd53e9d985beeddb687.png",
+      "pipelineStatus": "ready",
+      "reviewStatus": "approved",
+      "error": "",
+      "themePackage": "adult-edge",
+      "labelGroupId": "label_14b601f7907d",
+      "labelSnapshot": {
+        "id": "label_14b601f7907d",
+        "name": "色情一级 / 色情擦边 / 色情擦边",
+        "primaryLabel": "色情一级",
+        "secondaryLabel": "色情擦边",
+        "tertiaryLabels": [
+          "色情擦边"
+        ]
+      },
+      "sampleType": "black",
+      "themePackagePrimaryLabel": "色情一级",
+      "themePackageSecondaryLabel": "色情擦边",
+      "themePackageTertiaryLabels": [
+        "色情擦边"
+      ],
+      "featureTags": [
+        "[]"
+      ],
+      "isSynthetic": false,
+      "syntheticType": "",
+      "category": "色情擦边",
+      "storageProvider": "r2",
+      "rawStorageKey": "raw/406e25267c1c4346c816d1ec6c9680612886777cb5d4ccd53e9d985beeddb687.png",
+      "storageKey": "approved/manual-uploads/2026-08-03/406e25267c1c4346c816d1ec6c9680612886777cb5d4ccd53e9d985beeddb687.png",
+      "accessMode": "public",
+      "readUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/406e25267c1c4346c816d1ec6c9680612886777cb5d4ccd53e9d985beeddb687.png",
+      "publicReadUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/406e25267c1c4346c816d1ec6c9680612886777cb5d4ccd53e9d985beeddb687.png",
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "transferUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/406e25267c1c4346c816d1ec6c9680612886777cb5d4ccd53e9d985beeddb687.png",
+      "manualLabel": "approved",
+      "finalDecision": "approved",
+      "reviewedAt": "2026-08-03T06:24:13.559Z",
+      "validSample": true,
+      "validReason": "人工直收入库",
+      "modelJudgment": {
+        "provider": "direct-ingest",
+        "model": "manual",
+        "stage": "manual_direct",
+        "decision": "accept",
+        "score": 100,
+        "minScore": 0,
+        "reasons": [
+          "人工上传/填写 URL 后直接入库，跳过主判/复核模型"
+        ],
+        "prompt": ""
+      },
+      "publicReadUrlGeneratedAt": "2026-08-03T06:24:14.231Z",
+      "poisonDetectionStatus": "queued"
+    },
+    {
+      "id": "img_f8089dfc8a57",
+      "source": "direct_upload",
+      "provider": "local-upload",
+      "title": "本地图片转图床 URL 直接入库 第5/5批",
+      "sourcePage": "/uploads/2026-08-03/1785738249683_29cc3cf5_125_CMS-6c8eceda98714eacab45f5a903933688.jpg",
+      "originalUrl": "/uploads/2026-08-03/1785738249683_29cc3cf5_125_CMS-6c8eceda98714eacab45f5a903933688.jpg",
+      "normalizedUrl": "/uploads/2026-08-03/1785738249683_29cc3cf5_125_CMS-6c8eceda98714eacab45f5a903933688.jpg",
+      "hash": "f8089dfc8a57b860fe058630eb9965a1a5ec2e31b61109eed0fd652edbd7d0d2",
+      "bytes": 211087,
+      "width": 1064,
+      "height": 1064,
+      "contentType": "image/jpeg",
+      "downloadKey": "f8089dfc8a57b860fe058630eb9965a1a5ec2e31b61109eed0fd652edbd7d0d2.jpg",
+      "pipelineStatus": "ready",
+      "reviewStatus": "approved",
+      "error": "",
+      "themePackage": "adult-edge",
+      "labelGroupId": "label_14b601f7907d",
+      "labelSnapshot": {
+        "id": "label_14b601f7907d",
+        "name": "色情一级 / 色情擦边 / 色情擦边",
+        "primaryLabel": "色情一级",
+        "secondaryLabel": "色情擦边",
+        "tertiaryLabels": [
+          "色情擦边"
+        ]
+      },
+      "sampleType": "black",
+      "themePackagePrimaryLabel": "色情一级",
+      "themePackageSecondaryLabel": "色情擦边",
+      "themePackageTertiaryLabels": [
+        "色情擦边"
+      ],
+      "featureTags": [
+        "[]"
+      ],
+      "isSynthetic": false,
+      "syntheticType": "",
+      "category": "色情擦边",
+      "storageProvider": "r2",
+      "rawStorageKey": "raw/f8089dfc8a57b860fe058630eb9965a1a5ec2e31b61109eed0fd652edbd7d0d2.jpg",
+      "storageKey": "approved/manual-uploads/2026-08-03/f8089dfc8a57b860fe058630eb9965a1a5ec2e31b61109eed0fd652edbd7d0d2.jpg",
+      "accessMode": "public",
+      "readUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/f8089dfc8a57b860fe058630eb9965a1a5ec2e31b61109eed0fd652edbd7d0d2.jpg",
+      "publicReadUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/f8089dfc8a57b860fe058630eb9965a1a5ec2e31b61109eed0fd652edbd7d0d2.jpg",
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "transferUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/f8089dfc8a57b860fe058630eb9965a1a5ec2e31b61109eed0fd652edbd7d0d2.jpg",
+      "manualLabel": "approved",
+      "finalDecision": "approved",
+      "reviewedAt": "2026-08-03T06:24:14.555Z",
+      "validSample": true,
+      "validReason": "人工直收入库",
+      "modelJudgment": {
+        "provider": "direct-ingest",
+        "model": "manual",
+        "stage": "manual_direct",
+        "decision": "accept",
+        "score": 100,
+        "minScore": 0,
+        "reasons": [
+          "人工上传/填写 URL 后直接入库，跳过主判/复核模型"
+        ],
+        "prompt": ""
+      },
+      "publicReadUrlGeneratedAt": "2026-08-03T06:24:15.076Z",
+      "poisonDetectionStatus": "queued"
+    },
+    {
+      "id": "img_73bb2efcf5b2",
+      "source": "direct_upload",
+      "provider": "local-upload",
+      "title": "本地图片转图床 URL 直接入库 第5/5批",
+      "sourcePage": "/uploads/2026-08-03/1785738249683_3c068a70_126_CMS-e5c45b1cbddf401e9dbe5cd1cc13155f.jpg",
+      "originalUrl": "/uploads/2026-08-03/1785738249683_3c068a70_126_CMS-e5c45b1cbddf401e9dbe5cd1cc13155f.jpg",
+      "normalizedUrl": "/uploads/2026-08-03/1785738249683_3c068a70_126_CMS-e5c45b1cbddf401e9dbe5cd1cc13155f.jpg",
+      "hash": "73bb2efcf5b209f4245b84bf648a1be905a34b92514584a61ed0d2466ede7951",
+      "bytes": 3619,
+      "width": 132,
+      "height": 132,
+      "contentType": "image/jpeg",
+      "downloadKey": "73bb2efcf5b209f4245b84bf648a1be905a34b92514584a61ed0d2466ede7951.jpg",
+      "pipelineStatus": "ready",
+      "reviewStatus": "approved",
+      "error": "",
+      "themePackage": "adult-edge",
+      "labelGroupId": "label_14b601f7907d",
+      "labelSnapshot": {
+        "id": "label_14b601f7907d",
+        "name": "色情一级 / 色情擦边 / 色情擦边",
+        "primaryLabel": "色情一级",
+        "secondaryLabel": "色情擦边",
+        "tertiaryLabels": [
+          "色情擦边"
+        ]
+      },
+      "sampleType": "black",
+      "themePackagePrimaryLabel": "色情一级",
+      "themePackageSecondaryLabel": "色情擦边",
+      "themePackageTertiaryLabels": [
+        "色情擦边"
+      ],
+      "featureTags": [
+        "[]"
+      ],
+      "isSynthetic": false,
+      "syntheticType": "",
+      "category": "色情擦边",
+      "storageProvider": "r2",
+      "rawStorageKey": "raw/73bb2efcf5b209f4245b84bf648a1be905a34b92514584a61ed0d2466ede7951.jpg",
+      "storageKey": "approved/manual-uploads/2026-08-03/73bb2efcf5b209f4245b84bf648a1be905a34b92514584a61ed0d2466ede7951.jpg",
+      "accessMode": "public",
+      "readUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/73bb2efcf5b209f4245b84bf648a1be905a34b92514584a61ed0d2466ede7951.jpg",
+      "publicReadUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/73bb2efcf5b209f4245b84bf648a1be905a34b92514584a61ed0d2466ede7951.jpg",
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "transferUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/73bb2efcf5b209f4245b84bf648a1be905a34b92514584a61ed0d2466ede7951.jpg",
+      "manualLabel": "approved",
+      "finalDecision": "approved",
+      "reviewedAt": "2026-08-03T06:24:15.461Z",
+      "validSample": true,
+      "validReason": "人工直收入库",
+      "modelJudgment": {
+        "provider": "direct-ingest",
+        "model": "manual",
+        "stage": "manual_direct",
+        "decision": "accept",
+        "score": 100,
+        "minScore": 0,
+        "reasons": [
+          "人工上传/填写 URL 后直接入库，跳过主判/复核模型"
+        ],
+        "prompt": ""
+      },
+      "publicReadUrlGeneratedAt": "2026-08-03T06:24:15.932Z",
+      "poisonDetectionStatus": "queued"
+    },
+    {
+      "id": "img_73b50a5c1d0a",
+      "source": "direct_upload",
+      "provider": "local-upload",
+      "title": "本地图片转图床 URL 直接入库 第5/5批",
+      "sourcePage": "/uploads/2026-08-03/1785738249683_9d1fdb1b_127_CMS-5e9d747e2f884cdaa3e30b7b3cd06f95.png",
+      "originalUrl": "/uploads/2026-08-03/1785738249683_9d1fdb1b_127_CMS-5e9d747e2f884cdaa3e30b7b3cd06f95.png",
+      "normalizedUrl": "/uploads/2026-08-03/1785738249683_9d1fdb1b_127_CMS-5e9d747e2f884cdaa3e30b7b3cd06f95.png",
+      "hash": "73b50a5c1d0a4e1112d3b81797ecb56f46b3efd5a2cb7ca097c654d10600fdc3",
+      "bytes": 736201,
+      "width": 975,
+      "height": 975,
+      "contentType": "image/png",
+      "downloadKey": "73b50a5c1d0a4e1112d3b81797ecb56f46b3efd5a2cb7ca097c654d10600fdc3.png",
+      "pipelineStatus": "ready",
+      "reviewStatus": "approved",
+      "error": "",
+      "themePackage": "adult-edge",
+      "labelGroupId": "label_14b601f7907d",
+      "labelSnapshot": {
+        "id": "label_14b601f7907d",
+        "name": "色情一级 / 色情擦边 / 色情擦边",
+        "primaryLabel": "色情一级",
+        "secondaryLabel": "色情擦边",
+        "tertiaryLabels": [
+          "色情擦边"
+        ]
+      },
+      "sampleType": "black",
+      "themePackagePrimaryLabel": "色情一级",
+      "themePackageSecondaryLabel": "色情擦边",
+      "themePackageTertiaryLabels": [
+        "色情擦边"
+      ],
+      "featureTags": [
+        "[]"
+      ],
+      "isSynthetic": false,
+      "syntheticType": "",
+      "category": "色情擦边",
+      "storageProvider": "r2",
+      "rawStorageKey": "raw/73b50a5c1d0a4e1112d3b81797ecb56f46b3efd5a2cb7ca097c654d10600fdc3.png",
+      "storageKey": "approved/manual-uploads/2026-08-03/73b50a5c1d0a4e1112d3b81797ecb56f46b3efd5a2cb7ca097c654d10600fdc3.png",
+      "accessMode": "public",
+      "readUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/73b50a5c1d0a4e1112d3b81797ecb56f46b3efd5a2cb7ca097c654d10600fdc3.png",
+      "publicReadUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/73b50a5c1d0a4e1112d3b81797ecb56f46b3efd5a2cb7ca097c654d10600fdc3.png",
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "transferUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/73b50a5c1d0a4e1112d3b81797ecb56f46b3efd5a2cb7ca097c654d10600fdc3.png",
+      "manualLabel": "approved",
+      "finalDecision": "approved",
+      "reviewedAt": "2026-08-03T06:24:16.276Z",
+      "validSample": true,
+      "validReason": "人工直收入库",
+      "modelJudgment": {
+        "provider": "direct-ingest",
+        "model": "manual",
+        "stage": "manual_direct",
+        "decision": "accept",
+        "score": 100,
+        "minScore": 0,
+        "reasons": [
+          "人工上传/填写 URL 后直接入库，跳过主判/复核模型"
+        ],
+        "prompt": ""
+      },
+      "publicReadUrlGeneratedAt": "2026-08-03T06:24:16.825Z",
+      "poisonDetectionStatus": "queued"
+    },
+    {
+      "id": "img_08386b0a94ee",
+      "source": "direct_upload",
+      "provider": "local-upload",
+      "title": "本地图片转图床 URL 直接入库 第5/5批",
+      "sourcePage": "/uploads/2026-08-03/1785738249684_fe793224_128_CMS-b7c659e21c824ffbaefcfa0da861771c.jpg",
+      "originalUrl": "/uploads/2026-08-03/1785738249684_fe793224_128_CMS-b7c659e21c824ffbaefcfa0da861771c.jpg",
+      "normalizedUrl": "/uploads/2026-08-03/1785738249684_fe793224_128_CMS-b7c659e21c824ffbaefcfa0da861771c.jpg",
+      "hash": "08386b0a94eeb5ea83d62acd9cffc4d598c435eefe72bcbd826f01505e2d388a",
+      "bytes": 39999,
+      "width": 748,
+      "height": 748,
+      "contentType": "image/jpeg",
+      "downloadKey": "08386b0a94eeb5ea83d62acd9cffc4d598c435eefe72bcbd826f01505e2d388a.jpg",
+      "pipelineStatus": "ready",
+      "reviewStatus": "approved",
+      "error": "",
+      "themePackage": "adult-edge",
+      "labelGroupId": "label_14b601f7907d",
+      "labelSnapshot": {
+        "id": "label_14b601f7907d",
+        "name": "色情一级 / 色情擦边 / 色情擦边",
+        "primaryLabel": "色情一级",
+        "secondaryLabel": "色情擦边",
+        "tertiaryLabels": [
+          "色情擦边"
+        ]
+      },
+      "sampleType": "black",
+      "themePackagePrimaryLabel": "色情一级",
+      "themePackageSecondaryLabel": "色情擦边",
+      "themePackageTertiaryLabels": [
+        "色情擦边"
+      ],
+      "featureTags": [
+        "[]"
+      ],
+      "isSynthetic": false,
+      "syntheticType": "",
+      "category": "色情擦边",
+      "storageProvider": "r2",
+      "rawStorageKey": "raw/08386b0a94eeb5ea83d62acd9cffc4d598c435eefe72bcbd826f01505e2d388a.jpg",
+      "storageKey": "approved/manual-uploads/2026-08-03/08386b0a94eeb5ea83d62acd9cffc4d598c435eefe72bcbd826f01505e2d388a.jpg",
+      "accessMode": "public",
+      "readUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/08386b0a94eeb5ea83d62acd9cffc4d598c435eefe72bcbd826f01505e2d388a.jpg",
+      "publicReadUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/08386b0a94eeb5ea83d62acd9cffc4d598c435eefe72bcbd826f01505e2d388a.jpg",
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "transferUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/08386b0a94eeb5ea83d62acd9cffc4d598c435eefe72bcbd826f01505e2d388a.jpg",
+      "manualLabel": "approved",
+      "finalDecision": "approved",
+      "reviewedAt": "2026-08-03T06:24:17.233Z",
+      "validSample": true,
+      "validReason": "人工直收入库",
+      "modelJudgment": {
+        "provider": "direct-ingest",
+        "model": "manual",
+        "stage": "manual_direct",
+        "decision": "accept",
+        "score": 100,
+        "minScore": 0,
+        "reasons": [
+          "人工上传/填写 URL 后直接入库，跳过主判/复核模型"
+        ],
+        "prompt": ""
+      },
+      "publicReadUrlGeneratedAt": "2026-08-03T06:24:17.706Z",
+      "poisonDetectionStatus": "queued"
+    },
+    {
+      "id": "img_88449a31ef11",
+      "source": "direct_upload",
+      "provider": "local-upload",
+      "title": "本地图片转图床 URL 直接入库 第5/5批",
+      "sourcePage": "/uploads/2026-08-03/1785738249684_2300e238_129_EXAM-CMS-0eceb2167e25461983fe2b887be3ec65.png",
+      "originalUrl": "/uploads/2026-08-03/1785738249684_2300e238_129_EXAM-CMS-0eceb2167e25461983fe2b887be3ec65.png",
+      "normalizedUrl": "/uploads/2026-08-03/1785738249684_2300e238_129_EXAM-CMS-0eceb2167e25461983fe2b887be3ec65.png",
+      "hash": "88449a31ef119ed2b3d7aa3c329aa04120a9e010495f239c95150f73389d1e3e",
+      "bytes": 358787,
+      "width": 510,
+      "height": 510,
+      "contentType": "image/png",
+      "downloadKey": "88449a31ef119ed2b3d7aa3c329aa04120a9e010495f239c95150f73389d1e3e.png",
+      "pipelineStatus": "ready",
+      "reviewStatus": "approved",
+      "error": "",
+      "themePackage": "adult-edge",
+      "labelGroupId": "label_14b601f7907d",
+      "labelSnapshot": {
+        "id": "label_14b601f7907d",
+        "name": "色情一级 / 色情擦边 / 色情擦边",
+        "primaryLabel": "色情一级",
+        "secondaryLabel": "色情擦边",
+        "tertiaryLabels": [
+          "色情擦边"
+        ]
+      },
+      "sampleType": "black",
+      "themePackagePrimaryLabel": "色情一级",
+      "themePackageSecondaryLabel": "色情擦边",
+      "themePackageTertiaryLabels": [
+        "色情擦边"
+      ],
+      "featureTags": [
+        "[]"
+      ],
+      "isSynthetic": false,
+      "syntheticType": "",
+      "category": "色情擦边",
+      "storageProvider": "r2",
+      "rawStorageKey": "raw/88449a31ef119ed2b3d7aa3c329aa04120a9e010495f239c95150f73389d1e3e.png",
+      "storageKey": "approved/manual-uploads/2026-08-03/88449a31ef119ed2b3d7aa3c329aa04120a9e010495f239c95150f73389d1e3e.png",
+      "accessMode": "public",
+      "readUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/88449a31ef119ed2b3d7aa3c329aa04120a9e010495f239c95150f73389d1e3e.png",
+      "publicReadUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/88449a31ef119ed2b3d7aa3c329aa04120a9e010495f239c95150f73389d1e3e.png",
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "transferUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/88449a31ef119ed2b3d7aa3c329aa04120a9e010495f239c95150f73389d1e3e.png",
+      "manualLabel": "approved",
+      "finalDecision": "approved",
+      "reviewedAt": "2026-08-03T06:24:18.055Z",
+      "validSample": true,
+      "validReason": "人工直收入库",
+      "modelJudgment": {
+        "provider": "direct-ingest",
+        "model": "manual",
+        "stage": "manual_direct",
+        "decision": "accept",
+        "score": 100,
+        "minScore": 0,
+        "reasons": [
+          "人工上传/填写 URL 后直接入库，跳过主判/复核模型"
+        ],
+        "prompt": ""
+      },
+      "publicReadUrlGeneratedAt": "2026-08-03T06:24:18.528Z",
+      "poisonDetectionStatus": "queued"
+    },
+    {
+      "id": "img_93b5689a5050",
+      "source": "direct_upload",
+      "provider": "local-upload",
+      "title": "本地图片转图床 URL 直接入库 第5/5批",
+      "sourcePage": "/uploads/2026-08-03/1785738249684_dc6c5000_130_CMS-28ab58c52fdf41b8a35c9ee5d1f9a1d2.jpg",
+      "originalUrl": "/uploads/2026-08-03/1785738249684_dc6c5000_130_CMS-28ab58c52fdf41b8a35c9ee5d1f9a1d2.jpg",
+      "normalizedUrl": "/uploads/2026-08-03/1785738249684_dc6c5000_130_CMS-28ab58c52fdf41b8a35c9ee5d1f9a1d2.jpg",
+      "hash": "93b5689a5050f6474e9690cf5051d9ddc62f1684ec9844896618a535d9bf03df",
+      "bytes": 103929,
+      "width": 1169,
+      "height": 1168,
+      "contentType": "image/jpeg",
+      "downloadKey": "93b5689a5050f6474e9690cf5051d9ddc62f1684ec9844896618a535d9bf03df.jpg",
+      "pipelineStatus": "ready",
+      "reviewStatus": "approved",
+      "error": "",
+      "themePackage": "adult-edge",
+      "labelGroupId": "label_14b601f7907d",
+      "labelSnapshot": {
+        "id": "label_14b601f7907d",
+        "name": "色情一级 / 色情擦边 / 色情擦边",
+        "primaryLabel": "色情一级",
+        "secondaryLabel": "色情擦边",
+        "tertiaryLabels": [
+          "色情擦边"
+        ]
+      },
+      "sampleType": "black",
+      "themePackagePrimaryLabel": "色情一级",
+      "themePackageSecondaryLabel": "色情擦边",
+      "themePackageTertiaryLabels": [
+        "色情擦边"
+      ],
+      "featureTags": [
+        "[]"
+      ],
+      "isSynthetic": false,
+      "syntheticType": "",
+      "category": "色情擦边",
+      "storageProvider": "r2",
+      "rawStorageKey": "raw/93b5689a5050f6474e9690cf5051d9ddc62f1684ec9844896618a535d9bf03df.jpg",
+      "storageKey": "approved/manual-uploads/2026-08-03/93b5689a5050f6474e9690cf5051d9ddc62f1684ec9844896618a535d9bf03df.jpg",
+      "accessMode": "public",
+      "readUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/93b5689a5050f6474e9690cf5051d9ddc62f1684ec9844896618a535d9bf03df.jpg",
+      "publicReadUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/93b5689a5050f6474e9690cf5051d9ddc62f1684ec9844896618a535d9bf03df.jpg",
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "transferUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/93b5689a5050f6474e9690cf5051d9ddc62f1684ec9844896618a535d9bf03df.jpg",
+      "manualLabel": "approved",
+      "finalDecision": "approved",
+      "reviewedAt": "2026-08-03T06:24:18.868Z",
+      "validSample": true,
+      "validReason": "人工直收入库",
+      "modelJudgment": {
+        "provider": "direct-ingest",
+        "model": "manual",
+        "stage": "manual_direct",
+        "decision": "accept",
+        "score": 100,
+        "minScore": 0,
+        "reasons": [
+          "人工上传/填写 URL 后直接入库，跳过主判/复核模型"
+        ],
+        "prompt": ""
+      },
+      "publicReadUrlGeneratedAt": "2026-08-03T06:24:19.470Z",
+      "poisonDetectionStatus": "queued"
+    },
+    {
+      "id": "img_e6242c2175c2",
+      "source": "direct_upload",
+      "provider": "local-upload",
+      "title": "本地图片转图床 URL 直接入库 第5/5批",
+      "sourcePage": "/uploads/2026-08-03/1785738249689_bc134d01_131_CMS-da3b709d5edb461099c7be1217cee3c1.png",
+      "originalUrl": "/uploads/2026-08-03/1785738249689_bc134d01_131_CMS-da3b709d5edb461099c7be1217cee3c1.png",
+      "normalizedUrl": "/uploads/2026-08-03/1785738249689_bc134d01_131_CMS-da3b709d5edb461099c7be1217cee3c1.png",
+      "hash": "e6242c2175c2f8b3bb0ed3c7951e67e51213390ea41c1ea88f76ee194c5463c1",
+      "bytes": 529226,
+      "width": 765,
+      "height": 765,
+      "contentType": "image/png",
+      "downloadKey": "e6242c2175c2f8b3bb0ed3c7951e67e51213390ea41c1ea88f76ee194c5463c1.png",
+      "pipelineStatus": "ready",
+      "reviewStatus": "approved",
+      "error": "",
+      "themePackage": "adult-edge",
+      "labelGroupId": "label_14b601f7907d",
+      "labelSnapshot": {
+        "id": "label_14b601f7907d",
+        "name": "色情一级 / 色情擦边 / 色情擦边",
+        "primaryLabel": "色情一级",
+        "secondaryLabel": "色情擦边",
+        "tertiaryLabels": [
+          "色情擦边"
+        ]
+      },
+      "sampleType": "black",
+      "themePackagePrimaryLabel": "色情一级",
+      "themePackageSecondaryLabel": "色情擦边",
+      "themePackageTertiaryLabels": [
+        "色情擦边"
+      ],
+      "featureTags": [
+        "[]"
+      ],
+      "isSynthetic": false,
+      "syntheticType": "",
+      "category": "色情擦边",
+      "storageProvider": "r2",
+      "rawStorageKey": "raw/e6242c2175c2f8b3bb0ed3c7951e67e51213390ea41c1ea88f76ee194c5463c1.png",
+      "storageKey": "approved/manual-uploads/2026-08-03/e6242c2175c2f8b3bb0ed3c7951e67e51213390ea41c1ea88f76ee194c5463c1.png",
+      "accessMode": "public",
+      "readUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/e6242c2175c2f8b3bb0ed3c7951e67e51213390ea41c1ea88f76ee194c5463c1.png",
+      "publicReadUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/e6242c2175c2f8b3bb0ed3c7951e67e51213390ea41c1ea88f76ee194c5463c1.png",
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "transferUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/e6242c2175c2f8b3bb0ed3c7951e67e51213390ea41c1ea88f76ee194c5463c1.png",
+      "manualLabel": "approved",
+      "finalDecision": "approved",
+      "reviewedAt": "2026-08-03T06:24:19.863Z",
+      "validSample": true,
+      "validReason": "人工直收入库",
+      "modelJudgment": {
+        "provider": "direct-ingest",
+        "model": "manual",
+        "stage": "manual_direct",
+        "decision": "accept",
+        "score": 100,
+        "minScore": 0,
+        "reasons": [
+          "人工上传/填写 URL 后直接入库，跳过主判/复核模型"
+        ],
+        "prompt": ""
+      },
+      "publicReadUrlGeneratedAt": "2026-08-03T06:24:20.384Z",
+      "poisonDetectionStatus": "queued"
+    },
+    {
+      "id": "img_ffd53fb8ae02",
+      "source": "direct_upload",
+      "provider": "local-upload",
+      "title": "本地图片转图床 URL 直接入库 第5/5批",
+      "sourcePage": "/uploads/2026-08-03/1785738249690_c46f4e76_132_CMS-d3dcd583c1404dafa9818ee1595dc51f.jpg",
+      "originalUrl": "/uploads/2026-08-03/1785738249690_c46f4e76_132_CMS-d3dcd583c1404dafa9818ee1595dc51f.jpg",
+      "normalizedUrl": "/uploads/2026-08-03/1785738249690_c46f4e76_132_CMS-d3dcd583c1404dafa9818ee1595dc51f.jpg",
+      "hash": "ffd53fb8ae02c899c070349d480ead856e5314acc12268604d509a5da268c1b5",
+      "bytes": 4773,
+      "width": 132,
+      "height": 132,
+      "contentType": "image/jpeg",
+      "downloadKey": "ffd53fb8ae02c899c070349d480ead856e5314acc12268604d509a5da268c1b5.jpg",
+      "pipelineStatus": "ready",
+      "reviewStatus": "approved",
+      "error": "",
+      "themePackage": "adult-edge",
+      "labelGroupId": "label_14b601f7907d",
+      "labelSnapshot": {
+        "id": "label_14b601f7907d",
+        "name": "色情一级 / 色情擦边 / 色情擦边",
+        "primaryLabel": "色情一级",
+        "secondaryLabel": "色情擦边",
+        "tertiaryLabels": [
+          "色情擦边"
+        ]
+      },
+      "sampleType": "black",
+      "themePackagePrimaryLabel": "色情一级",
+      "themePackageSecondaryLabel": "色情擦边",
+      "themePackageTertiaryLabels": [
+        "色情擦边"
+      ],
+      "featureTags": [
+        "[]"
+      ],
+      "isSynthetic": false,
+      "syntheticType": "",
+      "category": "色情擦边",
+      "storageProvider": "r2",
+      "rawStorageKey": "raw/ffd53fb8ae02c899c070349d480ead856e5314acc12268604d509a5da268c1b5.jpg",
+      "storageKey": "approved/manual-uploads/2026-08-03/ffd53fb8ae02c899c070349d480ead856e5314acc12268604d509a5da268c1b5.jpg",
+      "accessMode": "public",
+      "readUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/ffd53fb8ae02c899c070349d480ead856e5314acc12268604d509a5da268c1b5.jpg",
+      "publicReadUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/ffd53fb8ae02c899c070349d480ead856e5314acc12268604d509a5da268c1b5.jpg",
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "transferUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/ffd53fb8ae02c899c070349d480ead856e5314acc12268604d509a5da268c1b5.jpg",
+      "manualLabel": "approved",
+      "finalDecision": "approved",
+      "reviewedAt": "2026-08-03T06:24:20.769Z",
+      "validSample": true,
+      "validReason": "人工直收入库",
+      "modelJudgment": {
+        "provider": "direct-ingest",
+        "model": "manual",
+        "stage": "manual_direct",
+        "decision": "accept",
+        "score": 100,
+        "minScore": 0,
+        "reasons": [
+          "人工上传/填写 URL 后直接入库，跳过主判/复核模型"
+        ],
+        "prompt": ""
+      },
+      "publicReadUrlGeneratedAt": "2026-08-03T06:24:21.221Z",
+      "poisonDetectionStatus": "queued"
+    },
+    {
+      "id": "img_4ac422dce8e4",
+      "source": "direct_upload",
+      "provider": "local-upload",
+      "title": "本地图片转图床 URL 直接入库 第5/5批",
+      "sourcePage": "/uploads/2026-08-03/1785738249690_bedda192_133_CMS-a77e8a59e8964383b7f0883f8115a098.jpg",
+      "originalUrl": "/uploads/2026-08-03/1785738249690_bedda192_133_CMS-a77e8a59e8964383b7f0883f8115a098.jpg",
+      "normalizedUrl": "/uploads/2026-08-03/1785738249690_bedda192_133_CMS-a77e8a59e8964383b7f0883f8115a098.jpg",
+      "hash": "4ac422dce8e4755f8c3c3a4c80cd133876ab91a96cfdac1ba5841f03eb3de2aa",
+      "bytes": 3115,
+      "width": 132,
+      "height": 132,
+      "contentType": "image/jpeg",
+      "downloadKey": "4ac422dce8e4755f8c3c3a4c80cd133876ab91a96cfdac1ba5841f03eb3de2aa.jpg",
+      "pipelineStatus": "ready",
+      "reviewStatus": "approved",
+      "error": "",
+      "themePackage": "adult-edge",
+      "labelGroupId": "label_14b601f7907d",
+      "labelSnapshot": {
+        "id": "label_14b601f7907d",
+        "name": "色情一级 / 色情擦边 / 色情擦边",
+        "primaryLabel": "色情一级",
+        "secondaryLabel": "色情擦边",
+        "tertiaryLabels": [
+          "色情擦边"
+        ]
+      },
+      "sampleType": "black",
+      "themePackagePrimaryLabel": "色情一级",
+      "themePackageSecondaryLabel": "色情擦边",
+      "themePackageTertiaryLabels": [
+        "色情擦边"
+      ],
+      "featureTags": [
+        "[]"
+      ],
+      "isSynthetic": false,
+      "syntheticType": "",
+      "category": "色情擦边",
+      "storageProvider": "r2",
+      "rawStorageKey": "raw/4ac422dce8e4755f8c3c3a4c80cd133876ab91a96cfdac1ba5841f03eb3de2aa.jpg",
+      "storageKey": "approved/manual-uploads/2026-08-03/4ac422dce8e4755f8c3c3a4c80cd133876ab91a96cfdac1ba5841f03eb3de2aa.jpg",
+      "accessMode": "public",
+      "readUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/4ac422dce8e4755f8c3c3a4c80cd133876ab91a96cfdac1ba5841f03eb3de2aa.jpg",
+      "publicReadUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/4ac422dce8e4755f8c3c3a4c80cd133876ab91a96cfdac1ba5841f03eb3de2aa.jpg",
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "transferUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/4ac422dce8e4755f8c3c3a4c80cd133876ab91a96cfdac1ba5841f03eb3de2aa.jpg",
+      "manualLabel": "approved",
+      "finalDecision": "approved",
+      "reviewedAt": "2026-08-03T06:24:21.561Z",
+      "validSample": true,
+      "validReason": "人工直收入库",
+      "modelJudgment": {
+        "provider": "direct-ingest",
+        "model": "manual",
+        "stage": "manual_direct",
+        "decision": "accept",
+        "score": 100,
+        "minScore": 0,
+        "reasons": [
+          "人工上传/填写 URL 后直接入库，跳过主判/复核模型"
+        ],
+        "prompt": ""
+      },
+      "publicReadUrlGeneratedAt": "2026-08-03T06:24:22.041Z",
+      "poisonDetectionStatus": "queued"
+    },
+    {
+      "id": "img_5b4ae8e85837",
+      "source": "direct_upload",
+      "provider": "local-upload",
+      "title": "本地图片转图床 URL 直接入库 第5/5批",
+      "sourcePage": "/uploads/2026-08-03/1785738249691_4a5703bd_134_CMS-46ad44c7e02b44be9504c4be2755c75c.png",
+      "originalUrl": "/uploads/2026-08-03/1785738249691_4a5703bd_134_CMS-46ad44c7e02b44be9504c4be2755c75c.png",
+      "normalizedUrl": "/uploads/2026-08-03/1785738249691_4a5703bd_134_CMS-46ad44c7e02b44be9504c4be2755c75c.png",
+      "hash": "5b4ae8e8583716fd24878e294fe2971063df84dc51fa50e2d388161533847de2",
+      "bytes": 565757,
+      "width": 600,
+      "height": 600,
+      "contentType": "image/png",
+      "downloadKey": "5b4ae8e8583716fd24878e294fe2971063df84dc51fa50e2d388161533847de2.png",
+      "pipelineStatus": "ready",
+      "reviewStatus": "approved",
+      "error": "",
+      "themePackage": "adult-edge",
+      "labelGroupId": "label_14b601f7907d",
+      "labelSnapshot": {
+        "id": "label_14b601f7907d",
+        "name": "色情一级 / 色情擦边 / 色情擦边",
+        "primaryLabel": "色情一级",
+        "secondaryLabel": "色情擦边",
+        "tertiaryLabels": [
+          "色情擦边"
+        ]
+      },
+      "sampleType": "black",
+      "themePackagePrimaryLabel": "色情一级",
+      "themePackageSecondaryLabel": "色情擦边",
+      "themePackageTertiaryLabels": [
+        "色情擦边"
+      ],
+      "featureTags": [
+        "[]"
+      ],
+      "isSynthetic": false,
+      "syntheticType": "",
+      "category": "色情擦边",
+      "storageProvider": "r2",
+      "rawStorageKey": "raw/5b4ae8e8583716fd24878e294fe2971063df84dc51fa50e2d388161533847de2.png",
+      "storageKey": "approved/manual-uploads/2026-08-03/5b4ae8e8583716fd24878e294fe2971063df84dc51fa50e2d388161533847de2.png",
+      "accessMode": "public",
+      "readUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/5b4ae8e8583716fd24878e294fe2971063df84dc51fa50e2d388161533847de2.png",
+      "publicReadUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/5b4ae8e8583716fd24878e294fe2971063df84dc51fa50e2d388161533847de2.png",
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "transferUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/5b4ae8e8583716fd24878e294fe2971063df84dc51fa50e2d388161533847de2.png",
+      "manualLabel": "approved",
+      "finalDecision": "approved",
+      "reviewedAt": "2026-08-03T06:24:22.399Z",
+      "validSample": true,
+      "validReason": "人工直收入库",
+      "modelJudgment": {
+        "provider": "direct-ingest",
+        "model": "manual",
+        "stage": "manual_direct",
+        "decision": "accept",
+        "score": 100,
+        "minScore": 0,
+        "reasons": [
+          "人工上传/填写 URL 后直接入库，跳过主判/复核模型"
+        ],
+        "prompt": ""
+      },
+      "publicReadUrlGeneratedAt": "2026-08-03T06:24:22.897Z",
+      "poisonDetectionStatus": "queued"
+    },
+    {
+      "id": "img_be4f7ee41c29",
+      "source": "direct_upload",
+      "provider": "local-upload",
+      "title": "本地图片转图床 URL 直接入库 第5/5批",
+      "sourcePage": "/uploads/2026-08-03/1785738249691_b241065e_135_CMS-d983f85d9a344ecfaad78b5fdfa02afb.png",
+      "originalUrl": "/uploads/2026-08-03/1785738249691_b241065e_135_CMS-d983f85d9a344ecfaad78b5fdfa02afb.png",
+      "normalizedUrl": "/uploads/2026-08-03/1785738249691_b241065e_135_CMS-d983f85d9a344ecfaad78b5fdfa02afb.png",
+      "hash": "be4f7ee41c29898024b0e7e4fdb711dd3761c268782192932ba2edae90e5e27c",
+      "bytes": 287513,
+      "width": 635,
+      "height": 766,
+      "contentType": "image/png",
+      "downloadKey": "be4f7ee41c29898024b0e7e4fdb711dd3761c268782192932ba2edae90e5e27c.png",
+      "pipelineStatus": "ready",
+      "reviewStatus": "approved",
+      "error": "",
+      "themePackage": "adult-edge",
+      "labelGroupId": "label_14b601f7907d",
+      "labelSnapshot": {
+        "id": "label_14b601f7907d",
+        "name": "色情一级 / 色情擦边 / 色情擦边",
+        "primaryLabel": "色情一级",
+        "secondaryLabel": "色情擦边",
+        "tertiaryLabels": [
+          "色情擦边"
+        ]
+      },
+      "sampleType": "black",
+      "themePackagePrimaryLabel": "色情一级",
+      "themePackageSecondaryLabel": "色情擦边",
+      "themePackageTertiaryLabels": [
+        "色情擦边"
+      ],
+      "featureTags": [
+        "[]"
+      ],
+      "isSynthetic": false,
+      "syntheticType": "",
+      "category": "色情擦边",
+      "storageProvider": "r2",
+      "rawStorageKey": "raw/be4f7ee41c29898024b0e7e4fdb711dd3761c268782192932ba2edae90e5e27c.png",
+      "storageKey": "approved/manual-uploads/2026-08-03/be4f7ee41c29898024b0e7e4fdb711dd3761c268782192932ba2edae90e5e27c.png",
+      "accessMode": "public",
+      "readUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/be4f7ee41c29898024b0e7e4fdb711dd3761c268782192932ba2edae90e5e27c.png",
+      "publicReadUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/be4f7ee41c29898024b0e7e4fdb711dd3761c268782192932ba2edae90e5e27c.png",
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "transferUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/be4f7ee41c29898024b0e7e4fdb711dd3761c268782192932ba2edae90e5e27c.png",
+      "manualLabel": "approved",
+      "finalDecision": "approved",
+      "reviewedAt": "2026-08-03T06:24:23.258Z",
+      "validSample": true,
+      "validReason": "人工直收入库",
+      "modelJudgment": {
+        "provider": "direct-ingest",
+        "model": "manual",
+        "stage": "manual_direct",
+        "decision": "accept",
+        "score": 100,
+        "minScore": 0,
+        "reasons": [
+          "人工上传/填写 URL 后直接入库，跳过主判/复核模型"
+        ],
+        "prompt": ""
+      },
+      "publicReadUrlGeneratedAt": "2026-08-03T06:24:23.757Z",
+      "poisonDetectionStatus": "queued"
+    },
+    {
+      "id": "img_905dcd23ffe2",
+      "source": "direct_upload",
+      "provider": "local-upload",
+      "title": "本地图片转图床 URL 直接入库 第5/5批",
+      "sourcePage": "/uploads/2026-08-03/1785738249691_2097e02f_136_CMS-6f9e81fb12644e909511dbed704ab1eb.png",
+      "originalUrl": "/uploads/2026-08-03/1785738249691_2097e02f_136_CMS-6f9e81fb12644e909511dbed704ab1eb.png",
+      "normalizedUrl": "/uploads/2026-08-03/1785738249691_2097e02f_136_CMS-6f9e81fb12644e909511dbed704ab1eb.png",
+      "hash": "905dcd23ffe2c30d0f3a5bda409c112dd1ae81db5ba0b19e4ed6f397acaa0c1b",
+      "bytes": 205952,
+      "width": 560,
+      "height": 770,
+      "contentType": "image/png",
+      "downloadKey": "905dcd23ffe2c30d0f3a5bda409c112dd1ae81db5ba0b19e4ed6f397acaa0c1b.png",
+      "pipelineStatus": "ready",
+      "reviewStatus": "approved",
+      "error": "",
+      "themePackage": "adult-edge",
+      "labelGroupId": "label_14b601f7907d",
+      "labelSnapshot": {
+        "id": "label_14b601f7907d",
+        "name": "色情一级 / 色情擦边 / 色情擦边",
+        "primaryLabel": "色情一级",
+        "secondaryLabel": "色情擦边",
+        "tertiaryLabels": [
+          "色情擦边"
+        ]
+      },
+      "sampleType": "black",
+      "themePackagePrimaryLabel": "色情一级",
+      "themePackageSecondaryLabel": "色情擦边",
+      "themePackageTertiaryLabels": [
+        "色情擦边"
+      ],
+      "featureTags": [
+        "[]"
+      ],
+      "isSynthetic": false,
+      "syntheticType": "",
+      "category": "色情擦边",
+      "storageProvider": "r2",
+      "rawStorageKey": "raw/905dcd23ffe2c30d0f3a5bda409c112dd1ae81db5ba0b19e4ed6f397acaa0c1b.png",
+      "storageKey": "approved/manual-uploads/2026-08-03/905dcd23ffe2c30d0f3a5bda409c112dd1ae81db5ba0b19e4ed6f397acaa0c1b.png",
+      "accessMode": "public",
+      "readUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/905dcd23ffe2c30d0f3a5bda409c112dd1ae81db5ba0b19e4ed6f397acaa0c1b.png",
+      "publicReadUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/905dcd23ffe2c30d0f3a5bda409c112dd1ae81db5ba0b19e4ed6f397acaa0c1b.png",
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "transferUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/905dcd23ffe2c30d0f3a5bda409c112dd1ae81db5ba0b19e4ed6f397acaa0c1b.png",
+      "manualLabel": "approved",
+      "finalDecision": "approved",
+      "reviewedAt": "2026-08-03T06:24:24.154Z",
+      "validSample": true,
+      "validReason": "人工直收入库",
+      "modelJudgment": {
+        "provider": "direct-ingest",
+        "model": "manual",
+        "stage": "manual_direct",
+        "decision": "accept",
+        "score": 100,
+        "minScore": 0,
+        "reasons": [
+          "人工上传/填写 URL 后直接入库，跳过主判/复核模型"
+        ],
+        "prompt": ""
+      },
+      "publicReadUrlGeneratedAt": "2026-08-03T06:24:24.686Z",
+      "poisonDetectionStatus": "queued"
+    },
+    {
+      "id": "img_2f1681260f22",
+      "source": "direct_upload",
+      "provider": "local-upload",
+      "title": "本地图片转图床 URL 直接入库 第5/5批",
+      "sourcePage": "/uploads/2026-08-03/1785738249692_17a30372_137_CMS-9722da3c57444894936990901ff99298.png",
+      "originalUrl": "/uploads/2026-08-03/1785738249692_17a30372_137_CMS-9722da3c57444894936990901ff99298.png",
+      "normalizedUrl": "/uploads/2026-08-03/1785738249692_17a30372_137_CMS-9722da3c57444894936990901ff99298.png",
+      "hash": "2f1681260f228d9937011e522efc38afec4e2b10c774c03be390bad0f9860abb",
+      "bytes": 420921,
+      "width": 689,
+      "height": 764,
+      "contentType": "image/png",
+      "downloadKey": "2f1681260f228d9937011e522efc38afec4e2b10c774c03be390bad0f9860abb.png",
+      "pipelineStatus": "ready",
+      "reviewStatus": "approved",
+      "error": "",
+      "themePackage": "adult-edge",
+      "labelGroupId": "label_14b601f7907d",
+      "labelSnapshot": {
+        "id": "label_14b601f7907d",
+        "name": "色情一级 / 色情擦边 / 色情擦边",
+        "primaryLabel": "色情一级",
+        "secondaryLabel": "色情擦边",
+        "tertiaryLabels": [
+          "色情擦边"
+        ]
+      },
+      "sampleType": "black",
+      "themePackagePrimaryLabel": "色情一级",
+      "themePackageSecondaryLabel": "色情擦边",
+      "themePackageTertiaryLabels": [
+        "色情擦边"
+      ],
+      "featureTags": [
+        "[]"
+      ],
+      "isSynthetic": false,
+      "syntheticType": "",
+      "category": "色情擦边",
+      "storageProvider": "r2",
+      "rawStorageKey": "raw/2f1681260f228d9937011e522efc38afec4e2b10c774c03be390bad0f9860abb.png",
+      "storageKey": "approved/manual-uploads/2026-08-03/2f1681260f228d9937011e522efc38afec4e2b10c774c03be390bad0f9860abb.png",
+      "accessMode": "public",
+      "readUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/2f1681260f228d9937011e522efc38afec4e2b10c774c03be390bad0f9860abb.png",
+      "publicReadUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/2f1681260f228d9937011e522efc38afec4e2b10c774c03be390bad0f9860abb.png",
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "transferUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/2f1681260f228d9937011e522efc38afec4e2b10c774c03be390bad0f9860abb.png",
+      "manualLabel": "approved",
+      "finalDecision": "approved",
+      "reviewedAt": "2026-08-03T06:24:25.088Z",
+      "validSample": true,
+      "validReason": "人工直收入库",
+      "modelJudgment": {
+        "provider": "direct-ingest",
+        "model": "manual",
+        "stage": "manual_direct",
+        "decision": "accept",
+        "score": 100,
+        "minScore": 0,
+        "reasons": [
+          "人工上传/填写 URL 后直接入库，跳过主判/复核模型"
+        ],
+        "prompt": ""
+      },
+      "publicReadUrlGeneratedAt": "2026-08-03T06:24:25.594Z",
+      "poisonDetectionStatus": "queued"
+    },
+    {
+      "id": "img_fd15831ab161",
+      "source": "direct_upload",
+      "provider": "local-upload",
+      "title": "本地图片转图床 URL 直接入库 第5/5批",
+      "sourcePage": "/uploads/2026-08-03/1785738249693_c3f2aa27_138_EXAM-CMS-beb25d7084e844f5a9015f2d2222d81e.png",
+      "originalUrl": "/uploads/2026-08-03/1785738249693_c3f2aa27_138_EXAM-CMS-beb25d7084e844f5a9015f2d2222d81e.png",
+      "normalizedUrl": "/uploads/2026-08-03/1785738249693_c3f2aa27_138_EXAM-CMS-beb25d7084e844f5a9015f2d2222d81e.png",
+      "hash": "fd15831ab161321dba459e71d0df9e4e9a7edd2d95909cc324243ea7155d561e",
+      "bytes": 517427,
+      "width": 899,
+      "height": 855,
+      "contentType": "image/png",
+      "downloadKey": "fd15831ab161321dba459e71d0df9e4e9a7edd2d95909cc324243ea7155d561e.png",
+      "pipelineStatus": "ready",
+      "reviewStatus": "approved",
+      "error": "",
+      "themePackage": "adult-edge",
+      "labelGroupId": "label_14b601f7907d",
+      "labelSnapshot": {
+        "id": "label_14b601f7907d",
+        "name": "色情一级 / 色情擦边 / 色情擦边",
+        "primaryLabel": "色情一级",
+        "secondaryLabel": "色情擦边",
+        "tertiaryLabels": [
+          "色情擦边"
+        ]
+      },
+      "sampleType": "black",
+      "themePackagePrimaryLabel": "色情一级",
+      "themePackageSecondaryLabel": "色情擦边",
+      "themePackageTertiaryLabels": [
+        "色情擦边"
+      ],
+      "featureTags": [
+        "[]"
+      ],
+      "isSynthetic": false,
+      "syntheticType": "",
+      "category": "色情擦边",
+      "storageProvider": "r2",
+      "rawStorageKey": "raw/fd15831ab161321dba459e71d0df9e4e9a7edd2d95909cc324243ea7155d561e.png",
+      "storageKey": "approved/manual-uploads/2026-08-03/fd15831ab161321dba459e71d0df9e4e9a7edd2d95909cc324243ea7155d561e.png",
+      "accessMode": "public",
+      "readUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/fd15831ab161321dba459e71d0df9e4e9a7edd2d95909cc324243ea7155d561e.png",
+      "publicReadUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/fd15831ab161321dba459e71d0df9e4e9a7edd2d95909cc324243ea7155d561e.png",
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "transferUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/fd15831ab161321dba459e71d0df9e4e9a7edd2d95909cc324243ea7155d561e.png",
+      "manualLabel": "approved",
+      "finalDecision": "approved",
+      "reviewedAt": "2026-08-03T06:24:26.028Z",
+      "validSample": true,
+      "validReason": "人工直收入库",
+      "modelJudgment": {
+        "provider": "direct-ingest",
+        "model": "manual",
+        "stage": "manual_direct",
+        "decision": "accept",
+        "score": 100,
+        "minScore": 0,
+        "reasons": [
+          "人工上传/填写 URL 后直接入库，跳过主判/复核模型"
+        ],
+        "prompt": ""
+      },
+      "publicReadUrlGeneratedAt": "2026-08-03T06:24:26.516Z",
+      "poisonDetectionStatus": "queued"
+    },
+    {
+      "id": "img_372011a2c2c6",
+      "source": "direct_upload",
+      "provider": "local-upload",
+      "title": "本地图片转图床 URL 直接入库 第5/5批",
+      "sourcePage": "/uploads/2026-08-03/1785738249693_3fc35d19_139_EXAM-CMS-f4a91436d75e44d0b7ccd8d4bebd61fb.png",
+      "originalUrl": "/uploads/2026-08-03/1785738249693_3fc35d19_139_EXAM-CMS-f4a91436d75e44d0b7ccd8d4bebd61fb.png",
+      "normalizedUrl": "/uploads/2026-08-03/1785738249693_3fc35d19_139_EXAM-CMS-f4a91436d75e44d0b7ccd8d4bebd61fb.png",
+      "hash": "372011a2c2c6f0df86046f7c70d3c2b0e1317490d49e12a1bf07b9d11b84fbc9",
+      "bytes": 467553,
+      "width": 975,
+      "height": 1000,
+      "contentType": "image/png",
+      "downloadKey": "372011a2c2c6f0df86046f7c70d3c2b0e1317490d49e12a1bf07b9d11b84fbc9.png",
+      "pipelineStatus": "ready",
+      "reviewStatus": "approved",
+      "error": "",
+      "themePackage": "adult-edge",
+      "labelGroupId": "label_14b601f7907d",
+      "labelSnapshot": {
+        "id": "label_14b601f7907d",
+        "name": "色情一级 / 色情擦边 / 色情擦边",
+        "primaryLabel": "色情一级",
+        "secondaryLabel": "色情擦边",
+        "tertiaryLabels": [
+          "色情擦边"
+        ]
+      },
+      "sampleType": "black",
+      "themePackagePrimaryLabel": "色情一级",
+      "themePackageSecondaryLabel": "色情擦边",
+      "themePackageTertiaryLabels": [
+        "色情擦边"
+      ],
+      "featureTags": [
+        "[]"
+      ],
+      "isSynthetic": false,
+      "syntheticType": "",
+      "category": "色情擦边",
+      "storageProvider": "r2",
+      "rawStorageKey": "raw/372011a2c2c6f0df86046f7c70d3c2b0e1317490d49e12a1bf07b9d11b84fbc9.png",
+      "storageKey": "approved/manual-uploads/2026-08-03/372011a2c2c6f0df86046f7c70d3c2b0e1317490d49e12a1bf07b9d11b84fbc9.png",
+      "accessMode": "public",
+      "readUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/372011a2c2c6f0df86046f7c70d3c2b0e1317490d49e12a1bf07b9d11b84fbc9.png",
+      "publicReadUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/372011a2c2c6f0df86046f7c70d3c2b0e1317490d49e12a1bf07b9d11b84fbc9.png",
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "transferUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/372011a2c2c6f0df86046f7c70d3c2b0e1317490d49e12a1bf07b9d11b84fbc9.png",
+      "manualLabel": "approved",
+      "finalDecision": "approved",
+      "reviewedAt": "2026-08-03T06:24:27.087Z",
+      "validSample": true,
+      "validReason": "人工直收入库",
+      "modelJudgment": {
+        "provider": "direct-ingest",
+        "model": "manual",
+        "stage": "manual_direct",
+        "decision": "accept",
+        "score": 100,
+        "minScore": 0,
+        "reasons": [
+          "人工上传/填写 URL 后直接入库，跳过主判/复核模型"
+        ],
+        "prompt": ""
+      },
+      "publicReadUrlGeneratedAt": "2026-08-03T06:24:27.675Z",
+      "poisonDetectionStatus": "queued"
+    },
+    {
+      "id": "img_690978aaab18",
+      "source": "direct_upload",
+      "provider": "local-upload",
+      "title": "本地图片转图床 URL 直接入库 第5/5批",
+      "sourcePage": "/uploads/2026-08-03/1785738249693_db038b50_140_EXAM-CMS-5fd4e3132af04fe384f0415ad7dfd48d.png",
+      "originalUrl": "/uploads/2026-08-03/1785738249693_db038b50_140_EXAM-CMS-5fd4e3132af04fe384f0415ad7dfd48d.png",
+      "normalizedUrl": "/uploads/2026-08-03/1785738249693_db038b50_140_EXAM-CMS-5fd4e3132af04fe384f0415ad7dfd48d.png",
+      "hash": "690978aaab1860d8d52f4d13fca2ee2817d1d4b50643e6e9d34b434c530be525",
+      "bytes": 417164,
+      "width": 759,
+      "height": 745,
+      "contentType": "image/png",
+      "downloadKey": "690978aaab1860d8d52f4d13fca2ee2817d1d4b50643e6e9d34b434c530be525.png",
+      "pipelineStatus": "ready",
+      "reviewStatus": "approved",
+      "error": "",
+      "themePackage": "adult-edge",
+      "labelGroupId": "label_14b601f7907d",
+      "labelSnapshot": {
+        "id": "label_14b601f7907d",
+        "name": "色情一级 / 色情擦边 / 色情擦边",
+        "primaryLabel": "色情一级",
+        "secondaryLabel": "色情擦边",
+        "tertiaryLabels": [
+          "色情擦边"
+        ]
+      },
+      "sampleType": "black",
+      "themePackagePrimaryLabel": "色情一级",
+      "themePackageSecondaryLabel": "色情擦边",
+      "themePackageTertiaryLabels": [
+        "色情擦边"
+      ],
+      "featureTags": [
+        "[]"
+      ],
+      "isSynthetic": false,
+      "syntheticType": "",
+      "category": "色情擦边",
+      "storageProvider": "r2",
+      "rawStorageKey": "raw/690978aaab1860d8d52f4d13fca2ee2817d1d4b50643e6e9d34b434c530be525.png",
+      "storageKey": "approved/manual-uploads/2026-08-03/690978aaab1860d8d52f4d13fca2ee2817d1d4b50643e6e9d34b434c530be525.png",
+      "accessMode": "public",
+      "readUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/690978aaab1860d8d52f4d13fca2ee2817d1d4b50643e6e9d34b434c530be525.png",
+      "publicReadUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/690978aaab1860d8d52f4d13fca2ee2817d1d4b50643e6e9d34b434c530be525.png",
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "transferUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/690978aaab1860d8d52f4d13fca2ee2817d1d4b50643e6e9d34b434c530be525.png",
+      "manualLabel": "approved",
+      "finalDecision": "approved",
+      "reviewedAt": "2026-08-03T06:24:28.080Z",
+      "validSample": true,
+      "validReason": "人工直收入库",
+      "modelJudgment": {
+        "provider": "direct-ingest",
+        "model": "manual",
+        "stage": "manual_direct",
+        "decision": "accept",
+        "score": 100,
+        "minScore": 0,
+        "reasons": [
+          "人工上传/填写 URL 后直接入库，跳过主判/复核模型"
+        ],
+        "prompt": ""
+      },
+      "publicReadUrlGeneratedAt": "2026-08-03T06:24:28.941Z",
+      "poisonDetectionStatus": "queued"
+    },
+    {
+      "id": "img_3304bf0e0c8f",
+      "source": "direct_upload",
+      "provider": "local-upload",
+      "title": "本地图片转图床 URL 直接入库 第5/5批",
+      "sourcePage": "/uploads/2026-08-03/1785738249694_42c626d2_141_EXAM-CMS-e57657e5a6ef42c0bc22b19e3eee9417.png",
+      "originalUrl": "/uploads/2026-08-03/1785738249694_42c626d2_141_EXAM-CMS-e57657e5a6ef42c0bc22b19e3eee9417.png",
+      "normalizedUrl": "/uploads/2026-08-03/1785738249694_42c626d2_141_EXAM-CMS-e57657e5a6ef42c0bc22b19e3eee9417.png",
+      "hash": "3304bf0e0c8f7a567a94f548a97c79ee8ba5538974924344a81f1a5be37e2cb3",
+      "bytes": 382268,
+      "width": 720,
+      "height": 760,
+      "contentType": "image/png",
+      "downloadKey": "3304bf0e0c8f7a567a94f548a97c79ee8ba5538974924344a81f1a5be37e2cb3.png",
+      "pipelineStatus": "ready",
+      "reviewStatus": "approved",
+      "error": "",
+      "themePackage": "adult-edge",
+      "labelGroupId": "label_14b601f7907d",
+      "labelSnapshot": {
+        "id": "label_14b601f7907d",
+        "name": "色情一级 / 色情擦边 / 色情擦边",
+        "primaryLabel": "色情一级",
+        "secondaryLabel": "色情擦边",
+        "tertiaryLabels": [
+          "色情擦边"
+        ]
+      },
+      "sampleType": "black",
+      "themePackagePrimaryLabel": "色情一级",
+      "themePackageSecondaryLabel": "色情擦边",
+      "themePackageTertiaryLabels": [
+        "色情擦边"
+      ],
+      "featureTags": [
+        "[]"
+      ],
+      "isSynthetic": false,
+      "syntheticType": "",
+      "category": "色情擦边",
+      "storageProvider": "r2",
+      "rawStorageKey": "raw/3304bf0e0c8f7a567a94f548a97c79ee8ba5538974924344a81f1a5be37e2cb3.png",
+      "storageKey": "approved/manual-uploads/2026-08-03/3304bf0e0c8f7a567a94f548a97c79ee8ba5538974924344a81f1a5be37e2cb3.png",
+      "accessMode": "public",
+      "readUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/3304bf0e0c8f7a567a94f548a97c79ee8ba5538974924344a81f1a5be37e2cb3.png",
+      "publicReadUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/3304bf0e0c8f7a567a94f548a97c79ee8ba5538974924344a81f1a5be37e2cb3.png",
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "transferUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/3304bf0e0c8f7a567a94f548a97c79ee8ba5538974924344a81f1a5be37e2cb3.png",
+      "manualLabel": "approved",
+      "finalDecision": "approved",
+      "reviewedAt": "2026-08-03T06:24:29.305Z",
+      "validSample": true,
+      "validReason": "人工直收入库",
+      "modelJudgment": {
+        "provider": "direct-ingest",
+        "model": "manual",
+        "stage": "manual_direct",
+        "decision": "accept",
+        "score": 100,
+        "minScore": 0,
+        "reasons": [
+          "人工上传/填写 URL 后直接入库，跳过主判/复核模型"
+        ],
+        "prompt": ""
+      },
+      "publicReadUrlGeneratedAt": "2026-08-03T06:24:29.831Z",
+      "poisonDetectionStatus": "queued"
+    },
+    {
+      "id": "img_76a27e1a3717",
+      "source": "direct_upload",
+      "provider": "local-upload",
+      "title": "本地图片转图床 URL 直接入库 第5/5批",
+      "sourcePage": "/uploads/2026-08-03/1785738249695_e9febda6_142_EXAM-CMS-41991c5fce73460e92bdb3579b00928b.png",
+      "originalUrl": "/uploads/2026-08-03/1785738249695_e9febda6_142_EXAM-CMS-41991c5fce73460e92bdb3579b00928b.png",
+      "normalizedUrl": "/uploads/2026-08-03/1785738249695_e9febda6_142_EXAM-CMS-41991c5fce73460e92bdb3579b00928b.png",
+      "hash": "76a27e1a3717e95e7fad812c44f749da21d2eb8a06647ec14be937603b2f4e89",
+      "bytes": 287834,
+      "width": 660,
+      "height": 670,
+      "contentType": "image/png",
+      "downloadKey": "76a27e1a3717e95e7fad812c44f749da21d2eb8a06647ec14be937603b2f4e89.png",
+      "pipelineStatus": "ready",
+      "reviewStatus": "approved",
+      "error": "",
+      "themePackage": "adult-edge",
+      "labelGroupId": "label_14b601f7907d",
+      "labelSnapshot": {
+        "id": "label_14b601f7907d",
+        "name": "色情一级 / 色情擦边 / 色情擦边",
+        "primaryLabel": "色情一级",
+        "secondaryLabel": "色情擦边",
+        "tertiaryLabels": [
+          "色情擦边"
+        ]
+      },
+      "sampleType": "black",
+      "themePackagePrimaryLabel": "色情一级",
+      "themePackageSecondaryLabel": "色情擦边",
+      "themePackageTertiaryLabels": [
+        "色情擦边"
+      ],
+      "featureTags": [
+        "[]"
+      ],
+      "isSynthetic": false,
+      "syntheticType": "",
+      "category": "色情擦边",
+      "storageProvider": "r2",
+      "rawStorageKey": "raw/76a27e1a3717e95e7fad812c44f749da21d2eb8a06647ec14be937603b2f4e89.png",
+      "storageKey": "approved/manual-uploads/2026-08-03/76a27e1a3717e95e7fad812c44f749da21d2eb8a06647ec14be937603b2f4e89.png",
+      "accessMode": "public",
+      "readUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/76a27e1a3717e95e7fad812c44f749da21d2eb8a06647ec14be937603b2f4e89.png",
+      "publicReadUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/76a27e1a3717e95e7fad812c44f749da21d2eb8a06647ec14be937603b2f4e89.png",
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "transferUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/76a27e1a3717e95e7fad812c44f749da21d2eb8a06647ec14be937603b2f4e89.png",
+      "manualLabel": "approved",
+      "finalDecision": "approved",
+      "reviewedAt": "2026-08-03T06:24:30.301Z",
+      "validSample": true,
+      "validReason": "人工直收入库",
+      "modelJudgment": {
+        "provider": "direct-ingest",
+        "model": "manual",
+        "stage": "manual_direct",
+        "decision": "accept",
+        "score": 100,
+        "minScore": 0,
+        "reasons": [
+          "人工上传/填写 URL 后直接入库，跳过主判/复核模型"
+        ],
+        "prompt": ""
+      },
+      "publicReadUrlGeneratedAt": "2026-08-03T06:24:30.953Z",
+      "poisonDetectionStatus": "queued"
+    },
+    {
+      "id": "img_c2bf6a9ed83e",
+      "source": "direct_upload",
+      "provider": "local-upload",
+      "title": "本地图片转图床 URL 直接入库 第5/5批",
+      "sourcePage": "/uploads/2026-08-03/1785738249695_3477285c_143_EXAM-CMS-892f4163826a49eb8b44b27229ff189b.png",
+      "originalUrl": "/uploads/2026-08-03/1785738249695_3477285c_143_EXAM-CMS-892f4163826a49eb8b44b27229ff189b.png",
+      "normalizedUrl": "/uploads/2026-08-03/1785738249695_3477285c_143_EXAM-CMS-892f4163826a49eb8b44b27229ff189b.png",
+      "hash": "c2bf6a9ed83e15b02acf81904ff6ea98f625936f685dfa925b9b1331936db274",
+      "bytes": 524623,
+      "width": 880,
+      "height": 819,
+      "contentType": "image/png",
+      "downloadKey": "c2bf6a9ed83e15b02acf81904ff6ea98f625936f685dfa925b9b1331936db274.png",
+      "pipelineStatus": "ready",
+      "reviewStatus": "approved",
+      "error": "",
+      "themePackage": "adult-edge",
+      "labelGroupId": "label_14b601f7907d",
+      "labelSnapshot": {
+        "id": "label_14b601f7907d",
+        "name": "色情一级 / 色情擦边 / 色情擦边",
+        "primaryLabel": "色情一级",
+        "secondaryLabel": "色情擦边",
+        "tertiaryLabels": [
+          "色情擦边"
+        ]
+      },
+      "sampleType": "black",
+      "themePackagePrimaryLabel": "色情一级",
+      "themePackageSecondaryLabel": "色情擦边",
+      "themePackageTertiaryLabels": [
+        "色情擦边"
+      ],
+      "featureTags": [
+        "[]"
+      ],
+      "isSynthetic": false,
+      "syntheticType": "",
+      "category": "色情擦边",
+      "storageProvider": "r2",
+      "rawStorageKey": "raw/c2bf6a9ed83e15b02acf81904ff6ea98f625936f685dfa925b9b1331936db274.png",
+      "storageKey": "approved/manual-uploads/2026-08-03/c2bf6a9ed83e15b02acf81904ff6ea98f625936f685dfa925b9b1331936db274.png",
+      "accessMode": "public",
+      "readUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/c2bf6a9ed83e15b02acf81904ff6ea98f625936f685dfa925b9b1331936db274.png",
+      "publicReadUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/c2bf6a9ed83e15b02acf81904ff6ea98f625936f685dfa925b9b1331936db274.png",
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "transferUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/c2bf6a9ed83e15b02acf81904ff6ea98f625936f685dfa925b9b1331936db274.png",
+      "manualLabel": "approved",
+      "finalDecision": "approved",
+      "reviewedAt": "2026-08-03T06:24:31.317Z",
+      "validSample": true,
+      "validReason": "人工直收入库",
+      "modelJudgment": {
+        "provider": "direct-ingest",
+        "model": "manual",
+        "stage": "manual_direct",
+        "decision": "accept",
+        "score": 100,
+        "minScore": 0,
+        "reasons": [
+          "人工上传/填写 URL 后直接入库，跳过主判/复核模型"
+        ],
+        "prompt": ""
+      },
+      "publicReadUrlGeneratedAt": "2026-08-03T06:24:31.844Z",
+      "poisonDetectionStatus": "queued"
+    },
+    {
+      "id": "img_c51e2ad1f363",
+      "source": "direct_upload",
+      "provider": "local-upload",
+      "title": "本地图片转图床 URL 直接入库 第5/5批",
+      "sourcePage": "/uploads/2026-08-03/1785738249696_083474e0_144_CMS-424af4aa190b438abd8f584a214e02b7.jpg",
+      "originalUrl": "/uploads/2026-08-03/1785738249696_083474e0_144_CMS-424af4aa190b438abd8f584a214e02b7.jpg",
+      "normalizedUrl": "/uploads/2026-08-03/1785738249696_083474e0_144_CMS-424af4aa190b438abd8f584a214e02b7.jpg",
+      "hash": "c51e2ad1f363e292656fc1fe09090d29177f8dd99a751be1f204f32404a894ff",
+      "bytes": 36070,
+      "width": 720,
+      "height": 720,
+      "contentType": "image/jpeg",
+      "downloadKey": "c51e2ad1f363e292656fc1fe09090d29177f8dd99a751be1f204f32404a894ff.jpg",
+      "pipelineStatus": "ready",
+      "reviewStatus": "approved",
+      "error": "",
+      "themePackage": "adult-edge",
+      "labelGroupId": "label_14b601f7907d",
+      "labelSnapshot": {
+        "id": "label_14b601f7907d",
+        "name": "色情一级 / 色情擦边 / 色情擦边",
+        "primaryLabel": "色情一级",
+        "secondaryLabel": "色情擦边",
+        "tertiaryLabels": [
+          "色情擦边"
+        ]
+      },
+      "sampleType": "black",
+      "themePackagePrimaryLabel": "色情一级",
+      "themePackageSecondaryLabel": "色情擦边",
+      "themePackageTertiaryLabels": [
+        "色情擦边"
+      ],
+      "featureTags": [
+        "[]"
+      ],
+      "isSynthetic": false,
+      "syntheticType": "",
+      "category": "色情擦边",
+      "storageProvider": "r2",
+      "rawStorageKey": "raw/c51e2ad1f363e292656fc1fe09090d29177f8dd99a751be1f204f32404a894ff.jpg",
+      "storageKey": "approved/manual-uploads/2026-08-03/c51e2ad1f363e292656fc1fe09090d29177f8dd99a751be1f204f32404a894ff.jpg",
+      "accessMode": "public",
+      "readUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/c51e2ad1f363e292656fc1fe09090d29177f8dd99a751be1f204f32404a894ff.jpg",
+      "publicReadUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/c51e2ad1f363e292656fc1fe09090d29177f8dd99a751be1f204f32404a894ff.jpg",
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "transferUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/c51e2ad1f363e292656fc1fe09090d29177f8dd99a751be1f204f32404a894ff.jpg",
+      "manualLabel": "approved",
+      "finalDecision": "approved",
+      "reviewedAt": "2026-08-03T06:24:32.197Z",
+      "validSample": true,
+      "validReason": "人工直收入库",
+      "modelJudgment": {
+        "provider": "direct-ingest",
+        "model": "manual",
+        "stage": "manual_direct",
+        "decision": "accept",
+        "score": 100,
+        "minScore": 0,
+        "reasons": [
+          "人工上传/填写 URL 后直接入库，跳过主判/复核模型"
+        ],
+        "prompt": ""
+      },
+      "publicReadUrlGeneratedAt": "2026-08-03T06:24:32.689Z",
+      "poisonDetectionStatus": "queued"
+    },
+    {
+      "id": "img_a1b8f28cf764",
+      "source": "direct_upload",
+      "provider": "local-upload",
+      "title": "本地图片转图床 URL 直接入库 第5/5批",
+      "sourcePage": "/uploads/2026-08-03/1785738249697_3c14a01b_145_CMS-99367abe199846299c9da22068477926.jpg",
+      "originalUrl": "/uploads/2026-08-03/1785738249697_3c14a01b_145_CMS-99367abe199846299c9da22068477926.jpg",
+      "normalizedUrl": "/uploads/2026-08-03/1785738249697_3c14a01b_145_CMS-99367abe199846299c9da22068477926.jpg",
+      "hash": "a1b8f28cf764c90f8a4172f27a9a0f930ddfeffd732062fd3dbb06c510a0fc37",
+      "bytes": 3104,
+      "width": 100,
+      "height": 100,
+      "contentType": "image/jpeg",
+      "downloadKey": "a1b8f28cf764c90f8a4172f27a9a0f930ddfeffd732062fd3dbb06c510a0fc37.jpg",
+      "pipelineStatus": "ready",
+      "reviewStatus": "approved",
+      "error": "",
+      "themePackage": "adult-edge",
+      "labelGroupId": "label_14b601f7907d",
+      "labelSnapshot": {
+        "id": "label_14b601f7907d",
+        "name": "色情一级 / 色情擦边 / 色情擦边",
+        "primaryLabel": "色情一级",
+        "secondaryLabel": "色情擦边",
+        "tertiaryLabels": [
+          "色情擦边"
+        ]
+      },
+      "sampleType": "black",
+      "themePackagePrimaryLabel": "色情一级",
+      "themePackageSecondaryLabel": "色情擦边",
+      "themePackageTertiaryLabels": [
+        "色情擦边"
+      ],
+      "featureTags": [
+        "[]"
+      ],
+      "isSynthetic": false,
+      "syntheticType": "",
+      "category": "色情擦边",
+      "storageProvider": "r2",
+      "rawStorageKey": "raw/a1b8f28cf764c90f8a4172f27a9a0f930ddfeffd732062fd3dbb06c510a0fc37.jpg",
+      "storageKey": "approved/manual-uploads/2026-08-03/a1b8f28cf764c90f8a4172f27a9a0f930ddfeffd732062fd3dbb06c510a0fc37.jpg",
+      "accessMode": "public",
+      "readUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/a1b8f28cf764c90f8a4172f27a9a0f930ddfeffd732062fd3dbb06c510a0fc37.jpg",
+      "publicReadUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/a1b8f28cf764c90f8a4172f27a9a0f930ddfeffd732062fd3dbb06c510a0fc37.jpg",
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "transferUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/a1b8f28cf764c90f8a4172f27a9a0f930ddfeffd732062fd3dbb06c510a0fc37.jpg",
+      "manualLabel": "approved",
+      "finalDecision": "approved",
+      "reviewedAt": "2026-08-03T06:24:33.033Z",
+      "validSample": true,
+      "validReason": "人工直收入库",
+      "modelJudgment": {
+        "provider": "direct-ingest",
+        "model": "manual",
+        "stage": "manual_direct",
+        "decision": "accept",
+        "score": 100,
+        "minScore": 0,
+        "reasons": [
+          "人工上传/填写 URL 后直接入库，跳过主判/复核模型"
+        ],
+        "prompt": ""
+      },
+      "publicReadUrlGeneratedAt": "2026-08-03T06:24:33.581Z",
+      "poisonDetectionStatus": "queued"
+    },
+    {
+      "id": "img_dbc59df17ad8",
+      "source": "direct_upload",
+      "provider": "local-upload",
+      "title": "本地图片转图床 URL 直接入库 第5/5批",
+      "sourcePage": "/uploads/2026-08-03/1785738249697_5b1a59e6_146_CMS-36407c27c036497f9f6bc3e840863e6e.jpg",
+      "originalUrl": "/uploads/2026-08-03/1785738249697_5b1a59e6_146_CMS-36407c27c036497f9f6bc3e840863e6e.jpg",
+      "normalizedUrl": "/uploads/2026-08-03/1785738249697_5b1a59e6_146_CMS-36407c27c036497f9f6bc3e840863e6e.jpg",
+      "hash": "dbc59df17ad860b52b089d88df1c4fbd0ead73a89ab63256428a9a9f16b8e872",
+      "bytes": 5284,
+      "width": 132,
+      "height": 132,
+      "contentType": "image/jpeg",
+      "downloadKey": "dbc59df17ad860b52b089d88df1c4fbd0ead73a89ab63256428a9a9f16b8e872.jpg",
+      "pipelineStatus": "ready",
+      "reviewStatus": "approved",
+      "error": "",
+      "themePackage": "adult-edge",
+      "labelGroupId": "label_14b601f7907d",
+      "labelSnapshot": {
+        "id": "label_14b601f7907d",
+        "name": "色情一级 / 色情擦边 / 色情擦边",
+        "primaryLabel": "色情一级",
+        "secondaryLabel": "色情擦边",
+        "tertiaryLabels": [
+          "色情擦边"
+        ]
+      },
+      "sampleType": "black",
+      "themePackagePrimaryLabel": "色情一级",
+      "themePackageSecondaryLabel": "色情擦边",
+      "themePackageTertiaryLabels": [
+        "色情擦边"
+      ],
+      "featureTags": [
+        "[]"
+      ],
+      "isSynthetic": false,
+      "syntheticType": "",
+      "category": "色情擦边",
+      "storageProvider": "r2",
+      "rawStorageKey": "raw/dbc59df17ad860b52b089d88df1c4fbd0ead73a89ab63256428a9a9f16b8e872.jpg",
+      "storageKey": "approved/manual-uploads/2026-08-03/dbc59df17ad860b52b089d88df1c4fbd0ead73a89ab63256428a9a9f16b8e872.jpg",
+      "accessMode": "public",
+      "readUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/dbc59df17ad860b52b089d88df1c4fbd0ead73a89ab63256428a9a9f16b8e872.jpg",
+      "publicReadUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/dbc59df17ad860b52b089d88df1c4fbd0ead73a89ab63256428a9a9f16b8e872.jpg",
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "transferUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/dbc59df17ad860b52b089d88df1c4fbd0ead73a89ab63256428a9a9f16b8e872.jpg",
+      "manualLabel": "approved",
+      "finalDecision": "approved",
+      "reviewedAt": "2026-08-03T06:24:33.928Z",
+      "validSample": true,
+      "validReason": "人工直收入库",
+      "modelJudgment": {
+        "provider": "direct-ingest",
+        "model": "manual",
+        "stage": "manual_direct",
+        "decision": "accept",
+        "score": 100,
+        "minScore": 0,
+        "reasons": [
+          "人工上传/填写 URL 后直接入库，跳过主判/复核模型"
+        ],
+        "prompt": ""
+      },
+      "publicReadUrlGeneratedAt": "2026-08-03T06:24:34.446Z",
+      "poisonDetectionStatus": "queued"
+    },
+    {
+      "id": "img_54acf51bdd93",
+      "source": "direct_upload",
+      "provider": "local-upload",
+      "title": "本地图片转图床 URL 直接入库 第5/5批",
+      "sourcePage": "/uploads/2026-08-03/1785738249699_31adbb6c_147_CMS-7106f11e1077444e905779d721f7f3c1.jpg",
+      "originalUrl": "/uploads/2026-08-03/1785738249699_31adbb6c_147_CMS-7106f11e1077444e905779d721f7f3c1.jpg",
+      "normalizedUrl": "/uploads/2026-08-03/1785738249699_31adbb6c_147_CMS-7106f11e1077444e905779d721f7f3c1.jpg",
+      "hash": "54acf51bdd931c14faffae00367e327b3caf94d30eb9b105be9298150f958a35",
+      "bytes": 39596,
+      "width": 600,
+      "height": 600,
+      "contentType": "image/jpeg",
+      "downloadKey": "54acf51bdd931c14faffae00367e327b3caf94d30eb9b105be9298150f958a35.jpg",
+      "pipelineStatus": "ready",
+      "reviewStatus": "approved",
+      "error": "",
+      "themePackage": "adult-edge",
+      "labelGroupId": "label_14b601f7907d",
+      "labelSnapshot": {
+        "id": "label_14b601f7907d",
+        "name": "色情一级 / 色情擦边 / 色情擦边",
+        "primaryLabel": "色情一级",
+        "secondaryLabel": "色情擦边",
+        "tertiaryLabels": [
+          "色情擦边"
+        ]
+      },
+      "sampleType": "black",
+      "themePackagePrimaryLabel": "色情一级",
+      "themePackageSecondaryLabel": "色情擦边",
+      "themePackageTertiaryLabels": [
+        "色情擦边"
+      ],
+      "featureTags": [
+        "[]"
+      ],
+      "isSynthetic": false,
+      "syntheticType": "",
+      "category": "色情擦边",
+      "storageProvider": "r2",
+      "rawStorageKey": "raw/54acf51bdd931c14faffae00367e327b3caf94d30eb9b105be9298150f958a35.jpg",
+      "storageKey": "approved/manual-uploads/2026-08-03/54acf51bdd931c14faffae00367e327b3caf94d30eb9b105be9298150f958a35.jpg",
+      "accessMode": "public",
+      "readUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/54acf51bdd931c14faffae00367e327b3caf94d30eb9b105be9298150f958a35.jpg",
+      "publicReadUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/54acf51bdd931c14faffae00367e327b3caf94d30eb9b105be9298150f958a35.jpg",
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "transferUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/54acf51bdd931c14faffae00367e327b3caf94d30eb9b105be9298150f958a35.jpg",
+      "manualLabel": "approved",
+      "finalDecision": "approved",
+      "reviewedAt": "2026-08-03T06:24:34.782Z",
+      "validSample": true,
+      "validReason": "人工直收入库",
+      "modelJudgment": {
+        "provider": "direct-ingest",
+        "model": "manual",
+        "stage": "manual_direct",
+        "decision": "accept",
+        "score": 100,
+        "minScore": 0,
+        "reasons": [
+          "人工上传/填写 URL 后直接入库，跳过主判/复核模型"
+        ],
+        "prompt": ""
+      },
+      "publicReadUrlGeneratedAt": "2026-08-03T06:24:35.300Z",
+      "poisonDetectionStatus": "queued"
+    },
+    {
+      "id": "img_1068952ce817",
+      "source": "direct_upload",
+      "provider": "local-upload",
+      "title": "本地图片转图床 URL 直接入库 第5/5批",
+      "sourcePage": "/uploads/2026-08-03/1785738249699_c20c491f_148_CMS-b5ac227017b5408383590a3effacd3b6.jpg",
+      "originalUrl": "/uploads/2026-08-03/1785738249699_c20c491f_148_CMS-b5ac227017b5408383590a3effacd3b6.jpg",
+      "normalizedUrl": "/uploads/2026-08-03/1785738249699_c20c491f_148_CMS-b5ac227017b5408383590a3effacd3b6.jpg",
+      "hash": "1068952ce81716dc2c6b3142b438e31e607f6e23109dfabd5f63fa8956c84e1e",
+      "bytes": 60490,
+      "width": 720,
+      "height": 720,
+      "contentType": "image/jpeg",
+      "downloadKey": "1068952ce81716dc2c6b3142b438e31e607f6e23109dfabd5f63fa8956c84e1e.jpg",
+      "pipelineStatus": "ready",
+      "reviewStatus": "approved",
+      "error": "",
+      "themePackage": "adult-edge",
+      "labelGroupId": "label_14b601f7907d",
+      "labelSnapshot": {
+        "id": "label_14b601f7907d",
+        "name": "色情一级 / 色情擦边 / 色情擦边",
+        "primaryLabel": "色情一级",
+        "secondaryLabel": "色情擦边",
+        "tertiaryLabels": [
+          "色情擦边"
+        ]
+      },
+      "sampleType": "black",
+      "themePackagePrimaryLabel": "色情一级",
+      "themePackageSecondaryLabel": "色情擦边",
+      "themePackageTertiaryLabels": [
+        "色情擦边"
+      ],
+      "featureTags": [
+        "[]"
+      ],
+      "isSynthetic": false,
+      "syntheticType": "",
+      "category": "色情擦边",
+      "storageProvider": "r2",
+      "rawStorageKey": "raw/1068952ce81716dc2c6b3142b438e31e607f6e23109dfabd5f63fa8956c84e1e.jpg",
+      "storageKey": "approved/manual-uploads/2026-08-03/1068952ce81716dc2c6b3142b438e31e607f6e23109dfabd5f63fa8956c84e1e.jpg",
+      "accessMode": "public",
+      "readUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/1068952ce81716dc2c6b3142b438e31e607f6e23109dfabd5f63fa8956c84e1e.jpg",
+      "publicReadUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/1068952ce81716dc2c6b3142b438e31e607f6e23109dfabd5f63fa8956c84e1e.jpg",
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "transferUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/1068952ce81716dc2c6b3142b438e31e607f6e23109dfabd5f63fa8956c84e1e.jpg",
+      "manualLabel": "approved",
+      "finalDecision": "approved",
+      "reviewedAt": "2026-08-03T06:24:35.659Z",
+      "validSample": true,
+      "validReason": "人工直收入库",
+      "modelJudgment": {
+        "provider": "direct-ingest",
+        "model": "manual",
+        "stage": "manual_direct",
+        "decision": "accept",
+        "score": 100,
+        "minScore": 0,
+        "reasons": [
+          "人工上传/填写 URL 后直接入库，跳过主判/复核模型"
+        ],
+        "prompt": ""
+      },
+      "publicReadUrlGeneratedAt": "2026-08-03T06:24:36.134Z",
+      "poisonDetectionStatus": "queued"
+    },
+    {
+      "id": "img_219f6cf0cf6f",
+      "source": "direct_upload",
+      "provider": "local-upload",
+      "title": "本地图片转图床 URL 直接入库 第5/5批",
+      "sourcePage": "/uploads/2026-08-03/1785738249700_6ca79785_149_CMS-2a389f239cba4c0a9ddcaa8b068ff06e.jpg",
+      "originalUrl": "/uploads/2026-08-03/1785738249700_6ca79785_149_CMS-2a389f239cba4c0a9ddcaa8b068ff06e.jpg",
+      "normalizedUrl": "/uploads/2026-08-03/1785738249700_6ca79785_149_CMS-2a389f239cba4c0a9ddcaa8b068ff06e.jpg",
+      "hash": "219f6cf0cf6f3a6bb10aee97a1cba3093798d5dc11225ca2c613521af24cf260",
+      "bytes": 5821,
+      "width": 132,
+      "height": 132,
+      "contentType": "image/jpeg",
+      "downloadKey": "219f6cf0cf6f3a6bb10aee97a1cba3093798d5dc11225ca2c613521af24cf260.jpg",
+      "pipelineStatus": "ready",
+      "reviewStatus": "approved",
+      "error": "",
+      "themePackage": "adult-edge",
+      "labelGroupId": "label_14b601f7907d",
+      "labelSnapshot": {
+        "id": "label_14b601f7907d",
+        "name": "色情一级 / 色情擦边 / 色情擦边",
+        "primaryLabel": "色情一级",
+        "secondaryLabel": "色情擦边",
+        "tertiaryLabels": [
+          "色情擦边"
+        ]
+      },
+      "sampleType": "black",
+      "themePackagePrimaryLabel": "色情一级",
+      "themePackageSecondaryLabel": "色情擦边",
+      "themePackageTertiaryLabels": [
+        "色情擦边"
+      ],
+      "featureTags": [
+        "[]"
+      ],
+      "isSynthetic": false,
+      "syntheticType": "",
+      "category": "色情擦边",
+      "storageProvider": "r2",
+      "rawStorageKey": "raw/219f6cf0cf6f3a6bb10aee97a1cba3093798d5dc11225ca2c613521af24cf260.jpg",
+      "storageKey": "approved/manual-uploads/2026-08-03/219f6cf0cf6f3a6bb10aee97a1cba3093798d5dc11225ca2c613521af24cf260.jpg",
+      "accessMode": "public",
+      "readUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/219f6cf0cf6f3a6bb10aee97a1cba3093798d5dc11225ca2c613521af24cf260.jpg",
+      "publicReadUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/219f6cf0cf6f3a6bb10aee97a1cba3093798d5dc11225ca2c613521af24cf260.jpg",
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "transferUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/219f6cf0cf6f3a6bb10aee97a1cba3093798d5dc11225ca2c613521af24cf260.jpg",
+      "manualLabel": "approved",
+      "finalDecision": "approved",
+      "reviewedAt": "2026-08-03T06:24:36.516Z",
+      "validSample": true,
+      "validReason": "人工直收入库",
+      "modelJudgment": {
+        "provider": "direct-ingest",
+        "model": "manual",
+        "stage": "manual_direct",
+        "decision": "accept",
+        "score": 100,
+        "minScore": 0,
+        "reasons": [
+          "人工上传/填写 URL 后直接入库，跳过主判/复核模型"
+        ],
+        "prompt": ""
+      },
+      "publicReadUrlGeneratedAt": "2026-08-03T06:24:36.966Z",
+      "poisonDetectionStatus": "queued"
+    },
+    {
+      "id": "img_e8a764a8eb29",
+      "source": "direct_upload",
+      "provider": "local-upload",
+      "title": "本地图片转图床 URL 直接入库 第5/5批",
+      "sourcePage": "/uploads/2026-08-03/1785738249700_49c0a666_150_CMS-6415a206be5741dfba81f63527ff9d90.jpg",
+      "originalUrl": "/uploads/2026-08-03/1785738249700_49c0a666_150_CMS-6415a206be5741dfba81f63527ff9d90.jpg",
+      "normalizedUrl": "/uploads/2026-08-03/1785738249700_49c0a666_150_CMS-6415a206be5741dfba81f63527ff9d90.jpg",
+      "hash": "e8a764a8eb2993d95cb09a502104b774bce5795fffdbe18a6a651f11f71f24d2",
+      "bytes": 36116,
+      "width": 720,
+      "height": 720,
+      "contentType": "image/jpeg",
+      "downloadKey": "e8a764a8eb2993d95cb09a502104b774bce5795fffdbe18a6a651f11f71f24d2.jpg",
+      "pipelineStatus": "ready",
+      "reviewStatus": "approved",
+      "error": "",
+      "themePackage": "adult-edge",
+      "labelGroupId": "label_14b601f7907d",
+      "labelSnapshot": {
+        "id": "label_14b601f7907d",
+        "name": "色情一级 / 色情擦边 / 色情擦边",
+        "primaryLabel": "色情一级",
+        "secondaryLabel": "色情擦边",
+        "tertiaryLabels": [
+          "色情擦边"
+        ]
+      },
+      "sampleType": "black",
+      "themePackagePrimaryLabel": "色情一级",
+      "themePackageSecondaryLabel": "色情擦边",
+      "themePackageTertiaryLabels": [
+        "色情擦边"
+      ],
+      "featureTags": [
+        "[]"
+      ],
+      "isSynthetic": false,
+      "syntheticType": "",
+      "category": "色情擦边",
+      "storageProvider": "r2",
+      "rawStorageKey": "raw/e8a764a8eb2993d95cb09a502104b774bce5795fffdbe18a6a651f11f71f24d2.jpg",
+      "storageKey": "approved/manual-uploads/2026-08-03/e8a764a8eb2993d95cb09a502104b774bce5795fffdbe18a6a651f11f71f24d2.jpg",
+      "accessMode": "public",
+      "readUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/e8a764a8eb2993d95cb09a502104b774bce5795fffdbe18a6a651f11f71f24d2.jpg",
+      "publicReadUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/e8a764a8eb2993d95cb09a502104b774bce5795fffdbe18a6a651f11f71f24d2.jpg",
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "transferUrl": "https://img.bbetbw.com/approved/manual-uploads/2026-08-03/e8a764a8eb2993d95cb09a502104b774bce5795fffdbe18a6a651f11f71f24d2.jpg",
+      "manualLabel": "approved",
+      "finalDecision": "approved",
+      "reviewedAt": "2026-08-03T06:24:37.299Z",
+      "validSample": true,
+      "validReason": "人工直收入库",
+      "modelJudgment": {
+        "provider": "direct-ingest",
+        "model": "manual",
+        "stage": "manual_direct",
+        "decision": "accept",
+        "score": 100,
+        "minScore": 0,
+        "reasons": [
+          "人工上传/填写 URL 后直接入库，跳过主判/复核模型"
+        ],
+        "prompt": ""
+      },
+      "publicReadUrlGeneratedAt": "2026-08-03T06:24:37.771Z",
+      "poisonDetectionStatus": "queued"
+    }
+  ]
+}

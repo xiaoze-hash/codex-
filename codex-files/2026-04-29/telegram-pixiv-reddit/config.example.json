@@ -1,0 +1,47 @@
+{
+  "output_dir": "downloads",
+  "skip_existing": true,
+  "request_delay_seconds": 1.0,
+  "allowed_extensions": [".jpg", ".jpeg", ".png", ".gif", ".webp"],
+  "make": {
+    "enabled": false,
+    "webhook_url_env": "MAKE_WEBHOOK_URL",
+    "send_file": true,
+    "file_field": "image",
+    "payload_field": "payload",
+    "max_file_mb": 25,
+    "timeout_seconds": 30,
+    "required": true,
+    "headers": {}
+  },
+  "reddit": {
+    "enabled": true,
+    "client_id_env": "REDDIT_CLIENT_ID",
+    "client_secret_env": "REDDIT_CLIENT_SECRET",
+    "user_agent": "script:image-harvester:v0.1.0 (by /u/YOUR_REDDIT_USERNAME)",
+    "subreddits": ["EarthPorn"],
+    "sort": "hot",
+    "time_filter": "day",
+    "limit_per_subreddit": 25,
+    "include_over_18": false
+  },
+  "telegram": {
+    "enabled": false,
+    "api_id_env": "TG_API_ID",
+    "api_hash_env": "TG_API_HASH",
+    "session_name": "telegram_image_harvester",
+    "chats": ["public_channel_or_chat_username"],
+    "limit_per_chat": 100,
+    "skip_protected": true
+  },
+  "pixiv": {
+    "enabled": false,
+    "mode": "gallery-dl",
+    "gallery_dl_binary": "gallery-dl",
+    "urls": ["https://www.pixiv.net/users/000000/artworks"],
+    "cookies_file": "",
+    "sleep_request_seconds": 1.5,
+    "write_metadata": true,
+    "extra_args": []
+  }
+}

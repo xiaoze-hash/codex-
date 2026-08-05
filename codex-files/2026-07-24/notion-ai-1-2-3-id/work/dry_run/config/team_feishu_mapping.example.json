@@ -1,0 +1,24 @@
+{
+  "period": "2026W30",
+  "report_version": "v1",
+  "teams": {
+    "团队A": {
+      "leader_group_id": "oc_demo_leader_team_a",
+      "member_group_id": "oc_demo_member_team_a",
+      "webhook_name": "team-a-summary-only",
+      "file_delivery_channel": "feishu_internal_app_bot",
+      "ranking_visibility": "leader_only",
+      "member_score_visibility": "self_only",
+      "expected_person_ids": ["U001", "U002", "U003"]
+    },
+    "团队B": {
+      "leader_group_id": "oc_demo_leader_team_b",
+      "member_group_id": "oc_demo_member_team_b",
+      "webhook_name": "team-b-summary-only",
+      "file_delivery_channel": "feishu_internal_app_bot",
+      "ranking_visibility": "leader_only",
+      "member_score_visibility": "self_only",
+      "expected_person_ids": ["U004", "U005"]
+    }
+  }
+}

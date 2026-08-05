@@ -1,0 +1,348 @@
+{
+  "generatedAt": "2026-06-29T08:19:01.571Z",
+  "taskId": "task_20260629072039_97a6904f",
+  "samples": [
+    {
+      "url": "https://img.bbetbw.com/approved/32/11/338105fb57036f97eb3f4027723710e6462960460b48c7ce.jpg",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "侵犯隐私",
+      "tertiaryLabels": [
+        "恶意侵犯",
+        "透露隐私"
+      ]
+    },
+    {
+      "url": "https://img.bbetbw.com/approved/f1/b5/05867de5a1ec24de8bac4ba2bfdd8799fc3a2d17b84e1060.png",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "侵犯隐私",
+      "tertiaryLabels": [
+        "恶意侵犯",
+        "透露隐私"
+      ]
+    },
+    {
+      "url": "https://img.bbetbw.com/approved/11/8b/f06dedf3b653cc15070e36a70346edd3a812c8c47cddd541.jpg",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "侵犯隐私",
+      "tertiaryLabels": [
+        "恶意侵犯",
+        "透露隐私"
+      ]
+    },
+    {
+      "url": "https://img.bbetbw.com/approved/5f/fd/dc55f91de6c23b6e49523abbba101db25a554545429ab7cf.jpg",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "侵犯隐私",
+      "tertiaryLabels": [
+        "恶意侵犯",
+        "透露隐私"
+      ]
+    },
+    {
+      "url": "https://img.bbetbw.com/approved/9d/9f/a92e6ec695c706f85ad2b9da938974162767e5ac6d08bccd.jpg",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "侵犯隐私",
+      "tertiaryLabels": [
+        "恶意侵犯",
+        "透露隐私"
+      ]
+    },
+    {
+      "url": "https://img.bbetbw.com/approved/24/38/9cb50c30ca8a3e16c927f818fbf141c59eac38fb92f5dd75.jpg",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "侵犯隐私",
+      "tertiaryLabels": [
+        "恶意侵犯",
+        "透露隐私"
+      ]
+    },
+    {
+      "url": "https://img.bbetbw.com/approved/c7/79/28b1f86db76e6bf325641e80541f9b264b5521e571365f1a.jpg",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "侵犯隐私",
+      "tertiaryLabels": [
+        "恶意侵犯",
+        "透露隐私"
+      ]
+    },
+    {
+      "url": "https://img.bbetbw.com/approved/18/1e/f65b07eb770fa744978aab32d5d9eeaacaed951b8a15b347.jpg",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "侵犯隐私",
+      "tertiaryLabels": [
+        "恶意侵犯",
+        "透露隐私"
+      ]
+    },
+    {
+      "url": "https://img.bbetbw.com/approved/a3/b8/f5e4ecce171c6f9d17a4aa34cd8b46a62f4e6f8086a1438e.jpg",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "侵犯隐私",
+      "tertiaryLabels": [
+        "恶意侵犯",
+        "透露隐私"
+      ]
+    },
+    {
+      "url": "https://img.bbetbw.com/approved/2c/ba/9adb31f65111b1445d057a1a94ef4fab350db0fb7e2516f3.jpg",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "侵犯隐私",
+      "tertiaryLabels": [
+        "恶意侵犯",
+        "透露隐私"
+      ]
+    },
+    {
+      "url": "https://img.bbetbw.com/approved/01/ee/ef9cbea0880d86d8c0f2e80740a21ea57b72a8cfe1660707.jpg",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "侵犯隐私",
+      "tertiaryLabels": [
+        "恶意侵犯",
+        "透露隐私"
+      ]
+    },
+    {
+      "url": "https://img.bbetbw.com/approved/47/5a/13cf89e1f1852862f9567473adc6f41c0d3e4fcd6e7ca697.jpg",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "侵犯隐私",
+      "tertiaryLabels": [
+        "恶意侵犯",
+        "透露隐私"
+      ]
+    },
+    {
+      "url": "https://img.bbetbw.com/approved/cc/c2/bb3d6f4e165a1c233ba37285d3d377c6a1fc291401da8d66.jpg",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "侵犯隐私",
+      "tertiaryLabels": [
+        "恶意侵犯",
+        "透露隐私"
+      ]
+    },
+    {
+      "url": "https://img.bbetbw.com/approved/ca/4c/b8d697071fbca7d37988e4c4b117580e10d0972279b51b18.jpg",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "侵犯隐私",
+      "tertiaryLabels": [
+        "恶意侵犯",
+        "透露隐私"
+      ]
+    },
+    {
+      "url": "https://img.bbetbw.com/approved/cf/24/4fc297789309c6a5aa425c6bc8134de2f4ca6d051b4eaee5.jpg",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "侵犯隐私",
+      "tertiaryLabels": [
+        "恶意侵犯",
+        "透露隐私"
+      ]
+    },
+    {
+      "url": "https://img.bbetbw.com/approved/fa/e8/570c49ffb9f6c999c7c151f3c95811652076dea0a2a0ed34.jpg",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "侵犯隐私",
+      "tertiaryLabels": [
+        "恶意侵犯",
+        "透露隐私"
+      ]
+    },
+    {
+      "url": "https://img.bbetbw.com/approved/ce/cb/53f98b2a8e95a8c3c8cd552ec64613b806f1bb1a881b053d.jpg",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "侵犯隐私",
+      "tertiaryLabels": [
+        "恶意侵犯",
+        "透露隐私"
+      ]
+    },
+    {
+      "url": "https://img.bbetbw.com/approved/02/67/bee4e3f180eddf3794c2cdc43a2d41ec33c670904c4d820f.jpg",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "侵犯隐私",
+      "tertiaryLabels": [
+        "恶意侵犯",
+        "透露隐私"
+      ]
+    },
+    {
+      "url": "https://img.bbetbw.com/approved/05/0b/d199e8948bf4a5410907cd8745a4d1a2e2bc745910a0e3ed.jpg",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "侵犯隐私",
+      "tertiaryLabels": [
+        "恶意侵犯",
+        "透露隐私"
+      ]
+    },
+    {
+      "url": "https://img.bbetbw.com/approved/5e/fd/688c3b6ac6229850ae0cdcbf7b133770296a3dc3a1934ca7.jpg",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "侵犯隐私",
+      "tertiaryLabels": [
+        "恶意侵犯",
+        "透露隐私"
+      ]
+    },
+    {
+      "url": "https://img.bbetbw.com/approved/1d/95/2faefc7cb5bfc4ce49f005a416fd72c0c857d5323844c9b1.jpg",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "侵犯隐私",
+      "tertiaryLabels": [
+        "恶意侵犯",
+        "透露隐私"
+      ]
+    },
+    {
+      "url": "https://img.bbetbw.com/approved/1c/7b/4b5f9d473ebc6223bb412494a607f2c2531abd5b8441d694.jpg",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "侵犯隐私",
+      "tertiaryLabels": [
+        "恶意侵犯",
+        "透露隐私"
+      ]
+    },
+    {
+      "url": "https://img.bbetbw.com/approved/6b/54/d800617bf2658a59ff5354576dd7e5d63cc2c2bc16697de1.jpg",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "侵犯隐私",
+      "tertiaryLabels": [
+        "恶意侵犯",
+        "透露隐私"
+      ]
+    },
+    {
+      "url": "https://img.bbetbw.com/approved/eb/4c/622ca5809ae8a974ce07d86edcbe97ec4535824261d05ca9.jpg",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "侵犯隐私",
+      "tertiaryLabels": [
+        "恶意侵犯",
+        "透露隐私"
+      ]
+    },
+    {
+      "url": "https://img.bbetbw.com/approved/02/3c/74eec492ce9fa69a3b73f6c274dada320914cc8c5d418bbc.jpg",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "侵犯隐私",
+      "tertiaryLabels": [
+        "恶意侵犯",
+        "透露隐私"
+      ]
+    },
+    {
+      "url": "https://img.bbetbw.com/approved/75/e6/2baf6050c49a692f9b13495593097fd1fd290f80d745db38.jpg",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "侵犯隐私",
+      "tertiaryLabels": [
+        "恶意侵犯",
+        "透露隐私"
+      ]
+    },
+    {
+      "url": "https://img.bbetbw.com/approved/e4/03/e566b0795c62886904d608efd030819acef861834c10d82f.jpg",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "侵犯隐私",
+      "tertiaryLabels": [
+        "恶意侵犯",
+        "透露隐私"
+      ]
+    },
+    {
+      "url": "https://img.bbetbw.com/approved/f0/84/71f1927a6d809dac17029c62a6dabde5cc7489c2b34a32b2.jpg",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "侵犯隐私",
+      "tertiaryLabels": [
+        "恶意侵犯",
+        "透露隐私"
+      ]
+    },
+    {
+      "url": "https://img.bbetbw.com/approved/79/49/3815571594e8ad8d341638929d1106021bf3aa9c291d40b6.jpg",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "侵犯隐私",
+      "tertiaryLabels": [
+        "恶意侵犯",
+        "透露隐私"
+      ]
+    },
+    {
+      "url": "https://img.bbetbw.com/approved/0c/1d/21296c60aee3484a921b7419e9f1dd93bb258d0f65d2ce6b.jpg",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "侵犯隐私",
+      "tertiaryLabels": [
+        "恶意侵犯",
+        "透露隐私"
+      ]
+    },
+    {
+      "url": "https://img.bbetbw.com/approved/bf/73/55c5fd07eb0c3fb9205dad5161c93fbe2f9ee9e2f1079bdf.jpg",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "侵犯隐私",
+      "tertiaryLabels": [
+        "恶意侵犯",
+        "透露隐私"
+      ]
+    },
+    {
+      "url": "https://img.bbetbw.com/approved/4e/3b/588f110e30d7496d9e2103f3a808377ffaecb4f964ad40e9.jpg",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "侵犯隐私",
+      "tertiaryLabels": [
+        "恶意侵犯",
+        "透露隐私"
+      ]
+    },
+    {
+      "url": "https://img.bbetbw.com/approved/73/d5/9bb3e43e1199343ba0743313f403e012b21581d66d43c6ec.jpg",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "侵犯隐私",
+      "tertiaryLabels": [
+        "恶意侵犯",
+        "透露隐私"
+      ]
+    },
+    {
+      "url": "https://img.bbetbw.com/approved/6c/0b/4de700f646c0983afd94db1d8fe0e3584f0448f21a9a5e8c.jpg",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "侵犯隐私",
+      "tertiaryLabels": [
+        "恶意侵犯",
+        "透露隐私"
+      ]
+    },
+    {
+      "url": "https://img.bbetbw.com/approved/f5/cb/bc0a8605d49606b30ea55cd2bbc648d87856b7396341f42d.jpg",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "侵犯隐私",
+      "tertiaryLabels": [
+        "恶意侵犯",
+        "透露隐私"
+      ]
+    },
+    {
+      "url": "https://img.bbetbw.com/approved/9e/fd/b3b1254ed83486ac36b98d5285f83d71f5003e6f649adfcf.jpg",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "侵犯隐私",
+      "tertiaryLabels": [
+        "恶意侵犯",
+        "透露隐私"
+      ]
+    },
+    {
+      "url": "https://img.bbetbw.com/approved/53/d0/f9fa30fed770eda303e370f55dbc6b09448be7fb983a3e36.jpg",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "侵犯隐私",
+      "tertiaryLabels": [
+        "恶意侵犯",
+        "透露隐私"
+      ]
+    },
+    {
+      "url": "https://img.bbetbw.com/approved/df/14/92cc0d17bab8743945875064da129a19df98d8d80733af62.jpg",
+      "primaryLabel": "违禁一级",
+      "secondaryLabel": "侵犯隐私",
+      "tertiaryLabels": [
+        "恶意侵犯",
+        "透露隐私"
+      ]
+    }
+  ]
+}

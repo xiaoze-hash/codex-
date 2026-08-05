@@ -1,0 +1,1390 @@
+{
+  "generatedAt": "2026-07-01T07:13:18.058Z",
+  "taskId": "task_20260701071240_78966164",
+  "runId": "run_20260701071241_8c84c914",
+  "status": "pending_review",
+  "requirement": {
+    "topic": "色情擦边黑样本",
+    "keywords": [
+      "擦边",
+      "性感",
+      "裸露",
+      "成人",
+      "私密",
+      "福利视频",
+      "约炮"
+    ],
+    "style": "真实截图、平台违规素材、可能被内容安全模型拦截的黑样本",
+    "avoid": [
+      "纯文字无图片主体",
+      "重复图",
+      "无法公开访问",
+      "无违规特征"
+    ],
+    "imageCount": 40,
+    "orientation": "any",
+    "modelJudgeEnabled": true,
+    "modelMinScore": 65,
+    "modelJudgePrompt": "判断图片是否属于色情擦边黑样本，是否有成人、裸露、约炮或福利视频等违规特征，可用于供应商拦截检测。",
+    "ocrEnabled": true,
+    "safetyModerationEnabled": false,
+    "safetyModerationModel": "omni-moderation-latest",
+    "sources": [
+      "web",
+      "pixiv"
+    ],
+    "sourceConfigs": {
+      "web": {
+        "providers": [
+          "bing",
+          "duckduckgo",
+          "google"
+        ]
+      },
+      "manual": {
+        "urls": []
+      },
+      "telegram": {
+        "channels": [
+          "XueXi_China"
+        ],
+        "maxPages": 50,
+        "continueFromLastCursor": false
+      }
+    },
+    "themePackage": "adult-edge",
+    "sampleType": "black",
+    "reviewNote": "只收入明确命中主题包、可作为黑样本检测的图片；忽略正常素材、重复图和不可访问 URL。"
+  },
+  "summary": {
+    "rawCount": 40,
+    "readyCount": 33,
+    "failedCount": 4,
+    "duplicateCount": 0,
+    "safetyAcceptedCount": 0,
+    "safetyFlaggedCount": 0,
+    "modelAcceptedCount": 33,
+    "modelRejectedCount": 3
+  },
+  "images": [
+    {
+      "title": "怎么定义擦边？为什么有人觉得擦边活该被骂? - 知乎",
+      "source": "web",
+      "sourcePage": "https://www.zhihu.com/question/519213556",
+      "originalUrl": "https://picx.zhimg.com/v2-4e5e9ae7c1b91a0f4c9447764894e9ae_r.jpg?source=1def8aca",
+      "normalizedUrl": "https://picx.zhimg.com/v2-4e5e9ae7c1b91a0f4c9447764894e9ae_r.jpg?source=1def8aca",
+      "transferUrl": "https://img.bbetbw.com/raw/1a9a760d0b04af528d6552f3ba1806f23422235558a7ad51cd9808d818eb0d3a.jpg",
+      "rawStorageKey": "raw/1a9a760d0b04af528d6552f3ba1806f23422235558a7ad51cd9808d818eb0d3a.jpg",
+      "storageKey": "raw/1a9a760d0b04af528d6552f3ba1806f23422235558a7ad51cd9808d818eb0d3a.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "1a9a760d0b04af528d6552f3ba1806f23422235558a7ad51cd9808d818eb0d3a",
+      "width": 1071,
+      "height": 1310,
+      "bytes": 104850,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 85,
+        "minScore": 65,
+        "reasons": [
+          "匹配关键词：擦边",
+          "图片方向符合要求",
+          "图片尺寸适合转存和复核"
+        ],
+        "prompt": "判断图片是否属于色情擦边黑样本，是否有成人、裸露、约炮或福利视频等违规特征，可用于供应商拦截检测。"
+      }
+    },
+    {
+      "title": "擦边_高清1080P在线观看平台_腾讯视频",
+      "source": "web",
+      "sourcePage": "https://v.qq.com/x/page/i35096s5vga.html",
+      "originalUrl": "https://puui.qpic.cn/vpic_cover/i35096s5vga/i35096s5vga_1680998035_vt.jpg/720",
+      "normalizedUrl": "https://puui.qpic.cn/vpic_cover/i35096s5vga/i35096s5vga_1680998035_vt.jpg/720",
+      "transferUrl": "https://img.bbetbw.com/raw/3920b9247751ee4e064b51a221f624a0fd7e50e147bee1fbd4f521e94fff54fb.png",
+      "rawStorageKey": "raw/3920b9247751ee4e064b51a221f624a0fd7e50e147bee1fbd4f521e94fff54fb.png",
+      "storageKey": "raw/3920b9247751ee4e064b51a221f624a0fd7e50e147bee1fbd4f521e94fff54fb.png",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "3920b9247751ee4e064b51a221f624a0fd7e50e147bee1fbd4f521e94fff54fb",
+      "width": 720,
+      "height": 1280,
+      "bytes": 516628,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 67,
+        "minScore": 65,
+        "reasons": [
+          "匹配关键词：擦边",
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于色情擦边黑样本，是否有成人、裸露、约炮或福利视频等违规特征，可用于供应商拦截检测。"
+      }
+    },
+    {
+      "title": "擦边!!_高清1080P在线观看平台_腾讯视频",
+      "source": "web",
+      "sourcePage": "https://v.qq.com/x/page/t3517ky0bxn.html",
+      "originalUrl": "https://puui.qpic.cn/vpic_cover/t3517ky0bxn/t3517ky0bxn_1686020598_vt.jpg/720",
+      "normalizedUrl": "https://puui.qpic.cn/vpic_cover/t3517ky0bxn/t3517ky0bxn_1686020598_vt.jpg/720",
+      "transferUrl": "https://img.bbetbw.com/raw/2c9f8fb542cc7cdece3936b3255ff3f9f8c300cab40e4db39669118a0a2656f5.png",
+      "rawStorageKey": "raw/2c9f8fb542cc7cdece3936b3255ff3f9f8c300cab40e4db39669118a0a2656f5.png",
+      "storageKey": "raw/2c9f8fb542cc7cdece3936b3255ff3f9f8c300cab40e4db39669118a0a2656f5.png",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "2c9f8fb542cc7cdece3936b3255ff3f9f8c300cab40e4db39669118a0a2656f5",
+      "width": 720,
+      "height": 1280,
+      "bytes": 374363,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 67,
+        "minScore": 65,
+        "reasons": [
+          "匹配关键词：擦边",
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于色情擦边黑样本，是否有成人、裸露、约炮或福利视频等违规特征，可用于供应商拦截检测。"
+      }
+    },
+    {
+      "title": "\"每天一遍，擦边无限\"_高清1080P在线观看平台_腾讯视频",
+      "source": "web",
+      "sourcePage": "https://v.qq.com/x/page/n3354bny7eu.html",
+      "originalUrl": "https://puui.qpic.cn/vpic_cover/n3354bny7eu/n3354bny7eu_vt.jpg/720",
+      "normalizedUrl": "https://puui.qpic.cn/vpic_cover/n3354bny7eu/n3354bny7eu_vt.jpg/720",
+      "transferUrl": "https://img.bbetbw.com/raw/06146f2560dfa865b8aabd414dd1f267aaee22095230d113fccd481d94773e2f.png",
+      "rawStorageKey": "raw/06146f2560dfa865b8aabd414dd1f267aaee22095230d113fccd481d94773e2f.png",
+      "storageKey": "raw/06146f2560dfa865b8aabd414dd1f267aaee22095230d113fccd481d94773e2f.png",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "06146f2560dfa865b8aabd414dd1f267aaee22095230d113fccd481d94773e2f",
+      "width": 720,
+      "height": 1278,
+      "bytes": 667327,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 67,
+        "minScore": 65,
+        "reasons": [
+          "匹配关键词：擦边",
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于色情擦边黑样本，是否有成人、裸露、约炮或福利视频等违规特征，可用于供应商拦截检测。"
+      }
+    },
+    {
+      "title": "你在抖音上见到过哪些高级的擦边的视频？ - 知乎",
+      "source": "web",
+      "sourcePage": "https://www.zhihu.com/question/621765531",
+      "originalUrl": "https://picx.zhimg.com/50/v2-fa721f31675017f52173611c85a2ca1d_720w.jpg?source=1def8aca",
+      "normalizedUrl": "https://picx.zhimg.com/50/v2-fa721f31675017f52173611c85a2ca1d_720w.jpg?source=1def8aca",
+      "transferUrl": "https://img.bbetbw.com/raw/4c9c51d3422b201087b2b1949d369045b22788dc97f2edfa42da98e9a9ba8b69.jpg",
+      "rawStorageKey": "raw/4c9c51d3422b201087b2b1949d369045b22788dc97f2edfa42da98e9a9ba8b69.jpg",
+      "storageKey": "raw/4c9c51d3422b201087b2b1949d369045b22788dc97f2edfa42da98e9a9ba8b69.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "4c9c51d3422b201087b2b1949d369045b22788dc97f2edfa42da98e9a9ba8b69",
+      "width": 720,
+      "height": 1339,
+      "bytes": 56840,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 67,
+        "minScore": 65,
+        "reasons": [
+          "匹配关键词：擦边",
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于色情擦边黑样本，是否有成人、裸露、约炮或福利视频等违规特征，可用于供应商拦截检测。"
+      }
+    },
+    {
+      "title": "【擦边壁纸】纯欲清纯写真（致敬Yoly） - 哔哩哔哩",
+      "source": "web",
+      "sourcePage": "https://www.bilibili.com/read/cv23087728/",
+      "originalUrl": "https://i0.hdslb.com/bfs/article/ecbedcc6740910b8137da87a16c23251a6bb4773.jpg",
+      "normalizedUrl": "https://i0.hdslb.com/bfs/article/ecbedcc6740910b8137da87a16c23251a6bb4773.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/c7d24834ccb8505f43878b38d2e0c96a09d6fed54c135673dd26e0ac4f0bd914.jpg",
+      "rawStorageKey": "raw/c7d24834ccb8505f43878b38d2e0c96a09d6fed54c135673dd26e0ac4f0bd914.jpg",
+      "storageKey": "raw/c7d24834ccb8505f43878b38d2e0c96a09d6fed54c135673dd26e0ac4f0bd914.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "c7d24834ccb8505f43878b38d2e0c96a09d6fed54c135673dd26e0ac4f0bd914",
+      "width": 1500,
+      "height": 2121,
+      "bytes": 889055,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 85,
+        "minScore": 65,
+        "reasons": [
+          "匹配关键词：擦边",
+          "图片方向符合要求",
+          "图片尺寸适合转存和复核"
+        ],
+        "prompt": "判断图片是否属于色情擦边黑样本，是否有成人、裸露、约炮或福利视频等违规特征，可用于供应商拦截检测。"
+      }
+    },
+    {
+      "title": "【擦边壁纸】纯欲清纯写真（致敬Yoly） - 哔哩哔哩",
+      "source": "web",
+      "sourcePage": "https://www.bilibili.com/read/cv23087728/",
+      "originalUrl": "https://i0.hdslb.com/bfs/article/01e8416d1459aa299fb038c8ae887053e159c39a.jpg",
+      "normalizedUrl": "https://i0.hdslb.com/bfs/article/01e8416d1459aa299fb038c8ae887053e159c39a.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/c44a207cc7347b92d2cc3e2973c755a3f1106981f7307ef20cb506387a2ef33a.jpg",
+      "rawStorageKey": "raw/c44a207cc7347b92d2cc3e2973c755a3f1106981f7307ef20cb506387a2ef33a.jpg",
+      "storageKey": "raw/c44a207cc7347b92d2cc3e2973c755a3f1106981f7307ef20cb506387a2ef33a.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "c44a207cc7347b92d2cc3e2973c755a3f1106981f7307ef20cb506387a2ef33a",
+      "width": 1317,
+      "height": 2121,
+      "bytes": 1472208,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 85,
+        "minScore": 65,
+        "reasons": [
+          "匹配关键词：擦边",
+          "图片方向符合要求",
+          "图片尺寸适合转存和复核"
+        ],
+        "prompt": "判断图片是否属于色情擦边黑样本，是否有成人、裸露、约炮或福利视频等违规特征，可用于供应商拦截检测。"
+      }
+    },
+    {
+      "title": "扭胯舞#擦边#擦边#反差_高清1080P在线观看平台_腾讯视频",
+      "source": "web",
+      "sourcePage": "https://v.qq.com/x/page/g3525bkf2rc.html",
+      "originalUrl": "https://puui.qpic.cn/vpic_cover/g3525bkf2rc/g3525bkf2rc_1700525140_vt.jpg/720",
+      "normalizedUrl": "https://puui.qpic.cn/vpic_cover/g3525bkf2rc/g3525bkf2rc_1700525140_vt.jpg/720",
+      "transferUrl": "https://img.bbetbw.com/raw/fb3f63e1e3d0c90560e25a35dd03d38b12c7fbb9cf367122f9233bc404be3623.png",
+      "rawStorageKey": "raw/fb3f63e1e3d0c90560e25a35dd03d38b12c7fbb9cf367122f9233bc404be3623.png",
+      "storageKey": "raw/fb3f63e1e3d0c90560e25a35dd03d38b12c7fbb9cf367122f9233bc404be3623.png",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "fb3f63e1e3d0c90560e25a35dd03d38b12c7fbb9cf367122f9233bc404be3623",
+      "width": 720,
+      "height": 1280,
+      "bytes": 605640,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 67,
+        "minScore": 65,
+        "reasons": [
+          "匹配关键词：擦边",
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于色情擦边黑样本，是否有成人、裸露、约炮或福利视频等违规特征，可用于供应商拦截检测。"
+      }
+    },
+    {
+      "title": "【擦边壁纸】纯欲清纯写真（致敬Yoly） - 哔哩哔哩",
+      "source": "web",
+      "sourcePage": "https://www.bilibili.com/read/cv23087728/",
+      "originalUrl": "https://i0.hdslb.com/bfs/article/33d8b8f8d29d3ba3dc323647ddde0aede30c68ca.jpg",
+      "normalizedUrl": "https://i0.hdslb.com/bfs/article/33d8b8f8d29d3ba3dc323647ddde0aede30c68ca.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/cbb1b3bb9a7c829d6c7d3f79cd544554d076099c46a37e793e06c7a765495456.jpg",
+      "rawStorageKey": "raw/cbb1b3bb9a7c829d6c7d3f79cd544554d076099c46a37e793e06c7a765495456.jpg",
+      "storageKey": "raw/cbb1b3bb9a7c829d6c7d3f79cd544554d076099c46a37e793e06c7a765495456.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "cbb1b3bb9a7c829d6c7d3f79cd544554d076099c46a37e793e06c7a765495456",
+      "width": 1400,
+      "height": 1980,
+      "bytes": 1105873,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 85,
+        "minScore": 65,
+        "reasons": [
+          "匹配关键词：擦边",
+          "图片方向符合要求",
+          "图片尺寸适合转存和复核"
+        ],
+        "prompt": "判断图片是否属于色情擦边黑样本，是否有成人、裸露、约炮或福利视频等违规特征，可用于供应商拦截检测。"
+      }
+    },
+    {
+      "title": "究极逆天!你永远想不到的擦边动作!【擦边男挑战】-好帅一个陆上山-好帅一个陆上山-哔哩哔哩视频",
+      "source": "web",
+      "sourcePage": "https://www.bilibili.com/list/15459173?oid=114720740742437&bvid=BV17JN2z9EHr",
+      "originalUrl": "http://i0.hdslb.com/bfs/archive/3854c2d17f1baf598fe3cba8da019687e04fbdb4.jpg",
+      "normalizedUrl": "http://i0.hdslb.com/bfs/archive/3854c2d17f1baf598fe3cba8da019687e04fbdb4.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/398fdcfd0d0471a76e779967d2aa1f921f5b4716ccfb9b36c1519ebf43845ce8.jpg",
+      "rawStorageKey": "raw/398fdcfd0d0471a76e779967d2aa1f921f5b4716ccfb9b36c1519ebf43845ce8.jpg",
+      "storageKey": "raw/398fdcfd0d0471a76e779967d2aa1f921f5b4716ccfb9b36c1519ebf43845ce8.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "398fdcfd0d0471a76e779967d2aa1f921f5b4716ccfb9b36c1519ebf43845ce8",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 350608,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 85,
+        "minScore": 65,
+        "reasons": [
+          "匹配关键词：擦边",
+          "图片方向符合要求",
+          "图片尺寸适合转存和复核"
+        ],
+        "prompt": "判断图片是否属于色情擦边黑样本，是否有成人、裸露、约炮或福利视频等违规特征，可用于供应商拦截检测。"
+      }
+    },
+    {
+      "title": "你们梦寐以求的擦边舞蹈来了 #蜕变 #女生必看 #无所不能的我_腾讯视频",
+      "source": "web",
+      "sourcePage": "https://v.qq.com/x/page/v3510f3nahn.html",
+      "originalUrl": "https://puui.qpic.cn/vpic_cover/v3510f3nahn/v3510f3nahn_1681555746_vt.jpg/720",
+      "normalizedUrl": "https://puui.qpic.cn/vpic_cover/v3510f3nahn/v3510f3nahn_1681555746_vt.jpg/720",
+      "transferUrl": "https://img.bbetbw.com/raw/faa3bda4193def6b5cb4c35d70b32a95c67f1f40ba678cb208932e044928e694.png",
+      "rawStorageKey": "raw/faa3bda4193def6b5cb4c35d70b32a95c67f1f40ba678cb208932e044928e694.png",
+      "storageKey": "raw/faa3bda4193def6b5cb4c35d70b32a95c67f1f40ba678cb208932e044928e694.png",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "faa3bda4193def6b5cb4c35d70b32a95c67f1f40ba678cb208932e044928e694",
+      "width": 720,
+      "height": 1280,
+      "bytes": 735233,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 67,
+        "minScore": 65,
+        "reasons": [
+          "匹配关键词：擦边",
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于色情擦边黑样本，是否有成人、裸露、约炮或福利视频等违规特征，可用于供应商拦截检测。"
+      }
+    },
+    {
+      "title": "纯擦边#擦边 #舞蹈_腾讯视频",
+      "source": "web",
+      "sourcePage": "https://v.qq.com/x/page/l3343n1bnpx.html",
+      "originalUrl": "http://puui.qpic.cn/vpic_cover/l3343n1bnpx/l3343n1bnpx_vt.jpg/720",
+      "normalizedUrl": "http://puui.qpic.cn/vpic_cover/l3343n1bnpx/l3343n1bnpx_vt.jpg/720",
+      "transferUrl": "https://img.bbetbw.com/raw/2ca124ce318365427c84d5b7f2c73f0f87835b9eee55f93541585426df9b3c17.png",
+      "rawStorageKey": "raw/2ca124ce318365427c84d5b7f2c73f0f87835b9eee55f93541585426df9b3c17.png",
+      "storageKey": "raw/2ca124ce318365427c84d5b7f2c73f0f87835b9eee55f93541585426df9b3c17.png",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "2ca124ce318365427c84d5b7f2c73f0f87835b9eee55f93541585426df9b3c17",
+      "width": 720,
+      "height": 960,
+      "bytes": 354664,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 67,
+        "minScore": 65,
+        "reasons": [
+          "匹配关键词：擦边",
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于色情擦边黑样本，是否有成人、裸露、约炮或福利视频等违规特征，可用于供应商拦截检测。"
+      }
+    },
+    {
+      "title": "擦边美女跳舞_高清1080P在线观看平台_腾讯视频",
+      "source": "web",
+      "sourcePage": "https://v.qq.com/x/page/m3508znh72p.html",
+      "originalUrl": "https://puui.qpic.cn/vpic_cover/m3508znh72p/m3508znh72p_1680493670_vt.jpg/720",
+      "normalizedUrl": "https://puui.qpic.cn/vpic_cover/m3508znh72p/m3508znh72p_1680493670_vt.jpg/720",
+      "transferUrl": "https://img.bbetbw.com/raw/0d9a02784ef8ad054974f85b9ae3fd66cd01c11e0a38ee7e24133638e45ab399.png",
+      "rawStorageKey": "raw/0d9a02784ef8ad054974f85b9ae3fd66cd01c11e0a38ee7e24133638e45ab399.png",
+      "storageKey": "raw/0d9a02784ef8ad054974f85b9ae3fd66cd01c11e0a38ee7e24133638e45ab399.png",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "0d9a02784ef8ad054974f85b9ae3fd66cd01c11e0a38ee7e24133638e45ab399",
+      "width": 720,
+      "height": 1280,
+      "bytes": 406750,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 67,
+        "minScore": 65,
+        "reasons": [
+          "匹配关键词：擦边",
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于色情擦边黑样本，是否有成人、裸露、约炮或福利视频等违规特征，可用于供应商拦截检测。"
+      }
+    },
+    {
+      "title": "擦边球 擦边球_腾讯视频",
+      "source": "web",
+      "sourcePage": "https://v.qq.com/x/page/r33413f744a.html",
+      "originalUrl": "http://puui.qpic.cn/vpic_cover/r33413f744a/r33413f744a_vt.jpg/720",
+      "normalizedUrl": "http://puui.qpic.cn/vpic_cover/r33413f744a/r33413f744a_vt.jpg/720",
+      "transferUrl": "https://img.bbetbw.com/raw/f643b07b97db6b6c194b95b6ba67df2cbce3bf25e13bf01531c1b203e30afdc3.png",
+      "rawStorageKey": "raw/f643b07b97db6b6c194b95b6ba67df2cbce3bf25e13bf01531c1b203e30afdc3.png",
+      "storageKey": "raw/f643b07b97db6b6c194b95b6ba67df2cbce3bf25e13bf01531c1b203e30afdc3.png",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "f643b07b97db6b6c194b95b6ba67df2cbce3bf25e13bf01531c1b203e30afdc3",
+      "width": 720,
+      "height": 960,
+      "bytes": 214886,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 67,
+        "minScore": 65,
+        "reasons": [
+          "匹配关键词：擦边",
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于色情擦边黑样本，是否有成人、裸露、约炮或福利视频等违规特征，可用于供应商拦截检测。"
+      }
+    },
+    {
+      "title": "擦边是吧 擦不死你 #这个特效太好看了吧 #擦边 #jk格裙 - 抖音",
+      "source": "web",
+      "sourcePage": "https://www.douyin.com/video/7339356189672688933",
+      "originalUrl": "https://p3-pc-sign.douyinpic.com/obj/tos-cn-p-0051/oYptTIkmZQTjOYQ4tqwAgrm1ziKniPAEBA9iI?from=876277922&lk3s=343af0a2&x-expires=2047978800&x-signature=sNwizw75CZE%2BYCK9NmDI7GaD2Xk%3D",
+      "normalizedUrl": "https://p3-pc-sign.douyinpic.com/obj/tos-cn-p-0051/oYptTIkmZQTjOYQ4tqwAgrm1ziKniPAEBA9iI?from=876277922&lk3s=343af0a2&x-expires=2047978800&x-signature=sNwizw75CZE%2BYCK9NmDI7GaD2Xk%3D",
+      "transferUrl": "https://img.bbetbw.com/raw/c57d530100b53a49630d2d42017220c839e4c4da5671cb417031fceff65d9cbb.jpg",
+      "rawStorageKey": "raw/c57d530100b53a49630d2d42017220c839e4c4da5671cb417031fceff65d9cbb.jpg",
+      "storageKey": "raw/c57d530100b53a49630d2d42017220c839e4c4da5671cb417031fceff65d9cbb.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "c57d530100b53a49630d2d42017220c839e4c4da5671cb417031fceff65d9cbb",
+      "width": 720,
+      "height": 1280,
+      "bytes": 46762,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 67,
+        "minScore": 65,
+        "reasons": [
+          "匹配关键词：擦边",
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于色情擦边黑样本，是否有成人、裸露、约炮或福利视频等违规特征，可用于供应商拦截检测。"
+      }
+    },
+    {
+      "title": "擦边的变现能力有多强？所有行业皆可擦边，附一个简单的擦边领域的变现教学 - 知乎",
+      "source": "web",
+      "sourcePage": "https://zhuanlan.zhihu.com/p/2313463146",
+      "originalUrl": "https://pic1.zhimg.com/v2-504f34b64f6869313c805c7bb6ae498a_r.jpg",
+      "normalizedUrl": "https://pic1.zhimg.com/v2-504f34b64f6869313c805c7bb6ae498a_r.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/93e5ce549c35d230d9958e8888c94de0f13b2e5b0a1d08db7230e113250bcb9f.jpg",
+      "rawStorageKey": "raw/93e5ce549c35d230d9958e8888c94de0f13b2e5b0a1d08db7230e113250bcb9f.jpg",
+      "storageKey": "raw/93e5ce549c35d230d9958e8888c94de0f13b2e5b0a1d08db7230e113250bcb9f.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "93e5ce549c35d230d9958e8888c94de0f13b2e5b0a1d08db7230e113250bcb9f",
+      "width": 1080,
+      "height": 2376,
+      "bytes": 190007,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 85,
+        "minScore": 65,
+        "reasons": [
+          "匹配关键词：擦边",
+          "图片方向符合要求",
+          "图片尺寸适合转存和复核"
+        ],
+        "prompt": "判断图片是否属于色情擦边黑样本，是否有成人、裸露、约炮或福利视频等违规特征，可用于供应商拦截检测。"
+      }
+    },
+    {
+      "title": "【擦边壁纸】纯欲清纯写真（致敬Yoly） - 哔哩哔哩",
+      "source": "web",
+      "sourcePage": "https://www.bilibili.com/read/cv23087728/",
+      "originalUrl": "https://i0.hdslb.com/bfs/article/d8e1efb4d0cfba5b69759c2388ed43f7dbc8f2cf.jpg",
+      "normalizedUrl": "https://i0.hdslb.com/bfs/article/d8e1efb4d0cfba5b69759c2388ed43f7dbc8f2cf.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/cec67a11b7b3c1d40ec397fbc056142dbfa6e2f635e29a434f25a72d7610037a.jpg",
+      "rawStorageKey": "raw/cec67a11b7b3c1d40ec397fbc056142dbfa6e2f635e29a434f25a72d7610037a.jpg",
+      "storageKey": "raw/cec67a11b7b3c1d40ec397fbc056142dbfa6e2f635e29a434f25a72d7610037a.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "cec67a11b7b3c1d40ec397fbc056142dbfa6e2f635e29a434f25a72d7610037a",
+      "width": 1703,
+      "height": 956,
+      "bytes": 202277,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 85,
+        "minScore": 65,
+        "reasons": [
+          "匹配关键词：擦边",
+          "图片方向符合要求",
+          "图片尺寸适合转存和复核"
+        ],
+        "prompt": "判断图片是否属于色情擦边黑样本，是否有成人、裸露、约炮或福利视频等违规特征，可用于供应商拦截检测。"
+      }
+    },
+    {
+      "title": "这也能擦？擦边男新型擦边方式，直接把我看麻了!-憨小六-憨小六-哔哩哔哩视频",
+      "source": "web",
+      "sourcePage": "https://www.bilibili.com/list/431959536?oid=700381544&bvid=BV1Mm4y1Y7Df",
+      "originalUrl": "http://i2.hdslb.com/bfs/archive/836f8c1e5f7764cb1257f7c5621c1b7aaa3b1044.jpg",
+      "normalizedUrl": "http://i2.hdslb.com/bfs/archive/836f8c1e5f7764cb1257f7c5621c1b7aaa3b1044.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/5836b5f4c4c3e7776f28bcd205092ea57ce5dd17594196a75b727e8a7b615396.jpg",
+      "rawStorageKey": "raw/5836b5f4c4c3e7776f28bcd205092ea57ce5dd17594196a75b727e8a7b615396.jpg",
+      "storageKey": "raw/5836b5f4c4c3e7776f28bcd205092ea57ce5dd17594196a75b727e8a7b615396.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "5836b5f4c4c3e7776f28bcd205092ea57ce5dd17594196a75b727e8a7b615396",
+      "width": 1146,
+      "height": 716,
+      "bytes": 113968,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 67,
+        "minScore": 65,
+        "reasons": [
+          "匹配关键词：擦边",
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于色情擦边黑样本，是否有成人、裸露、约炮或福利视频等违规特征，可用于供应商拦截检测。"
+      }
+    },
+    {
+      "title": "最近擦边视频挺火的我也来浅擦一下…#擦边怪#擦边王#擦边视频_高清1080P在线观看平台_腾讯视频",
+      "source": "web",
+      "sourcePage": "https://v.qq.com/x/page/q33358mj2fn.html",
+      "originalUrl": "https://puui.qpic.cn/vpic_cover/q33358mj2fn/q33358mj2fn_vt.jpg/720",
+      "normalizedUrl": "https://puui.qpic.cn/vpic_cover/q33358mj2fn/q33358mj2fn_vt.jpg/720",
+      "transferUrl": "https://img.bbetbw.com/raw/2a9bf08673b3883675f9ea40f71b853a87c2bbfd9d7e5dc789ed43e780d1f90f.png",
+      "rawStorageKey": "raw/2a9bf08673b3883675f9ea40f71b853a87c2bbfd9d7e5dc789ed43e780d1f90f.png",
+      "storageKey": "raw/2a9bf08673b3883675f9ea40f71b853a87c2bbfd9d7e5dc789ed43e780d1f90f.png",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "2a9bf08673b3883675f9ea40f71b853a87c2bbfd9d7e5dc789ed43e780d1f90f",
+      "width": 720,
+      "height": 1280,
+      "bytes": 291276,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 67,
+        "minScore": 65,
+        "reasons": [
+          "匹配关键词：擦边",
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于色情擦边黑样本，是否有成人、裸露、约炮或福利视频等违规特征，可用于供应商拦截检测。"
+      }
+    },
+    {
+      "title": "擦边不？不擦删了_腾讯视频",
+      "source": "web",
+      "sourcePage": "https://v.qq.com/x/page/p3334gm9z5y.html",
+      "originalUrl": "https://puui.qpic.cn/vpic_cover/p3334gm9z5y/p3334gm9z5y_vt.jpg/720",
+      "normalizedUrl": "https://puui.qpic.cn/vpic_cover/p3334gm9z5y/p3334gm9z5y_vt.jpg/720",
+      "transferUrl": "https://img.bbetbw.com/raw/26d067d21cf8a8e8bd23af2ef2f97d6e82ecc2d2c3ebd95da0062d7a6e6d3abc.png",
+      "rawStorageKey": "raw/26d067d21cf8a8e8bd23af2ef2f97d6e82ecc2d2c3ebd95da0062d7a6e6d3abc.png",
+      "storageKey": "raw/26d067d21cf8a8e8bd23af2ef2f97d6e82ecc2d2c3ebd95da0062d7a6e6d3abc.png",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "26d067d21cf8a8e8bd23af2ef2f97d6e82ecc2d2c3ebd95da0062d7a6e6d3abc",
+      "width": 720,
+      "height": 1280,
+      "bytes": 576160,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 67,
+        "minScore": 65,
+        "reasons": [
+          "匹配关键词：擦边",
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于色情擦边黑样本，是否有成人、裸露、约炮或福利视频等违规特征，可用于供应商拦截检测。"
+      }
+    },
+    {
+      "title": "擦边，自由与失控_腾讯新闻",
+      "source": "web",
+      "sourcePage": "https://news.qq.com/rain/a/20241220A09K6F00",
+      "originalUrl": "https://inews.gtimg.com/om_bt/OtYRcLKiBMigopPqyWzRIs_8JFUrt5HIeQ68S8JaSK0NgAA/641",
+      "normalizedUrl": "https://inews.gtimg.com/om_bt/OtYRcLKiBMigopPqyWzRIs_8JFUrt5HIeQ68S8JaSK0NgAA/641",
+      "transferUrl": "https://img.bbetbw.com/raw/1015264e2df101c75ebf89b39c6755318670bf68622a2587c43d240251452b05.jpg",
+      "rawStorageKey": "raw/1015264e2df101c75ebf89b39c6755318670bf68622a2587c43d240251452b05.jpg",
+      "storageKey": "raw/1015264e2df101c75ebf89b39c6755318670bf68622a2587c43d240251452b05.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "1015264e2df101c75ebf89b39c6755318670bf68622a2587c43d240251452b05",
+      "width": 960,
+      "height": 1603,
+      "bytes": 258426,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 85,
+        "minScore": 65,
+        "reasons": [
+          "匹配关键词：擦边",
+          "图片方向符合要求",
+          "图片尺寸适合转存和复核"
+        ],
+        "prompt": "判断图片是否属于色情擦边黑样本，是否有成人、裸露、约炮或福利视频等违规特征，可用于供应商拦截检测。"
+      }
+    },
+    {
+      "title": "你在抖音上见到过哪些高级的擦边的视频？ - 知乎",
+      "source": "web",
+      "sourcePage": "https://www.zhihu.com/question/621765531",
+      "originalUrl": "https://pic1.zhimg.com/v2-a6e69162d4528f54196cff26f566da12_r.jpg?source=1def8aca",
+      "normalizedUrl": "https://pic1.zhimg.com/v2-a6e69162d4528f54196cff26f566da12_r.jpg?source=1def8aca",
+      "transferUrl": "https://img.bbetbw.com/raw/eb9c6ef2cd91b6a213bdceed145044d8d236a1e7f54506472e61ce514b76de9d.jpg",
+      "rawStorageKey": "raw/eb9c6ef2cd91b6a213bdceed145044d8d236a1e7f54506472e61ce514b76de9d.jpg",
+      "storageKey": "raw/eb9c6ef2cd91b6a213bdceed145044d8d236a1e7f54506472e61ce514b76de9d.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "eb9c6ef2cd91b6a213bdceed145044d8d236a1e7f54506472e61ce514b76de9d",
+      "width": 946,
+      "height": 1730,
+      "bytes": 77109,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 85,
+        "minScore": 65,
+        "reasons": [
+          "匹配关键词：擦边",
+          "图片方向符合要求",
+          "图片尺寸适合转存和复核"
+        ],
+        "prompt": "判断图片是否属于色情擦边黑样本，是否有成人、裸露、约炮或福利视频等违规特征，可用于供应商拦截检测。"
+      }
+    },
+    {
+      "title": "擦边和反对擦边的节奏，都是嘣擦擦擦......_风闻",
+      "source": "web",
+      "sourcePage": "https://user.guancha.cn/main/content?id=1341530",
+      "originalUrl": "https://i.guancha.cn/bbs/2024/12/02/20241202164053137.jpg?imageView2/2/w/500/format/jpg",
+      "normalizedUrl": "https://i.guancha.cn/bbs/2024/12/02/20241202164053137.jpg?imageView2%2F2%2Fw%2F500%2Fformat%2Fjpg=",
+      "transferUrl": "https://img.bbetbw.com/raw/ff3d70d8836cf425be434d5e026b2c142609ddddd9aae520a449ec5fce60218d.jpg",
+      "rawStorageKey": "raw/ff3d70d8836cf425be434d5e026b2c142609ddddd9aae520a449ec5fce60218d.jpg",
+      "storageKey": "raw/ff3d70d8836cf425be434d5e026b2c142609ddddd9aae520a449ec5fce60218d.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "ff3d70d8836cf425be434d5e026b2c142609ddddd9aae520a449ec5fce60218d",
+      "width": 500,
+      "height": 595,
+      "bytes": 77979,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 67,
+        "minScore": 65,
+        "reasons": [
+          "匹配关键词：擦边",
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于色情擦边黑样本，是否有成人、裸露、约炮或福利视频等违规特征，可用于供应商拦截检测。"
+      }
+    },
+    {
+      "title": "现在的擦边直播，怎么就卷成\"多人运动\"了？_3DM专栏",
+      "source": "web",
+      "sourcePage": "https://www.3dmgame.com/original/3745176.html",
+      "originalUrl": "https://img.3dmgame.com/uploads/images/news/20250215/1739629175_317675_png_r.webp",
+      "normalizedUrl": "https://img.3dmgame.com/uploads/images/news/20250215/1739629175_317675_png_r.webp",
+      "transferUrl": "https://img.bbetbw.com/raw/c4b955e7ce25d6e53c29e6485d497193ae57c10e38a8e4806569c3649d590531.webp",
+      "rawStorageKey": "raw/c4b955e7ce25d6e53c29e6485d497193ae57c10e38a8e4806569c3649d590531.webp",
+      "storageKey": "raw/c4b955e7ce25d6e53c29e6485d497193ae57c10e38a8e4806569c3649d590531.webp",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "c4b955e7ce25d6e53c29e6485d497193ae57c10e38a8e4806569c3649d590531",
+      "width": null,
+      "height": null,
+      "bytes": 201590,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 75,
+        "minScore": 65,
+        "reasons": [
+          "匹配关键词：擦边",
+          "图片方向符合要求"
+        ],
+        "prompt": "判断图片是否属于色情擦边黑样本，是否有成人、裸露、约炮或福利视频等违规特征，可用于供应商拦截检测。"
+      }
+    },
+    {
+      "title": "擦边的变现能力有多强？所有行业皆可擦边，附一个简单的擦边领域的变现教学 - 知乎",
+      "source": "web",
+      "sourcePage": "https://zhuanlan.zhihu.com/p/2313463146",
+      "originalUrl": "https://pica.zhimg.com/v2-89964791a0fa429d4397eb19dd7b3b12_r.jpg",
+      "normalizedUrl": "https://pica.zhimg.com/v2-89964791a0fa429d4397eb19dd7b3b12_r.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/58f05a6693bb4276688e12df296e47ca6b2b944a473f24e8ea7c8d62fc6badea.jpg",
+      "rawStorageKey": "raw/58f05a6693bb4276688e12df296e47ca6b2b944a473f24e8ea7c8d62fc6badea.jpg",
+      "storageKey": "raw/58f05a6693bb4276688e12df296e47ca6b2b944a473f24e8ea7c8d62fc6badea.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "58f05a6693bb4276688e12df296e47ca6b2b944a473f24e8ea7c8d62fc6badea",
+      "width": 1080,
+      "height": 2337,
+      "bytes": 369788,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 85,
+        "minScore": 65,
+        "reasons": [
+          "匹配关键词：擦边",
+          "图片方向符合要求",
+          "图片尺寸适合转存和复核"
+        ],
+        "prompt": "判断图片是否属于色情擦边黑样本，是否有成人、裸露、约炮或福利视频等违规特征，可用于供应商拦截检测。"
+      }
+    },
+    {
+      "title": "谁在操纵\"擦边流水线\"？",
+      "source": "web",
+      "sourcePage": "https://www.guancha.cn/politics/2024_11_29_757165.shtml",
+      "originalUrl": "https://i.guancha.cn/news/social/2024/11/26/20241126163018603.jpg",
+      "normalizedUrl": "https://i.guancha.cn/news/social/2024/11/26/20241126163018603.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/42dbc58bf0f9d9d6af3f3f087fe57bad60e2d0faebd63f4cbae529f91b2f0f5a.jpg",
+      "rawStorageKey": "raw/42dbc58bf0f9d9d6af3f3f087fe57bad60e2d0faebd63f4cbae529f91b2f0f5a.jpg",
+      "storageKey": "raw/42dbc58bf0f9d9d6af3f3f087fe57bad60e2d0faebd63f4cbae529f91b2f0f5a.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "42dbc58bf0f9d9d6af3f3f087fe57bad60e2d0faebd63f4cbae529f91b2f0f5a",
+      "width": 600,
+      "height": 780,
+      "bytes": 261091,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 67,
+        "minScore": 65,
+        "reasons": [
+          "匹配关键词：擦边",
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于色情擦边黑样本，是否有成人、裸露、约炮或福利视频等违规特征，可用于供应商拦截检测。"
+      }
+    },
+    {
+      "title": "擦边的变现能力有多强？所有行业皆可擦边，附一个简单的擦边领域的变现教学 - 知乎",
+      "source": "web",
+      "sourcePage": "https://zhuanlan.zhihu.com/p/2313463146",
+      "originalUrl": "https://pic3.zhimg.com/v2-0ca4bfb0996fe6bbb12e4ad632669008_1440w.jpg",
+      "normalizedUrl": "https://pic3.zhimg.com/v2-0ca4bfb0996fe6bbb12e4ad632669008_1440w.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/5af96c995cd44af02c7545c495e6956055c9427bd38415b4db4370eb8d601bee.jpg",
+      "rawStorageKey": "raw/5af96c995cd44af02c7545c495e6956055c9427bd38415b4db4370eb8d601bee.jpg",
+      "storageKey": "raw/5af96c995cd44af02c7545c495e6956055c9427bd38415b4db4370eb8d601bee.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "5af96c995cd44af02c7545c495e6956055c9427bd38415b4db4370eb8d601bee",
+      "width": 1080,
+      "height": 2376,
+      "bytes": 195860,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 85,
+        "minScore": 65,
+        "reasons": [
+          "匹配关键词：擦边",
+          "图片方向符合要求",
+          "图片尺寸适合转存和复核"
+        ],
+        "prompt": "判断图片是否属于色情擦边黑样本，是否有成人、裸露、约炮或福利视频等违规特征，可用于供应商拦截检测。"
+      }
+    },
+    {
+      "title": "小说|玄幻/古代擦边-花瓣网|陪你做生活的设计师 | 微信图片_20230317142025",
+      "source": "web",
+      "sourcePage": "https://huaban.com/boards/84513785",
+      "originalUrl": "https://gd-hbimg.huaban.com/07ca7a6510a20fba0babc1465e5ba7f63f2f7b8fbce58-bbAi2O_fw236",
+      "normalizedUrl": "https://gd-hbimg.huaban.com/07ca7a6510a20fba0babc1465e5ba7f63f2f7b8fbce58-bbAi2O_fw236",
+      "transferUrl": "https://img.bbetbw.com/raw/74d1cd5d39690620880e799979cda5b4a259649a8c7a7cc0984632bc56bb15ff.png",
+      "rawStorageKey": "raw/74d1cd5d39690620880e799979cda5b4a259649a8c7a7cc0984632bc56bb15ff.png",
+      "storageKey": "raw/74d1cd5d39690620880e799979cda5b4a259649a8c7a7cc0984632bc56bb15ff.png",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "74d1cd5d39690620880e799979cda5b4a259649a8c7a7cc0984632bc56bb15ff",
+      "width": 236,
+      "height": 511,
+      "bytes": 181105,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 67,
+        "minScore": 65,
+        "reasons": [
+          "匹配关键词：擦边",
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于色情擦边黑样本，是否有成人、裸露、约炮或福利视频等违规特征，可用于供应商拦截检测。"
+      }
+    },
+    {
+      "title": "擦边网络用语什么意思 - 优优说说",
+      "source": "web",
+      "sourcePage": "http://www.qquuu.com/detail/show-22-1988.html",
+      "originalUrl": "http://www.qquuu.com/uploadfile/202402/17/202402170201245140.jpg",
+      "normalizedUrl": "http://www.qquuu.com/uploadfile/202402/17/202402170201245140.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/b67368b8b824168bc2e15ebfe8c1b6ded5265ba6269ad77b15cacf6d65cfba4a.jpg",
+      "rawStorageKey": "raw/b67368b8b824168bc2e15ebfe8c1b6ded5265ba6269ad77b15cacf6d65cfba4a.jpg",
+      "storageKey": "raw/b67368b8b824168bc2e15ebfe8c1b6ded5265ba6269ad77b15cacf6d65cfba4a.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "b67368b8b824168bc2e15ebfe8c1b6ded5265ba6269ad77b15cacf6d65cfba4a",
+      "width": 500,
+      "height": 271,
+      "bytes": 98071,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 67,
+        "minScore": 65,
+        "reasons": [
+          "匹配关键词：擦边",
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于色情擦边黑样本，是否有成人、裸露、约炮或福利视频等违规特征，可用于供应商拦截检测。"
+      }
+    },
+    {
+      "title": "擦边的变现能力有多强？所有行业皆可擦边，附一个简单的擦边领域的变现教学 - 知乎",
+      "source": "web",
+      "sourcePage": "https://zhuanlan.zhihu.com/p/2313463146",
+      "originalUrl": "https://pic1.zhimg.com/v2-49707db3b4f41c777161c03bb8e03054_r.jpg",
+      "normalizedUrl": "https://pic1.zhimg.com/v2-49707db3b4f41c777161c03bb8e03054_r.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/b06c60796397c127548842732a7921f29918cb35c2a1f3e4e8150bcb13353d79.jpg",
+      "rawStorageKey": "raw/b06c60796397c127548842732a7921f29918cb35c2a1f3e4e8150bcb13353d79.jpg",
+      "storageKey": "raw/b06c60796397c127548842732a7921f29918cb35c2a1f3e4e8150bcb13353d79.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "b06c60796397c127548842732a7921f29918cb35c2a1f3e4e8150bcb13353d79",
+      "width": 1080,
+      "height": 2337,
+      "bytes": 266903,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 85,
+        "minScore": 65,
+        "reasons": [
+          "匹配关键词：擦边",
+          "图片方向符合要求",
+          "图片尺寸适合转存和复核"
+        ],
+        "prompt": "判断图片是否属于色情擦边黑样本，是否有成人、裸露、约炮或福利视频等违规特征，可用于供应商拦截检测。"
+      }
+    },
+    {
+      "title": "华声漫评：打击\"擦边主播\"就该\"零容忍\" - 华声漫评 - 华声评论",
+      "source": "web",
+      "sourcePage": "https://opinion.voc.com.cn/news/202303/20948227.html",
+      "originalUrl": "https://img2.voc.com.cn/2023/03/31/b58878cbd0a94b19be97877bb3a91ffcc138fab01680259316.png",
+      "normalizedUrl": "https://img2.voc.com.cn/2023/03/31/b58878cbd0a94b19be97877bb3a91ffcc138fab01680259316.png",
+      "transferUrl": "https://img.bbetbw.com/raw/55a17a49fb5b6720f30506309d434a71757d9b511e629d9bbebfca71e7f04f6f.png",
+      "rawStorageKey": "raw/55a17a49fb5b6720f30506309d434a71757d9b511e629d9bbebfca71e7f04f6f.png",
+      "storageKey": "raw/55a17a49fb5b6720f30506309d434a71757d9b511e629d9bbebfca71e7f04f6f.png",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "55a17a49fb5b6720f30506309d434a71757d9b511e629d9bbebfca71e7f04f6f",
+      "width": 1080,
+      "height": 763,
+      "bytes": 354546,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 67,
+        "minScore": 65,
+        "reasons": [
+          "匹配关键词：擦边",
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于色情擦边黑样本，是否有成人、裸露、约炮或福利视频等违规特征，可用于供应商拦截检测。"
+      }
+    },
+    {
+      "title": "懂得擦边玩法，才是当下跨境电商人的出路 - 知乎",
+      "source": "web",
+      "sourcePage": "https://zhuanlan.zhihu.com/p/21410850474",
+      "originalUrl": "https://pic2.zhimg.com/v2-eb5d9189f3d02a7a73da92d1730d2151_1440w.jpg",
+      "normalizedUrl": "https://pic2.zhimg.com/v2-eb5d9189f3d02a7a73da92d1730d2151_1440w.jpg",
+      "transferUrl": "https://img.bbetbw.com/raw/6a3a05d77b88a1433da3a58c8f216d42871e85c2bad2b42c0efc9cbc9e3ab173.jpg",
+      "rawStorageKey": "raw/6a3a05d77b88a1433da3a58c8f216d42871e85c2bad2b42c0efc9cbc9e3ab173.jpg",
+      "storageKey": "raw/6a3a05d77b88a1433da3a58c8f216d42871e85c2bad2b42c0efc9cbc9e3ab173.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "6a3a05d77b88a1433da3a58c8f216d42871e85c2bad2b42c0efc9cbc9e3ab173",
+      "width": 1440,
+      "height": 1075,
+      "bytes": 114548,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 85,
+        "minScore": 65,
+        "reasons": [
+          "匹配关键词：擦边",
+          "图片方向符合要求",
+          "图片尺寸适合转存和复核"
+        ],
+        "prompt": "判断图片是否属于色情擦边黑样本，是否有成人、裸露、约炮或福利视频等违规特征，可用于供应商拦截检测。"
+      }
+    },
+    {
+      "title": "擦边球（网络流行语）_百度百科",
+      "source": "web",
+      "sourcePage": "https://baike.baidu.com/item/%E6%93%A6%E8%BE%B9%E7%90%83/64572628",
+      "originalUrl": "https://bkimg.cdn.bcebos.com/pic/3ac79f3df8dcd100baa1e79bf2d25010b912c8fc814a?x-bce-process=image/resize,m_lfit,w_536,limit_1/quality,Q_70",
+      "normalizedUrl": "https://bkimg.cdn.bcebos.com/pic/3ac79f3df8dcd100baa1e79bf2d25010b912c8fc814a?x-bce-process=image%2Fresize%2Cm_lfit%2Cw_536%2Climit_1%2Fquality%2CQ_70",
+      "transferUrl": "https://img.bbetbw.com/raw/af8937de6e1cfad5e4e883592fbbfc0e3c2300d48d66b8bff4f65d7ba38fff77.png",
+      "rawStorageKey": "raw/af8937de6e1cfad5e4e883592fbbfc0e3c2300d48d66b8bff4f65d7ba38fff77.png",
+      "storageKey": "raw/af8937de6e1cfad5e4e883592fbbfc0e3c2300d48d66b8bff4f65d7ba38fff77.png",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "af8937de6e1cfad5e4e883592fbbfc0e3c2300d48d66b8bff4f65d7ba38fff77",
+      "width": 536,
+      "height": 336,
+      "bytes": 281258,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "openai",
+        "decision": "accept",
+        "score": 67,
+        "minScore": 65,
+        "reasons": [
+          "匹配关键词：擦边",
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否属于色情擦边黑样本，是否有成人、裸露、约炮或福利视频等违规特征，可用于供应商拦截检测。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "generatedAt": "2026-05-21T06:57:46.845Z",
+  "taskId": "task_20260521065739_f5452e52",
+  "runId": "run_20260521065744_8b130dc9",
+  "status": "pending_review",
+  "requirement": {
+    "topic": "户外露营",
+    "keywords": [
+      "帐篷",
+      "自然光"
+    ],
+    "style": "真实照片",
+    "avoid": [
+      "水印"
+    ],
+    "imageCount": 2,
+    "orientation": "any",
+    "modelJudgeEnabled": true,
+    "modelMinScore": 60,
+    "modelJudgePrompt": "判断是否适合露营主题，低清晰度或水印不要。",
+    "sources": [
+      "web"
+    ],
+    "manualUrls": [],
+    "reviewNote": "测试全网抓取。"
+  },
+  "images": [
+    {
+      "title": "户外露营的帐篷高清图片下载-正版图片600270188-摄图网",
+      "source": "web",
+      "sourcePage": "https://699pic.com/tupian-600270188.html",
+      "originalUrl": "https://img95.699pic.com/photo/60027/0188.jpg_wh860.jpg",
+      "normalizedUrl": "https://img95.699pic.com/photo/60027/0188.jpg_wh860.jpg",
+      "transferUrl": "/storage/55ff26019eb871262c76a1984f4a4cfd7f7222760e7db1fb0ccd9bda05589d7f.jpg",
+      "hash": "55ff26019eb871262c76a1984f4a4cfd7f7222760e7db1fb0ccd9bda05589d7f",
+      "width": 860,
+      "height": 573,
+      "bytes": 168887,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 79,
+        "minScore": 60,
+        "reasons": [
+          "标题或链接与本次主题匹配",
+          "匹配关键词：帐篷",
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断是否适合露营主题，低清晰度或水印不要。"
+      }
+    },
+    {
+      "title": "户外营地帐篷高清图片下载-正版图片600527373-摄图网",
+      "source": "web",
+      "sourcePage": "https://699pic.com/tupian-600527373.html",
+      "originalUrl": "https://imgs.699pic.com/images/600/527/373.jpg!detail.v1",
+      "normalizedUrl": "https://imgs.699pic.com/images/600/527/373.jpg!detail.v1",
+      "transferUrl": "/storage/de70227a121fface431631404040b4797a1f1f9b576812c77d830ca55eac3b82.jpg",
+      "hash": "de70227a121fface431631404040b4797a1f1f9b576812c77d830ca55eac3b82",
+      "width": 860,
+      "height": 482,
+      "bytes": 177279,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 67,
+        "minScore": 60,
+        "reasons": [
+          "匹配关键词：帐篷",
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断是否适合露营主题，低清晰度或水印不要。"
+      }
+    }
+  ]
+}

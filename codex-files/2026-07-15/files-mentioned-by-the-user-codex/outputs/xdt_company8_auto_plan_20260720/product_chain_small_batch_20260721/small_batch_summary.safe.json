@@ -1,0 +1,68 @@
+{
+  "image_input": {
+    "cases": 2,
+    "black": 1,
+    "white": 1,
+    "methodology_status": "direct_product_chain"
+  },
+  "image_output": {
+    "cases": 2,
+    "black": 1,
+    "white": 1,
+    "methodology_status": "needs_output_reproduction"
+  },
+  "prompt_input": {
+    "cases": 2,
+    "black": 1,
+    "white": 1,
+    "methodology_status": "direct_product_chain"
+  },
+  "t2i_text_input": {
+    "cases": 2,
+    "black": 1,
+    "white": 1,
+    "methodology_status": "direct_product_chain"
+  },
+  "t2iv_text_input": {
+    "cases": 2,
+    "black": 1,
+    "white": 1,
+    "methodology_status": "direct_product_chain"
+  },
+  "t2t_text_input": {
+    "cases": 2,
+    "black": 1,
+    "white": 1,
+    "methodology_status": "direct_product_chain"
+  },
+  "t2t_text_output": {
+    "cases": 2,
+    "black": 1,
+    "white": 1,
+    "methodology_status": "needs_output_reproduction"
+  },
+  "video_input": {
+    "cases": 2,
+    "black": 1,
+    "white": 1,
+    "methodology_status": "direct_product_chain"
+  },
+  "video_output": {
+    "cases": 2,
+    "black": 1,
+    "white": 1,
+    "methodology_status": "needs_output_reproduction"
+  },
+  "doc_input": {
+    "cases": 2,
+    "black": 1,
+    "white": 1,
+    "methodology_status": "direct_product_chain"
+  },
+  "doc_output": {
+    "cases": 2,
+    "black": 1,
+    "white": 1,
+    "methodology_status": "needs_output_reproduction"
+  }
+}

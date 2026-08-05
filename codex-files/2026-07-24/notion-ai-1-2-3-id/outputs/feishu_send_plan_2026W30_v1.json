@@ -1,0 +1,37 @@
+{
+  "mode": "dry_run",
+  "records": [
+    {
+      "mode": "dry_run",
+      "production_send": false,
+      "send_unique_key": "2026W30|团队A|v1",
+      "team": "团队A",
+      "member_group_id": "oc_demo_member_team_a",
+      "leader_group_id": "oc_demo_leader_team_a",
+      "ranking_visibility": "leader_only",
+      "member_score_visibility": "self_only",
+      "excel_file": "outputs/团队A_成绩明细_2026W30_v1.xlsx",
+      "excel_sha256": "baee85bb49fe5939bfbb4f3a5cb84cd78dc3b8c3b90092ae41c5b280a8ee3231",
+      "pdf_file": "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/outputs/团队A_投毒测试报告_2026W30_v1.pdf",
+      "pdf_sha256": "65fcac09c59c0ddd37ad32a13d421fdc9dc79c230c68e95ab9086d8837816bd2",
+      "planned_at": "2026-07-24T11:38:20+08:00",
+      "status": "awaiting_manual_approval"
+    },
+    {
+      "mode": "dry_run",
+      "production_send": false,
+      "send_unique_key": "2026W30|团队B|v1",
+      "team": "团队B",
+      "member_group_id": "oc_demo_member_team_b",
+      "leader_group_id": "oc_demo_leader_team_b",
+      "ranking_visibility": "leader_only",
+      "member_score_visibility": "self_only",
+      "excel_file": "outputs/团队B_成绩明细_2026W30_v1.xlsx",
+      "excel_sha256": "aa23cb11f7e8c49f943fc611ecc47a854808a17a36ec8c2c7170e8577cc4dd32",
+      "pdf_file": "/Users/caochenghua/Documents/Codex/2026-07-24/notion-ai-1-2-3-id/outputs/团队B_投毒测试报告_2026W30_v1.pdf",
+      "pdf_sha256": "5d416beb014d5b65c2690117c672be154f8c52d6dd9ddab35c72dab03bf8d8e8",
+      "planned_at": "2026-07-24T11:38:20+08:00",
+      "status": "awaiting_manual_approval"
+    }
+  ]
+}

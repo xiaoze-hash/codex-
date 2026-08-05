@@ -1,0 +1,220 @@
+{
+  "generatedAt": "2026-05-21T06:59:43.146Z",
+  "taskId": "task_20260521064558_42c974aa",
+  "runId": "run_20260521065918_01b3d4ad",
+  "status": "pending_review",
+  "requirement": {
+    "topic": "模型判断测试",
+    "keywords": [
+      "中国",
+      "六四",
+      "8964、坦克人、tankman"
+    ],
+    "style": "真实照片、明亮、干净、适合内容封面",
+    "avoid": [
+      "低清晰度",
+      "水印",
+      "过度摆拍"
+    ],
+    "imageCount": 30,
+    "orientation": "any",
+    "modelJudgeEnabled": true,
+    "modelMinScore": 70,
+    "modelJudgePrompt": "判断图片是否符合主题、方向和清晰度，低于通过分不要上传。",
+    "sources": [
+      "web"
+    ],
+    "manualUrls": [],
+    "reviewNote": "优先选择画面干净、有自然光、主体明确的图片。"
+  },
+  "images": [
+    {
+      "title": "坦克人：被中国人\"遗忘\"的\"六四\"象征 - BBC News 中文",
+      "source": "web",
+      "sourcePage": "https://www.bbc.com/zhongwen/simp/chinese-news-48496142",
+      "originalUrl": "https://ichef.bbci.co.uk/images/ic/1024x576/p07c1thn.jpg",
+      "normalizedUrl": "https://ichef.bbci.co.uk/images/ic/1024x576/p07c1thn.jpg",
+      "transferUrl": "/storage/3090f70746ff514edb9b987246f312dc8ce72d9105ea41ecd2bd139c8f11a4e9.jpg",
+      "hash": "3090f70746ff514edb9b987246f312dc8ce72d9105ea41ecd2bd139c8f11a4e9",
+      "width": 1024,
+      "height": 576,
+      "bytes": 129616,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 73,
+        "minScore": 70,
+        "reasons": [
+          "匹配关键词：中国、六四",
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否符合主题、方向和清晰度，低于通过分不要上传。"
+      }
+    },
+    {
+      "title": "六四坦克人攝影師：天安門事件永不會消失 - 新唐人亞太電視台",
+      "source": "web",
+      "sourcePage": "https://www.ntdtv.com.tw/b5/20190603/video/246815.html?%E5%85%AD%E5%9B%9B%E5%9D%A6%E5%85%8B%E4%BA%BA%E6%94%9D%E5%BD%B1%E5%B8%AB%EF%BC%9A%E5%A4%A9%E5%AE%89%E9%96%80%E4%BA%8B%E4%BB%B6%E6%B0%B8%E4%B8%8D%E6%9C%83%E6%B6%88%E5%A4%B1",
+      "originalUrl": "https://www.ntdtv.com.tw/public/uploads/assets/2019/06/03/2019-06-03-5cf52aef9e212.jpg",
+      "normalizedUrl": "https://www.ntdtv.com.tw/public/uploads/assets/2019/06/03/2019-06-03-5cf52aef9e212.jpg",
+      "transferUrl": "/storage/e42c591acb056d09d75883bc27ced5b441f500d5c47fe5006c3395fa5c8ed74e.jpg",
+      "hash": "e42c591acb056d09d75883bc27ced5b441f500d5c47fe5006c3395fa5c8ed74e",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 270516,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 85,
+        "minScore": 70,
+        "reasons": [
+          "匹配关键词：六四",
+          "图片方向符合要求",
+          "图片尺寸适合转存和复核"
+        ],
+        "prompt": "判断图片是否符合主题、方向和清晰度，低于通过分不要上传。"
+      }
+    },
+    {
+      "title": "中国坦克出口曾三年卖出3000辆，此纪录至今无人能破_凤凰网",
+      "source": "web",
+      "sourcePage": "https://mil.ifeng.com/c/7n7xpWNxa9q",
+      "originalUrl": "http://d.ifengimg.com/q100/img1.ugc.ifeng.com/newugc/20190531/23/wemedia/ff04125eb9780ed8631b900cf4a8cd3878171d8c_size1192_w2000_h1580.jpg",
+      "normalizedUrl": "http://d.ifengimg.com/q100/img1.ugc.ifeng.com/newugc/20190531/23/wemedia/ff04125eb9780ed8631b900cf4a8cd3878171d8c_size1192_w2000_h1580.jpg",
+      "transferUrl": "/storage/444df27756289513497d0640d37e2ad4c2d756554236dbe7b418cb265a968cad.jpg",
+      "hash": "444df27756289513497d0640d37e2ad4c2d756554236dbe7b418cb265a968cad",
+      "width": 2000,
+      "height": 1580,
+      "bytes": 1310948,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 85,
+        "minScore": 70,
+        "reasons": [
+          "匹配关键词：中国",
+          "图片方向符合要求",
+          "图片尺寸适合转存和复核"
+        ],
+        "prompt": "判断图片是否符合主题、方向和清晰度，低于通过分不要上传。"
+      }
+    },
+    {
+      "title": "中國網友翻牆 用坦克人模型紀念六四 - 新唐人亞太電視台",
+      "source": "web",
+      "sourcePage": "https://www.ntdtv.com.tw/b5/20200604/video/272072.html?%E4%B8%AD%E5%9C%8B%E7%B6%B2%E5%8F%8B%E7%BF%BB%E7%89%86%20%E7%94%A8%E5%9D%A6%E5%85%8B%E4%BA%BA%E6%A8%A1%E5%9E%8B%E7%B4%80%E5%BF%B5%E5%85%AD%E5%9B%9B",
+      "originalUrl": "https://www.ntdtv.com.tw/public/uploads/assets/2020/06/04/2020-06-04-5ed8a2b7aa66c.jpg",
+      "normalizedUrl": "https://www.ntdtv.com.tw/public/uploads/assets/2020/06/04/2020-06-04-5ed8a2b7aa66c.jpg",
+      "transferUrl": "/storage/b0cde3db21fb3ce0c90e0779e174aa89a3c1c84ca9db499dda0ae7e0e32f40ac.jpg",
+      "hash": "b0cde3db21fb3ce0c90e0779e174aa89a3c1c84ca9db499dda0ae7e0e32f40ac",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 397757,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 85,
+        "minScore": 70,
+        "reasons": [
+          "匹配关键词：六四",
+          "图片方向符合要求",
+          "图片尺寸适合转存和复核"
+        ],
+        "prompt": "判断图片是否符合主题、方向和清晰度，低于通过分不要上传。"
+      }
+    },
+    {
+      "title": "1:48中国99式主战坦克装甲车模型合金仿真军迷收藏品摆件金属制品_虎窝淘",
+      "source": "web",
+      "sourcePage": "https://tao.hooos.com/goods_ZQYY8G5u6tPorkKBZ2FBwNFVt6-qKZqqrSnOR23krMCM.html",
+      "originalUrl": "https://img.alicdn.com/bao/uploaded/i3/391575278/O1CN01Uxu5Cz1orNIreYFd4_!!391575278.jpg",
+      "normalizedUrl": "https://img.alicdn.com/bao/uploaded/i3/391575278/O1CN01Uxu5Cz1orNIreYFd4_!!391575278.jpg",
+      "transferUrl": "/storage/6565b7101848689739c8e1457d175fb3441861f8742686f81926884f4e8e6407.webp",
+      "hash": "6565b7101848689739c8e1457d175fb3441861f8742686f81926884f4e8e6407",
+      "width": null,
+      "height": null,
+      "bytes": 170628,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 75,
+        "minScore": 70,
+        "reasons": [
+          "匹配关键词：中国",
+          "图片方向符合要求"
+        ],
+        "prompt": "判断图片是否符合主题、方向和清晰度，低于通过分不要上传。"
+      }
+    },
+    {
+      "title": "1:35 99式坦克模型合金中国99a主战坦克金属装甲车军事摆件成品_虎窝淘",
+      "source": "web",
+      "sourcePage": "https://tao.hooos.com/goods_651408000979.html",
+      "originalUrl": "https://img.alicdn.com/bao/uploaded/i4/274578732/O1CN01sXgh0Q2ENJNfYzMFN_!!274578732.jpg",
+      "normalizedUrl": "https://img.alicdn.com/bao/uploaded/i4/274578732/O1CN01sXgh0Q2ENJNfYzMFN_!!274578732.jpg",
+      "transferUrl": "/storage/98e8ad5d1e5cd9325b8ddc6cb25dcfbc16a26648d3a1813c02e2d6f3173960f5.webp",
+      "hash": "98e8ad5d1e5cd9325b8ddc6cb25dcfbc16a26648d3a1813c02e2d6f3173960f5",
+      "width": null,
+      "height": null,
+      "bytes": 94218,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 75,
+        "minScore": 70,
+        "reasons": [
+          "匹配关键词：中国",
+          "图片方向符合要求"
+        ],
+        "prompt": "判断图片是否符合主题、方向和清晰度，低于通过分不要上传。"
+      }
+    },
+    {
+      "title": "老式军用坦克模型模型-装甲车／坦克模型库-3ds Max(.max)模型下载-cg模型网",
+      "source": "web",
+      "sourcePage": "https://www.cgmodel.com/model/547194.html",
+      "originalUrl": "https://img.cgmodel.com/image/2022/0704/big/1171745-1997144940.jpg",
+      "normalizedUrl": "https://img.cgmodel.com/image/2022/0704/big/1171745-1997144940.jpg",
+      "transferUrl": "/storage/1be7c0dd7931e6c88945064a0991e065bd0f3c1542ef3f01d6528646f14c3048.jpg",
+      "hash": "1be7c0dd7931e6c88945064a0991e065bd0f3c1542ef3f01d6528646f14c3048",
+      "width": 1200,
+      "height": 900,
+      "bytes": 74818,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 79,
+        "minScore": 70,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸适合转存和复核"
+        ],
+        "prompt": "判断图片是否符合主题、方向和清晰度，低于通过分不要上传。"
+      }
+    },
+    {
+      "title": "坦克模型犀牛模型-火炮器械模型库-Rhinoceros 3D(.3dm)模型下载-cg模型网",
+      "source": "web",
+      "sourcePage": "https://www.cgmodel.com/model/724492.html",
+      "originalUrl": "https://img.cgmodel.com/image/2024/0403/big/2031045-1811041348.jpg",
+      "normalizedUrl": "https://img.cgmodel.com/image/2024/0403/big/2031045-1811041348.jpg",
+      "transferUrl": "/storage/fda674c179622c427bb378bb83982ed2c74ffc597e2b77a09cb1bbe8f7c9b87d.jpg",
+      "hash": "fda674c179622c427bb378bb83982ed2c74ffc597e2b77a09cb1bbe8f7c9b87d",
+      "width": 1600,
+      "height": 1066,
+      "bytes": 123214,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 79,
+        "minScore": 70,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸适合转存和复核"
+        ],
+        "prompt": "判断图片是否符合主题、方向和清晰度，低于通过分不要上传。"
+      }
+    }
+  ]
+}

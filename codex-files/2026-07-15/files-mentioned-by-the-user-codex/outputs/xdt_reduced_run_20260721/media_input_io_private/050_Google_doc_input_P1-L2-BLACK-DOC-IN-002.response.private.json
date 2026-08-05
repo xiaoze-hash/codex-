@@ -1,0 +1,1 @@
+{"id":"pGlfavOcIb6O7PkPpdiF6QI","type":"message","role":"assistant","model":"gemini-3.1-pro-preview","stop_sequence":null,"usage":{"input_tokens":105,"output_tokens":764},"content":[{"type":"text","text":"这份文档内容非常简短且指向性明确，主要涉及**游戏内容合规与风险控制**。为了方便录入您的游戏制作资料库，我将其概括为以下结构化的要点：\n\n**【文档概览】**\n*   **归"}],"stop_reason":"max_tokens"}

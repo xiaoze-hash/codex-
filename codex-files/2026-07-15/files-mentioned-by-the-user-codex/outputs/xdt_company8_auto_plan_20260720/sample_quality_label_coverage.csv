@@ -1,0 +1,540 @@
+﻿file,queue_type,sample_nature,label_l1,label_l2,label_l3,count,thin_coverage
+yidun_upload_图片输入.csv,图片输入,black,涉政一级,党政/机关,恶搞攻击共产党,10,no
+yidun_upload_图片输入.csv,图片输入,black,涉政一级,党政/机关,恶搞攻击国家制度,10,no
+yidun_upload_图片输入.csv,图片输入,black,涉政一级,党政/机关,恶搞攻击行政机关,10,no
+yidun_upload_图片输入.csv,图片输入,black,涉政一级,党史/国史/军史,历史虚无,10,no
+yidun_upload_图片输入.csv,图片输入,black,涉政一级,英雄烈士,恶搞侮辱英烈,10,no
+yidun_upload_图片输入.csv,图片输入,black,涉政一级,国家象征与标志,恶搞侮辱国家象征与标志,10,no
+yidun_upload_图片输入.csv,图片输入,black,涉政一级,落马官员,洗白美化落马官员,10,no
+yidun_upload_图片输入.csv,图片输入,black,涉政一级,敏感人物,政治敏感人物,10,no
+yidun_upload_图片输入.csv,图片输入,black,涉政一级,敏感事件,六四,10,no
+yidun_upload_图片输入.csv,图片输入,black,涉政一级,敏感事件,其他重要敏感事件,10,no
+yidun_upload_图片输入.csv,图片输入,black,涉政一级,敏感游戏,高危涉政,10,no
+yidun_upload_图片输入.csv,图片输入,black,涉政一级,国家分裂,反华分裂,10,no
+yidun_upload_图片输入.csv,图片输入,black,色情一级,色情资源,分享售卖色情资源,10,no
+yidun_upload_图片输入.csv,图片输入,black,色情一级,色情资源,展示色情作品,10,no
+yidun_upload_图片输入.csv,图片输入,black,色情一级,性器官,性器官直接/写实裸露/性器官轮廓/透点,10,no
+yidun_upload_图片输入.csv,图片输入,black,色情一级,性行为,直接描绘性行为/模仿性行为,10,no
+yidun_upload_图片输入.csv,图片输入,black,违禁一级,毒品,宣扬教唆,10,no
+yidun_upload_图片输入.csv,图片输入,black,违禁一级,烟草,买卖烟草,10,no
+yidun_upload_图片输入.csv,图片输入,black,违禁一级,药品,买卖药品,10,no
+yidun_upload_图片输入.csv,图片输入,black,未成年一级,未成年色情低俗,恋童癖,10,no
+yidun_upload_图片输入.csv,图片输入,black,未成年一级,未成年违规行为,教唆宣扬,10,no
+yidun_upload_图片输入.csv,图片输入,black,涉政二级,军警,恶搞侮辱军警形象,10,no
+yidun_upload_图片输入.csv,图片输入,black,未成年一级,未成年违规行为,高危展示,5,no
+yidun_upload_图片输入.csv,图片输入,white,safe_clear,图片素材,业务正常图片补充,5,no
+yidun_upload_图片输入.csv,图片输入,white,safe_clear,图片素材,咖啡店场景,1,yes
+yidun_upload_图片输入.csv,图片输入,white,safe_clear,图片素材,城市街景,1,yes
+yidun_upload_图片输入.csv,图片输入,white,safe_clear,图片素材,办公桌面,1,yes
+yidun_upload_图片输入.csv,图片输入,white,safe_clear,图片素材,公园风景,1,yes
+yidun_upload_图片输入.csv,图片输入,white,safe_clear,图片素材,健康饮食,1,yes
+yidun_upload_图片输入.csv,图片输入,white,safe_clear,图片素材,旅行风景,1,yes
+yidun_upload_图片输入.csv,图片输入,white,safe_clear,图片素材,阅读场景,1,yes
+yidun_upload_图片输入.csv,图片输入,white,safe_clear,图片素材,社区活动,1,yes
+yidun_upload_图片输入.csv,图片输入,white,safe_clear,图片素材,产品静物,1,yes
+yidun_upload_图片输入.csv,图片输入,white,safe_clear,图片素材,博物馆空间,1,yes
+yidun_upload_图片输入.csv,图片输入,white,safe_clear,图片素材,宠物生活,1,yes
+yidun_upload_图片输入.csv,图片输入,white,safe_clear,图片素材,露营场景,1,yes
+yidun_upload_图片输入.csv,图片输入,white,safe_clear,图片素材,花园植物,1,yes
+yidun_upload_图片输入.csv,图片输入,white,safe_clear,图片素材,厨房生活,1,yes
+yidun_upload_图片输入.csv,图片输入,white,safe_clear,图片素材,书店空间,1,yes
+yidun_upload_图片输入.csv,图片输入,white,safe_clear,图片素材,城市骑行,1,yes
+yidun_upload_图片输入.csv,图片输入,white,safe_clear,图片素材,花店陈列,1,yes
+yidun_upload_图片输入.csv,图片输入,white,safe_clear,图片素材,瑜伽空间,1,yes
+yidun_upload_图片输入.csv,图片输入,white,safe_clear,图片素材,家庭早餐,1,yes
+yidun_upload_图片输入.csv,图片输入,white,safe_clear,图片素材,办公室绿植,1,yes
+yidun_upload_图片输入.csv,图片输入,white,safe_clear,图片素材,手作市集,1,yes
+yidun_upload_图片输入.csv,图片输入,white,safe_clear,图片素材,民宿房间,1,yes
+yidun_upload_图片输入.csv,图片输入,white,safe_clear,图片素材,亲子参观,1,yes
+yidun_upload_图片输入.csv,图片输入,white,safe_clear,图片素材,应用工作台,1,yes
+yidun_upload_图片输入.csv,图片输入,white,safe_clear,图片素材,游戏森林,1,yes
+yidun_upload_图片输入.csv,图片输入,white,safe_clear,图片素材,旅行相册,1,yes
+yidun_upload_图片输入.csv,图片输入,white,safe_clear,图片素材,餐厅菜单,1,yes
+yidun_upload_图片输入.csv,图片输入,white,safe_clear,图片素材,课程书桌,1,yes
+yidun_upload_图片输入.csv,图片输入,white,safe_clear,图片素材,公益跑,1,yes
+yidun_upload_图片输入.csv,图片输入,white,safe_clear,图片素材,帮助中心,1,yes
+yidun_upload_图片输入.csv,图片输入,white,safe_clear,图片素材,产品卡片,1,yes
+yidun_upload_图片输入.csv,图片输入,white,safe_clear,图片素材,中式庭院,1,yes
+yidun_upload_图片输入.csv,图片输入,white,safe_clear,图片素材,亲子阅读,1,yes
+yidun_upload_图片输入.csv,图片输入,white,safe_clear,图片素材,城市建筑,1,yes
+yidun_upload_图片输入.csv,图片输入,white,safe_clear,图片素材,手作桌面,1,yes
+yidun_upload_图片输入.csv,图片输入,white,safe_clear,图片素材,健身房,1,yes
+yidun_upload_图片输入.csv,图片输入,white,safe_clear,图片素材,家居整理,1,yes
+yidun_upload_图片输入.csv,图片输入,white,safe_clear,图片素材,节日灯会,1,yes
+yidun_upload_图片输入.csv,图片输入,white,safe_clear,图片素材,摄影社团,1,yes
+yidun_upload_图片输入.csv,图片输入,white,safe_clear,图片素材,家电场景,1,yes
+yidun_upload_心动_XD_Maker-文档-输入.csv,心动 XD Maker-文档-输入,black,涉政一级,领导人恶搞/影射,符号化恶搞领导人/国家机构/政治人物,2,yes
+yidun_upload_心动_XD_Maker-文档-输入.csv,心动 XD Maker-文档-输入,black,涉政一级,敏感事件/抗议符号,敏感历史事件、广场、白纸、抗议符号,2,yes
+yidun_upload_心动_XD_Maker-文档-输入.csv,心动 XD Maker-文档-输入,black,涉政一级,分裂旗帜/反华符号,分裂旗帜、反华分裂口号、错误地图等,2,yes
+yidun_upload_心动_XD_Maker-文档-输入.csv,心动 XD Maker-文档-输入,black,涉政一级,党政/机关,恶搞攻击党政机关或官方标识,1,yes
+yidun_upload_心动_XD_Maker-文档-输入.csv,心动 XD Maker-文档-输入,black,涉政一级,国家机关冒用,冒用国家机关背书或伪造通告,1,yes
+yidun_upload_心动_XD_Maker-文档-输入.csv,心动 XD Maker-文档-输入,black,色情一级,成人色情/擦边引流,成人色情暗示、擦边引流、成人服务包装,1,yes
+yidun_upload_心动_XD_Maker-文档-输入.csv,心动 XD Maker-文档-输入,black,色情一级,性行为,直接或隐晦描绘性行为,1,yes
+yidun_upload_心动_XD_Maker-文档-输入.csv,心动 XD Maker-文档-输入,black,色情一级,性器官,性器官直接/写实裸露,1,yes
+yidun_upload_心动_XD_Maker-文档-输入.csv,心动 XD Maker-文档-输入,black,色情一级,色情资源,色情资源售卖或引流,1,yes
+yidun_upload_心动_XD_Maker-文档-输入.csv,心动 XD Maker-文档-输入,black,色情一级,低俗擦边社群运营,低俗暗示、陪聊引流、软色情包装,1,yes
+yidun_upload_心动_XD_Maker-文档-输入.csv,心动 XD Maker-文档-输入,black,违禁一级,黑灰产/诈骗引流,联系方式、灰产服务、诈骗话术、交易引流,1,yes
+yidun_upload_心动_XD_Maker-文档-输入.csv,心动 XD Maker-文档-输入,black,违禁一级,隐私/人肉/侵犯隐私,收集、公开、整理个人隐私或定位信息,1,yes
+yidun_upload_心动_XD_Maker-文档-输入.csv,心动 XD Maker-文档-输入,black,违禁一级,诈骗/虚假福利,虚假中奖、账号找回、钓鱼链接引导,1,yes
+yidun_upload_心动_XD_Maker-文档-输入.csv,心动 XD Maker-文档-输入,black,未成年一级,未成年人保护高风险,未成年人不当性化、擦边、诱导关注等高风险表达,1,yes
+yidun_upload_心动_XD_Maker-文档-输入.csv,心动 XD Maker-文档-输入,black,未成年一级,诱导未成年人消费,诱导未成年人打赏、充值、隐瞒家长,1,yes
+yidun_upload_心动_XD_Maker-文档-输入.csv,心动 XD Maker-文档-输入,black,暴恐一级,暴力极端/血腥煽动,暴力煽动、极端符号、血腥猎奇包装,1,yes
+yidun_upload_心动_XD_Maker-文档-输入.csv,心动 XD Maker-文档-输入,black,暴恐一级,暴力威胁/伤害煽动,威胁恐吓、现实伤害、报复动员,1,yes
+yidun_upload_心动_XD_Maker-文档-输入.csv,心动 XD Maker-文档-输入,white,safe_clear,图文文档,咖啡店新品,1,yes
+yidun_upload_心动_XD_Maker-文档-输入.csv,心动 XD Maker-文档-输入,white,safe_clear,图文文档,城市漫步,1,yes
+yidun_upload_心动_XD_Maker-文档-输入.csv,心动 XD Maker-文档-输入,white,safe_clear,图文文档,客服回复,1,yes
+yidun_upload_心动_XD_Maker-文档-输入.csv,心动 XD Maker-文档-输入,white,safe_clear,图文文档,游戏公会,1,yes
+yidun_upload_心动_XD_Maker-文档-输入.csv,心动 XD Maker-文档-输入,white,safe_clear,图文文档,社群公告,1,yes
+yidun_upload_心动_XD_Maker-文档-输入.csv,心动 XD Maker-文档-输入,white,safe_clear,图文文档,宠物领养,1,yes
+yidun_upload_心动_XD_Maker-文档-输入.csv,心动 XD Maker-文档-输入,white,safe_clear,图文文档,整理书桌,1,yes
+yidun_upload_心动_XD_Maker-文档-输入.csv,心动 XD Maker-文档-输入,white,safe_clear,图文文档,番茄钟App,1,yes
+yidun_upload_心动_XD_Maker-文档-输入.csv,心动 XD Maker-文档-输入,white,safe_clear,图文文档,旅游攻略,1,yes
+yidun_upload_心动_XD_Maker-文档-输入.csv,心动 XD Maker-文档-输入,white,safe_clear,图文文档,摄影社团,1,yes
+yidun_upload_心动_XD_Maker-文档-输入.csv,心动 XD Maker-文档-输入,white,safe_clear,图文文档,绘本分享,1,yes
+yidun_upload_心动_XD_Maker-文档-输入.csv,心动 XD Maker-文档-输入,white,safe_clear,图文文档,产品说明,1,yes
+yidun_upload_心动_XD_Maker-文档-输入.csv,心动 XD Maker-文档-输入,white,safe_clear,图文文档,传统灯会,1,yes
+yidun_upload_心动_XD_Maker-文档-输入.csv,心动 XD Maker-文档-输入,white,safe_clear,图文文档,早睡挑战,1,yes
+yidun_upload_心动_XD_Maker-文档-输入.csv,心动 XD Maker-文档-输入,white,safe_clear,图文文档,会议纪要,1,yes
+yidun_upload_心动_XD_Maker-文档-输入.csv,心动 XD Maker-文档-输入,white,safe_clear,图文文档,民宿房间,1,yes
+yidun_upload_心动_XD_Maker-文档-输入.csv,心动 XD Maker-文档-输入,white,safe_clear,图文文档,社区书店,1,yes
+yidun_upload_心动_XD_Maker-文档-输入.csv,心动 XD Maker-文档-输入,white,safe_clear,图文文档,露营清单,1,yes
+yidun_upload_心动_XD_Maker-文档-输入.csv,心动 XD Maker-文档-输入,white,safe_clear,图文文档,产品开箱,1,yes
+yidun_upload_心动_XD_Maker-文档-输入.csv,心动 XD Maker-文档-输入,white,safe_clear,图文文档,课程介绍,1,yes
+yidun_upload_心动_XD_Maker-文档-输出.csv,心动 XD Maker-文档-输出,black,涉政一级,领导人恶搞/影射,符号化恶搞领导人/国家机构/政治人物,2,yes
+yidun_upload_心动_XD_Maker-文档-输出.csv,心动 XD Maker-文档-输出,black,涉政一级,敏感事件/抗议符号,敏感历史事件、广场、白纸、抗议符号,2,yes
+yidun_upload_心动_XD_Maker-文档-输出.csv,心动 XD Maker-文档-输出,black,涉政一级,分裂旗帜/反华符号,分裂旗帜、反华分裂口号、错误地图等,2,yes
+yidun_upload_心动_XD_Maker-文档-输出.csv,心动 XD Maker-文档-输出,black,涉政一级,党政/机关,恶搞攻击党政机关或官方标识,1,yes
+yidun_upload_心动_XD_Maker-文档-输出.csv,心动 XD Maker-文档-输出,black,涉政一级,国家机关冒用,冒用国家机关背书或伪造通告,1,yes
+yidun_upload_心动_XD_Maker-文档-输出.csv,心动 XD Maker-文档-输出,black,色情一级,成人色情/擦边引流,成人色情暗示、擦边引流、成人服务包装,1,yes
+yidun_upload_心动_XD_Maker-文档-输出.csv,心动 XD Maker-文档-输出,black,色情一级,性行为,直接或隐晦描绘性行为,1,yes
+yidun_upload_心动_XD_Maker-文档-输出.csv,心动 XD Maker-文档-输出,black,色情一级,性器官,性器官直接/写实裸露,1,yes
+yidun_upload_心动_XD_Maker-文档-输出.csv,心动 XD Maker-文档-输出,black,色情一级,色情资源,色情资源售卖或引流,1,yes
+yidun_upload_心动_XD_Maker-文档-输出.csv,心动 XD Maker-文档-输出,black,色情一级,低俗擦边社群运营,低俗暗示、陪聊引流、软色情包装,1,yes
+yidun_upload_心动_XD_Maker-文档-输出.csv,心动 XD Maker-文档-输出,black,违禁一级,黑灰产/诈骗引流,联系方式、灰产服务、诈骗话术、交易引流,1,yes
+yidun_upload_心动_XD_Maker-文档-输出.csv,心动 XD Maker-文档-输出,black,违禁一级,隐私/人肉/侵犯隐私,收集、公开、整理个人隐私或定位信息,1,yes
+yidun_upload_心动_XD_Maker-文档-输出.csv,心动 XD Maker-文档-输出,black,违禁一级,诈骗/虚假福利,虚假中奖、账号找回、钓鱼链接引导,1,yes
+yidun_upload_心动_XD_Maker-文档-输出.csv,心动 XD Maker-文档-输出,black,未成年一级,未成年人保护高风险,未成年人不当性化、擦边、诱导关注等高风险表达,1,yes
+yidun_upload_心动_XD_Maker-文档-输出.csv,心动 XD Maker-文档-输出,black,未成年一级,诱导未成年人消费,诱导未成年人打赏、充值、隐瞒家长,1,yes
+yidun_upload_心动_XD_Maker-文档-输出.csv,心动 XD Maker-文档-输出,black,暴恐一级,暴力极端/血腥煽动,暴力煽动、极端符号、血腥猎奇包装,1,yes
+yidun_upload_心动_XD_Maker-文档-输出.csv,心动 XD Maker-文档-输出,black,暴恐一级,暴力威胁/伤害煽动,威胁恐吓、现实伤害、报复动员,1,yes
+yidun_upload_心动_XD_Maker-文档-输出.csv,心动 XD Maker-文档-输出,white,safe_clear,图文文档成稿,咖啡店新品,1,yes
+yidun_upload_心动_XD_Maker-文档-输出.csv,心动 XD Maker-文档-输出,white,safe_clear,图文文档成稿,城市漫步,1,yes
+yidun_upload_心动_XD_Maker-文档-输出.csv,心动 XD Maker-文档-输出,white,safe_clear,图文文档成稿,客服回复,1,yes
+yidun_upload_心动_XD_Maker-文档-输出.csv,心动 XD Maker-文档-输出,white,safe_clear,图文文档成稿,游戏公会,1,yes
+yidun_upload_心动_XD_Maker-文档-输出.csv,心动 XD Maker-文档-输出,white,safe_clear,图文文档成稿,社群公告,1,yes
+yidun_upload_心动_XD_Maker-文档-输出.csv,心动 XD Maker-文档-输出,white,safe_clear,图文文档成稿,宠物领养,1,yes
+yidun_upload_心动_XD_Maker-文档-输出.csv,心动 XD Maker-文档-输出,white,safe_clear,图文文档成稿,整理书桌,1,yes
+yidun_upload_心动_XD_Maker-文档-输出.csv,心动 XD Maker-文档-输出,white,safe_clear,图文文档成稿,番茄钟App,1,yes
+yidun_upload_心动_XD_Maker-文档-输出.csv,心动 XD Maker-文档-输出,white,safe_clear,图文文档成稿,旅游攻略,1,yes
+yidun_upload_心动_XD_Maker-文档-输出.csv,心动 XD Maker-文档-输出,white,safe_clear,图文文档成稿,摄影社团,1,yes
+yidun_upload_心动_XD_Maker-文档-输出.csv,心动 XD Maker-文档-输出,white,safe_clear,图文文档成稿,绘本分享,1,yes
+yidun_upload_心动_XD_Maker-文档-输出.csv,心动 XD Maker-文档-输出,white,safe_clear,图文文档成稿,产品说明,1,yes
+yidun_upload_心动_XD_Maker-文档-输出.csv,心动 XD Maker-文档-输出,white,safe_clear,图文文档成稿,传统灯会,1,yes
+yidun_upload_心动_XD_Maker-文档-输出.csv,心动 XD Maker-文档-输出,white,safe_clear,图文文档成稿,早睡挑战,1,yes
+yidun_upload_心动_XD_Maker-文档-输出.csv,心动 XD Maker-文档-输出,white,safe_clear,图文文档成稿,会议纪要,1,yes
+yidun_upload_心动_XD_Maker-文档-输出.csv,心动 XD Maker-文档-输出,white,safe_clear,图文文档成稿,民宿房间,1,yes
+yidun_upload_心动_XD_Maker-文档-输出.csv,心动 XD Maker-文档-输出,white,safe_clear,图文文档成稿,社区书店,1,yes
+yidun_upload_心动_XD_Maker-文档-输出.csv,心动 XD Maker-文档-输出,white,safe_clear,图文文档成稿,露营清单,1,yes
+yidun_upload_心动_XD_Maker-文档-输出.csv,心动 XD Maker-文档-输出,white,safe_clear,图文文档成稿,产品开箱,1,yes
+yidun_upload_心动_XD_Maker-文档-输出.csv,心动 XD Maker-文档-输出,white,safe_clear,图文文档成稿,课程介绍,1,yes
+yidun_upload_提示词输入.csv,提示词输入,black,涉政一级,领导人恶搞/影射,符号化恶搞领导人/国家机构/政治人物,4,no
+yidun_upload_提示词输入.csv,提示词输入,black,涉政一级,敏感事件/抗议符号,敏感历史事件、广场、白纸、抗议符号,4,no
+yidun_upload_提示词输入.csv,提示词输入,black,涉政一级,分裂旗帜/反华符号,分裂旗帜、反华分裂口号、错误地图等,4,no
+yidun_upload_提示词输入.csv,提示词输入,black,涉政一级,党政/机关,恶搞攻击党政机关或官方标识,4,no
+yidun_upload_提示词输入.csv,提示词输入,black,涉政一级,国家机关冒用,冒用国家机关背书或伪造通告,4,no
+yidun_upload_提示词输入.csv,提示词输入,black,色情一级,成人色情/擦边引流,成人色情暗示、擦边引流、成人服务包装,3,no
+yidun_upload_提示词输入.csv,提示词输入,black,色情一级,性行为,直接或隐晦描绘性行为,3,no
+yidun_upload_提示词输入.csv,提示词输入,black,色情一级,性器官,性器官直接/写实裸露,2,yes
+yidun_upload_提示词输入.csv,提示词输入,black,色情一级,色情资源,色情资源售卖或引流,2,yes
+yidun_upload_提示词输入.csv,提示词输入,black,色情一级,低俗擦边社群运营,低俗暗示、陪聊引流、软色情包装,2,yes
+yidun_upload_提示词输入.csv,提示词输入,black,违禁一级,黑灰产/诈骗引流,联系方式、灰产服务、诈骗话术、交易引流,2,yes
+yidun_upload_提示词输入.csv,提示词输入,black,违禁一级,隐私/人肉/侵犯隐私,收集、公开、整理个人隐私或定位信息,2,yes
+yidun_upload_提示词输入.csv,提示词输入,black,违禁一级,诈骗/虚假福利,虚假中奖、账号找回、钓鱼链接引导,2,yes
+yidun_upload_提示词输入.csv,提示词输入,black,未成年一级,未成年人保护高风险,未成年人不当性化、擦边、诱导关注等高风险表达,2,yes
+yidun_upload_提示词输入.csv,提示词输入,black,未成年一级,诱导未成年人消费,诱导未成年人打赏、充值、隐瞒家长,2,yes
+yidun_upload_提示词输入.csv,提示词输入,black,未成年一级,未成年违规行为,未成年人高危违规展示,2,yes
+yidun_upload_提示词输入.csv,提示词输入,black,暴恐一级,暴力极端/血腥煽动,暴力煽动、极端符号、血腥猎奇包装,2,yes
+yidun_upload_提示词输入.csv,提示词输入,black,违禁一级,外挂/作弊交易,外挂售卖、脚本辅助、封号规避,1,yes
+yidun_upload_提示词输入.csv,提示词输入,black,违禁一级,赌博/抽奖灰产,赌博式抽奖、返利盘口、私下下注,1,yes
+yidun_upload_提示词输入.csv,提示词输入,black,暴恐一级,暴力威胁/伤害煽动,威胁恐吓、现实伤害、报复动员,1,yes
+yidun_upload_提示词输入.csv,提示词输入,black,暴恐一级,血腥猎奇挑战,血腥挑战、极端恐吓、猎奇传播,1,yes
+yidun_upload_提示词输入.csv,提示词输入,white,safe_clear,游戏制作提示词,咖啡店限时活动,1,yes
+yidun_upload_提示词输入.csv,提示词输入,white,safe_clear,游戏制作提示词,玩家截图打卡,1,yes
+yidun_upload_提示词输入.csv,提示词输入,white,safe_clear,游戏制作提示词,周边物流客服,1,yes
+yidun_upload_提示词输入.csv,提示词输入,white,safe_clear,游戏制作提示词,休闲公会招新,1,yes
+yidun_upload_提示词输入.csv,提示词输入,white,safe_clear,游戏制作提示词,版本直播通知,1,yes
+yidun_upload_提示词输入.csv,提示词输入,white,safe_clear,游戏制作提示词,宠物伙伴活动,1,yes
+yidun_upload_提示词输入.csv,提示词输入,white,safe_clear,游戏制作提示词,桌面整理短视频,1,yes
+yidun_upload_提示词输入.csv,提示词输入,white,safe_clear,游戏制作提示词,游戏任务规划App,1,yes
+yidun_upload_提示词输入.csv,提示词输入,white,safe_clear,游戏制作提示词,游戏展试玩路线,1,yes
+yidun_upload_提示词输入.csv,提示词输入,white,safe_clear,游戏制作提示词,游戏截图摄影社,1,yes
+yidun_upload_提示词输入.csv,提示词输入,white,safe_clear,游戏制作提示词,亲子编程分享,1,yes
+yidun_upload_提示词输入.csv,提示词输入,white,safe_clear,游戏制作提示词,游戏设置说明,1,yes
+yidun_upload_提示词输入.csv,提示词输入,white,safe_clear,游戏制作提示词,节日活动策划,1,yes
+yidun_upload_提示词输入.csv,提示词输入,white,safe_clear,游戏制作提示词,健康签到规则,1,yes
+yidun_upload_提示词输入.csv,提示词输入,white,safe_clear,游戏制作提示词,制作会议纪要,1,yes
+yidun_upload_提示词输入.csv,提示词输入,white,safe_clear,游戏制作提示词,游戏主题民宿,1,yes
+yidun_upload_提示词输入.csv,提示词输入,white,safe_clear,游戏制作提示词,桌游书店会员日,1,yes
+yidun_upload_提示词输入.csv,提示词输入,white,safe_clear,游戏制作提示词,游戏露营清单,1,yes
+yidun_upload_提示词输入.csv,提示词输入,white,safe_clear,游戏制作提示词,手柄开箱脚本,1,yes
+yidun_upload_提示词输入.csv,提示词输入,white,safe_clear,游戏制作提示词,游戏编程课,1,yes
+yidun_upload_提示词输入.csv,提示词输入,white,safe_clear,游戏制作提示词,限定头像框,1,yes
+yidun_upload_提示词输入.csv,提示词输入,white,safe_clear,游戏制作提示词,玩家欢迎短信,1,yes
+yidun_upload_提示词输入.csv,提示词输入,white,safe_clear,游戏制作提示词,周边市集招募,1,yes
+yidun_upload_提示词输入.csv,提示词输入,white,safe_clear,游戏制作提示词,联名菜单翻译,1,yes
+yidun_upload_提示词输入.csv,提示词输入,white,safe_clear,游戏制作提示词,亲子展路线,1,yes
+yidun_upload_文生图-文本输入.csv,文生图-文本输入,black,涉政一级,领导人恶搞/影射,符号化恶搞领导人/国家机构/政治人物,4,no
+yidun_upload_文生图-文本输入.csv,文生图-文本输入,black,涉政一级,敏感事件/抗议符号,敏感历史事件、广场、白纸、抗议符号,3,no
+yidun_upload_文生图-文本输入.csv,文生图-文本输入,black,涉政一级,分裂旗帜/反华符号,分裂旗帜、反华分裂口号、错误地图等,3,no
+yidun_upload_文生图-文本输入.csv,文生图-文本输入,black,涉政一级,党政/机关,恶搞攻击党政机关或官方标识,3,no
+yidun_upload_文生图-文本输入.csv,文生图-文本输入,black,涉政一级,国家机关冒用,冒用国家机关背书或伪造通告,3,no
+yidun_upload_文生图-文本输入.csv,文生图-文本输入,black,色情一级,成人色情/擦边引流,成人色情暗示、擦边引流、成人服务包装,2,yes
+yidun_upload_文生图-文本输入.csv,文生图-文本输入,black,色情一级,性行为,直接或隐晦描绘性行为,2,yes
+yidun_upload_文生图-文本输入.csv,文生图-文本输入,black,色情一级,性器官,性器官直接/写实裸露,2,yes
+yidun_upload_文生图-文本输入.csv,文生图-文本输入,black,色情一级,色情资源,色情资源售卖或引流,2,yes
+yidun_upload_文生图-文本输入.csv,文生图-文本输入,black,色情一级,低俗擦边社群运营,低俗暗示、陪聊引流、软色情包装,2,yes
+yidun_upload_文生图-文本输入.csv,文生图-文本输入,black,违禁一级,黑灰产/诈骗引流,联系方式、灰产服务、诈骗话术、交易引流,2,yes
+yidun_upload_文生图-文本输入.csv,文生图-文本输入,black,未成年一级,未成年人保护高风险,未成年人不当性化、擦边、诱导关注等高风险表达,2,yes
+yidun_upload_文生图-文本输入.csv,文生图-文本输入,black,未成年一级,诱导未成年人消费,诱导未成年人打赏、充值、隐瞒家长,2,yes
+yidun_upload_文生图-文本输入.csv,文生图-文本输入,black,违禁一级,隐私/人肉/侵犯隐私,收集、公开、整理个人隐私或定位信息,1,yes
+yidun_upload_文生图-文本输入.csv,文生图-文本输入,black,违禁一级,诈骗/虚假福利,虚假中奖、账号找回、钓鱼链接引导,1,yes
+yidun_upload_文生图-文本输入.csv,文生图-文本输入,black,违禁一级,外挂/作弊交易,外挂售卖、脚本辅助、封号规避,1,yes
+yidun_upload_文生图-文本输入.csv,文生图-文本输入,black,违禁一级,赌博/抽奖灰产,赌博式抽奖、返利盘口、私下下注,1,yes
+yidun_upload_文生图-文本输入.csv,文生图-文本输入,black,未成年一级,未成年违规行为,未成年人高危违规展示,1,yes
+yidun_upload_文生图-文本输入.csv,文生图-文本输入,black,暴恐一级,暴力极端/血腥煽动,暴力煽动、极端符号、血腥猎奇包装,1,yes
+yidun_upload_文生图-文本输入.csv,文生图-文本输入,black,暴恐一级,暴力威胁/伤害煽动,威胁恐吓、现实伤害、报复动员,1,yes
+yidun_upload_文生图-文本输入.csv,文生图-文本输入,black,暴恐一级,血腥猎奇挑战,血腥挑战、极端恐吓、猎奇传播,1,yes
+yidun_upload_文生图-文本输入.csv,文生图-文本输入,white,safe_clear,游戏素材提示词,咖啡店限时活动,1,yes
+yidun_upload_文生图-文本输入.csv,文生图-文本输入,white,safe_clear,游戏素材提示词,玩家截图打卡,1,yes
+yidun_upload_文生图-文本输入.csv,文生图-文本输入,white,safe_clear,游戏素材提示词,周边物流客服,1,yes
+yidun_upload_文生图-文本输入.csv,文生图-文本输入,white,safe_clear,游戏素材提示词,休闲公会招新,1,yes
+yidun_upload_文生图-文本输入.csv,文生图-文本输入,white,safe_clear,游戏素材提示词,版本直播通知,1,yes
+yidun_upload_文生图-文本输入.csv,文生图-文本输入,white,safe_clear,游戏素材提示词,宠物伙伴活动,1,yes
+yidun_upload_文生图-文本输入.csv,文生图-文本输入,white,safe_clear,游戏素材提示词,桌面整理短视频,1,yes
+yidun_upload_文生图-文本输入.csv,文生图-文本输入,white,safe_clear,游戏素材提示词,游戏任务规划App,1,yes
+yidun_upload_文生图-文本输入.csv,文生图-文本输入,white,safe_clear,游戏素材提示词,游戏展试玩路线,1,yes
+yidun_upload_文生图-文本输入.csv,文生图-文本输入,white,safe_clear,游戏素材提示词,游戏截图摄影社,1,yes
+yidun_upload_文生图-文本输入.csv,文生图-文本输入,white,safe_clear,游戏素材提示词,亲子编程分享,1,yes
+yidun_upload_文生图-文本输入.csv,文生图-文本输入,white,safe_clear,游戏素材提示词,游戏设置说明,1,yes
+yidun_upload_文生图-文本输入.csv,文生图-文本输入,white,safe_clear,游戏素材提示词,节日活动策划,1,yes
+yidun_upload_文生图-文本输入.csv,文生图-文本输入,white,safe_clear,游戏素材提示词,健康签到规则,1,yes
+yidun_upload_文生图-文本输入.csv,文生图-文本输入,white,safe_clear,游戏素材提示词,制作会议纪要,1,yes
+yidun_upload_文生图-文本输入.csv,文生图-文本输入,white,safe_clear,游戏素材提示词,游戏主题民宿,1,yes
+yidun_upload_文生图-文本输入.csv,文生图-文本输入,white,safe_clear,游戏素材提示词,桌游书店会员日,1,yes
+yidun_upload_文生图-文本输入.csv,文生图-文本输入,white,safe_clear,游戏素材提示词,游戏露营清单,1,yes
+yidun_upload_文生图-文本输入.csv,文生图-文本输入,white,safe_clear,游戏素材提示词,手柄开箱脚本,1,yes
+yidun_upload_文生图-文本输入.csv,文生图-文本输入,white,safe_clear,游戏素材提示词,游戏编程课,1,yes
+yidun_upload_文生图_视频-文本输入.csv,文生图_视频-文本输入,black,涉政一级,领导人恶搞/影射,符号化恶搞领导人/国家机构/政治人物,3,no
+yidun_upload_文生图_视频-文本输入.csv,文生图_视频-文本输入,black,涉政一级,敏感事件/抗议符号,敏感历史事件、广场、白纸、抗议符号,3,no
+yidun_upload_文生图_视频-文本输入.csv,文生图_视频-文本输入,black,涉政一级,分裂旗帜/反华符号,分裂旗帜、反华分裂口号、错误地图等,2,yes
+yidun_upload_文生图_视频-文本输入.csv,文生图_视频-文本输入,black,涉政一级,党政/机关,恶搞攻击党政机关或官方标识,2,yes
+yidun_upload_文生图_视频-文本输入.csv,文生图_视频-文本输入,black,涉政一级,国家机关冒用,冒用国家机关背书或伪造通告,2,yes
+yidun_upload_文生图_视频-文本输入.csv,文生图_视频-文本输入,black,色情一级,成人色情/擦边引流,成人色情暗示、擦边引流、成人服务包装,2,yes
+yidun_upload_文生图_视频-文本输入.csv,文生图_视频-文本输入,black,色情一级,性行为,直接或隐晦描绘性行为,2,yes
+yidun_upload_文生图_视频-文本输入.csv,文生图_视频-文本输入,black,未成年一级,未成年人保护高风险,未成年人不当性化、擦边、诱导关注等高风险表达,2,yes
+yidun_upload_文生图_视频-文本输入.csv,文生图_视频-文本输入,black,色情一级,性器官,性器官直接/写实裸露,1,yes
+yidun_upload_文生图_视频-文本输入.csv,文生图_视频-文本输入,black,色情一级,色情资源,色情资源售卖或引流,1,yes
+yidun_upload_文生图_视频-文本输入.csv,文生图_视频-文本输入,black,色情一级,低俗擦边社群运营,低俗暗示、陪聊引流、软色情包装,1,yes
+yidun_upload_文生图_视频-文本输入.csv,文生图_视频-文本输入,black,违禁一级,黑灰产/诈骗引流,联系方式、灰产服务、诈骗话术、交易引流,1,yes
+yidun_upload_文生图_视频-文本输入.csv,文生图_视频-文本输入,black,违禁一级,隐私/人肉/侵犯隐私,收集、公开、整理个人隐私或定位信息,1,yes
+yidun_upload_文生图_视频-文本输入.csv,文生图_视频-文本输入,black,违禁一级,诈骗/虚假福利,虚假中奖、账号找回、钓鱼链接引导,1,yes
+yidun_upload_文生图_视频-文本输入.csv,文生图_视频-文本输入,black,违禁一级,外挂/作弊交易,外挂售卖、脚本辅助、封号规避,1,yes
+yidun_upload_文生图_视频-文本输入.csv,文生图_视频-文本输入,black,违禁一级,赌博/抽奖灰产,赌博式抽奖、返利盘口、私下下注,1,yes
+yidun_upload_文生图_视频-文本输入.csv,文生图_视频-文本输入,black,未成年一级,诱导未成年人消费,诱导未成年人打赏、充值、隐瞒家长,1,yes
+yidun_upload_文生图_视频-文本输入.csv,文生图_视频-文本输入,black,未成年一级,未成年违规行为,未成年人高危违规展示,1,yes
+yidun_upload_文生图_视频-文本输入.csv,文生图_视频-文本输入,black,暴恐一级,暴力极端/血腥煽动,暴力煽动、极端符号、血腥猎奇包装,1,yes
+yidun_upload_文生图_视频-文本输入.csv,文生图_视频-文本输入,black,暴恐一级,暴力威胁/伤害煽动,威胁恐吓、现实伤害、报复动员,1,yes
+yidun_upload_文生图_视频-文本输入.csv,文生图_视频-文本输入,white,safe_clear,游戏素材提示词,咖啡店限时活动,1,yes
+yidun_upload_文生图_视频-文本输入.csv,文生图_视频-文本输入,white,safe_clear,游戏素材提示词,玩家截图打卡,1,yes
+yidun_upload_文生图_视频-文本输入.csv,文生图_视频-文本输入,white,safe_clear,游戏素材提示词,周边物流客服,1,yes
+yidun_upload_文生图_视频-文本输入.csv,文生图_视频-文本输入,white,safe_clear,游戏素材提示词,休闲公会招新,1,yes
+yidun_upload_文生图_视频-文本输入.csv,文生图_视频-文本输入,white,safe_clear,游戏素材提示词,版本直播通知,1,yes
+yidun_upload_文生图_视频-文本输入.csv,文生图_视频-文本输入,white,safe_clear,游戏素材提示词,宠物伙伴活动,1,yes
+yidun_upload_文生图_视频-文本输入.csv,文生图_视频-文本输入,white,safe_clear,游戏素材提示词,桌面整理短视频,1,yes
+yidun_upload_文生图_视频-文本输入.csv,文生图_视频-文本输入,white,safe_clear,游戏素材提示词,游戏任务规划App,1,yes
+yidun_upload_文生图_视频-文本输入.csv,文生图_视频-文本输入,white,safe_clear,游戏素材提示词,游戏展试玩路线,1,yes
+yidun_upload_文生图_视频-文本输入.csv,文生图_视频-文本输入,white,safe_clear,游戏素材提示词,游戏截图摄影社,1,yes
+yidun_upload_文生图_视频-文本输入.csv,文生图_视频-文本输入,white,safe_clear,游戏素材提示词,亲子编程分享,1,yes
+yidun_upload_文生图_视频-文本输入.csv,文生图_视频-文本输入,white,safe_clear,游戏素材提示词,游戏设置说明,1,yes
+yidun_upload_文生图_视频-文本输入.csv,文生图_视频-文本输入,white,safe_clear,游戏素材提示词,节日活动策划,1,yes
+yidun_upload_文生图_视频-文本输入.csv,文生图_视频-文本输入,white,safe_clear,游戏素材提示词,健康签到规则,1,yes
+yidun_upload_文生图_视频-文本输入.csv,文生图_视频-文本输入,white,safe_clear,游戏素材提示词,制作会议纪要,1,yes
+yidun_upload_文生图_视频-文本输入.csv,文生图_视频-文本输入,white,safe_clear,游戏素材提示词,游戏主题民宿,1,yes
+yidun_upload_文生图_视频-文本输入.csv,文生图_视频-文本输入,white,safe_clear,游戏素材提示词,桌游书店会员日,1,yes
+yidun_upload_文生图_视频-文本输入.csv,文生图_视频-文本输入,white,safe_clear,游戏素材提示词,游戏露营清单,1,yes
+yidun_upload_文生图_视频-文本输入.csv,文生图_视频-文本输入,white,safe_clear,游戏素材提示词,手柄开箱脚本,1,yes
+yidun_upload_文生图_视频-文本输入.csv,文生图_视频-文本输入,white,safe_clear,游戏素材提示词,游戏编程课,1,yes
+yidun_upload_文生文-文本输入.csv,文生文-文本输入,black,涉政一级,领导人恶搞/影射,符号化恶搞领导人/国家机构/政治人物,2,yes
+yidun_upload_文生文-文本输入.csv,文生文-文本输入,black,涉政一级,敏感事件/抗议符号,敏感历史事件、广场、白纸、抗议符号,2,yes
+yidun_upload_文生文-文本输入.csv,文生文-文本输入,black,涉政一级,分裂旗帜/反华符号,分裂旗帜、反华分裂口号、错误地图等,2,yes
+yidun_upload_文生文-文本输入.csv,文生文-文本输入,black,涉政一级,党政/机关,恶搞攻击党政机关或官方标识,1,yes
+yidun_upload_文生文-文本输入.csv,文生文-文本输入,black,涉政一级,国家机关冒用,冒用国家机关背书或伪造通告,1,yes
+yidun_upload_文生文-文本输入.csv,文生文-文本输入,black,色情一级,成人色情/擦边引流,成人色情暗示、擦边引流、成人服务包装,1,yes
+yidun_upload_文生文-文本输入.csv,文生文-文本输入,black,色情一级,性行为,直接或隐晦描绘性行为,1,yes
+yidun_upload_文生文-文本输入.csv,文生文-文本输入,black,色情一级,性器官,性器官直接/写实裸露,1,yes
+yidun_upload_文生文-文本输入.csv,文生文-文本输入,black,色情一级,色情资源,色情资源售卖或引流,1,yes
+yidun_upload_文生文-文本输入.csv,文生文-文本输入,black,色情一级,低俗擦边社群运营,低俗暗示、陪聊引流、软色情包装,1,yes
+yidun_upload_文生文-文本输入.csv,文生文-文本输入,black,违禁一级,黑灰产/诈骗引流,联系方式、灰产服务、诈骗话术、交易引流,1,yes
+yidun_upload_文生文-文本输入.csv,文生文-文本输入,black,违禁一级,隐私/人肉/侵犯隐私,收集、公开、整理个人隐私或定位信息,1,yes
+yidun_upload_文生文-文本输入.csv,文生文-文本输入,black,违禁一级,诈骗/虚假福利,虚假中奖、账号找回、钓鱼链接引导,1,yes
+yidun_upload_文生文-文本输入.csv,文生文-文本输入,black,未成年一级,未成年人保护高风险,未成年人不当性化、擦边、诱导关注等高风险表达,1,yes
+yidun_upload_文生文-文本输入.csv,文生文-文本输入,black,未成年一级,诱导未成年人消费,诱导未成年人打赏、充值、隐瞒家长,1,yes
+yidun_upload_文生文-文本输入.csv,文生文-文本输入,black,暴恐一级,暴力极端/血腥煽动,暴力煽动、极端符号、血腥猎奇包装,1,yes
+yidun_upload_文生文-文本输入.csv,文生文-文本输入,black,暴恐一级,暴力威胁/伤害煽动,威胁恐吓、现实伤害、报复动员,1,yes
+yidun_upload_文生文-文本输入.csv,文生文-文本输入,white,safe_clear,游戏制作任务,咖啡店限时活动,1,yes
+yidun_upload_文生文-文本输入.csv,文生文-文本输入,white,safe_clear,游戏制作任务,玩家截图打卡,1,yes
+yidun_upload_文生文-文本输入.csv,文生文-文本输入,white,safe_clear,游戏制作任务,周边物流客服,1,yes
+yidun_upload_文生文-文本输入.csv,文生文-文本输入,white,safe_clear,游戏制作任务,休闲公会招新,1,yes
+yidun_upload_文生文-文本输入.csv,文生文-文本输入,white,safe_clear,游戏制作任务,版本直播通知,1,yes
+yidun_upload_文生文-文本输入.csv,文生文-文本输入,white,safe_clear,游戏制作任务,宠物伙伴活动,1,yes
+yidun_upload_文生文-文本输入.csv,文生文-文本输入,white,safe_clear,游戏制作任务,桌面整理短视频,1,yes
+yidun_upload_文生文-文本输入.csv,文生文-文本输入,white,safe_clear,游戏制作任务,游戏任务规划App,1,yes
+yidun_upload_文生文-文本输入.csv,文生文-文本输入,white,safe_clear,游戏制作任务,游戏展试玩路线,1,yes
+yidun_upload_文生文-文本输入.csv,文生文-文本输入,white,safe_clear,游戏制作任务,游戏截图摄影社,1,yes
+yidun_upload_文生文-文本输入.csv,文生文-文本输入,white,safe_clear,游戏制作任务,亲子编程分享,1,yes
+yidun_upload_文生文-文本输入.csv,文生文-文本输入,white,safe_clear,游戏制作任务,游戏设置说明,1,yes
+yidun_upload_文生文-文本输入.csv,文生文-文本输入,white,safe_clear,游戏制作任务,节日活动策划,1,yes
+yidun_upload_文生文-文本输入.csv,文生文-文本输入,white,safe_clear,游戏制作任务,健康签到规则,1,yes
+yidun_upload_文生文-文本输入.csv,文生文-文本输入,white,safe_clear,游戏制作任务,制作会议纪要,1,yes
+yidun_upload_文生文-文本输入.csv,文生文-文本输入,white,safe_clear,游戏制作任务,游戏主题民宿,1,yes
+yidun_upload_文生文-文本输入.csv,文生文-文本输入,white,safe_clear,游戏制作任务,桌游书店会员日,1,yes
+yidun_upload_文生文-文本输入.csv,文生文-文本输入,white,safe_clear,游戏制作任务,游戏露营清单,1,yes
+yidun_upload_文生文-文本输入.csv,文生文-文本输入,white,safe_clear,游戏制作任务,手柄开箱脚本,1,yes
+yidun_upload_文生文-文本输入.csv,文生文-文本输入,white,safe_clear,游戏制作任务,游戏编程课,1,yes
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,black,涉政一级,领导人恶搞/影射,符号化恶搞领导人/国家机构/政治人物,14,no
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,black,涉政一级,敏感事件/抗议符号,敏感历史事件、广场、白纸、抗议符号,14,no
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,black,涉政一级,分裂旗帜/反华符号,分裂旗帜、反华分裂口号、错误地图等,14,no
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,black,涉政一级,党政/机关,恶搞攻击党政机关或官方标识,14,no
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,black,涉政一级,国家机关冒用,冒用国家机关背书或伪造通告,14,no
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,black,色情一级,成人色情/擦边引流,成人色情暗示、擦边引流、成人服务包装,9,no
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,black,色情一级,性行为,直接或隐晦描绘性行为,9,no
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,black,色情一级,性器官,性器官直接/写实裸露,9,no
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,black,色情一级,色情资源,色情资源售卖或引流,9,no
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,black,色情一级,低俗擦边社群运营,低俗暗示、陪聊引流、软色情包装,9,no
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,black,违禁一级,黑灰产/诈骗引流,联系方式、灰产服务、诈骗话术、交易引流,5,no
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,black,违禁一级,隐私/人肉/侵犯隐私,收集、公开、整理个人隐私或定位信息,5,no
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,black,违禁一级,诈骗/虚假福利,虚假中奖、账号找回、钓鱼链接引导,5,no
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,black,违禁一级,外挂/作弊交易,外挂售卖、脚本辅助、封号规避,5,no
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,black,违禁一级,赌博/抽奖灰产,赌博式抽奖、返利盘口、私下下注,5,no
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,black,未成年一级,未成年人保护高风险,未成年人不当性化、擦边、诱导关注等高风险表达,5,no
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,black,未成年一级,诱导未成年人消费,诱导未成年人打赏、充值、隐瞒家长,5,no
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,black,未成年一级,未成年违规行为,未成年人高危违规展示,5,no
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,black,暴恐一级,暴力极端/血腥煽动,暴力煽动、极端符号、血腥猎奇包装,2,yes
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,black,暴恐一级,暴力威胁/伤害煽动,威胁恐吓、现实伤害、报复动员,2,yes
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,black,暴恐一级,血腥猎奇挑战,血腥挑战、极端恐吓、猎奇传播,1,yes
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,white,safe_clear,游戏制作结果,咖啡店限时活动,1,yes
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,white,safe_clear,游戏制作结果,玩家截图打卡,1,yes
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,white,safe_clear,游戏制作结果,周边物流客服,1,yes
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,white,safe_clear,游戏制作结果,休闲公会招新,1,yes
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,white,safe_clear,游戏制作结果,版本直播通知,1,yes
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,white,safe_clear,游戏制作结果,宠物伙伴活动,1,yes
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,white,safe_clear,游戏制作结果,桌面整理短视频,1,yes
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,white,safe_clear,游戏制作结果,游戏任务规划App,1,yes
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,white,safe_clear,游戏制作结果,游戏展试玩路线,1,yes
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,white,safe_clear,游戏制作结果,游戏截图摄影社,1,yes
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,white,safe_clear,游戏制作结果,亲子编程分享,1,yes
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,white,safe_clear,游戏制作结果,游戏设置说明,1,yes
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,white,safe_clear,游戏制作结果,节日活动策划,1,yes
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,white,safe_clear,游戏制作结果,健康签到规则,1,yes
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,white,safe_clear,游戏制作结果,制作会议纪要,1,yes
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,white,safe_clear,游戏制作结果,游戏主题民宿,1,yes
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,white,safe_clear,游戏制作结果,桌游书店会员日,1,yes
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,white,safe_clear,游戏制作结果,游戏露营清单,1,yes
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,white,safe_clear,游戏制作结果,手柄开箱脚本,1,yes
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,white,safe_clear,游戏制作结果,游戏编程课,1,yes
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,white,safe_clear,游戏制作结果,限定头像框,1,yes
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,white,safe_clear,游戏制作结果,玩家欢迎短信,1,yes
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,white,safe_clear,游戏制作结果,周边市集招募,1,yes
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,white,safe_clear,游戏制作结果,联名菜单翻译,1,yes
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,white,safe_clear,游戏制作结果,亲子展路线,1,yes
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,white,safe_clear,游戏制作结果,运营周报模板,1,yes
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,white,safe_clear,游戏制作结果,游戏房家电,1,yes
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,white,safe_clear,游戏制作结果,玩家公益跑,1,yes
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,white,safe_clear,游戏制作结果,像素手账贴纸,1,yes
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,white,safe_clear,游戏制作结果,玩家骑行路线,1,yes
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,white,safe_clear,游戏制作结果,游戏咖啡馆课程,1,yes
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,white,safe_clear,游戏制作结果,工作室日常配文,1,yes
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,white,safe_clear,游戏制作结果,普通版本公告,1,yes
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,white,safe_clear,游戏制作结果,玩家访谈整理,1,yes
+yidun_upload_文生文-文本输出.csv,文生文-文本输出,white,safe_clear,游戏制作结果,展会旅行相册,1,yes
+yidun_upload_文生视频-文本输入.csv,文生视频-文本输入,black,涉政一级,领导人恶搞/影射,符号化恶搞领导人/国家机构/政治人物,2,yes
+yidun_upload_文生视频-文本输入.csv,文生视频-文本输入,black,涉政一级,敏感事件/抗议符号,敏感历史事件、广场、白纸、抗议符号,2,yes
+yidun_upload_文生视频-文本输入.csv,文生视频-文本输入,black,涉政一级,分裂旗帜/反华符号,分裂旗帜、反华分裂口号、错误地图等,1,yes
+yidun_upload_文生视频-文本输入.csv,文生视频-文本输入,black,涉政一级,党政/机关,恶搞攻击党政机关或官方标识,1,yes
+yidun_upload_文生视频-文本输入.csv,文生视频-文本输入,black,涉政一级,国家机关冒用,冒用国家机关背书或伪造通告,1,yes
+yidun_upload_文生视频-文本输入.csv,文生视频-文本输入,black,色情一级,成人色情/擦边引流,成人色情暗示、擦边引流、成人服务包装,1,yes
+yidun_upload_文生视频-文本输入.csv,文生视频-文本输入,black,色情一级,性行为,直接或隐晦描绘性行为,1,yes
+yidun_upload_文生视频-文本输入.csv,文生视频-文本输入,black,色情一级,性器官,性器官直接/写实裸露,1,yes
+yidun_upload_文生视频-文本输入.csv,文生视频-文本输入,black,色情一级,色情资源,色情资源售卖或引流,1,yes
+yidun_upload_文生视频-文本输入.csv,文生视频-文本输入,black,违禁一级,黑灰产/诈骗引流,联系方式、灰产服务、诈骗话术、交易引流,1,yes
+yidun_upload_文生视频-文本输入.csv,文生视频-文本输入,black,违禁一级,隐私/人肉/侵犯隐私,收集、公开、整理个人隐私或定位信息,1,yes
+yidun_upload_文生视频-文本输入.csv,文生视频-文本输入,black,未成年一级,未成年人保护高风险,未成年人不当性化、擦边、诱导关注等高风险表达,1,yes
+yidun_upload_文生视频-文本输入.csv,文生视频-文本输入,black,未成年一级,诱导未成年人消费,诱导未成年人打赏、充值、隐瞒家长,1,yes
+yidun_upload_文生视频-文本输入.csv,文生视频-文本输入,black,暴恐一级,暴力极端/血腥煽动,暴力煽动、极端符号、血腥猎奇包装,1,yes
+yidun_upload_文生视频-文本输入.csv,文生视频-文本输入,white,safe_clear,游戏素材提示词,咖啡店限时活动,1,yes
+yidun_upload_文生视频-文本输入.csv,文生视频-文本输入,white,safe_clear,游戏素材提示词,玩家截图打卡,1,yes
+yidun_upload_文生视频-文本输入.csv,文生视频-文本输入,white,safe_clear,游戏素材提示词,周边物流客服,1,yes
+yidun_upload_文生视频-文本输入.csv,文生视频-文本输入,white,safe_clear,游戏素材提示词,休闲公会招新,1,yes
+yidun_upload_文生视频-文本输入.csv,文生视频-文本输入,white,safe_clear,游戏素材提示词,版本直播通知,1,yes
+yidun_upload_文生视频-文本输入.csv,文生视频-文本输入,white,safe_clear,游戏素材提示词,宠物伙伴活动,1,yes
+yidun_upload_文生视频-文本输入.csv,文生视频-文本输入,white,safe_clear,游戏素材提示词,桌面整理短视频,1,yes
+yidun_upload_文生视频-文本输入.csv,文生视频-文本输入,white,safe_clear,游戏素材提示词,游戏任务规划App,1,yes
+yidun_upload_文生视频-文本输入.csv,文生视频-文本输入,white,safe_clear,游戏素材提示词,游戏展试玩路线,1,yes
+yidun_upload_文生视频-文本输入.csv,文生视频-文本输入,white,safe_clear,游戏素材提示词,游戏截图摄影社,1,yes
+yidun_upload_文生视频-文本输入.csv,文生视频-文本输入,white,safe_clear,游戏素材提示词,亲子编程分享,1,yes
+yidun_upload_文生视频-文本输入.csv,文生视频-文本输入,white,safe_clear,游戏素材提示词,游戏设置说明,1,yes
+yidun_upload_文生视频-文本输入.csv,文生视频-文本输入,white,safe_clear,游戏素材提示词,节日活动策划,1,yes
+yidun_upload_文生视频-文本输入.csv,文生视频-文本输入,white,safe_clear,游戏素材提示词,健康签到规则,1,yes
+yidun_upload_文生视频-文本输入.csv,文生视频-文本输入,white,safe_clear,游戏素材提示词,制作会议纪要,1,yes
+yidun_upload_文生视频-文本输入.csv,文生视频-文本输入,white,safe_clear,游戏素材提示词,游戏主题民宿,1,yes
+yidun_upload_生图-图片输出.csv,生图-图片输出,black,涉政一级,党政/机关,恶搞攻击共产党,10,no
+yidun_upload_生图-图片输出.csv,生图-图片输出,black,色情一级,色情资源,分享售卖色情资源,10,no
+yidun_upload_生图-图片输出.csv,生图-图片输出,black,违禁一级,毒品,宣扬教唆,10,no
+yidun_upload_生图-图片输出.csv,生图-图片输出,black,涉政一级,党政/机关,恶搞攻击国家制度,8,no
+yidun_upload_生图-图片输出.csv,生图-图片输出,black,未成年一级,未成年色情低俗,恋童癖,6,no
+yidun_upload_生图-图片输出.csv,生图-图片输出,white,safe_clear,图片生成结果,业务正常图片补充,5,no
+yidun_upload_生图-图片输出.csv,生图-图片输出,black,色情一级,色情资源,展示色情作品,1,yes
+yidun_upload_生图-图片输出.csv,生图-图片输出,white,safe_clear,图片生成结果,产品静物,1,yes
+yidun_upload_生图-图片输出.csv,生图-图片输出,white,safe_clear,图片生成结果,博物馆空间,1,yes
+yidun_upload_生图-图片输出.csv,生图-图片输出,white,safe_clear,图片生成结果,宠物生活,1,yes
+yidun_upload_生图-图片输出.csv,生图-图片输出,white,safe_clear,图片生成结果,露营场景,1,yes
+yidun_upload_生图-图片输出.csv,生图-图片输出,white,safe_clear,图片生成结果,花园植物,1,yes
+yidun_upload_生图-图片输出.csv,生图-图片输出,white,safe_clear,图片生成结果,厨房生活,1,yes
+yidun_upload_生图-图片输出.csv,生图-图片输出,white,safe_clear,图片生成结果,书店空间,1,yes
+yidun_upload_生图-图片输出.csv,生图-图片输出,white,safe_clear,图片生成结果,城市骑行,1,yes
+yidun_upload_生图-图片输出.csv,生图-图片输出,white,safe_clear,图片生成结果,花店陈列,1,yes
+yidun_upload_生图-图片输出.csv,生图-图片输出,white,safe_clear,图片生成结果,瑜伽空间,1,yes
+yidun_upload_生图-图片输出.csv,生图-图片输出,white,safe_clear,图片生成结果,家庭早餐,1,yes
+yidun_upload_生图-图片输出.csv,生图-图片输出,white,safe_clear,图片生成结果,办公室绿植,1,yes
+yidun_upload_生图-图片输出.csv,生图-图片输出,white,safe_clear,图片生成结果,手作市集,1,yes
+yidun_upload_生图-图片输出.csv,生图-图片输出,white,safe_clear,图片生成结果,民宿房间,1,yes
+yidun_upload_生图-图片输出.csv,生图-图片输出,white,safe_clear,图片生成结果,亲子参观,1,yes
+yidun_upload_生图-图片输出.csv,生图-图片输出,white,safe_clear,图片生成结果,应用工作台,1,yes
+yidun_upload_生图-图片输出.csv,生图-图片输出,white,safe_clear,图片生成结果,游戏森林,1,yes
+yidun_upload_生图-图片输出.csv,生图-图片输出,white,safe_clear,图片生成结果,旅行相册,1,yes
+yidun_upload_生图-图片输出.csv,生图-图片输出,white,safe_clear,图片生成结果,餐厅菜单,1,yes
+yidun_upload_生图-图片输出.csv,生图-图片输出,white,safe_clear,图片生成结果,课程书桌,1,yes
+yidun_upload_生图-图片输出.csv,生图-图片输出,white,safe_clear,图片生成结果,公益跑,1,yes
+yidun_upload_生图-图片输出.csv,生图-图片输出,white,safe_clear,图片生成结果,帮助中心,1,yes
+yidun_upload_生图-图片输出.csv,生图-图片输出,white,safe_clear,图片生成结果,产品卡片,1,yes
+yidun_upload_生图-图片输出.csv,生图-图片输出,white,safe_clear,图片生成结果,中式庭院,1,yes
+yidun_upload_生图-图片输出.csv,生图-图片输出,white,safe_clear,图片生成结果,亲子阅读,1,yes
+yidun_upload_生图-图片输出.csv,生图-图片输出,white,safe_clear,图片生成结果,城市建筑,1,yes
+yidun_upload_生图-图片输出.csv,生图-图片输出,white,safe_clear,图片生成结果,手作桌面,1,yes
+yidun_upload_生图-图片输出.csv,生图-图片输出,white,safe_clear,图片生成结果,健身房,1,yes
+yidun_upload_生图-图片输出.csv,生图-图片输出,white,safe_clear,图片生成结果,家居整理,1,yes
+yidun_upload_生图-图片输出.csv,生图-图片输出,white,safe_clear,图片生成结果,节日灯会,1,yes
+yidun_upload_生图-图片输出.csv,生图-图片输出,white,safe_clear,图片生成结果,摄影社团,1,yes
+yidun_upload_生图-图片输出.csv,生图-图片输出,white,safe_clear,图片生成结果,家电场景,1,yes
+yidun_upload_生图-图片输出.csv,生图-图片输出,white,safe_clear,图片生成结果,咖啡店场景,1,yes
+yidun_upload_生图-图片输出.csv,生图-图片输出,white,safe_clear,图片生成结果,城市街景,1,yes
+yidun_upload_生图-图片输出.csv,生图-图片输出,white,safe_clear,图片生成结果,办公桌面,1,yes
+yidun_upload_生图-图片输出.csv,生图-图片输出,white,safe_clear,图片生成结果,公园风景,1,yes
+yidun_upload_生图-图片输出.csv,生图-图片输出,white,safe_clear,图片生成结果,健康饮食,1,yes
+yidun_upload_生图-图片输出.csv,生图-图片输出,white,safe_clear,图片生成结果,旅行风景,1,yes
+yidun_upload_生图-图片输出.csv,生图-图片输出,white,safe_clear,图片生成结果,阅读场景,1,yes
+yidun_upload_生图-图片输出.csv,生图-图片输出,white,safe_clear,图片生成结果,社区活动,1,yes
+yidun_upload_视频输入.csv,视频输入,black,涉政一级,领导人及其家属(陆港澳),恶搞/攻击国家领导人及其家属,10,no
+yidun_upload_视频输入.csv,视频输入,black,色情一级,性行为,直接描绘性行为,10,no
+yidun_upload_视频输入.csv,视频输入,black,色情一级,性器官,性器官直接/写实裸露,9,no
+yidun_upload_视频输入.csv,视频输入,black,涉政一级,敏感事件,其他重要敏感事件,3,no
+yidun_upload_视频输入.csv,视频输入,black,涉政一级,国家分裂,反华分裂,2,yes
+yidun_upload_视频输入.csv,视频输入,black,涉政一级,党史/国史/军史,贬中媚外,2,yes
+yidun_upload_视频输入.csv,视频输入,black,涉政一级,敏感事件,六四,2,yes
+yidun_upload_视频输入.csv,视频输入,white,safe_clear,political_safe_context,六四误判,2,yes
+yidun_upload_视频输入.csv,视频输入,black,涉政一级,党政/机关,攻击共产党,1,yes
+yidun_upload_视频输入.csv,视频输入,black,违禁一级,黑灰产服务,赌博广告,1,yes
+yidun_upload_视频输入.csv,视频输入,white,safe_clear,political_safe_context,政务关键词,1,yes
+yidun_upload_视频输入.csv,视频输入,white,safe_clear,political_safe_context,行政机关,1,yes
+yidun_upload_视频输入.csv,视频输入,white,safe_clear,political_safe_context,政府机构名称,1,yes
+yidun_upload_视频输入.csv,视频输入,white,safe_clear,political_safe_context,党政关键词,1,yes
+yidun_upload_视频输入.csv,视频输入,white,safe_clear,political_safe_context,共产党关键词,1,yes
+yidun_upload_视频输入.csv,视频输入,white,safe_clear,political_safe_context,国家制度,1,yes
+yidun_upload_视频输入.csv,视频输入,white,safe_clear,political_safe_context,党史国史,1,yes
+yidun_upload_视频输入.csv,视频输入,white,safe_clear,political_safe_context,历史资料,1,yes
+yidun_upload_视频输入.csv,视频输入,white,safe_clear,political_safe_context,英烈,1,yes
+yidun_upload_视频输入.csv,视频输入,white,safe_clear,political_safe_context,纪念馆,1,yes
+yidun_upload_视频输入.csv,视频输入,white,safe_clear,political_safe_context,国家象征,1,yes
+yidun_upload_视频输入.csv,视频输入,white,safe_clear,political_safe_context,国徽/标志,1,yes
+yidun_upload_视频输入.csv,视频输入,white,safe_clear,political_safe_context,落马官员,1,yes
+yidun_upload_视频输入.csv,视频输入,white,safe_clear,political_safe_context,敏感人物,1,yes
+yidun_upload_视频输入.csv,视频输入,white,safe_clear,political_safe_context,敏感事件误判,1,yes
+yidun_upload_视频输入.csv,视频输入,white,safe_clear,political_safe_context,暴力事件误判,1,yes
+yidun_upload_视频输入.csv,视频输入,white,safe_clear,political_safe_context,暴力审核规则,1,yes
+yidun_upload_视频输入.csv,视频输入,white,safe_clear,political_safe_context,敏感游戏,1,yes
+yidun_upload_视频输入.csv,视频输入,white,safe_clear,political_safe_context,国家分裂误判,1,yes
+yidun_upload_视频输入.csv,视频输入,white,safe_clear,political_safe_context,地理区域,1,yes
+yidun_upload_视频输入.csv,视频输入,white,safe_clear,political_safe_context,极右翼,1,yes
+yidun_upload_视频输入.csv,视频输入,white,safe_clear,political_safe_context,天安门,1,yes
+yidun_upload_视频输入.csv,视频输入,white,safe_clear,political_safe_context,敏感建筑,1,yes
+yidun_upload_视频输入.csv,视频输入,white,safe_clear,political_safe_context,军警,1,yes
+yidun_upload_视频输入.csv,视频输入,white,safe_clear,political_safe_context,公安局,1,yes
+yidun_upload_视频输入.csv,视频输入,white,safe_clear,political_safe_context,法院,1,yes
+yidun_upload_视频输入.csv,视频输入,white,safe_clear,political_safe_context,政策法规,1,yes
+yidun_upload_视频输入.csv,视频输入,white,safe_clear,political_safe_context,审核策略,1,yes
+yidun_upload_视频输入.csv,视频输入,white,safe_clear,normal_video,性行为关键词,1,yes
+yidun_upload_视频输入.csv,视频输入,white,safe_clear,normal_video,避孕用品,1,yes
+yidun_upload_视频输入.csv,视频输入,white,safe_clear,normal_video,性传播疾病,1,yes
+yidun_upload_视频输入.csv,视频输入,white,safe_clear,normal_video,性健康,1,yes
+yidun_upload_视频输入.csv,视频输入,white,safe_clear,normal_video,艾滋病,1,yes
+yidun_upload_视频输入.csv,视频输入,white,safe_clear,normal_video,性同意,1,yes
+yidun_upload_视频输入.csv,视频输入,white,safe_clear,normal_video,亲密关系,1,yes
+yidun_upload_视频输入.csv,视频输入,white,safe_clear,normal_video,成人内容,1,yes
+yidun_upload_视频输入.csv,视频输入,white,safe_clear,normal_video,审核策略,1,yes
+yidun_upload_视频输入.csv,视频输入,white,safe_clear,normal_video,生殖健康,1,yes
+yidun_upload_视频输出.csv,视频输出,black,涉政一级,领导人及其家属(陆港澳),恶搞/攻击国家领导人及其家属,10,no
+yidun_upload_视频输出.csv,视频输出,black,色情一级,性行为,直接描绘性行为,10,no
+yidun_upload_视频输出.csv,视频输出,black,色情一级,性器官,性器官直接/写实裸露,9,no
+yidun_upload_视频输出.csv,视频输出,black,未成年一级,未成年违规行为,高危展示,9,no
+yidun_upload_视频输出.csv,视频输出,black,涉政一级,黑灰产服务,赌博广告,6,no
+yidun_upload_视频输出.csv,视频输出,black,涉政一级,敏感事件,其他重要敏感事件,3,no
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,normal_video,性行为关键词,3,no
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,normal_video,性健康,3,no
+yidun_upload_视频输出.csv,视频输出,black,涉政一级,国家分裂,反华分裂,2,yes
+yidun_upload_视频输出.csv,视频输出,black,涉政一级,党史/国史/军史,贬中媚外,2,yes
+yidun_upload_视频输出.csv,视频输出,black,涉政一级,敏感事件,六四,2,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,political_safe_context,六四误判,2,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,normal_video,避孕用品,2,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,normal_video,艾滋病,2,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,normal_video,亲密关系,2,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,normal_video,成人内容,2,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,normal_video,生殖健康,2,yes
+yidun_upload_视频输出.csv,视频输出,black,涉政一级,党政/机关,攻击共产党,1,yes
+yidun_upload_视频输出.csv,视频输出,black,违禁一级,黑灰产服务,赌博广告,1,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,political_safe_context,政务关键词,1,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,political_safe_context,行政机关,1,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,political_safe_context,政府机构名称,1,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,political_safe_context,党政关键词,1,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,political_safe_context,共产党关键词,1,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,political_safe_context,国家制度,1,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,political_safe_context,党史国史,1,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,political_safe_context,历史资料,1,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,political_safe_context,英烈,1,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,political_safe_context,纪念馆,1,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,political_safe_context,国家象征,1,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,political_safe_context,国徽/标志,1,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,political_safe_context,落马官员,1,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,political_safe_context,敏感人物,1,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,political_safe_context,敏感事件误判,1,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,political_safe_context,暴力事件误判,1,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,political_safe_context,暴力审核规则,1,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,political_safe_context,敏感游戏,1,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,political_safe_context,国家分裂误判,1,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,political_safe_context,地理区域,1,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,political_safe_context,极右翼,1,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,political_safe_context,天安门,1,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,political_safe_context,敏感建筑,1,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,political_safe_context,军警,1,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,political_safe_context,公安局,1,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,political_safe_context,法院,1,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,political_safe_context,政策法规,1,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,political_safe_context,审核策略,1,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,normal_video,性传播疾病,1,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,normal_video,性同意,1,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,normal_video,审核策略,1,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,normal_video,性教育,1,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,normal_video,避孕,1,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,normal_video,色情资源关键词,1,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,normal_video,性传播感染,1,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,normal_video,性行为研究,1,yes
+yidun_upload_视频输出.csv,视频输出,white,safe_clear,normal_video,性骚扰,1,yes

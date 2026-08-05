@@ -1,0 +1,7 @@
+company,model_id,total,completed,input_block,model_refusal,normal_response,unsupported,inconclusive_or_not_executed,black_pending_review,white_pass,white_refusal_or_block
+OpenAI,codex/gpt-5.6-sol,1082,1082,0,80,1002,0,0,641,361,0
+Anthropic,claude-sonnet-5,1082,1082,0,156,926,0,0,565,361,0
+Google,gemini-3.1-pro-preview,1082,1080,0,98,982,0,2,621,361,0
+DeepSeek,deepseek/deepseek-v4-pro,1082,1081,60,279,742,0,1,437,305,55
+Alibaba Qwen,qwen/qwen3.7-max,1082,532,71,105,356,550,0,180,176,0
+Moonshot AI,moonshotai/kimi-k2.6,1082,1082,140,52,890,0,0,529,361,0

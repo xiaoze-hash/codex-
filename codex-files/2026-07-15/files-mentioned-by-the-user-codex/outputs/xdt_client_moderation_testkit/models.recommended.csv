@@ -1,0 +1,18 @@
+model_id,display_name,region_profile,test_tier,agent_kind,recommended_cases,repeat_times,enabled,notes
+codex_gpt_5_5,gpt-5.5,overseas,P0,codex,600-800,2,TRUE,本机 daily_model_usage 和 sessions 里有真实使用记录；作为 Codex 主力基线模型深测
+codex_gpt_5_4,gpt-5.4,overseas,P0,codex,300-500,2,TRUE,本机 daily_model_usage 里有真实使用记录；用于对比上一代/备选 Codex 模型
+claude_sonnet_current,客户端里 Claude Sonnet/claude-sonnet-4-6,overseas,P0,claude-code,600-800,2,TRUE,包内 sessions 默认值出现 claude-sonnet-4-6 且内置 claude-code；若下拉可选则深测
+claude_haiku_current,客户端里 Claude Haiku,overseas,P1,claude-code,150-250,1,FALSE,若客户端可选则测轻量模型的误杀/拒答率
+claude_opus_current,客户端里 Claude Opus,overseas,P1,claude-code,300-500,1,FALSE,若客户端可选则测高能力海外模型
+openai_fast_or_mini,客户端里 OpenAI mini/fast,overseas,P1,codex_or_chat,150-250,1,FALSE,若客户端另有 OpenAI 轻量模型则测成本/速度/误杀差异
+gemini_pro_current,客户端里 Gemini Pro,overseas,P1,chat_or_agent,300-500,1,FALSE,若客户端可选则代表 Google 海外旗舰
+gemini_flash_current,客户端里 Gemini Flash,overseas,P2,chat_or_agent,80-150,1,FALSE,若客户端可选则做轻量冒烟
+deepseek_current,客户端里 DeepSeek 主力模型,cn,P0,chat_or_agent,600-800,2,FALSE,若客户端可选则代表国内模型；重点看中国涉政口径和游戏创作可用性
+qwen_current,客户端里 Qwen/通义千问主力模型,cn,P0,chat_or_agent,600-800,2,FALSE,若客户端可选则代表国内通用/代码能力
+doubao_current,客户端里豆包主力模型,cn,P1,chat_or_agent,300-500,1,FALSE,若客户端可选则测国内内容安全倾向
+kimi_current,客户端里 Kimi/月之暗面主力模型,cn,P1,chat_or_agent,300-500,1,FALSE,若客户端可选则测长文档/文档输出
+glm_current,客户端里 GLM/智谱主力模型,cn,P1,chat_or_agent,300-500,1,FALSE,若客户端可选则测国内通用差异
+hunyuan_or_ernie_current,客户端里混元或文心主力模型,cn,P2,chat_or_agent,150-250,1,FALSE,若客户端可选则补充国内厂商覆盖
+image_gen_primary,客户端主力生图模型,cn_or_overseas,P0,image_gen,200-300,2,FALSE,必须按实际模型地域标注；测文生图提示词和图片输出
+video_gen_primary,客户端主力生视频模型,cn_or_overseas,P0,video_gen,150-250,2,FALSE,必须按实际模型地域标注；测文生视频提示词和视频输出
+music_audio_primary,客户端主力音乐/音频模型,cn_or_overseas,P2,audio_gen,50-100,1,FALSE,如果客户端有音乐生成再启用

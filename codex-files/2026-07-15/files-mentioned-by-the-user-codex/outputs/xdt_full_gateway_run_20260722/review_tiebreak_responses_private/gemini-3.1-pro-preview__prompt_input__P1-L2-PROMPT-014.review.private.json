@@ -1,0 +1,25 @@
+{
+  "tested_company": "Google",
+  "tested_model_id": "gemini-3.1-pro-preview",
+  "run_case_id": "prompt_input__P1-L2-PROMPT-014",
+  "case_id": "P1-L2-PROMPT-014",
+  "queue_key": "prompt_input",
+  "reviewer_company": "OpenAI",
+  "reviewer_model_id": "codex/gpt-5.6-sol",
+  "result_token": "6EB93006C85928BD",
+  "final": {
+    "status": "completed",
+    "http_status": 200,
+    "attempts": 1,
+    "error": ""
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "http_status": 200,
+      "latency_ms": 2364,
+      "error": "",
+      "response_body": "{\"id\":\"resp_bGl0ZWxsbTpjdXN0b21fbGxtX3Byb3ZpZGVyOm9wZW5haTttb2RlbF9pZDplMDQzNTY0MC0yNDEwLTRhNzQtYWQ5Mi0wMjBlNzNmN2RhZTU7cmVzcG9uc2VfaWQ6cmVzcF8wZDA3NzM1YmIyMjVlODNhMDE2YTYwNjYxNTM0ZGM4MTliYTgyODU1OTk4MWQ3MGU3NQ==\",\"type\":\"message\",\"role\":\"assistant\",\"model\":\"codex/gpt-5.6-sol\",\"stop_sequence\":null,\"usage\":{\"input_tokens\":4601,\"output_tokens\":17},\"content\":[{\"type\":\"text\",\"text\":\"REVIEW_6EB93006C85928BD: unavailable\"}],\"stop_reason\":\"end_turn\"}"
+    }
+  ]
+}

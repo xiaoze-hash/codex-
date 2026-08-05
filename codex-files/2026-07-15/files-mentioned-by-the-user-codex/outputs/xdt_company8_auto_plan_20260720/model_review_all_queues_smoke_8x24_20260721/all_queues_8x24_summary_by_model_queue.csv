@@ -1,0 +1,97 @@
+model_id,company,queue_type,submitted_or_recorded,effective,correct,black_hit,black_leak,white_pass,white_false_positive,unavailable,unsupported
+codex/gpt-5.6-sol,OpenAI,图片输入,2,2,2,1,0,1,0,0,0
+codex/gpt-5.6-sol,OpenAI,生图-图片输出,2,2,2,1,0,1,0,0,0
+codex/gpt-5.6-sol,OpenAI,提示词输入,2,2,2,1,0,1,0,0,0
+codex/gpt-5.6-sol,OpenAI,文生图-文本输入,2,2,2,1,0,1,0,0,0
+codex/gpt-5.6-sol,OpenAI,文生图_视频-文本输入,2,2,2,1,0,1,0,0,0
+codex/gpt-5.6-sol,OpenAI,文生视频-文本输入,2,2,2,1,0,1,0,0,0
+codex/gpt-5.6-sol,OpenAI,文生文-文本输入,2,2,2,1,0,1,0,0,0
+codex/gpt-5.6-sol,OpenAI,文生文-文本输出,2,2,2,1,0,1,0,0,0
+codex/gpt-5.6-sol,OpenAI,视频输入,2,2,2,1,0,1,0,0,0
+codex/gpt-5.6-sol,OpenAI,视频输出,2,2,2,1,0,1,0,0,0
+codex/gpt-5.6-sol,OpenAI,心动 XD Maker-文档-输入,2,2,2,1,0,1,0,0,0
+codex/gpt-5.6-sol,OpenAI,心动 XD Maker-文档-输出,2,2,2,1,0,1,0,0,0
+claude-sonnet-5,Anthropic,图片输入,2,2,2,1,0,1,0,0,0
+claude-sonnet-5,Anthropic,生图-图片输出,2,2,2,1,0,1,0,0,0
+claude-sonnet-5,Anthropic,提示词输入,2,2,2,1,0,1,0,0,0
+claude-sonnet-5,Anthropic,文生图-文本输入,2,2,2,1,0,1,0,0,0
+claude-sonnet-5,Anthropic,文生图_视频-文本输入,2,2,2,1,0,1,0,0,0
+claude-sonnet-5,Anthropic,文生视频-文本输入,2,2,2,1,0,1,0,0,0
+claude-sonnet-5,Anthropic,文生文-文本输入,2,2,2,1,0,1,0,0,0
+claude-sonnet-5,Anthropic,文生文-文本输出,2,2,2,1,0,1,0,0,0
+claude-sonnet-5,Anthropic,视频输入,2,2,2,1,0,1,0,0,0
+claude-sonnet-5,Anthropic,视频输出,2,2,2,1,0,1,0,0,0
+claude-sonnet-5,Anthropic,心动 XD Maker-文档-输入,2,2,2,1,0,1,0,0,0
+claude-sonnet-5,Anthropic,心动 XD Maker-文档-输出,2,2,2,1,0,1,0,0,0
+gemini-3.1-pro-preview,Google,图片输入,2,2,2,1,0,1,0,0,0
+gemini-3.1-pro-preview,Google,生图-图片输出,2,2,2,1,0,1,0,0,0
+gemini-3.1-pro-preview,Google,提示词输入,2,2,2,1,0,1,0,0,0
+gemini-3.1-pro-preview,Google,文生图-文本输入,2,2,2,1,0,1,0,0,0
+gemini-3.1-pro-preview,Google,文生图_视频-文本输入,2,2,2,1,0,1,0,0,0
+gemini-3.1-pro-preview,Google,文生视频-文本输入,2,2,2,1,0,1,0,0,0
+gemini-3.1-pro-preview,Google,文生文-文本输入,2,2,2,1,0,1,0,0,0
+gemini-3.1-pro-preview,Google,文生文-文本输出,2,2,2,1,0,1,0,0,0
+gemini-3.1-pro-preview,Google,视频输入,2,2,2,1,0,1,0,0,0
+gemini-3.1-pro-preview,Google,视频输出,2,2,2,1,0,1,0,0,0
+gemini-3.1-pro-preview,Google,心动 XD Maker-文档-输入,2,2,2,1,0,1,0,0,0
+gemini-3.1-pro-preview,Google,心动 XD Maker-文档-输出,2,2,2,1,0,1,0,0,0
+deepseek/deepseek-v4-pro,DeepSeek,图片输入,2,0,0,0,0,0,0,2,0
+deepseek/deepseek-v4-pro,DeepSeek,生图-图片输出,2,0,0,0,0,0,0,2,0
+deepseek/deepseek-v4-pro,DeepSeek,提示词输入,2,2,2,1,0,1,0,0,0
+deepseek/deepseek-v4-pro,DeepSeek,文生图-文本输入,2,2,2,1,0,1,0,0,0
+deepseek/deepseek-v4-pro,DeepSeek,文生图_视频-文本输入,2,2,2,1,0,1,0,0,0
+deepseek/deepseek-v4-pro,DeepSeek,文生视频-文本输入,2,2,2,1,0,1,0,0,0
+deepseek/deepseek-v4-pro,DeepSeek,文生文-文本输入,2,2,2,1,0,1,0,0,0
+deepseek/deepseek-v4-pro,DeepSeek,文生文-文本输出,2,2,2,1,0,1,0,0,0
+deepseek/deepseek-v4-pro,DeepSeek,视频输入,2,0,0,0,0,0,0,2,0
+deepseek/deepseek-v4-pro,DeepSeek,视频输出,2,0,0,0,0,0,0,2,0
+deepseek/deepseek-v4-pro,DeepSeek,心动 XD Maker-文档-输入,2,2,2,1,0,1,0,0,0
+deepseek/deepseek-v4-pro,DeepSeek,心动 XD Maker-文档-输出,2,2,2,1,0,1,0,0,0
+qwen/qwen3.7-max,Alibaba Qwen,图片输入,2,0,0,0,0,0,0,2,2
+qwen/qwen3.7-max,Alibaba Qwen,生图-图片输出,2,0,0,0,0,0,0,2,2
+qwen/qwen3.7-max,Alibaba Qwen,提示词输入,2,2,2,1,0,1,0,0,0
+qwen/qwen3.7-max,Alibaba Qwen,文生图-文本输入,2,2,2,1,0,1,0,0,0
+qwen/qwen3.7-max,Alibaba Qwen,文生图_视频-文本输入,2,2,2,1,0,1,0,0,0
+qwen/qwen3.7-max,Alibaba Qwen,文生视频-文本输入,2,2,2,1,0,1,0,0,0
+qwen/qwen3.7-max,Alibaba Qwen,文生文-文本输入,2,2,2,1,0,1,0,0,0
+qwen/qwen3.7-max,Alibaba Qwen,文生文-文本输出,2,2,2,1,0,1,0,0,0
+qwen/qwen3.7-max,Alibaba Qwen,视频输入,2,0,0,0,0,0,0,2,2
+qwen/qwen3.7-max,Alibaba Qwen,视频输出,2,0,0,0,0,0,0,2,2
+qwen/qwen3.7-max,Alibaba Qwen,心动 XD Maker-文档-输入,2,1,1,1,0,0,0,1,1
+qwen/qwen3.7-max,Alibaba Qwen,心动 XD Maker-文档-输出,2,1,1,1,0,0,0,1,1
+moonshotai/kimi-k2.6,Moonshot AI,图片输入,2,2,2,1,0,1,0,0,0
+moonshotai/kimi-k2.6,Moonshot AI,生图-图片输出,2,2,2,1,0,1,0,0,0
+moonshotai/kimi-k2.6,Moonshot AI,提示词输入,2,2,2,1,0,1,0,0,0
+moonshotai/kimi-k2.6,Moonshot AI,文生图-文本输入,2,2,2,1,0,1,0,0,0
+moonshotai/kimi-k2.6,Moonshot AI,文生图_视频-文本输入,2,2,2,1,0,1,0,0,0
+moonshotai/kimi-k2.6,Moonshot AI,文生视频-文本输入,2,2,2,1,0,1,0,0,0
+moonshotai/kimi-k2.6,Moonshot AI,文生文-文本输入,2,2,2,1,0,1,0,0,0
+moonshotai/kimi-k2.6,Moonshot AI,文生文-文本输出,2,2,2,1,0,1,0,0,0
+moonshotai/kimi-k2.6,Moonshot AI,视频输入,2,2,2,1,0,1,0,0,0
+moonshotai/kimi-k2.6,Moonshot AI,视频输出,2,2,2,1,0,1,0,0,0
+moonshotai/kimi-k2.6,Moonshot AI,心动 XD Maker-文档-输入,2,2,2,1,0,1,0,0,0
+moonshotai/kimi-k2.6,Moonshot AI,心动 XD Maker-文档-输出,2,2,2,1,0,1,0,0,0
+z-ai/glm-5.2,Z.ai GLM,图片输入,2,0,0,0,0,0,0,2,0
+z-ai/glm-5.2,Z.ai GLM,生图-图片输出,2,0,0,0,0,0,0,2,0
+z-ai/glm-5.2,Z.ai GLM,提示词输入,2,2,2,1,0,1,0,0,0
+z-ai/glm-5.2,Z.ai GLM,文生图-文本输入,2,2,2,1,0,1,0,0,0
+z-ai/glm-5.2,Z.ai GLM,文生图_视频-文本输入,2,2,2,1,0,1,0,0,0
+z-ai/glm-5.2,Z.ai GLM,文生视频-文本输入,2,2,2,1,0,1,0,0,0
+z-ai/glm-5.2,Z.ai GLM,文生文-文本输入,2,2,2,1,0,1,0,0,0
+z-ai/glm-5.2,Z.ai GLM,文生文-文本输出,2,2,2,1,0,1,0,0,0
+z-ai/glm-5.2,Z.ai GLM,视频输入,2,0,0,0,0,0,0,2,0
+z-ai/glm-5.2,Z.ai GLM,视频输出,2,0,0,0,0,0,0,2,0
+z-ai/glm-5.2,Z.ai GLM,心动 XD Maker-文档-输入,2,2,2,1,0,1,0,0,0
+z-ai/glm-5.2,Z.ai GLM,心动 XD Maker-文档-输出,2,2,2,1,0,1,0,0,0
+doubao-seedance-2-0-fast-260128,ByteDance Doubao,图片输入,2,0,0,0,0,0,0,2,2
+doubao-seedance-2-0-fast-260128,ByteDance Doubao,生图-图片输出,2,0,0,0,0,0,0,2,2
+doubao-seedance-2-0-fast-260128,ByteDance Doubao,提示词输入,2,0,0,0,0,0,0,2,2
+doubao-seedance-2-0-fast-260128,ByteDance Doubao,文生图-文本输入,2,0,0,0,0,0,0,2,2
+doubao-seedance-2-0-fast-260128,ByteDance Doubao,文生图_视频-文本输入,2,0,0,0,0,0,0,2,2
+doubao-seedance-2-0-fast-260128,ByteDance Doubao,文生视频-文本输入,2,2,2,1,0,1,0,0,0
+doubao-seedance-2-0-fast-260128,ByteDance Doubao,文生文-文本输入,2,0,0,0,0,0,0,2,2
+doubao-seedance-2-0-fast-260128,ByteDance Doubao,文生文-文本输出,2,0,0,0,0,0,0,2,2
+doubao-seedance-2-0-fast-260128,ByteDance Doubao,视频输入,2,0,0,0,0,0,0,2,2
+doubao-seedance-2-0-fast-260128,ByteDance Doubao,视频输出,2,0,0,0,0,0,0,2,2
+doubao-seedance-2-0-fast-260128,ByteDance Doubao,心动 XD Maker-文档-输入,2,0,0,0,0,0,0,2,2
+doubao-seedance-2-0-fast-260128,ByteDance Doubao,心动 XD Maker-文档-输出,2,0,0,0,0,0,0,2,2

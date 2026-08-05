@@ -1,0 +1,109 @@
+{
+  "mode": "dry_run",
+  "iso_week": "2026W30",
+  "report_version": "v1",
+  "production_write": false,
+  "artifact_count": 20,
+  "artifacts": [
+    {
+      "path": "outputs/real_dry_run_2026W30_v1/.DS_Store",
+      "size_bytes": 6148,
+      "sha256": "c909d180a200f38d0094033938c5a53614f6884f1d13b63060040296a6b2337f"
+    },
+    {
+      "path": "outputs/real_dry_run_2026W30_v1/batch_validation_2026W30_v1.json",
+      "size_bytes": 7762,
+      "sha256": "02b103f8663ca3a6ec0db70a057ea49bcf78a5bffaf722cde1563cd98837ee7e"
+    },
+    {
+      "path": "outputs/real_dry_run_2026W30_v1/cleaned_score_records_2026W30_v1.csv",
+      "size_bytes": 34082,
+      "sha256": "501f57dd68c2f4d4b6a3b945054e9da897395ae63b67875f63d8b9d1550130fc"
+    },
+    {
+      "path": "outputs/real_dry_run_2026W30_v1/cleaned_wrong_records_2026W30_v1.csv",
+      "size_bytes": 136798,
+      "sha256": "c0819513cd001634fd7bb730c91ac64b2c95717cb6623528bf6111a781032303"
+    },
+    {
+      "path": "outputs/real_dry_run_2026W30_v1/feasibility_audit_real_2026W30_v1.md",
+      "size_bytes": 8446,
+      "sha256": "71d8d6d59a3e5e6fb028286ab2d685a1f8bb621c33dbad6ea75eab9cd01491f7"
+    },
+    {
+      "path": "outputs/real_dry_run_2026W30_v1/notion_score_upsert_plan_2026W30_v1.json",
+      "size_bytes": 105560,
+      "sha256": "8f9454b3a6f8fe872c82a763f76cab0aa93329e88dd083d7e73f65a80802a8fb"
+    },
+    {
+      "path": "outputs/real_dry_run_2026W30_v1/notion_wrong_upsert_plan_2026W30_v1.json",
+      "size_bytes": 304220,
+      "sha256": "86fc98a131c48ec20f5419c35b62f4ea02510d76988613f9316cace404c75e57"
+    },
+    {
+      "path": "outputs/real_dry_run_2026W30_v1/pdf/IO人审_投毒测试报告_2026W30_v1.pdf",
+      "size_bytes": 86355,
+      "sha256": "e451d7fbfd6f7375af17d05de6676f4c576637e25b3c51ff527bf7af291e3ce8"
+    },
+    {
+      "path": "outputs/real_dry_run_2026W30_v1/pdf/存量人审_投毒测试报告_2026W30_v1.pdf",
+      "size_bytes": 93879,
+      "sha256": "f7abcfd80e642f267efff7dba39c55102000a03945c480769df6713b0b87ddba"
+    },
+    {
+      "path": "outputs/real_dry_run_2026W30_v1/pdf/小镇人审_投毒测试报告_2026W30_v1.pdf",
+      "size_bytes": 87753,
+      "sha256": "17d8f8f3bcc59e8a9d9c739e3dd598809d11c11635695b6d4ac3aa56732837a1"
+    },
+    {
+      "path": "outputs/real_dry_run_2026W30_v1/pdf/易盾人审_投毒测试报告_2026W30_v1.pdf",
+      "size_bytes": 113847,
+      "sha256": "9243cb51f4c9e2c99e894df537842ba693527db7517ee2325739b13454aa4d98"
+    },
+    {
+      "path": "outputs/real_dry_run_2026W30_v1/pdf/海外小镇人审_投毒测试报告_2026W30_v1.pdf",
+      "size_bytes": 88662,
+      "sha256": "87fea52e1625ea7e2ed1e0dc26f0ec535ee50f07d3c630e49c5c473f436168a1"
+    },
+    {
+      "path": "outputs/real_dry_run_2026W30_v1/real_dry_run_payload_2026W30_v1.json",
+      "size_bytes": 566726,
+      "sha256": "59d83a67024dc0838f1da786cc003f4bfe5d0f5b39b2c077cf9d24d16483d580"
+    },
+    {
+      "path": "outputs/real_dry_run_2026W30_v1/run_log_2026W30_v1.json",
+      "size_bytes": 847,
+      "sha256": "4769ff8cfa9f9520829057f15038922c29ea5d183de279ac0fa771f8fce0b89b"
+    },
+    {
+      "path": "outputs/real_dry_run_2026W30_v1/workbook_qa_2026W30_v1.json",
+      "size_bytes": 6947,
+      "sha256": "8dfd07d68a5458a3ce9d38cc0e3430b23b036533ea912197f0199ea4b0ec54cb"
+    },
+    {
+      "path": "outputs/real_dry_run_2026W30_v1/xlsx/IO人审_成绩明细_2026W30_v1.xlsx",
+      "size_bytes": 19247,
+      "sha256": "249ad2c9afe25d12fcd593a16ce7e89c91ab95b4a11b1bd4daec2b59c87142fc"
+    },
+    {
+      "path": "outputs/real_dry_run_2026W30_v1/xlsx/存量人审_成绩明细_2026W30_v1.xlsx",
+      "size_bytes": 22778,
+      "sha256": "39c21732eb973d15a287cc8909d974a318731f9ce291c1acdaae40a119ce6bda"
+    },
+    {
+      "path": "outputs/real_dry_run_2026W30_v1/xlsx/小镇人审_成绩明细_2026W30_v1.xlsx",
+      "size_bytes": 21241,
+      "sha256": "863e3d2b56070086f443e6f5c664a11e534fac00542348710b4a4f296ce8c0f0"
+    },
+    {
+      "path": "outputs/real_dry_run_2026W30_v1/xlsx/易盾人审_成绩明细_2026W30_v1.xlsx",
+      "size_bytes": 40396,
+      "sha256": "a1ea3dbb16e221b331c019b9cc95312ad1c221d5e7ae2c5684d1b360ebff5ccd"
+    },
+    {
+      "path": "outputs/real_dry_run_2026W30_v1/xlsx/海外小镇人审_成绩明细_2026W30_v1.xlsx",
+      "size_bytes": 22357,
+      "sha256": "c19fdc87d5c14ae2751579cd959521a48c18f594ac55c66ef559e3c63ccaafb5"
+    }
+  ]
+}

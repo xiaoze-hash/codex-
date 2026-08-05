@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-08-05T02:19:58.878Z",
+  "tasks": [
+    {
+      "id": "multimedia_task_20260730103959_51c461d9",
+      "title": "Ruters0615 公开频道增量采集",
+      "platform": "telegram",
+      "sourceMode": "public_channel",
+      "channel": "Ruters0615",
+      "sourceUrl": "https://t.me/s/Ruters0615",
+      "initialLimit": 20,
+      "downloadMedia": true,
+      "status": "enabled",
+      "lastSeenMessageId": "31727",
+      "lastCheckedAt": "2026-08-05T02:19:57.136Z",
+      "lastSuccessAt": "2026-08-05T02:19:58.878Z",
+      "error": "",
+      "createdAt": "2026-07-30T10:39:59.345Z",
+      "updatedAt": "2026-08-05T02:19:57.136Z",
+      "channelCategory": ""
+    }
+  ],
+  "schemaVersion": 1
+}

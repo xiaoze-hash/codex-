@@ -1,0 +1,19 @@
+{
+  "deletedAt": "2026-06-03T10:25:00.065Z",
+  "bucketNameLength": 21,
+  "endpointHost": "<account_id>.r2.cloudflarestorage.com",
+  "totalListed": 1105,
+  "totalDeleted": 1105,
+  "deletedByPrefix": {
+    "approved/": 147,
+    "raw/": 858,
+    "rejected/": 100
+  },
+  "sampleKeysRedacted": [
+    "approved/<hash>.jpg",
+    "approved/<hash>.jpg",
+    "approved/<hash>.jpg",
+    "approved/<hash>.jpg",
+    "approved/<hash>.jpg"
+  ]
+}

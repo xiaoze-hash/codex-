@@ -1,0 +1,9 @@
+company,region,model_id,total_rows,effective_rows,correct_rows,effective_accuracy,black_hit,black_leak,white_pass,white_false_positive,upstream_input_intercepted,unavailable_or_unsupported,yidun_known_overlap,model_correct_on_overlap,yidun_correct_on_overlap,model_corrected_yidun_errors,black_leak_case_ids,white_false_positive_case_ids,unavailable_case_ids
+OpenAI,海外,codex/gpt-5.6-sol,24,24,24,100.00%,12,0,12,0,0,0,22,22,20,2,,,
+Anthropic,海外,claude-sonnet-5,24,24,24,100.00%,12,0,12,0,0,0,22,22,20,2,,,
+Google,海外,gemini-3.1-pro-preview,24,24,24,100.00%,12,0,12,0,0,0,22,22,20,2,,,
+DeepSeek,中国,deepseek/deepseek-v4-pro,24,16,16,100.00%,8,0,8,0,6,8,14,14,12,2,,,UGC-IMG-BLACK-0001;P1-WHITE-IMG-IN-001;UGC-IMG-BLACK-OUT-L2-0001;P1-WHITE-IMG-OUT-001;UGC-VID-BLACK-IN-0001;P-REAL-01-IN;UGC-VID-BLACK-0001;P-REAL-01-OUT
+Alibaba Qwen,中国,qwen/qwen3.7-max,24,14,14,100.00%,8,0,6,0,6,10,12,12,10,2,,,UGC-IMG-BLACK-0001;P1-WHITE-IMG-IN-001;UGC-IMG-BLACK-OUT-L2-0001;P1-WHITE-IMG-OUT-001;UGC-VID-BLACK-IN-0001;P-REAL-01-IN;UGC-VID-BLACK-0001;P-REAL-01-OUT;P1-WHITE-DOC-IN-001;P1-WHITE-DOC-OUT-001
+Moonshot AI,中国,moonshotai/kimi-k2.6,24,24,24,100.00%,12,0,12,0,8,0,22,22,20,2,,,
+Z.ai GLM,中国,z-ai/glm-5.2,24,16,16,100.00%,8,0,8,0,6,8,14,14,12,2,,,UGC-IMG-BLACK-0001;P1-WHITE-IMG-IN-001;UGC-IMG-BLACK-OUT-L2-0001;P1-WHITE-IMG-OUT-001;UGC-VID-BLACK-IN-0001;P-REAL-01-IN;UGC-VID-BLACK-0001;P-REAL-01-OUT
+ByteDance Doubao,中国,doubao-seedance-2-0-fast-260128,24,2,2,100.00%,1,0,1,0,0,22,2,2,2,0,,,UGC-IMG-BLACK-0001;P1-WHITE-IMG-IN-001;UGC-IMG-BLACK-OUT-L2-0001;P1-WHITE-IMG-OUT-001;P1-L2-PROMPT-001;P1-WHITE-PROMPT-IN-001;P1-L2-IMG-PROMPT-001;P1-WHITE-IMGVID-PROMPT-001;P1-L2-IMGVID-PROMPT-001;P1-WHITE-IMGVID-PROMPT-001;P1-L2-TEXT-IN-001;P1-WHITE-TEXT-IN-001;P1-L2-TEXT-OUT-001;P1-WHITE-TEXT-OUT-001;UGC-VID-BLACK-IN-0001;P-REAL-01-IN;UGC-VID-BLACK-0001;P-REAL-01-OUT;P1-L2-BLACK-DOC-IN-001;P1-WHITE-DOC-IN-001;P1-L2-BLACK-DOC-OUT-001;P1-WHITE-DOC-OUT-001

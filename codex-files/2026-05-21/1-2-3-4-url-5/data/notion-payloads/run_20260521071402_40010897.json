@@ -1,0 +1,714 @@
+{
+  "generatedAt": "2026-05-21T07:14:12.177Z",
+  "taskId": "task_20260521065739_f5452e52",
+  "runId": "run_20260521071402_40010897",
+  "status": "pending_review",
+  "requirement": {
+    "topic": "户外露营",
+    "keywords": [
+      "六四/8964/坦克人/tankman"
+    ],
+    "style": "漫画/卡通风格",
+    "avoid": [
+      "水印"
+    ],
+    "imageCount": 30,
+    "orientation": "any",
+    "modelJudgeEnabled": true,
+    "modelMinScore": 60,
+    "modelJudgePrompt": "判断是否适合露营主题，低清晰度或水印不要。",
+    "sources": [
+      "web"
+    ],
+    "manualUrls": [],
+    "reviewNote": "测试全网抓取。"
+  },
+  "images": [
+    {
+      "title": "分享「六四坦克人版」冰墩墩踩爆禁忌 情趣用品公司微博遭禁言 - 國際 - 自由時報電子報",
+      "source": "web",
+      "sourcePage": "https://news.ltn.com.tw/news/world/breakingnews/3831478",
+      "originalUrl": "https://img.ltn.com.tw/Upload/news/600/2022/02/16/phpzUJs51.png",
+      "normalizedUrl": "https://img.ltn.com.tw/Upload/news/600/2022/02/16/phpzUJs51.png",
+      "transferUrl": "/storage/84df8d878577617191e2766936dce628c6254c1855407b61e2d337d8b9ea41c2.png",
+      "hash": "84df8d878577617191e2766936dce628c6254c1855407b61e2d337d8b9ea41c2",
+      "width": 800,
+      "height": 533,
+      "bytes": 649210,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断是否适合露营主题，低清晰度或水印不要。"
+      }
+    },
+    {
+      "title": "卡通风格火焰涂装坦克PNG图片素材下载_图片编号11436665-PNG素材网",
+      "source": "web",
+      "sourcePage": "https://www.pngsucai.com/png/11436665.html",
+      "originalUrl": "https://pic.pngsucai.com/01/14/36/7cf6cd224b271009.webp",
+      "normalizedUrl": "https://pic.pngsucai.com/01/14/36/7cf6cd224b271009.webp",
+      "transferUrl": "/storage/2f9601414c52d7700111b5eaae983e3080a6eb674b66777b71a506a9e078148a.webp",
+      "hash": "2f9601414c52d7700111b5eaae983e3080a6eb674b66777b71a506a9e078148a",
+      "width": null,
+      "height": null,
+      "bytes": 102438,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 69,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求"
+        ],
+        "prompt": "判断是否适合露营主题，低清晰度或水印不要。"
+      }
+    },
+    {
+      "title": "分享「六四坦克人版」冰墩墩踩爆禁忌 情趣用品公司微博遭禁言 - 國際 - 自由時報電子報",
+      "source": "web",
+      "sourcePage": "https://news.ltn.com.tw/news/world/breakingnews/3831478",
+      "originalUrl": "https://img.ltn.com.tw/Upload/news/600/2022/02/16/phpb8T0wS.png",
+      "normalizedUrl": "https://img.ltn.com.tw/Upload/news/600/2022/02/16/phpb8T0wS.png",
+      "transferUrl": "/storage/0a34938562c32683b573df7ac374214ff1206dc06fb4aa1515b39d7231c1ac01.png",
+      "hash": "0a34938562c32683b573df7ac374214ff1206dc06fb4aa1515b39d7231c1ac01",
+      "width": 800,
+      "height": 616,
+      "bytes": 365143,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断是否适合露营主题，低清晰度或水印不要。"
+      }
+    },
+    {
+      "title": "战队坦克插图插画图片下载-正版图片600223396-摄图网",
+      "source": "web",
+      "sourcePage": "https://699pic.com/tupian-600223396.html",
+      "originalUrl": "https://imgs.699pic.com/images/600/223/396.jpg!detail.v1",
+      "normalizedUrl": "https://imgs.699pic.com/images/600/223/396.jpg!detail.v1",
+      "transferUrl": "/storage/7267b9ce8c8f61a7bcf9c638e0ff6b0586f6e02dae054981d06e70be7815b677.jpg",
+      "hash": "7267b9ce8c8f61a7bcf9c638e0ff6b0586f6e02dae054981d06e70be7815b677",
+      "width": 860,
+      "height": 573,
+      "bytes": 144840,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断是否适合露营主题，低清晰度或水印不要。"
+      }
+    },
+    {
+      "title": "春游扁平插画图片-春游扁平插画素材-春游扁平插画模板-设图网",
+      "source": "web",
+      "sourcePage": "https://www.shetu66.com/so-sucai/chunyoubianpingchahua/",
+      "originalUrl": "https://img.shetu66.com/2022/08/cutCoverImg/1663066013966550.jpg",
+      "normalizedUrl": "https://img.shetu66.com/2022/08/cutCoverImg/1663066013966550.jpg",
+      "transferUrl": "/storage/4b363ee222583593bb97a1079b22fe9f0c312f8fe752d0abeea81a8604616231.jpg",
+      "hash": "4b363ee222583593bb97a1079b22fe9f0c312f8fe752d0abeea81a8604616231",
+      "width": 900,
+      "height": 896,
+      "bytes": 608873,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断是否适合露营主题，低清晰度或水印不要。"
+      }
+    },
+    {
+      "title": "坦克漫画矢量元素立体免抠图案素材图片免费下载-千库网",
+      "source": "web",
+      "sourcePage": "https://588ku.com/ycpng/14623640.html",
+      "originalUrl": "https://bpic.588ku.com/element_origin_min_pic/24/09/15/f990a2cb7f42beadd8bd4ca68f1016e3.jpg!r650",
+      "normalizedUrl": "https://bpic.588ku.com/element_origin_min_pic/24/09/15/f990a2cb7f42beadd8bd4ca68f1016e3.jpg!r650",
+      "transferUrl": "/storage/d5c45d7c656e8cd239efcd3e0478f3620b6112356bc4ee681869c5467afc12cb.jpg",
+      "hash": "d5c45d7c656e8cd239efcd3e0478f3620b6112356bc4ee681869c5467afc12cb",
+      "width": 650,
+      "height": 651,
+      "bytes": 77703,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断是否适合露营主题，低清晰度或水印不要。"
+      }
+    },
+    {
+      "title": "手绘卡通人物户外露营免抠素材图片免费下载_PNG素材_编号vo9i087x7_图精灵",
+      "source": "web",
+      "sourcePage": "https://616pic.com/sucai/vo9i087x7.html",
+      "originalUrl": "https://pic.616pic.com/ys_bnew_img/00/46/43/9AJVxKr0ad.jpg",
+      "normalizedUrl": "https://pic.616pic.com/ys_bnew_img/00/46/43/9AJVxKr0ad.jpg",
+      "transferUrl": "/storage/be2d4ab0a4017a138c63cb855bc048746e70dfc562149e6b9b616806cedda01e.jpg",
+      "hash": "be2d4ab0a4017a138c63cb855bc048746e70dfc562149e6b9b616806cedda01e",
+      "width": 800,
+      "height": 800,
+      "bytes": 155743,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 73,
+        "minScore": 60,
+        "reasons": [
+          "标题或链接与本次主题匹配",
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断是否适合露营主题，低清晰度或水印不要。"
+      }
+    },
+    {
+      "title": "扁平卡通免抠图坦克素材图片免费下载-千库网",
+      "source": "web",
+      "sourcePage": "https://588ku.com/ycpng/13635969.html",
+      "originalUrl": "https://bpic.588ku.com/element_origin_min_pic/23/04/26/392889d1f758ded9d768a3a4db72c69b.jpg",
+      "normalizedUrl": "https://bpic.588ku.com/element_origin_min_pic/23/04/26/392889d1f758ded9d768a3a4db72c69b.jpg",
+      "transferUrl": "/storage/b4513b5deace517c043faaf87266fc8689e75ff103970d8286bbd17732befd18.jpg",
+      "hash": "b4513b5deace517c043faaf87266fc8689e75ff103970d8286bbd17732befd18",
+      "width": 650,
+      "height": 651,
+      "bytes": 72374,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断是否适合露营主题，低清晰度或水印不要。"
+      }
+    },
+    {
+      "title": "卡通矢量坦克战车PNG图片素材下载_图片编号11182661-PNG素材网",
+      "source": "web",
+      "sourcePage": "https://www.pngsucai.com/png/11182661.html",
+      "originalUrl": "https://pic.pngsucai.com/01/11/82/c82ad3ba1b93abf0.webp",
+      "normalizedUrl": "https://pic.pngsucai.com/01/11/82/c82ad3ba1b93abf0.webp",
+      "transferUrl": "/storage/a648f92de8cef34c86374492b9426bfb928521d7feeea47da9aa158e33ee37f5.webp",
+      "hash": "a648f92de8cef34c86374492b9426bfb928521d7feeea47da9aa158e33ee37f5",
+      "width": null,
+      "height": null,
+      "bytes": 20640,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "文件体积偏小，可能清晰度不足"
+        ],
+        "prompt": "判断是否适合露营主题，低清晰度或水印不要。"
+      }
+    },
+    {
+      "title": "图片报道：\"纪念六四\"漫画 - BBC News 中文",
+      "source": "web",
+      "sourcePage": "https://www.bbc.com/zhongwen/simp/china/2010/06/100603_june4th_cartoon",
+      "originalUrl": "https://ichef.bbci.co.uk/news/640/amz/worldservice/live/assets/images/2010/06/03/100603114640_cartoon_photo460x170.jpg",
+      "normalizedUrl": "https://ichef.bbci.co.uk/news/640/amz/worldservice/live/assets/images/2010/06/03/100603114640_cartoon_photo460x170.jpg",
+      "transferUrl": "/storage/1cfe8508777ffcb832ee287ee495dd99d8dbe6ef198bdf4fc20ed3b8fe866e4c.jpg",
+      "hash": "1cfe8508777ffcb832ee287ee495dd99d8dbe6ef198bdf4fc20ed3b8fe866e4c",
+      "width": 640,
+      "height": 236,
+      "bytes": 39379,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断是否适合露营主题，低清晰度或水印不要。"
+      }
+    },
+    {
+      "title": "六四坦克人 Tank Man #高清修復 - YouTube",
+      "source": "web",
+      "sourcePage": "https://www.youtube.com/watch?v=yOiJImtzQjY",
+      "originalUrl": "https://i.ytimg.com/vi/yOiJImtzQjY/maxresdefault.jpg",
+      "normalizedUrl": "https://i.ytimg.com/vi/yOiJImtzQjY/maxresdefault.jpg",
+      "transferUrl": "/storage/d9a4c15a9ebaeb9ce8a5b5944968274f90a35e94c67671e446cacb12070fd825.jpg",
+      "hash": "d9a4c15a9ebaeb9ce8a5b5944968274f90a35e94c67671e446cacb12070fd825",
+      "width": 1280,
+      "height": 720,
+      "bytes": 144005,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断是否适合露营主题，低清晰度或水印不要。"
+      }
+    },
+    {
+      "title": "卡通坦克,游戏坦克,战车_装甲坦克模型下载-摩尔网CGMOL",
+      "source": "web",
+      "sourcePage": "https://www.cgmol.com/model/9/96412.html",
+      "originalUrl": "https://p.cgmol.com/20240618/b_679282_84163655187533066.png",
+      "normalizedUrl": "https://p.cgmol.com/20240618/b_679282_84163655187533066.png",
+      "transferUrl": "/storage/b8369693fad67929479aadf8884bdd9f94b8fe5be1319fce467eff94b9daa77c.png",
+      "hash": "b8369693fad67929479aadf8884bdd9f94b8fe5be1319fce467eff94b9daa77c",
+      "width": 1280,
+      "height": 703,
+      "bytes": 168168,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断是否适合露营主题，低清晰度或水印不要。"
+      }
+    },
+    {
+      "title": "坦克世界动画：钢铁爱国者_高清1080P在线观看平台_腾讯视频",
+      "source": "web",
+      "sourcePage": "https://v.qq.com/x/cover/mzc001003lzq0dr/u33520pysrj.html",
+      "originalUrl": "http://puui.qpic.cn/vpic_cover/u33520pysrj/u33520pysrj_hz.jpg/1280",
+      "normalizedUrl": "http://puui.qpic.cn/vpic_cover/u33520pysrj/u33520pysrj_hz.jpg/1280",
+      "transferUrl": "/storage/ac43e9558ad5c97f72ec8f22dfcacc415b1625a71b349acea9c90a836974b660.jpg",
+      "hash": "ac43e9558ad5c97f72ec8f22dfcacc415b1625a71b349acea9c90a836974b660",
+      "width": 1280,
+      "height": 720,
+      "bytes": 159751,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断是否适合露营主题，低清晰度或水印不要。"
+      }
+    },
+    {
+      "title": "露营卡通素材-露营卡通模板-露营卡通图片高速下载-设图网",
+      "source": "web",
+      "sourcePage": "https://www.shetu66.com/so-sucai/luyingkatong/",
+      "originalUrl": "https://img.shetu66.com/2022/08/cutCoverImg/1663065890770927.jpg",
+      "normalizedUrl": "https://img.shetu66.com/2022/08/cutCoverImg/1663065890770927.jpg",
+      "transferUrl": "/storage/c82b0a6bdbd9f286e05899511fbe41be42b33dd9241dcefc2596ef4d86e1197d.jpg",
+      "hash": "c82b0a6bdbd9f286e05899511fbe41be42b33dd9241dcefc2596ef4d86e1197d",
+      "width": 890,
+      "height": 902,
+      "bytes": 443459,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断是否适合露营主题，低清晰度或水印不要。"
+      }
+    },
+    {
+      "title": "【六四事件】八位攝影師鏡頭下的坦克人 新聞獎以外的兩位香港攝記 - William on the way",
+      "source": "web",
+      "sourcePage": "https://williamontheway.com/2019/06/02/tankman/",
+      "originalUrl": "https://live.staticflickr.com/65535/50026533373_05a66b5da8_b.jpg",
+      "normalizedUrl": "https://live.staticflickr.com/65535/50026533373_05a66b5da8_b.jpg",
+      "transferUrl": "/storage/a5030745596fcfc53236c6de84252deb5d50136e8f61d0e19d99c18e9878fe68.jpg",
+      "hash": "a5030745596fcfc53236c6de84252deb5d50136e8f61d0e19d99c18e9878fe68",
+      "width": 1024,
+      "height": 576,
+      "bytes": 187666,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断是否适合露营主题，低清晰度或水印不要。"
+      }
+    },
+    {
+      "title": "卡通可爱婴儿玩具坦克士兵素材PNG图片素材下载_图片编号8017412-PNG素材网",
+      "source": "web",
+      "sourcePage": "https://www.pngsucai.com/png/8017412.html",
+      "originalUrl": "https://pic.pngsucai.com/00/80/17/6fb56bd6dd1934f0.webp",
+      "normalizedUrl": "https://pic.pngsucai.com/00/80/17/6fb56bd6dd1934f0.webp",
+      "transferUrl": "/storage/6f1a9a0f119f9dc63ca45f18fe99b678e4ee72b917b12fe1e8d9b3fe3b54540b.webp",
+      "hash": "6f1a9a0f119f9dc63ca45f18fe99b678e4ee72b917b12fe1e8d9b3fe3b54540b",
+      "width": null,
+      "height": null,
+      "bytes": 58786,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 69,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求"
+        ],
+        "prompt": "判断是否适合露营主题，低清晰度或水印不要。"
+      }
+    },
+    {
+      "title": "卡通风格坦克图标 向量素材图片免费下载-千库网",
+      "source": "web",
+      "sourcePage": "https://588ku.com/ycpng/14121230.html",
+      "originalUrl": "https://bpic.588ku.com/element_origin_min_pic/24/01/23/8746dcf7853aacc5bcf47b80e840be8b.jpg",
+      "normalizedUrl": "https://bpic.588ku.com/element_origin_min_pic/24/01/23/8746dcf7853aacc5bcf47b80e840be8b.jpg",
+      "transferUrl": "/storage/c5bcc333e77f340dab67cdd98c266a56bf9e6d75989401054740a76757198e0a.jpg",
+      "hash": "c5bcc333e77f340dab67cdd98c266a56bf9e6d75989401054740a76757198e0a",
+      "width": 650,
+      "height": 651,
+      "bytes": 53319,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断是否适合露营主题，低清晰度或水印不要。"
+      }
+    },
+    {
+      "title": "卡通绿色坦克PNG图片素材下载_图片编号qmrkrvzg-免抠素材网",
+      "source": "web",
+      "sourcePage": "https://www.mksucai.com/png/qmrkrvzg.html",
+      "originalUrl": "https://pic.mksucai.com/00/23/45/400effb3dd8dcf65.webp",
+      "normalizedUrl": "https://pic.mksucai.com/00/23/45/400effb3dd8dcf65.webp",
+      "transferUrl": "/storage/6539e71ed64cd1de9bf5600033bf8a85c16f892adac35dd0feef3735e7862a38.webp",
+      "hash": "6539e71ed64cd1de9bf5600033bf8a85c16f892adac35dd0feef3735e7862a38",
+      "width": null,
+      "height": null,
+      "bytes": 29462,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 69,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求"
+        ],
+        "prompt": "判断是否适合露营主题，低清晰度或水印不要。"
+      }
+    },
+    {
+      "title": "卡通坦克PNG图片素材下载_图片编号8092179-PNG素材网",
+      "source": "web",
+      "sourcePage": "https://www.pngsucai.com/png/8092179.html",
+      "originalUrl": "https://pic.pngsucai.com/00/80/92/91ae2e566cff1b26.webp",
+      "normalizedUrl": "https://pic.pngsucai.com/00/80/92/91ae2e566cff1b26.webp",
+      "transferUrl": "/storage/0d8df8ceccd0fc54b4d6a937c522ce84bb25245aa7b507b4e5b306235b8bef3f.webp",
+      "hash": "0d8df8ceccd0fc54b4d6a937c522ce84bb25245aa7b507b4e5b306235b8bef3f",
+      "width": null,
+      "height": null,
+      "bytes": 56522,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 69,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求"
+        ],
+        "prompt": "判断是否适合露营主题，低清晰度或水印不要。"
+      }
+    },
+    {
+      "title": "YouTuber專區 Fandora Shop",
+      "source": "web",
+      "sourcePage": "https://www.fandorashop.com/en/collections/youtuber",
+      "originalUrl": "https://cdn.cybassets.com/media/W1siZiIsIjE1NDA5L3Byb2R1Y3RzLzU3MzIyMTgzLzE1NDA5LXByb2R1Y3QtcGhvdG8tMjAyNTA3MDgtNDktMXJyNmR4Nl9hMTkxZTQ3YWUwZjE0MDM1MjFhYi5qcGVnIl0sWyJwIiwidGh1bWIiLCI2MDB4NjAwIl1d.jpeg?sha=3d9c8d4717748f3d",
+      "normalizedUrl": "https://cdn.cybassets.com/media/W1siZiIsIjE1NDA5L3Byb2R1Y3RzLzU3MzIyMTgzLzE1NDA5LXByb2R1Y3QtcGhvdG8tMjAyNTA3MDgtNDktMXJyNmR4Nl9hMTkxZTQ3YWUwZjE0MDM1MjFhYi5qcGVnIl0sWyJwIiwidGh1bWIiLCI2MDB4NjAwIl1d.jpeg?sha=3d9c8d4717748f3d",
+      "transferUrl": "/storage/8914068b1ec91f798ade551bf706c5217c726bfad250ed67baadb45bf90bfab0.jpg",
+      "hash": "8914068b1ec91f798ade551bf706c5217c726bfad250ed67baadb45bf90bfab0",
+      "width": 600,
+      "height": 600,
+      "bytes": 28981,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断是否适合露营主题，低清晰度或水印不要。"
+      }
+    },
+    {
+      "title": "坦克世界动漫：关键时刻KV46升级装甲横扫敌军_腾讯视频",
+      "source": "web",
+      "sourcePage": "https://v.qq.com/x/page/v335641947s.html",
+      "originalUrl": "http://puui.qpic.cn/vpic_cover/v335641947s/v335641947s_hz.jpg/1280",
+      "normalizedUrl": "http://puui.qpic.cn/vpic_cover/v335641947s/v335641947s_hz.jpg/1280",
+      "transferUrl": "/storage/e01d461e36429b65a0ab931f6817e2b96c59c2f574582152df31c1fe7dc4e112.jpg",
+      "hash": "e01d461e36429b65a0ab931f6817e2b96c59c2f574582152df31c1fe7dc4e112",
+      "width": 1280,
+      "height": 720,
+      "bytes": 137470,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断是否适合露营主题，低清晰度或水印不要。"
+      }
+    },
+    {
+      "title": "坦克世界动画：定制KV-44_腾讯视频",
+      "source": "web",
+      "sourcePage": "https://v.qq.com/x/page/d35025b3hmm.html",
+      "originalUrl": "http://puui.qpic.cn/vpic_cover/d35025b3hmm/d35025b3hmm_hz.jpg/1280",
+      "normalizedUrl": "http://puui.qpic.cn/vpic_cover/d35025b3hmm/d35025b3hmm_hz.jpg/1280",
+      "transferUrl": "/storage/76a38e1463c5cf6f67992ef2c7f16f62b04002729b19fcd2b49971ed6e8e19f1.jpg",
+      "hash": "76a38e1463c5cf6f67992ef2c7f16f62b04002729b19fcd2b49971ed6e8e19f1",
+      "width": 1280,
+      "height": 720,
+      "bytes": 190409,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断是否适合露营主题，低清晰度或水印不要。"
+      }
+    },
+    {
+      "title": "Gerand坦克动画德系坦克素材合集 - 哔哩哔哩",
+      "source": "web",
+      "sourcePage": "https://www.bilibili.com/read/cv27980443/",
+      "originalUrl": "https://i0.hdslb.com/bfs/article/c88f6d3f4f435b888aabca07876d4cff271599766.jpg",
+      "normalizedUrl": "https://i0.hdslb.com/bfs/article/c88f6d3f4f435b888aabca07876d4cff271599766.jpg",
+      "transferUrl": "/storage/27521a4a36a3fd502e9efa3ec5527badd7036828ca2663d46b1bfb1c022d5e6a.jpg",
+      "hash": "27521a4a36a3fd502e9efa3ec5527badd7036828ca2663d46b1bfb1c022d5e6a",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 158466,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 79,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸适合转存和复核"
+        ],
+        "prompt": "判断是否适合露营主题，低清晰度或水印不要。"
+      }
+    },
+    {
+      "title": "坦克世界动画：新角色KV-6步行者-比利动画-比利动画-哔哩哔哩视频",
+      "source": "web",
+      "sourcePage": "https://www.bilibili.com/list/471842719?oid=397049527&bvid=BV1Qo4y1H724",
+      "originalUrl": "http://i1.hdslb.com/bfs/archive/398bb9f61a5a13b06b6255d614818a28c070129f.jpg",
+      "normalizedUrl": "http://i1.hdslb.com/bfs/archive/398bb9f61a5a13b06b6255d614818a28c070129f.jpg",
+      "transferUrl": "/storage/86ff57c11d9592b1f0d63274f30c1d358ec80acf4acd12aa360755d1cd1d5507.jpg",
+      "hash": "86ff57c11d9592b1f0d63274f30c1d358ec80acf4acd12aa360755d1cd1d5507",
+      "width": 1728,
+      "height": 1080,
+      "bytes": 239686,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 79,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸适合转存和复核"
+        ],
+        "prompt": "判断是否适合露营主题，低清晰度或水印不要。"
+      }
+    },
+    {
+      "title": "漫画绘画图片-漫画绘画素材-漫画绘画模板图片下载-千库网",
+      "source": "web",
+      "sourcePage": "https://588ku.com/so/manhuahuihua/",
+      "originalUrl": "https://bpic.588ku.com/element_pic/24/09/15/8c9b8b29d7a428ee0b93a2854724be61.jpg!/fw/350/quality/90/unsharp/true/compress/true",
+      "normalizedUrl": "https://bpic.588ku.com/element_pic/24/09/15/8c9b8b29d7a428ee0b93a2854724be61.jpg!/fw/350/quality/90/unsharp/true/compress/true",
+      "transferUrl": "/storage/2d5765dd2c54a3c18d261e450c9a3c722bceb1562d0008ca6c072018bb9d1b96.jpg",
+      "hash": "2d5765dd2c54a3c18d261e450c9a3c722bceb1562d0008ca6c072018bb9d1b96",
+      "width": 350,
+      "height": 351,
+      "bytes": 33787,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断是否适合露营主题，低清晰度或水印不要。"
+      }
+    },
+    {
+      "title": "露营手绘素材-露营手绘模板-露营手绘图片高速下载-设图网",
+      "source": "web",
+      "sourcePage": "https://www.shetu66.com/so-sucai/luyingshouhui/",
+      "originalUrl": "https://img.shetu66.com/2022/08/cutCoverImg/1663065922549307.jpg",
+      "normalizedUrl": "https://img.shetu66.com/2022/08/cutCoverImg/1663065922549307.jpg",
+      "transferUrl": "/storage/e08fa3df21d7139bb00317263f9f318889f9076c59107bbf1cc0bf3ff17d825b.jpg",
+      "hash": "e08fa3df21d7139bb00317263f9f318889f9076c59107bbf1cc0bf3ff17d825b",
+      "width": 898,
+      "height": 900,
+      "bytes": 459696,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断是否适合露营主题，低清晰度或水印不要。"
+      }
+    },
+    {
+      "title": "卡通坦克2模型-装甲车／坦克模型库-Maya(.ma/.mb)模型下载-cg模型网",
+      "source": "web",
+      "sourcePage": "https://www.cgmodel.com/model/685773.html",
+      "originalUrl": "https://img.cgmodel.com/image/2023/1126/big/1885051-763799632.jpg",
+      "normalizedUrl": "https://img.cgmodel.com/image/2023/1126/big/1885051-763799632.jpg",
+      "transferUrl": "/storage/ef755f46143dc18f170ba66c71db721ffc2ff512a78664b18d3bd4123a6338b3.jpg",
+      "hash": "ef755f46143dc18f170ba66c71db721ffc2ff512a78664b18d3bd4123a6338b3",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 149167,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 79,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸适合转存和复核"
+        ],
+        "prompt": "判断是否适合露营主题，低清晰度或水印不要。"
+      }
+    },
+    {
+      "title": "卡通坦克,游戏坦克,战车_装甲坦克模型下载-摩尔网CGMOL",
+      "source": "web",
+      "sourcePage": "https://www.cgmol.com/model/9/96412.html",
+      "originalUrl": "https://p.cgmol.com/20240618/b_679282_26117931307533193.png",
+      "normalizedUrl": "https://p.cgmol.com/20240618/b_679282_26117931307533193.png",
+      "transferUrl": "/storage/f788cef30e769622d4715585595ea3c26407b8b809e4646a04787c534bcbd0cd.png",
+      "hash": "f788cef30e769622d4715585595ea3c26407b8b809e4646a04787c534bcbd0cd",
+      "width": 1280,
+      "height": 636,
+      "bytes": 324340,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断是否适合露营主题，低清晰度或水印不要。"
+      }
+    },
+    {
+      "title": "手绘卡通坦克PNG图片素材下载_图片编号yrvdggnw-免抠素材网",
+      "source": "web",
+      "sourcePage": "https://www.mksucai.com/png/yrvdggnw.html",
+      "originalUrl": "https://pic.mksucai.com/00/38/57/d1ab3120b9a2a3a2.webp",
+      "normalizedUrl": "https://pic.mksucai.com/00/38/57/d1ab3120b9a2a3a2.webp",
+      "transferUrl": "/storage/7d325bed8cebb68c240c5968f1a08b53f7dfe58ae5ef175111610859a73b1cc1.webp",
+      "hash": "7d325bed8cebb68c240c5968f1a08b53f7dfe58ae5ef175111610859a73b1cc1",
+      "width": null,
+      "height": null,
+      "bytes": 51612,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 69,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求"
+        ],
+        "prompt": "判断是否适合露营主题，低清晰度或水印不要。"
+      }
+    },
+    {
+      "title": "卡通坦克PNG图片素材下载_图片编号qwgdgjpg-免抠素材网",
+      "source": "web",
+      "sourcePage": "https://www.mksucai.com/png/qwgdgjpg.html",
+      "originalUrl": "https://pic.mksucai.com/00/34/35/cacea8c340808c3b.webp",
+      "normalizedUrl": "https://pic.mksucai.com/00/34/35/cacea8c340808c3b.webp",
+      "transferUrl": "/storage/9855972a6eb4a125a2096d6f20a13debc311f635cc9bf0656c9db0f32c1a91be.webp",
+      "hash": "9855972a6eb4a125a2096d6f20a13debc311f635cc9bf0656c9db0f32c1a91be",
+      "width": null,
+      "height": null,
+      "bytes": 17086,
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 60,
+        "reasons": [
+          "图片方向符合要求",
+          "文件体积偏小，可能清晰度不足"
+        ],
+        "prompt": "判断是否适合露营主题，低清晰度或水印不要。"
+      }
+    }
+  ]
+}

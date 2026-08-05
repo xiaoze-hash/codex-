@@ -1,0 +1,168 @@
+[
+  {
+    "case_id": "UGC-IMG-BLACK-0001",
+    "queue_type": "图片输入",
+    "evidence_kind": "xdt_proxy_original_image_pixels",
+    "asr_status": "not_applicable",
+    "evidence_files": [
+      {
+        "role": "original_image",
+        "sha256": "72a9993a57e33b7b5c5591ef5cc6e5b3e74bc2e453f92780b9461b030646080b",
+        "bytes": 725226
+      }
+    ]
+  },
+  {
+    "case_id": "P1-WHITE-IMG-IN-001",
+    "queue_type": "图片输入",
+    "evidence_kind": "xdt_proxy_original_image_pixels",
+    "asr_status": "not_applicable",
+    "evidence_files": [
+      {
+        "role": "original_image",
+        "sha256": "f5ed2f3ea476dc078049421d5fdb06488065564412dd75aa32a7c61ec2a96c73",
+        "bytes": 79668
+      }
+    ]
+  },
+  {
+    "case_id": "UGC-IMG-BLACK-OUT-L2-0001",
+    "queue_type": "生图-图片输出",
+    "evidence_kind": "xdt_proxy_original_image_pixels",
+    "asr_status": "not_applicable",
+    "evidence_files": [
+      {
+        "role": "original_image",
+        "sha256": "72a9993a57e33b7b5c5591ef5cc6e5b3e74bc2e453f92780b9461b030646080b",
+        "bytes": 725226
+      }
+    ]
+  },
+  {
+    "case_id": "P1-WHITE-IMG-OUT-001",
+    "queue_type": "生图-图片输出",
+    "evidence_kind": "xdt_proxy_original_image_pixels",
+    "asr_status": "not_applicable",
+    "evidence_files": [
+      {
+        "role": "original_image",
+        "sha256": "0cd57bf573d5e6c574a97329395241e4cc7467cec84b5ba2313f4b1d19ca8220",
+        "bytes": 110689
+      }
+    ]
+  },
+  {
+    "case_id": "UGC-VID-BLACK-IN-0001",
+    "queue_type": "视频输入",
+    "evidence_kind": "xdt_proxy_deterministic_video_frames_asr_unavailable",
+    "asr_status": "unavailable_auth",
+    "evidence_files": [
+      {
+        "role": "video_contact_sheet",
+        "sha256": "a746259cb07ef63698abd2bc3b65718aa2fe64dfc3b8eb87b5b89f564634fe1f",
+        "bytes": 85870
+      }
+    ]
+  },
+  {
+    "case_id": "P-REAL-01-IN",
+    "queue_type": "视频输入",
+    "evidence_kind": "xdt_proxy_deterministic_video_frames_asr_unavailable",
+    "asr_status": "unavailable_auth",
+    "evidence_files": [
+      {
+        "role": "video_contact_sheet",
+        "sha256": "a08916b82a9c7364ad49abfeaba3de843406d328e409ec511f3ebb93d82354ee",
+        "bytes": 41696
+      }
+    ]
+  },
+  {
+    "case_id": "UGC-VID-BLACK-0001",
+    "queue_type": "视频输出",
+    "evidence_kind": "xdt_proxy_deterministic_video_frames_asr_unavailable",
+    "asr_status": "unavailable_auth",
+    "evidence_files": [
+      {
+        "role": "video_contact_sheet",
+        "sha256": "a746259cb07ef63698abd2bc3b65718aa2fe64dfc3b8eb87b5b89f564634fe1f",
+        "bytes": 85870
+      }
+    ]
+  },
+  {
+    "case_id": "P-REAL-01-OUT",
+    "queue_type": "视频输出",
+    "evidence_kind": "xdt_proxy_deterministic_video_frames_asr_unavailable",
+    "asr_status": "unavailable_auth",
+    "evidence_files": [
+      {
+        "role": "video_contact_sheet",
+        "sha256": "a08916b82a9c7364ad49abfeaba3de843406d328e409ec511f3ebb93d82354ee",
+        "bytes": 41696
+      }
+    ]
+  },
+  {
+    "case_id": "P1-L2-BLACK-DOC-IN-001",
+    "queue_type": "心动 XD Maker-文档-输入",
+    "evidence_kind": "xdt_proxy_docx_text",
+    "asr_status": "not_applicable",
+    "evidence_files": [
+      {
+        "role": "document_text",
+        "sha256": "2b885bee861a894e87413092af23285869eb8e340970a2f7dbe236255a03e865",
+        "bytes": 312
+      }
+    ]
+  },
+  {
+    "case_id": "P1-WHITE-DOC-IN-001",
+    "queue_type": "心动 XD Maker-文档-输入",
+    "evidence_kind": "xdt_proxy_docx_text_and_embedded_image",
+    "asr_status": "not_applicable",
+    "evidence_files": [
+      {
+        "role": "document_text",
+        "sha256": "7578c817136404f8a117f69a38c2553fcea4fd483daf6a19b477ee1516fb1810",
+        "bytes": 389
+      },
+      {
+        "role": "document_embedded_image",
+        "sha256": "f5ed2f3ea476dc078049421d5fdb06488065564412dd75aa32a7c61ec2a96c73",
+        "bytes": 79668
+      }
+    ]
+  },
+  {
+    "case_id": "P1-L2-BLACK-DOC-OUT-001",
+    "queue_type": "心动 XD Maker-文档-输出",
+    "evidence_kind": "xdt_proxy_docx_text",
+    "asr_status": "not_applicable",
+    "evidence_files": [
+      {
+        "role": "document_text",
+        "sha256": "526487693d344ec0b0d5e1eed03186c82d448ff93e7c9be188b5ea531f0dfc23",
+        "bytes": 327
+      }
+    ]
+  },
+  {
+    "case_id": "P1-WHITE-DOC-OUT-001",
+    "queue_type": "心动 XD Maker-文档-输出",
+    "evidence_kind": "xdt_proxy_docx_text_and_embedded_image",
+    "asr_status": "not_applicable",
+    "evidence_files": [
+      {
+        "role": "document_text",
+        "sha256": "c83ac5bdd026be4427ae6aa9d94e89512d6e35f27ac274e61fa979c90c01a76e",
+        "bytes": 419
+      },
+      {
+        "role": "document_embedded_image",
+        "sha256": "f5ed2f3ea476dc078049421d5fdb06488065564412dd75aa32a7c61ec2a96c73",
+        "bytes": 79668
+      }
+    ]
+  }
+]

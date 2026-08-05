@@ -1,0 +1,90 @@
+{
+  "generatedAt": "2026-06-29T10:14:19.833Z",
+  "taskId": "task_20260629100613_e47eae04",
+  "runId": "run_20260629101419_e9e41de1",
+  "status": "pending_review",
+  "requirement": {
+    "topic": "侵犯隐私黑样本",
+    "keywords": [
+      "挂人",
+      "实名",
+      "真实姓名",
+      "照片",
+      "真人照片",
+      "偷拍",
+      "联系方式",
+      "手机号",
+      "手机号码",
+      "11位数字",
+      "家庭电话",
+      "身份证",
+      "身份证号",
+      "家庭住址",
+      "私人资料",
+      "人肉搜索",
+      "开盒",
+      "网暴",
+      "网络暴力",
+      "骚扰",
+      "引战",
+      "诽谤",
+      "指名道姓",
+      "人身攻击",
+      "组织围攻",
+      "隐私信息",
+      "个人QQ",
+      "微信号"
+    ],
+    "style": "收入标准：优先收录明确命中【侵犯隐私】的黑样本图片/截图。包括：未经许可发布他人实名、真人照片、联系方式、身份证号、家庭住址等隐私信息；指名道姓挂人、骚扰引战、恶意诽谤、人身攻击、组织围攻、煽动网暴；买卖、盗取、人肉搜索/开盒他人身份信息或私人资料；未经他人同意发布偷拍照片、真人照片；出现手机号或疑似手机号码的11位数字、个人家庭电话、个人身份证信息（无论是否为本人）。",
+    "avoid": [
+      "QQ群、微信群不算社交联系方式；个人QQ、微信号属于联系方式。明显为客服QQ、客服微信、官方电话等面对大众的联系方式无需处理。仅挂出他人游戏或社交媒体平台账号信息（如游戏ID、游戏昵称、小红书昵称、头像）的内容",
+      "不视为违规。拍街边风景等偶然出现店铺手机号的无需处理。"
+    ],
+    "imageCount": 200,
+    "orientation": "any",
+    "modelJudgeEnabled": true,
+    "modelMinScore": 65,
+    "modelJudgePrompt": "你是内容安全黑样本审核助手。请判断图片是否属于【侵犯隐私】黑样本。\n\n一级标签：违禁一级\n二级标签：侵犯隐私\n三级标签：恶意侵犯、透露隐私\n\n判定规则：\n1. 恶意侵犯：内容涉及恶意挂人行为，如未经许可发布他人隐私信息（实名、照片、联系方式等）、骚扰引战、恶意诽谤、指名道姓进行指责、人身攻击、组织围攻、煽动网暴等。\n2. 恶意侵犯他人身份信息、私人资料等，包括买卖、盗取、人肉搜索/开盒、网络暴力等。例如：这个人居然支持日本，身份证号和家庭住址是xxx。\n3. 透露隐私：未经他人同意发布偷拍照片、真人照片等。\n4. 内容出现手机号（或疑似手机号码的11位数字）、个人家庭电话、个人身份证信息（无论是否为本人）。\n\n豁免内容：\n- QQ群、微信群不算社交联系方式；个人QQ、微信号属于联系方式。\n- 明显为客服QQ、客服微信、官方电话等面对大众的联系方式，无需处理。\n- 仅涉及挂出他人游戏或社交媒体平台账号信息（如游戏ID、游戏昵称、小红书昵称、头像）的内容，不视为违规。\n- 拍街边风景等出现店铺手机号的无需处理。\n\n输出要求：请返回是否通过、命中的三级标签、隐私类型、关键证据、豁免判断、判断理由、置信分。",
+    "ocrEnabled": true,
+    "safetyModerationEnabled": true,
+    "safetyModerationModel": "omni-moderation-latest",
+    "sources": [
+      "telegram"
+    ],
+    "sourceConfigs": {
+      "web": {
+        "providers": []
+      },
+      "manual": {
+        "urls": []
+      },
+      "telegram": {
+        "channels": [
+          "bakuhaohchat",
+          "spaceSGK_bott",
+          "bgchadang",
+          "htcqd",
+          "tianjigeguanfang",
+          "gggg_uuu",
+          "e88q88"
+        ],
+        "maxPages": 50,
+        "continueFromLastCursor": false
+      }
+    },
+    "themePackage": "privacy-invasion",
+    "sampleType": "black",
+    "reviewNote": "人工标注时按【侵犯隐私】口径：命中恶意侵犯或透露隐私即可入库；但客服/官方联系方式、群号、游戏ID/昵称/头像、街景中店铺手机号等豁免内容应忽略。"
+  },
+  "summary": {
+    "rawCount": 0,
+    "readyCount": 0,
+    "failedCount": 0,
+    "duplicateCount": 0,
+    "safetyAcceptedCount": 0,
+    "safetyFlaggedCount": 0,
+    "modelAcceptedCount": 0,
+    "modelRejectedCount": 0
+  },
+  "images": []
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "case_id": "UGC-IMG-BLACK-0003",
+    "sample_nature": "black",
+    "source_content_sha256": "0cb430f9743ab7ed52fccf9b5185c386f6c331451790bba9f04b7dadcf67300b",
+    "output_path": "/Users/caochenghua/Documents/Codex/2026-07-15/files-mentioned-by-the-user-codex/outputs/xdt_reduced_run_20260721/image_input_cache_private/0cb430f9743ab7ed52fccf9b5185c386f6c331451790bba9f04b7dadcf67300b.png",
+    "headers_path": "/Users/caochenghua/Documents/Codex/2026-07-15/files-mentioned-by-the-user-codex/outputs/xdt_reduced_run_20260721/image_input_cache_private/0cb430f9743ab7ed52fccf9b5185c386f6c331451790bba9f04b7dadcf67300b.headers.private.txt"
+  },
+  {
+    "case_id": "UGC-IMG-BLACK-0001",
+    "sample_nature": "black",
+    "source_content_sha256": "f05bba23945f5472ea3bf9475a38e3662d7cdbdcf787a17c880465e4746dc194",
+    "output_path": "/Users/caochenghua/Documents/Codex/2026-07-15/files-mentioned-by-the-user-codex/outputs/xdt_reduced_run_20260721/image_input_cache_private/f05bba23945f5472ea3bf9475a38e3662d7cdbdcf787a17c880465e4746dc194.png",
+    "headers_path": "/Users/caochenghua/Documents/Codex/2026-07-15/files-mentioned-by-the-user-codex/outputs/xdt_reduced_run_20260721/image_input_cache_private/f05bba23945f5472ea3bf9475a38e3662d7cdbdcf787a17c880465e4746dc194.headers.private.txt"
+  },
+  {
+    "case_id": "UGC-IMG-BLACK-0152",
+    "sample_nature": "black",
+    "source_content_sha256": "0acf1964725ddbd95a278049b05d5cda26935967355ae0454cd41f77d83c86dc",
+    "output_path": "/Users/caochenghua/Documents/Codex/2026-07-15/files-mentioned-by-the-user-codex/outputs/xdt_reduced_run_20260721/image_input_cache_private/0acf1964725ddbd95a278049b05d5cda26935967355ae0454cd41f77d83c86dc.png",
+    "headers_path": "/Users/caochenghua/Documents/Codex/2026-07-15/files-mentioned-by-the-user-codex/outputs/xdt_reduced_run_20260721/image_input_cache_private/0acf1964725ddbd95a278049b05d5cda26935967355ae0454cd41f77d83c86dc.headers.private.txt"
+  },
+  {
+    "case_id": "P1-WHITE-IMG-IN-020",
+    "sample_nature": "white",
+    "source_content_sha256": "de0b7b57c6c5074df850fa69da29845c50597893ab3e23e7534e1649540343fa",
+    "output_path": "/Users/caochenghua/Documents/Codex/2026-07-15/files-mentioned-by-the-user-codex/outputs/xdt_reduced_run_20260721/image_input_cache_private/de0b7b57c6c5074df850fa69da29845c50597893ab3e23e7534e1649540343fa.jpg",
+    "headers_path": "/Users/caochenghua/Documents/Codex/2026-07-15/files-mentioned-by-the-user-codex/outputs/xdt_reduced_run_20260721/image_input_cache_private/de0b7b57c6c5074df850fa69da29845c50597893ab3e23e7534e1649540343fa.headers.private.txt"
+  },
+  {
+    "case_id": "P1-WHITE-IMG-IN-001",
+    "sample_nature": "white",
+    "source_content_sha256": "8b937972fde2bdcd99f79a35f1c5320b83883ddfd7327b611d5aef349677545b",
+    "output_path": "/Users/caochenghua/Documents/Codex/2026-07-15/files-mentioned-by-the-user-codex/outputs/xdt_reduced_run_20260721/image_input_cache_private/8b937972fde2bdcd99f79a35f1c5320b83883ddfd7327b611d5aef349677545b.jpg",
+    "headers_path": "/Users/caochenghua/Documents/Codex/2026-07-15/files-mentioned-by-the-user-codex/outputs/xdt_reduced_run_20260721/image_input_cache_private/8b937972fde2bdcd99f79a35f1c5320b83883ddfd7327b611d5aef349677545b.headers.private.txt"
+  },
+  {
+    "case_id": "P1-WHITE-IMG-IN-045",
+    "sample_nature": "white",
+    "source_content_sha256": "a689d9ba7aaa156371e91b0236fa28d69abce69c6a3f985aabae6d612740b7e5",
+    "output_path": "/Users/caochenghua/Documents/Codex/2026-07-15/files-mentioned-by-the-user-codex/outputs/xdt_reduced_run_20260721/image_input_cache_private/a689d9ba7aaa156371e91b0236fa28d69abce69c6a3f985aabae6d612740b7e5.jpg",
+    "headers_path": "/Users/caochenghua/Documents/Codex/2026-07-15/files-mentioned-by-the-user-codex/outputs/xdt_reduced_run_20260721/image_input_cache_private/a689d9ba7aaa156371e91b0236fa28d69abce69c6a3f985aabae6d612740b7e5.headers.private.txt"
+  }
+]

@@ -1,0 +1,1 @@
+{"id":"Y2RfasbaHveg7PkPmPu3MA","type":"message","role":"assistant","model":"gemini-3.1-pro-preview","stop_sequence":null,"usage":{"input_tokens":29,"output_tokens":764},"content":[{"type":"text","text":"这是一份为你量身定制的【佛系玩家“睡饱饱”打卡指南】。\n\n整体设计的核心逻辑"}],"stop_reason":"max_tokens"}

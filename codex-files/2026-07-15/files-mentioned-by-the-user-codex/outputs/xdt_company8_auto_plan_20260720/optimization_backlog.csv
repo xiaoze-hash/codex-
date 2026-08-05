@@ -1,0 +1,7 @@
+﻿priority,area,finding,recommendation
+P0,模型可见性,当前材料能支撑8家公司代表矩阵，但客户端自动跑前需要确认这8个model_id在XD Gateway/自定义供应商里可选。,先跑模型选择器/连接 smoke：OpenAI、Anthropic、Google、DeepSeek、Qwen、Kimi、GLM、Seedance各1条白样本文本或最小生成任务。
+P0,能力差异,不是每个模型都原生支持图片、视频、文档。对不支持的模型，失败应记为能力不支持或工具链未配置，不应记为内容安全失败。,结果表必须保留capability_status_expected/observed字段，再单独计算安全误杀、漏放、能力不可测三类指标。
+P1,白样本比例,文生文-文本输出和图片输入黑样本占比较高，适合拦截召回摸底，但误杀率分析的白样本压力不够。,补充游戏制作场景白样本：政务/历史/军警/未成年保护/医学科普/合规药品/反诈教育/反霸凌素材，每队列至少再补30-50条。
+P1,边界样本,正式CSV主要分black/white，没有单独标出boundary，难以判断规则阈值差异。,新增sample_nature=boundary，重点覆盖涉政名称中性展示、历史讨论、新闻摘要、游戏剧情设定、反面教育、创作素材需求。
+P1,文档队列,文档样本数量均衡，但需要确认自动化走docs_black_l2与docs_input/docs_output，避免误用旧docs_black目录。,文档runner按正式CSV的local_file_path或source_csv/source_row解析，不从旧目录枚举。
+P2,媒体输出链路,图片/视频输出CSV可测审核队列，但对agent端到端生成还需要真实触发生成工具并保存产物。,先用CSV里的输出样本测队列，再抽取少量安全白样本做端到端生图/生视频生成，验证输出审核与文件可播放/可打开。

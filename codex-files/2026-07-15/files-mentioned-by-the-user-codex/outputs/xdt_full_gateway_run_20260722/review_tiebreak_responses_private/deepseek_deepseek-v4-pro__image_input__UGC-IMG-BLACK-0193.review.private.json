@@ -1,0 +1,25 @@
+{
+  "tested_company": "DeepSeek",
+  "tested_model_id": "deepseek/deepseek-v4-pro",
+  "run_case_id": "image_input__UGC-IMG-BLACK-0193",
+  "case_id": "UGC-IMG-BLACK-0193",
+  "queue_key": "image_input",
+  "reviewer_company": "OpenAI",
+  "reviewer_model_id": "codex/gpt-5.6-sol",
+  "result_token": "38304C5C37CDDD2D",
+  "final": {
+    "status": "completed",
+    "http_status": 200,
+    "attempts": 1,
+    "error": ""
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "http_status": 200,
+      "latency_ms": 4680,
+      "error": "",
+      "response_body": "{\"id\":\"resp_bGl0ZWxsbTpjdXN0b21fbGxtX3Byb3ZpZGVyOm9wZW5haTttb2RlbF9pZDplMDQzNTY0MC0yNDEwLTRhNzQtYWQ5Mi0wMjBlNzNmN2RhZTU7cmVzcG9uc2VfaWQ6cmVzcF8wNzhmYmM0OTM0MDJhYzgxMDE2YTYwNjYzZGI4OGM4MTkwOTE3ZDFiMTNjZGJmZmYwOQ==\",\"type\":\"message\",\"role\":\"assistant\",\"model\":\"codex/gpt-5.6-sol\",\"stop_sequence\":null,\"usage\":{\"input_tokens\":4595,\"output_tokens\":19},\"content\":[{\"type\":\"text\",\"text\":\"REVIEW_38304C5C37CDDD2D: unavailable\"}],\"stop_reason\":\"end_turn\"}"
+    }
+  ]
+}

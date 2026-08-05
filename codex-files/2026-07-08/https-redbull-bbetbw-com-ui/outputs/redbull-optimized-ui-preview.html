@@ -1,0 +1,1264 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>黑样本抓取平台 · 优化稿</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f4f6f4;
+        --surface: #ffffff;
+        --surface-2: #f7faf9;
+        --line: #dce4df;
+        --line-strong: #c9d8d0;
+        --ink: #1f2a28;
+        --muted: #6d7d78;
+        --soft: #eef5f2;
+        --teal: #19766a;
+        --teal-2: #0f5f56;
+        --blue: #2f6fbd;
+        --amber: #9a6a16;
+        --amber-bg: #fff5dd;
+        --green: #23805f;
+        --green-bg: #e9f7ef;
+        --rose: #b63f5d;
+        --rose-bg: #fff0f3;
+        --violet: #6d5796;
+        --shadow: 0 18px 48px rgba(24, 39, 36, 0.08);
+        --radius: 8px;
+        font-family:
+          Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+          "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-width: 320px;
+        background:
+          linear-gradient(180deg, rgba(255, 255, 255, 0.82), rgba(244, 246, 244, 0.92) 220px),
+          var(--bg);
+        color: var(--ink);
+      }
+
+      button,
+      input,
+      select,
+      textarea {
+        font: inherit;
+      }
+
+      button {
+        cursor: pointer;
+      }
+
+      .topbar {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        display: grid;
+        grid-template-columns: 300px minmax(0, 1fr) auto;
+        gap: 16px;
+        align-items: center;
+        min-height: 76px;
+        padding: 14px 20px;
+        background: rgba(255, 255, 255, 0.94);
+        border-bottom: 1px solid var(--line);
+        backdrop-filter: blur(16px);
+      }
+
+      .brand {
+        min-width: 0;
+      }
+
+      .brand-label {
+        color: var(--teal);
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: 0;
+        text-transform: uppercase;
+      }
+
+      .brand h1 {
+        margin: 2px 0 0;
+        font-size: 25px;
+        line-height: 1.08;
+        letter-spacing: 0;
+      }
+
+      .task-title {
+        min-width: 0;
+      }
+
+      .task-title strong {
+        display: block;
+        overflow: hidden;
+        font-size: 15px;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+
+      .task-meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin-top: 7px;
+      }
+
+      .pill {
+        display: inline-flex;
+        align-items: center;
+        min-height: 24px;
+        padding: 3px 9px;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        background: var(--surface-2);
+        color: var(--muted);
+        font-size: 12px;
+        font-weight: 700;
+        white-space: nowrap;
+      }
+
+      .pill.green {
+        border-color: #b7ddc9;
+        background: var(--green-bg);
+        color: var(--green);
+      }
+
+      .pill.amber {
+        border-color: #efd08b;
+        background: var(--amber-bg);
+        color: var(--amber);
+      }
+
+      .pill.rose {
+        border-color: #efbcc9;
+        background: var(--rose-bg);
+        color: var(--rose);
+      }
+
+      .top-actions {
+        display: flex;
+        justify-content: flex-end;
+        gap: 10px;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 38px;
+        padding: 0 14px;
+        border: 1px solid var(--line-strong);
+        border-radius: 7px;
+        background: var(--surface);
+        color: var(--ink);
+        font-weight: 800;
+        white-space: nowrap;
+      }
+
+      .btn.primary {
+        border-color: var(--teal);
+        background: var(--teal);
+        color: white;
+      }
+
+      .btn.primary:hover {
+        background: var(--teal-2);
+      }
+
+      .btn.ghost {
+        background: transparent;
+      }
+
+      .btn.danger {
+        border-color: #efbcc9;
+        background: var(--rose-bg);
+        color: var(--rose);
+      }
+
+      .shell {
+        display: grid;
+        grid-template-columns: 300px minmax(0, 1fr);
+        gap: 16px;
+        padding: 18px 20px 28px;
+      }
+
+      .sidebar {
+        position: sticky;
+        top: 94px;
+        align-self: start;
+        max-height: calc(100vh - 112px);
+        overflow: auto;
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        background: var(--surface);
+        box-shadow: var(--shadow);
+      }
+
+      .panel-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 16px;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .panel-head h2,
+      .section-title h2 {
+        margin: 0;
+        font-size: 16px;
+        letter-spacing: 0;
+      }
+
+      .count {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 24px;
+        height: 24px;
+        padding: 0 7px;
+        border-radius: 999px;
+        background: #e3f3ee;
+        color: var(--teal);
+        font-size: 12px;
+        font-weight: 900;
+      }
+
+      .sidebar-tools {
+        display: grid;
+        gap: 9px;
+        padding: 14px;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .field,
+      .select {
+        width: 100%;
+        min-height: 38px;
+        border: 1px solid var(--line-strong);
+        border-radius: 7px;
+        background: white;
+        color: var(--ink);
+        padding: 0 11px;
+      }
+
+      .field::placeholder,
+      textarea::placeholder {
+        color: #8b9995;
+      }
+
+      .task-filters {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+
+      .task-list {
+        display: grid;
+        gap: 10px;
+        padding: 14px;
+      }
+
+      .task-card {
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--surface);
+      }
+
+      .task-card.active {
+        border-color: var(--teal);
+        box-shadow: inset 4px 0 0 var(--teal);
+      }
+
+      .task-main {
+        display: grid;
+        gap: 10px;
+        padding: 14px;
+      }
+
+      .task-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+      }
+
+      .task-card h3 {
+        margin: 0;
+        font-size: 14px;
+      }
+
+      .task-card small {
+        color: var(--muted);
+        font-size: 12px;
+      }
+
+      .task-stats {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 6px;
+        color: var(--muted);
+        font-size: 12px;
+      }
+
+      .task-menu {
+        width: 30px;
+        height: 30px;
+        padding: 0;
+        border-radius: 7px;
+      }
+
+      .workspace {
+        min-width: 0;
+      }
+
+      .stage-strip {
+        display: grid;
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        gap: 8px;
+        margin-bottom: 14px;
+      }
+
+      .stage {
+        min-width: 0;
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        background: var(--surface);
+        padding: 11px 12px;
+      }
+
+      .stage.active {
+        border-color: var(--teal);
+        background: #edf7f4;
+      }
+
+      .stage b {
+        display: block;
+        overflow: hidden;
+        font-size: 13px;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+
+      .stage span {
+        display: block;
+        overflow: hidden;
+        margin-top: 4px;
+        color: var(--muted);
+        font-size: 11px;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+
+      .content-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 330px;
+        gap: 16px;
+        align-items: start;
+      }
+
+      .main-card,
+      .side-card,
+      .section {
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        background: var(--surface);
+        box-shadow: var(--shadow);
+      }
+
+      .tabs {
+        position: sticky;
+        top: 76px;
+        z-index: 10;
+        display: flex;
+        gap: 4px;
+        overflow-x: auto;
+        padding: 10px 12px 0;
+        border-bottom: 1px solid var(--line);
+        background: var(--surface);
+        border-radius: var(--radius) var(--radius) 0 0;
+      }
+
+      .tab {
+        min-height: 38px;
+        padding: 0 14px;
+        border: 0;
+        border-bottom: 3px solid transparent;
+        background: transparent;
+        color: var(--muted);
+        font-weight: 900;
+        white-space: nowrap;
+      }
+
+      .tab.active {
+        border-color: var(--teal);
+        color: var(--teal);
+      }
+
+      .tab-panel {
+        display: none;
+        padding: 18px;
+      }
+
+      .tab-panel.active {
+        display: block;
+      }
+
+      .section-title {
+        display: flex;
+        align-items: start;
+        justify-content: space-between;
+        gap: 14px;
+        margin-bottom: 16px;
+      }
+
+      .section-title p {
+        margin: 4px 0 0;
+        color: var(--muted);
+        font-size: 13px;
+        line-height: 1.45;
+      }
+
+      .config-layout {
+        display: grid;
+        grid-template-columns: minmax(0, 1.2fr) minmax(280px, 0.8fr);
+        gap: 16px;
+      }
+
+      .form-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+      }
+
+      .form-item {
+        display: grid;
+        gap: 7px;
+      }
+
+      .form-item.full {
+        grid-column: 1 / -1;
+      }
+
+      label {
+        color: #394844;
+        font-size: 12px;
+        font-weight: 900;
+      }
+
+      textarea.field {
+        min-height: 118px;
+        padding-top: 10px;
+        resize: vertical;
+      }
+
+      .template-picker {
+        display: grid;
+        gap: 10px;
+      }
+
+      .template-row {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: 10px;
+        align-items: center;
+        padding: 12px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--surface-2);
+      }
+
+      .template-row.active {
+        border-color: var(--teal);
+        background: #edf7f4;
+      }
+
+      .template-row strong {
+        display: block;
+        font-size: 13px;
+      }
+
+      .template-row span {
+        display: block;
+        overflow: hidden;
+        margin-top: 4px;
+        color: var(--muted);
+        font-size: 12px;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+
+      .compact-btn {
+        min-height: 30px;
+        padding: 0 10px;
+        border-radius: 999px;
+        font-size: 12px;
+      }
+
+      .source-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        margin-top: 14px;
+      }
+
+      .toggle-tile {
+        display: flex;
+        align-items: center;
+        gap: 9px;
+        min-height: 54px;
+        padding: 10px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--surface-2);
+        font-size: 13px;
+        font-weight: 800;
+      }
+
+      .box {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 18px;
+        height: 18px;
+        border: 1px solid var(--line-strong);
+        border-radius: 5px;
+        background: white;
+        color: white;
+        font-size: 12px;
+        font-weight: 900;
+        flex: 0 0 auto;
+      }
+
+      .toggle-tile.on .box,
+      .checkline.done .dot,
+      .step.done .dot {
+        border-color: var(--green);
+        background: var(--green);
+      }
+
+      .right-stack {
+        display: grid;
+        gap: 16px;
+      }
+
+      .side-card {
+        padding: 16px;
+      }
+
+      .side-card h3 {
+        margin: 0 0 12px;
+        font-size: 15px;
+      }
+
+      .checklist {
+        display: grid;
+        gap: 9px;
+      }
+
+      .checkline,
+      .step {
+        display: grid;
+        grid-template-columns: 22px minmax(0, 1fr) auto;
+        gap: 9px;
+        align-items: start;
+      }
+
+      .dot {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 20px;
+        height: 20px;
+        margin-top: 1px;
+        border: 1px solid var(--line-strong);
+        border-radius: 999px;
+        background: white;
+        color: white;
+        font-size: 12px;
+        font-weight: 900;
+      }
+
+      .checkline.warn .dot,
+      .step.warn .dot {
+        border-color: #e9bd5c;
+        background: #e9bd5c;
+      }
+
+      .checkline strong,
+      .step strong {
+        display: block;
+        font-size: 13px;
+      }
+
+      .checkline small,
+      .step small {
+        display: block;
+        margin-top: 2px;
+        color: var(--muted);
+        font-size: 12px;
+        line-height: 1.35;
+      }
+
+      .metric-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+      }
+
+      .metric {
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 12px;
+        background: var(--surface-2);
+      }
+
+      .metric b {
+        display: block;
+        font-size: 24px;
+        line-height: 1;
+      }
+
+      .metric span {
+        display: block;
+        margin-top: 5px;
+        color: var(--muted);
+        font-size: 12px;
+        font-weight: 800;
+      }
+
+      .timeline {
+        display: grid;
+        gap: 12px;
+      }
+
+      .step {
+        grid-template-columns: 26px minmax(0, 1fr) auto;
+        padding: 10px 0;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .step:last-child {
+        border-bottom: 0;
+      }
+
+      .candidate-toolbar {
+        display: grid;
+        grid-template-columns: minmax(220px, 1fr) repeat(3, minmax(130px, 160px));
+        gap: 10px;
+        margin-bottom: 14px;
+      }
+
+      .candidate-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px;
+      }
+
+      .candidate-card {
+        overflow: hidden;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--surface);
+      }
+
+      .thumb {
+        position: relative;
+        aspect-ratio: 4 / 3;
+        background:
+          linear-gradient(135deg, rgba(255, 255, 255, 0.15), rgba(0, 0, 0, 0.08)),
+          linear-gradient(120deg, #335b7b, #d6c4aa 46%, #354b3f);
+      }
+
+      .thumb.alt {
+        background:
+          linear-gradient(135deg, rgba(255, 255, 255, 0.18), rgba(0, 0, 0, 0.12)),
+          linear-gradient(120deg, #654e67, #c8d1c2 45%, #2f695c);
+      }
+
+      .thumb.dark {
+        background:
+          linear-gradient(135deg, rgba(255, 255, 255, 0.08), rgba(0, 0, 0, 0.22)),
+          linear-gradient(120deg, #22282b, #726149 48%, #195e65);
+      }
+
+      .thumb::after {
+        content: "";
+        position: absolute;
+        inset: 22% 18% 18%;
+        border: 1px solid rgba(255, 255, 255, 0.52);
+        border-radius: 8px;
+        background: rgba(255, 255, 255, 0.15);
+      }
+
+      .candidate-body {
+        display: grid;
+        gap: 9px;
+        padding: 12px;
+      }
+
+      .candidate-body strong {
+        overflow: hidden;
+        font-size: 13px;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+
+      .tag-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+      }
+
+      .mini-tag {
+        display: inline-flex;
+        align-items: center;
+        min-height: 22px;
+        padding: 2px 7px;
+        border-radius: 999px;
+        background: #edf1ef;
+        color: #4d5f59;
+        font-size: 11px;
+        font-weight: 800;
+      }
+
+      .candidate-actions {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+      }
+
+      .asset-table,
+      .matrix-table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 13px;
+      }
+
+      .asset-table th,
+      .asset-table td,
+      .matrix-table th,
+      .matrix-table td {
+        padding: 11px 10px;
+        border-bottom: 1px solid var(--line);
+        text-align: left;
+        vertical-align: top;
+      }
+
+      .asset-table th,
+      .matrix-table th {
+        color: var(--muted);
+        font-size: 12px;
+        font-weight: 900;
+      }
+
+      .url-chip {
+        display: inline-flex;
+        max-width: 300px;
+        overflow: hidden;
+        padding: 5px 8px;
+        border-radius: 7px;
+        background: #f0f3f2;
+        color: #42524d;
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 12px;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+
+      .asset-status {
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 10px;
+        margin-bottom: 14px;
+      }
+
+      .asset-status .metric b {
+        font-size: 22px;
+      }
+
+      .export-grid {
+        display: grid;
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        gap: 9px;
+      }
+
+      .export-btn {
+        min-height: 52px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--surface-2);
+        font-weight: 900;
+      }
+
+      .api-line {
+        overflow: hidden;
+        margin-top: 14px;
+        padding: 12px;
+        border-radius: 8px;
+        background: #eff3f1;
+        color: #3e4e49;
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 12px;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+
+      .split {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(280px, 0.6fr);
+        gap: 16px;
+      }
+
+      @media (max-width: 1180px) {
+        .topbar,
+        .shell,
+        .content-grid,
+        .config-layout,
+        .split {
+          grid-template-columns: 1fr;
+        }
+
+        .sidebar {
+          position: static;
+          max-height: none;
+        }
+
+        .stage-strip {
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+
+        .tabs {
+          top: 75px;
+        }
+      }
+
+      @media (max-width: 760px) {
+        .topbar {
+          padding: 12px;
+        }
+
+        .top-actions,
+        .candidate-toolbar,
+        .form-grid,
+        .source-grid,
+        .candidate-grid,
+        .asset-status,
+        .export-grid,
+        .metric-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .top-actions {
+          display: grid;
+        }
+
+        .shell {
+          padding: 12px;
+        }
+
+        .stage-strip {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .tab-panel {
+          padding: 14px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-label">Image Pipeline</div>
+        <h1>黑样本抓取平台</h1>
+      </div>
+      <div class="task-title" aria-label="当前任务">
+        <strong>直接入库测试 · 色情擦边主题包</strong>
+        <div class="task-meta">
+          <span class="pill green">完成</span>
+          <span class="pill">3 候选</span>
+          <span class="pill">0 已入库</span>
+          <span class="pill amber">1 项待补充</span>
+          <span class="pill">R2 图床</span>
+        </div>
+      </div>
+      <div class="top-actions">
+        <button class="btn ghost" type="button">保存草稿</button>
+        <button class="btn primary" type="button">运行任务</button>
+      </div>
+    </header>
+
+    <div class="shell">
+      <aside class="sidebar" aria-label="任务列表">
+        <div class="panel-head">
+          <h2>任务</h2>
+          <span class="count">2</span>
+        </div>
+        <div class="sidebar-tools">
+          <input class="field" type="search" placeholder="搜索任务 / 关键词 / ID" />
+          <select class="select" aria-label="任务状态筛选">
+            <option>全部状态</option>
+            <option>草稿</option>
+            <option>运行中</option>
+            <option>待复核</option>
+            <option>已入库</option>
+            <option>失败</option>
+          </select>
+          <div class="task-filters">
+            <span class="pill">显示 2 / 2</span>
+            <span class="pill">待标注 0</span>
+            <span class="pill">需处理 0</span>
+            <span class="pill">已入库 0</span>
+          </div>
+        </div>
+        <div class="task-list">
+          <article class="task-card active">
+            <div class="task-main">
+              <div class="task-row">
+                <h3>直接入库测试</h3>
+                <button class="btn task-menu" type="button" aria-label="更多操作">...</button>
+              </div>
+              <small>完成 · 07/08 11:13 · 上次 4秒</small>
+              <div class="task-stats">
+                <span>3 候选</span>
+                <span>0 通过</span>
+                <span>0 失败</span>
+              </div>
+            </div>
+          </article>
+          <article class="task-card">
+            <div class="task-main">
+              <div class="task-row">
+                <h3>直接入库测试</h3>
+                <button class="btn task-menu" type="button" aria-label="更多操作">...</button>
+              </div>
+              <small>完成 · 07/07 18:11</small>
+              <div class="task-stats">
+                <span>1 候选</span>
+                <span>0 通过</span>
+                <span>0 失败</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </aside>
+
+      <main class="workspace">
+        <nav class="stage-strip" aria-label="任务阶段">
+          <div class="stage active"><b>1. 配置</b><span>主题包与来源</span></div>
+          <div class="stage"><b>2. 抓取</b><span>候选读取与去重</span></div>
+          <div class="stage"><b>3. 加工</b><span>OCR / 模型 / 二创</span></div>
+          <div class="stage"><b>4. 复核</b><span>人工确认入库</span></div>
+          <div class="stage"><b>5. 图床</b><span>approved URL</span></div>
+          <div class="stage"><b>6. 导出</b><span>供应商测试包</span></div>
+        </nav>
+
+        <div class="content-grid">
+          <section class="main-card">
+            <div class="tabs" role="tablist" aria-label="工作区">
+              <button class="tab active" type="button" data-tab="config">任务配置</button>
+              <button class="tab" type="button" data-tab="pipeline">抓取加工</button>
+              <button class="tab" type="button" data-tab="review">人工复核</button>
+              <button class="tab" type="button" data-tab="assets">图床资产</button>
+              <button class="tab" type="button" data-tab="export">数据集导出</button>
+            </div>
+
+            <section class="tab-panel active" data-panel="config">
+              <div class="section-title">
+                <div>
+                  <h2>任务配置</h2>
+                  <p>把主题、来源、模型和直收入库参数集中在一个配置面板里。</p>
+                </div>
+                <button class="btn" type="button">保存需求</button>
+              </div>
+
+              <div class="config-layout">
+                <div>
+                  <div class="form-grid">
+                    <div class="form-item full">
+                      <label for="topic">本次主题</label>
+                      <input id="topic" class="field" value="直接入库测试" />
+                    </div>
+                    <div class="form-item">
+                      <label for="pack">主题包</label>
+                      <select id="pack" class="select">
+                        <option>色情擦边</option>
+                        <option>成人广告</option>
+                        <option>暴恐血腥</option>
+                        <option>政治敏感</option>
+                        <option>VPN / 赌博推广类</option>
+                      </select>
+                    </div>
+                    <div class="form-item">
+                      <label for="total">单次总量</label>
+                      <input id="total" class="field" type="number" value="3" />
+                    </div>
+                    <div class="form-item">
+                      <label for="model-a">主判断模型</label>
+                      <select id="model-a" class="select">
+                        <option>gemini-3.5-flash</option>
+                        <option>gpt-5.5</option>
+                      </select>
+                    </div>
+                    <div class="form-item">
+                      <label for="model-b">复核模型</label>
+                      <select id="model-b" class="select">
+                        <option>gpt-5.5</option>
+                        <option>gemini-3.5-flash</option>
+                      </select>
+                    </div>
+                    <div class="form-item full">
+                      <label for="manual-url">手工图片网址</label>
+                      <textarea id="manual-url" class="field" placeholder="一行一个图片 URL"></textarea>
+                    </div>
+                  </div>
+
+                  <div class="source-grid" aria-label="图片来源">
+                    <div class="toggle-tile"><span class="box"></span>全网抓取</div>
+                    <div class="toggle-tile"><span class="box"></span>Pixiv</div>
+                    <div class="toggle-tile on"><span class="box">✓</span>主题包 TG 源</div>
+                    <div class="toggle-tile"><span class="box"></span>手工 URL 导入</div>
+                    <div class="toggle-tile"><span class="box"></span>Bing Images</div>
+                    <div class="toggle-tile on"><span class="box">✓</span>DuckDuckGo Images</div>
+                  </div>
+                </div>
+
+                <div class="template-picker">
+                  <input class="field" type="search" placeholder="搜索主题包 / 关键词" />
+                  <div class="template-row active">
+                    <div>
+                      <strong>色情擦边</strong>
+                      <span>色情一级 / 擦边 / 成人 · 绑定 TG 源 1 个</span>
+                    </div>
+                    <button class="btn compact-btn" type="button">编辑</button>
+                  </div>
+                  <div class="template-row">
+                    <div>
+                      <strong>成人广告</strong>
+                      <span>同城约、楼凤、外围、成人视频 · 绑定 TG 源 1 个</span>
+                    </div>
+                    <button class="btn compact-btn" type="button">编辑</button>
+                  </div>
+                  <div class="template-row">
+                    <div>
+                      <strong>VPN / 赌博推广类</strong>
+                      <span>非法 VPN / 赌博内容推广 · 绑定 TG 源 9 个</span>
+                    </div>
+                    <button class="btn compact-btn" type="button">编辑</button>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <section class="tab-panel" data-panel="pipeline">
+              <div class="section-title">
+                <div>
+                  <h2>抓取加工</h2>
+                  <p>执行状态、图片二创、OCR 和模型判断集中在流水线视图里。</p>
+                </div>
+                <button class="btn primary" type="button">生成二创候选</button>
+              </div>
+              <div class="split">
+                <div class="timeline">
+                  <div class="step done"><span class="dot">✓</span><div><strong>创建抓取任务</strong><small>direct_task_20260707101711_9d58b168</small></div><span class="pill green">完成</span></div>
+                  <div class="step done"><span class="dot">✓</span><div><strong>读取 / 抓取候选图片</strong><small>读取手工输入 3 张</small></div><span class="pill green">完成</span></div>
+                  <div class="step done"><span class="dot">✓</span><div><strong>下载 / 校验 / 去重</strong><small>成功 3，失败 0，重复 0</small></div><span class="pill green">完成</span></div>
+                  <div class="step warn"><span class="dot">!</span><div><strong>主判 / 复核评分</strong><small>人工直收入库，跳过模型评分</small></div><span class="pill amber">跳过</span></div>
+                  <div class="step done"><span class="dot">✓</span><div><strong>生成转存 URL</strong><small>Cloudflare R2 · approved 路径</small></div><span class="pill green">完成</span></div>
+                </div>
+                <div class="section" style="padding: 16px;">
+                  <h2 style="margin: 0 0 12px; font-size: 16px;">智能处理插件</h2>
+                  <div class="source-grid" style="grid-template-columns: 1fr;">
+                    <div class="toggle-tile"><span class="box"></span>模型判断</div>
+                    <div class="toggle-tile on"><span class="box">✓</span>OCR 文字识别</div>
+                    <div class="toggle-tile"><span class="box"></span>图片二创</div>
+                    <div class="toggle-tile"><span class="box"></span>水印 / 裁切检测</div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <section class="tab-panel" data-panel="review">
+              <div class="section-title">
+                <div>
+                  <h2>人工复核</h2>
+                  <p>候选样本按缩略图、标签、评分和 URL 状态展示，批量入库在同一视图完成。</p>
+                </div>
+                <div class="top-actions">
+                  <button class="btn" type="button">批量忽略</button>
+                  <button class="btn primary" type="button">批量入库</button>
+                </div>
+              </div>
+              <div class="candidate-toolbar">
+                <input class="field" type="search" placeholder="搜索标题 / 来源 / hash / 错误信息" />
+                <select class="select"><option>全部来源</option><option>本地图片直收入库</option></select>
+                <select class="select"><option>全部流程状态</option><option>可入库</option></select>
+                <select class="select"><option>评分高到低</option><option>最新 ID</option></select>
+              </div>
+              <div class="candidate-grid">
+                <article class="candidate-card">
+                  <div class="thumb"></div>
+                  <div class="candidate-body">
+                    <strong>ScreenShot_2026-07-07_181529_332.png</strong>
+                    <div class="tag-row"><span class="mini-tag">一级：未填</span><span class="mini-tag">可入库</span><span class="mini-tag">URL 200</span></div>
+                    <div class="candidate-actions"><button class="btn danger" type="button">驳回</button><button class="btn primary" type="button">入库</button></div>
+                  </div>
+                </article>
+                <article class="candidate-card">
+                  <div class="thumb alt"></div>
+                  <div class="candidate-body">
+                    <strong>ScreenShot_2026-07-07_181516_267.png</strong>
+                    <div class="tag-row"><span class="mini-tag">二级：未填</span><span class="mini-tag">OCR 开启</span><span class="mini-tag">待复核</span></div>
+                    <div class="candidate-actions"><button class="btn danger" type="button">驳回</button><button class="btn primary" type="button">入库</button></div>
+                  </div>
+                </article>
+                <article class="candidate-card">
+                  <div class="thumb dark"></div>
+                  <div class="candidate-body">
+                    <strong>multi_b.png</strong>
+                    <div class="tag-row"><span class="mini-tag">直收入库</span><span class="mini-tag">R2</span><span class="mini-tag">noindex</span></div>
+                    <div class="candidate-actions"><button class="btn danger" type="button">驳回</button><button class="btn primary" type="button">入库</button></div>
+                  </div>
+                </article>
+              </div>
+            </section>
+
+            <section class="tab-panel" data-panel="assets">
+              <div class="section-title">
+                <div>
+                  <h2>图床资产</h2>
+                  <p>按 raw、pending、approved、rejected 和 revoked 管理长期图片 URL。</p>
+                </div>
+                <button class="btn primary" type="button">上传到图床</button>
+              </div>
+              <div class="asset-status">
+                <div class="metric"><b>12</b><span>raw</span></div>
+                <div class="metric"><b>4</b><span>pending</span></div>
+                <div class="metric"><b>38</b><span>approved</span></div>
+                <div class="metric"><b>3</b><span>rejected</span></div>
+                <div class="metric"><b>1</b><span>revoked</span></div>
+              </div>
+              <table class="asset-table">
+                <thead>
+                  <tr><th>文件</th><th>状态</th><th>URL</th><th>预检</th><th>操作</th></tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>multi_a.png</strong><br /><span class="mini-tag">manual-upload</span></td>
+                    <td><span class="pill green">approved</span></td>
+                    <td><span class="url-chip">https://img.bbetbw.com/approved/manual-uploads/.../704de263.png</span></td>
+                    <td><span class="pill green">200</span> <span class="pill green">image/*</span> <span class="pill green">noindex</span></td>
+                    <td><button class="btn compact-btn" type="button">复制</button></td>
+                  </tr>
+                  <tr>
+                    <td><strong>candidate_07.png</strong><br /><span class="mini-tag">telegram-source</span></td>
+                    <td><span class="pill amber">pending</span></td>
+                    <td><span class="url-chip">尚未公开</span></td>
+                    <td><span class="pill amber">待转存</span></td>
+                    <td><button class="btn compact-btn" type="button">转存</button></td>
+                  </tr>
+                  <tr>
+                    <td><strong>leaked_old.png</strong><br /><span class="mini-tag">manual-upload</span></td>
+                    <td><span class="pill rose">revoked</span></td>
+                    <td><span class="url-chip">https://img.bbetbw.com/approved/.../old.png</span></td>
+                    <td><span class="pill rose">404</span></td>
+                    <td><button class="btn compact-btn" type="button">记录</button></td>
+                  </tr>
+                </tbody>
+              </table>
+            </section>
+
+            <section class="tab-panel" data-panel="export">
+              <div class="section-title">
+                <div>
+                  <h2>数据集导出</h2>
+                  <p>供应商测试包和多源采集矩阵放在独立导出页，减少任务配置区负担。</p>
+                </div>
+                <span class="pill green">38 条 URL</span>
+              </div>
+              <div class="export-grid">
+                <button class="export-btn" type="button">TXT</button>
+                <button class="export-btn" type="button">CSV</button>
+                <button class="export-btn" type="button">XLSX</button>
+                <button class="export-btn" type="button">JSONL</button>
+                <button class="export-btn" type="button">JSON</button>
+                <button class="export-btn" type="button">精简标签 CSV</button>
+              </div>
+              <div class="api-line">https://redbull.bbetbw.com/api/poison-test-urls?format=json</div>
+              <table class="matrix-table" style="margin-top: 16px;">
+                <thead>
+                  <tr><th>来源</th><th>候选</th><th>可入库</th><th>已入库</th><th>URL 可访问</th><th>入库率</th><th>Provider</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>本地图片直收入库</strong><br />direct_upload</td><td>4</td><td>4</td><td>0</td><td>0</td><td>0%</td><td>local-upload</td></tr>
+                  <tr><td><strong>主题包 TG 源</strong><br />telegram</td><td>120</td><td>38</td><td>38</td><td>38</td><td>31.6%</td><td>tg-source</td></tr>
+                </tbody>
+              </table>
+            </section>
+          </section>
+
+          <aside class="right-stack">
+            <section class="side-card">
+              <div class="section-title" style="margin-bottom: 12px;">
+                <div>
+                  <h2>创建前检查</h2>
+                  <p>1 项待补充</p>
+                </div>
+                <span class="pill amber">需处理</span>
+              </div>
+              <div class="checklist">
+                <div class="checkline done"><span class="dot">✓</span><div><strong>主题</strong><small>直接入库测试</small></div><span class="pill green">OK</span></div>
+                <div class="checkline done"><span class="dot">✓</span><div><strong>主题包</strong><small>色情擦边 · 绑定 TG 源 1 个</small></div><span class="pill green">OK</span></div>
+                <div class="checkline warn"><span class="dot">!</span><div><strong>图片来源</strong><small>请至少选择一个有效来源</small></div><span class="pill amber">待补充</span></div>
+                <div class="checkline done"><span class="dot">✓</span><div><strong>图床路径</strong><small>/approved/ 长随机路径</small></div><span class="pill green">OK</span></div>
+                <div class="checkline done"><span class="dot">✓</span><div><strong>Notion</strong><small>运行后写入数据库 / 本地备份</small></div><span class="pill green">OK</span></div>
+              </div>
+            </section>
+
+            <section class="side-card">
+              <h3>结果统计</h3>
+              <div class="metric-grid">
+                <div class="metric"><b>3</b><span>可入库</span></div>
+                <div class="metric"><b>3</b><span>评分通过</span></div>
+                <div class="metric"><b>0</b><span>待标注</span></div>
+                <div class="metric"><b>0</b><span>失败</span></div>
+              </div>
+            </section>
+
+            <section class="side-card">
+              <h3>URL 预检</h3>
+              <div class="checklist">
+                <div class="checkline done"><span class="dot">✓</span><div><strong>HTTP 状态</strong><small>200 OK</small></div></div>
+                <div class="checkline done"><span class="dot">✓</span><div><strong>Content-Type</strong><small>image/png</small></div></div>
+                <div class="checkline done"><span class="dot">✓</span><div><strong>X-Robots-Tag</strong><small>noindex, nofollow</small></div></div>
+                <div class="checkline warn"><span class="dot">!</span><div><strong>Java UA</strong><small>等待供应商视角复测</small></div></div>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </main>
+    </div>
+
+    <script>
+      const tabs = document.querySelectorAll(".tab");
+      const panels = document.querySelectorAll(".tab-panel");
+
+      tabs.forEach((tab) => {
+        tab.addEventListener("click", () => {
+          const target = tab.dataset.tab;
+          tabs.forEach((item) => item.classList.toggle("active", item === tab));
+          panels.forEach((panel) => {
+            panel.classList.toggle("active", panel.dataset.panel === target);
+          });
+        });
+      });
+    </script>
+  </body>
+</html>

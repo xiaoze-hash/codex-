@@ -1,0 +1,16 @@
+HTTP/2 200 
+date: Tue, 21 Jul 2026 12:41:09 GMT
+content-type: image/png
+content-length: 1535825
+accept-ranges: bytes
+etag: "352346b506214d124fe9eec9030b9233"
+last-modified: Thu, 16 Jul 2026 09:07:17 GMT
+x-robots-tag: noindex, nofollow, noarchive, nosnippet
+server: cloudflare
+cache-control: max-age=14400
+cf-cache-status: REVALIDATED
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=CEaFnLy5a4RgSgKqUColVRyfga4xDKu7XC3yvI5C56lB%2F9CezZIhKPtOSsUoWVqWANDCKhhGpU8uIpu9kAyRUSIjS0q1p5INbYhk4ntgqG5U2mz54fSmQuqTm97sVZRW4Q%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-ray: a1ea4739b9a0820d-SIN
+alt-svc: h3=":443"; ma=86400
+

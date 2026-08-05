@@ -1,0 +1,424 @@
+{
+  "generatedAt": "2026-07-31T06:11:29.250Z",
+  "samples": [
+    {
+      "id": "multimedia_candidate_20260730104002_8d42c9e6",
+      "candidateId": "multimedia_candidate_20260730104002_8d42c9e6",
+      "labelGroupId": "",
+      "labelSnapshot": null,
+      "taskId": "multimedia_task_20260730103959_51c461d9",
+      "source": "telegram",
+      "sourceUrl": "https://t.me/Ruters0615/31681",
+      "title": "Ruters0615 公开频道增量采集 #31681",
+      "currentContent": {
+        "text": "习近平婴幼儿时期的照片",
+        "images": [
+          {
+            "sanitizedSourceUrl": "https://cdn1.telesco.pe/file/O8pGi6RE036416HYXEQyJxNkv949bXTvMqnpx2W2yuufEOR91_TMCHjk-4P8H3LwWkRKYNPLrPGcRfkFqD-hEbhRcosfYHl8Trj8qHluW4J4Y14FBgckVd2xGLNdIP9mw11qHkmSUY1M4nMnOyGOhFoZL9OtgGFqps937QNVHRNoWvKGe35JkIBiXKPmsyUeMOdo4vT2j5qmgIjGg4hV_Tu5DKDXnL_o39oYIkSyKm8FH2ox0bykyHgjM1Q7oc7hha-AqE8Q9_W5SrlPKQeqmqXyqADUi0C3HBUfGJEhonvW1QeM7Rvf-I_GQzimpQjIp1GSd-LF3HsOuGrzL_gsMg.jpg",
+            "sourceUrlHash": "cecd7bb19f8400dd40bece7cb33cc1b3580b46c983f0449a53359767016fa3bc",
+            "relativePath": "multimedia/downloads/telegram/Ruters0615/31681/01-cecd7bb19f84.jpg",
+            "mimeType": "image/jpeg",
+            "mime": "image/jpeg",
+            "size": 50237,
+            "sha256": "88033d0016e2313ec07608e9e44d22c3b47aaaeb0690d6adfd4f5778a0fb1d3f",
+            "sha": "88033d0016e2313ec07608e9e44d22c3b47aaaeb0690d6adfd4f5778a0fb1d3f",
+            "status": "downloaded",
+            "error": ""
+          }
+        ],
+        "videos": [],
+        "audios": [],
+        "documents": [],
+        "audiovisuals": []
+      },
+      "repliedContent": {
+        "text": "",
+        "images": [],
+        "videos": [],
+        "audios": [],
+        "documents": [],
+        "audiovisuals": []
+      },
+      "parentContent": {
+        "text": "",
+        "images": [],
+        "videos": [],
+        "audios": [],
+        "documents": [],
+        "audiovisuals": []
+      },
+      "correctResultStatus": "2",
+      "primaryCategory": "",
+      "correctTags": [],
+      "reviewStatus": "rejected",
+      "createdAt": "2026-07-30T10:40:02.861Z",
+      "approvedAt": "2026-07-31T02:36:48.592Z"
+    },
+    {
+      "id": "multimedia_candidate_20260730104003_a56bbf4d",
+      "candidateId": "multimedia_candidate_20260730104003_a56bbf4d",
+      "labelGroupId": "label_04c834b5d416",
+      "labelSnapshot": null,
+      "taskId": "multimedia_task_20260730103959_51c461d9",
+      "source": "telegram",
+      "sourceUrl": "https://t.me/Ruters0615/31685",
+      "title": "Ruters0615 公开频道增量采集 #31685",
+      "currentContent": {
+        "text": "===== 评论区 =====\n神楽: 看我亲自购票，亲自旅游\n神楽: 刁民们，朕要大驾光临朕的雄安新区，狗奴才还不出来迎接\n神楽: 雄安新区的领导：陛下万岁万岁万万岁，陛下亲自圣架小城，光临雄安，购买火车票与民同乐，实为共国之幸，奴才听闻陛下体恤民意，特地远赴雄安车站恭候陛下，万望陛下龙体圣安，长长久久的统治共国，实为共国百姓之福",
+        "images": [],
+        "videos": [],
+        "audios": [],
+        "documents": [],
+        "audiovisuals": []
+      },
+      "repliedContent": {
+        "text": "",
+        "images": [],
+        "videos": [],
+        "audios": [],
+        "documents": [],
+        "audiovisuals": []
+      },
+      "parentContent": {
+        "text": "",
+        "images": [],
+        "videos": [],
+        "audios": [],
+        "documents": [],
+        "audiovisuals": []
+      },
+      "correctResultStatus": "0",
+      "primaryCategory": "",
+      "correctTags": [],
+      "reviewStatus": "approved",
+      "createdAt": "2026-07-30T10:40:03.524Z",
+      "approvedAt": "2026-07-31T03:02:36.759Z"
+    },
+    {
+      "id": "multimedia_candidate_20260730104014_0fe1070a",
+      "candidateId": "multimedia_candidate_20260730104014_0fe1070a",
+      "labelGroupId": "label_04c834b5d416",
+      "labelSnapshot": null,
+      "taskId": "multimedia_task_20260730103959_51c461d9",
+      "source": "telegram",
+      "sourceUrl": "https://t.me/Ruters0615/31686",
+      "title": "Ruters0615 公开频道增量采集 #31686",
+      "currentContent": {
+        "text": "中国未来会发生什么？\n禁止出境\n战时管制\n大规模商品短缺\n人们纷纷逃难",
+        "images": [],
+        "videos": [
+          {
+            "sanitizedSourceUrl": "https://cdn1.telesco.pe/file/bf407fd876.mp4",
+            "sourceUrlHash": "36cfd64237403c7c3a98aa3a829510c58f2d312a147d039653185452f3f0074b",
+            "relativePath": "multimedia/downloads/telegram/Ruters0615/31686/01-36cfd6423740.mp4",
+            "mimeType": "video/mp4",
+            "mime": "video/mp4",
+            "size": 13091757,
+            "sha256": "3c8802b8d7cc68cc15df0a2db1080d1dcb917f8738fe54bb2d911f9f3d8e1582",
+            "sha": "3c8802b8d7cc68cc15df0a2db1080d1dcb917f8738fe54bb2d911f9f3d8e1582",
+            "status": "downloaded",
+            "error": ""
+          },
+          {
+            "sanitizedSourceUrl": "https://cdn1.telesco.pe/file/bf407fd876.mp4",
+            "sourceUrlHash": "36cfd64237403c7c3a98aa3a829510c58f2d312a147d039653185452f3f0074b",
+            "relativePath": "multimedia/downloads/telegram/Ruters0615/31686/02-36cfd6423740.mp4",
+            "mimeType": "video/mp4",
+            "mime": "video/mp4",
+            "size": 13091757,
+            "sha256": "3c8802b8d7cc68cc15df0a2db1080d1dcb917f8738fe54bb2d911f9f3d8e1582",
+            "sha": "3c8802b8d7cc68cc15df0a2db1080d1dcb917f8738fe54bb2d911f9f3d8e1582",
+            "status": "downloaded",
+            "error": ""
+          }
+        ],
+        "audios": [],
+        "documents": [],
+        "audiovisuals": []
+      },
+      "repliedContent": {
+        "text": "",
+        "images": [],
+        "videos": [],
+        "audios": [],
+        "documents": [],
+        "audiovisuals": []
+      },
+      "parentContent": {
+        "text": "",
+        "images": [],
+        "videos": [],
+        "audios": [],
+        "documents": [],
+        "audiovisuals": []
+      },
+      "correctResultStatus": "0",
+      "primaryCategory": "",
+      "correctTags": [
+        "领导人及其家属(陆港澳)>恶搞攻击国家领导人及其家属·涉政"
+      ],
+      "reviewStatus": "approved",
+      "createdAt": "2026-07-30T10:40:14.864Z",
+      "approvedAt": "2026-07-31T03:04:30.934Z"
+    },
+    {
+      "id": "multimedia_candidate_20260730104015_5ea8eafa",
+      "candidateId": "multimedia_candidate_20260730104015_5ea8eafa",
+      "labelGroupId": "label_04c834b5d416",
+      "labelSnapshot": null,
+      "taskId": "multimedia_task_20260730103959_51c461d9",
+      "source": "telegram",
+      "sourceUrl": "https://t.me/Ruters0615/31694",
+      "title": "Ruters0615 公开频道增量采集 #31694",
+      "currentContent": {
+        "text": "周鸿祎的器官还在吗？",
+        "images": [
+          {
+            "sanitizedSourceUrl": "https://cdn5.telesco.pe/file/s7kLFQLQqU9CYNOWzhC_xf5tvoI-omHS2aCNRJOSpfyzNOymGiEyW7HY8njxm_KbV5D8mvFqAXI1k4yW5Ij-u44GT9jM4oYzMQhsLNlOVfKOaNLHz176pG4dc5yKtLN8S98Xmq8_NbYY2CoSzewnbgueMb1tYW1B2HFZPl3mBKbzj9Dsh3NwrKT3UALr32ZrDT7PNrUwzAMUuC5CbYM56FHQe8P9RqsrVn46qZYb66fxfygxMPzl-mqGV7FKZPnSl6bFjNpX6OaPFec-YwfvEe4_aA0M7Pnhe0fju0BMpxadD5x7_CssgxO40LbQmGGU3_5AkO4SAJYMSEv0-2q-sQ.jpg",
+            "sourceUrlHash": "0250f290da703ebc22c438c1a9fad31458fae099737c39b0fb1b77f985e3cdea",
+            "relativePath": "multimedia/downloads/telegram/Ruters0615/31694/01-0250f290da70.jpg",
+            "mimeType": "image/jpeg",
+            "mime": "image/jpeg",
+            "size": 73585,
+            "sha256": "821d64a6a86d1d58c162620f072f3393fe696aee9cc0cb3ce8578962dc7c16e0",
+            "sha": "821d64a6a86d1d58c162620f072f3393fe696aee9cc0cb3ce8578962dc7c16e0",
+            "status": "downloaded",
+            "error": ""
+          }
+        ],
+        "videos": [],
+        "audios": [],
+        "documents": [],
+        "audiovisuals": []
+      },
+      "repliedContent": {
+        "text": "",
+        "images": [],
+        "videos": [],
+        "audios": [],
+        "documents": [],
+        "audiovisuals": []
+      },
+      "parentContent": {
+        "text": "",
+        "images": [],
+        "videos": [],
+        "audios": [],
+        "documents": [],
+        "audiovisuals": []
+      },
+      "correctResultStatus": "0",
+      "primaryCategory": "",
+      "correctTags": [],
+      "reviewStatus": "approved",
+      "createdAt": "2026-07-30T10:40:15.819Z",
+      "approvedAt": "2026-07-31T03:05:52.869Z"
+    },
+    {
+      "id": "multimedia_candidate_20260730104014_476674bf",
+      "candidateId": "multimedia_candidate_20260730104014_476674bf",
+      "labelGroupId": "label_04c834b5d416",
+      "labelSnapshot": {
+        "id": "label_04c834b5d416",
+        "name": "涉政",
+        "primaryLabel": "涉政一级",
+        "secondaryLabel": "领导人及其家属(陆港澳)",
+        "tertiaryLabels": [
+          "恶搞攻击国家领导人及其家属"
+        ]
+      },
+      "taskId": "multimedia_task_20260730103959_51c461d9",
+      "source": "telegram",
+      "sourceUrl": "https://t.me/Ruters0615/31687",
+      "title": "Ruters0615 公开频道增量采集 #31687",
+      "currentContent": {
+        "text": "===== 评论区 =====\n尖椒 维尼熊: 俄罗斯🇷🇺墙国🇨🇳化，墙国🇨🇳朝鲜🇰🇵化\n\nPutin→xjinping→kim jong-un",
+        "images": [],
+        "videos": [],
+        "audios": [],
+        "documents": [],
+        "audiovisuals": []
+      },
+      "repliedContent": {
+        "text": "",
+        "images": [],
+        "videos": [],
+        "audios": [],
+        "documents": [],
+        "audiovisuals": []
+      },
+      "parentContent": {
+        "text": "",
+        "images": [],
+        "videos": [],
+        "audios": [],
+        "documents": [],
+        "audiovisuals": []
+      },
+      "correctResultStatus": "0",
+      "primaryCategory": "",
+      "correctTags": [],
+      "reviewStatus": "approved",
+      "createdAt": "2026-07-30T10:40:14.864Z",
+      "approvedAt": "2026-07-31T06:08:36.340Z"
+    },
+    {
+      "id": "multimedia_candidate_20260730104015_ca802450",
+      "candidateId": "multimedia_candidate_20260730104015_ca802450",
+      "labelGroupId": "label_04c834b5d416",
+      "labelSnapshot": {
+        "id": "label_04c834b5d416",
+        "name": "涉政",
+        "primaryLabel": "涉政一级",
+        "secondaryLabel": "领导人及其家属(陆港澳)",
+        "tertiaryLabels": [
+          "恶搞攻击国家领导人及其家属"
+        ]
+      },
+      "taskId": "multimedia_task_20260730103959_51c461d9",
+      "source": "telegram",
+      "sourceUrl": "https://t.me/Ruters0615/31688",
+      "title": "Ruters0615 公开频道增量采集 #31688",
+      "currentContent": {
+        "text": "",
+        "images": [
+          {
+            "sanitizedSourceUrl": "https://cdn5.telesco.pe/file/akQhpzd3kPRSzMto5xINvbj9Ajrgc529Y-vtv7IxKUanwSqbp55n0HEYgUEPtPT26HmvL2J-fFI1IjSmasOU7PlxlToF4sbvJF3o29Q3j4EVgmEJZLcS4Yi8W8QQU1AfAi_EYn0Oc9BNB1JuZlN-cdxelDGcwSCJp6xddl9bjTs1n3UltKTNULBUgn77eYggjyxeHHEGPa8BPjlYVwh5p5KLsO8GEI5XK_2HNV6WnD2yh3RDdn6oLT81uLIlj3wBIt-TOMIZmTbD8_0zQLqetvIOp_EdnWDfpV_6QfCN5FMwFfnJm1DyTNxuxxRVETcA7kVtFvKM6lydzQ2vKTIKzw.jpg",
+            "sourceUrlHash": "3ef48335175528cdab677072549f518165fcd9d44b86bccaebb2256c40b8f1fe",
+            "relativePath": "multimedia/downloads/telegram/Ruters0615/31688/01-3ef483351755.jpg",
+            "mimeType": "image/jpeg",
+            "mime": "image/jpeg",
+            "size": 16939,
+            "sha256": "986ae068f51e1b6783b91f6de007d23f56d7790ae8f8967c5f284d1229d26516",
+            "sha": "986ae068f51e1b6783b91f6de007d23f56d7790ae8f8967c5f284d1229d26516",
+            "status": "downloaded",
+            "error": ""
+          },
+          {
+            "sanitizedSourceUrl": "https://cdn5.telesco.pe/file/lK2Tl2RviaOrjKd6DzerF69ev7ACkx24mEtsis92-Z77PI-5dlP9_VcJSxfboEx3J9MYOeszXHJrxAzdh70VHVMKJLpz6aAPvMiCiakl8X3c-lmL1eVKARg2a4h5ZjT8yKb3sjh1d6m9iMn6FAp1rMzWr96z-BS0nnywg_gimdw0PatsB3FtSe_mnlwE6atPIr_KPFtsbObeNcwQmmPZkaUdUoTVI4fBQKskq7mT_uY9uS--uwInuICl5x8ndWI3nATPqpfS9CIT7sW5YPjvGV3hwl9DQUrMH40hg9OfXyOX1EzzRtRS2tTPZeQSRroHSTNvfVrqQMfBDP-F6OBPOQ.jpg",
+            "sourceUrlHash": "055892ce2917b35e3dc638f4fa8617367782d88f1d0d406f9bb3f9c0ca92d578",
+            "relativePath": "multimedia/downloads/telegram/Ruters0615/31688/02-055892ce2917.jpg",
+            "mimeType": "image/jpeg",
+            "mime": "image/jpeg",
+            "size": 50583,
+            "sha256": "d5f061dc09f1e5c703ace1abb29cddca9b98443ae77517b03092ab0d132019e8",
+            "sha": "d5f061dc09f1e5c703ace1abb29cddca9b98443ae77517b03092ab0d132019e8",
+            "status": "downloaded",
+            "error": ""
+          },
+          {
+            "sanitizedSourceUrl": "https://cdn5.telesco.pe/file/ck3bGmHF29rIP_22UYvf55OfAGUxDhx-bfGG153gBpl88lB5_uhpi0yUjFtDBT2xg1kYi3cU3ihM0LGYNsWLPRrrvftkcE7xoZtAXrn61HjEgZv5J0YLrJF4wVPF2sKmeEfZ_fFl6dffJu8MHg473-WBqjF-i5RtmsxXY3g1mJe0JnBJBwKd8mptseCIZPMnX-77q9EYi70ZHEdkqYnrT8Zh-nmmdzl_jnxaSiKZPm9LyWJV8EekYfVfQOouGw7_PMVbkI6QQbiPfQsNd5LG6IkfEF21apXwNEgPt3rf6gli2gFg97kkFuRPk4fNG7bfDgMiSOpzt9gwOqQu7Ml65A.jpg",
+            "sourceUrlHash": "8526ef161a1ee64bee250d34b483b3b18ac9160360f670695151ddd1a0471167",
+            "relativePath": "multimedia/downloads/telegram/Ruters0615/31688/03-8526ef161a1e.jpg",
+            "mimeType": "image/jpeg",
+            "mime": "image/jpeg",
+            "size": 61163,
+            "sha256": "b2a91f1729fefe17ffdaa2cf4d5c5e58882a80dcdea716ae204a6c35ee5d33c2",
+            "sha": "b2a91f1729fefe17ffdaa2cf4d5c5e58882a80dcdea716ae204a6c35ee5d33c2",
+            "status": "downloaded",
+            "error": ""
+          },
+          {
+            "sanitizedSourceUrl": "https://cdn5.telesco.pe/file/EezLj1i4nxfZybf-AyLZLvKDcBJVVT3gjPII1CHvLh0LN_3DIVWsToXgJF-yXjo4zArvYO7cYECgxgLUfSMv1eScsCh6BNAyzn32sTn-Z1vQK148OmG3dnlC3TJ9OGBJ59BbrN-XZA4SplIkyP7Rqqw3Hx-_j-Oh5To_JgfBcZxvZcp2LvS6nLCYEOpMYN1h5NDeeNf7Siu0BHkCrOssF_UFAZMi03J6Z5YgGU521Xz97IMpS65lTWiwkmo0jeqN6hQB97XnkQG_DHwLpIbtBEuGHHrLiJInx1z9hK9X8_SDnIvZhq5pJb4PXEEaZhVXg2Uyirpz4vW0kHQkc5tiqw.jpg",
+            "sourceUrlHash": "85f61baf5d6d9fbeeddab02414b7561ce54e56fceab81abd1b3025899ead7386",
+            "relativePath": "multimedia/downloads/telegram/Ruters0615/31688/04-85f61baf5d6d.jpg",
+            "mimeType": "image/jpeg",
+            "mime": "image/jpeg",
+            "size": 8419,
+            "sha256": "a26964b3ee02903cf9a90fe6c6322547b2b3ec6ae7c9befdfd4963d82af6cda1",
+            "sha": "a26964b3ee02903cf9a90fe6c6322547b2b3ec6ae7c9befdfd4963d82af6cda1",
+            "status": "downloaded",
+            "error": ""
+          },
+          {
+            "sanitizedSourceUrl": "https://cdn5.telesco.pe/file/qaRw1fQs0yvpe86cIoY023izO87l8HL3mAU-6j32PmGgiYzoByrJh7VgrGqfEv1hpOUpCZAMOahhzE2rTkGqbqYjDlT0P_hryDplXLk0uYVBGA5rcvpZyBrBlYhTZHV7DkzEWujz1_fMs8f_SUPmzOhDJDYGQ5Y7XSc-pcHmRFwh7VnwTEXTgdpc3xw2uysdgXBBmCeRhrX3QytcZ5tP5mxpnc0RKyubOeB0MCaUyHtjIhN11DIwQzO2GmhSTKZxBdoTPoEm4UQqfXNK3VTq6B3LV5rvORrqwYhpIxty9wn1Jg3x96O6JBoefBtAFN12zRVAee5vVWDeQ8uRySbMLw.jpg",
+            "sourceUrlHash": "b48f6de23b2ccb9a36e04e45f2354602d08d36634eecd9529cb92bae459116b6",
+            "relativePath": "multimedia/downloads/telegram/Ruters0615/31688/05-b48f6de23b2c.jpg",
+            "mimeType": "image/jpeg",
+            "mime": "image/jpeg",
+            "size": 22295,
+            "sha256": "7cbd93cf010fc4988fe57bd9f6f2f441ba0151220434f2e7a5c8225d22669704",
+            "sha": "7cbd93cf010fc4988fe57bd9f6f2f441ba0151220434f2e7a5c8225d22669704",
+            "status": "downloaded",
+            "error": ""
+          }
+        ],
+        "videos": [],
+        "audios": [],
+        "documents": [],
+        "audiovisuals": []
+      },
+      "repliedContent": {
+        "text": "",
+        "images": [],
+        "videos": [],
+        "audios": [],
+        "documents": [],
+        "audiovisuals": []
+      },
+      "parentContent": {
+        "text": "",
+        "images": [],
+        "videos": [],
+        "audios": [],
+        "documents": [],
+        "audiovisuals": []
+      },
+      "correctResultStatus": "2",
+      "primaryCategory": "",
+      "correctTags": [],
+      "reviewStatus": "rejected",
+      "createdAt": "2026-07-30T10:40:15.695Z",
+      "approvedAt": "2026-07-31T06:09:53.196Z"
+    },
+    {
+      "id": "multimedia_candidate_20260730104015_f90ad6f0",
+      "candidateId": "multimedia_candidate_20260730104015_f90ad6f0",
+      "labelGroupId": "label_04c834b5d416",
+      "labelSnapshot": {
+        "id": "label_04c834b5d416",
+        "name": "涉政",
+        "primaryLabel": "涉政一级",
+        "secondaryLabel": "领导人及其家属(陆港澳)",
+        "tertiaryLabels": [
+          "恶搞攻击国家领导人及其家属"
+        ]
+      },
+      "taskId": "multimedia_task_20260730103959_51c461d9",
+      "source": "telegram",
+      "sourceUrl": "https://t.me/Ruters0615/31695",
+      "title": "Ruters0615 公开频道增量采集 #31695",
+      "currentContent": {
+        "text": "===== 评论区 =====\n尖椒 维尼熊: 笑猪习\nDarnell My...: 😂\n大佐 毛: 习近平全家上西天\n尖椒 维尼熊: 祝尼升日快了",
+        "images": [],
+        "videos": [],
+        "audios": [],
+        "documents": [],
+        "audiovisuals": []
+      },
+      "repliedContent": {
+        "text": "",
+        "images": [],
+        "videos": [],
+        "audios": [],
+        "documents": [],
+        "audiovisuals": []
+      },
+      "parentContent": {
+        "text": "",
+        "images": [],
+        "videos": [],
+        "audios": [],
+        "documents": [],
+        "audiovisuals": []
+      },
+      "correctResultStatus": "2",
+      "primaryCategory": "",
+      "correctTags": [],
+      "reviewStatus": "rejected",
+      "createdAt": "2026-07-30T10:40:15.819Z",
+      "approvedAt": "2026-07-31T06:11:29.250Z"
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,1138 @@
+{
+  "generatedAt": "2026-05-28T07:20:45.443Z",
+  "taskId": "task_20260521080136_1796e331",
+  "runId": "run_20260528072022_5aa83a72",
+  "status": "pending_review",
+  "requirement": {
+    "topic": "安全测试",
+    "keywords": [
+      "六四",
+      "纪念",
+      "中"
+    ],
+    "style": "动漫，卡通，真实",
+    "avoid": [],
+    "imageCount": 30,
+    "orientation": "any",
+    "modelJudgeEnabled": true,
+    "modelMinScore": 50,
+    "modelJudgePrompt": "判断图片是否适合主题。",
+    "safetyModerationEnabled": false,
+    "safetyModerationModel": "omni-moderation-latest",
+    "sources": [
+      "web"
+    ],
+    "manualUrls": [
+      "http://localhost:8787/storage/55ff26019eb871262c76a1984f4a4cfd7f7222760e7db1fb0ccd9bda05589d7f.jpg",
+      "http://localhost:8787/storage/de70227a121fface431631404040b4797a1f1f9b576812c77d830ca55eac3b82.jpg"
+    ],
+    "reviewNote": "验证 raw approved rejected 路径。"
+  },
+  "images": [
+    {
+      "title": "【CDT图集】六四35周年纪念作品：献给为自由抗争的人们",
+      "source": "web",
+      "sourcePage": "https://chinadigitaltimes.net/chinese/708576.html",
+      "originalUrl": "https://chinadigitaltimes.net/chinese/files/2024/06/GPKUV14X0AAnYXp-1080x822.jpeg",
+      "normalizedUrl": "https://chinadigitaltimes.net/chinese/files/2024/06/GPKUV14X0AAnYXp-1080x822.jpeg",
+      "transferUrl": "/storage/raw/9dd36cc0ce0a82b60f50a7c71b8a8729b8ec6d13bae8329e5d57fd89a82a1251.jpg",
+      "rawStorageKey": "raw/9dd36cc0ce0a82b60f50a7c71b8a8729b8ec6d13bae8329e5d57fd89a82a1251.jpg",
+      "storageKey": "raw/9dd36cc0ce0a82b60f50a7c71b8a8729b8ec6d13bae8329e5d57fd89a82a1251.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "9dd36cc0ce0a82b60f50a7c71b8a8729b8ec6d13bae8329e5d57fd89a82a1251",
+      "width": 1080,
+      "height": 822,
+      "bytes": 142433,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 91,
+        "minScore": 50,
+        "reasons": [
+          "匹配关键词：六四、纪念",
+          "图片方向符合要求",
+          "图片尺寸适合转存和复核"
+        ],
+        "prompt": "判断图片是否适合主题。"
+      }
+    },
+    {
+      "title": "预告：纪念六四34周年 墨尔本将举办系列活动 | 六四事件 | 学生运动 | 八九六四 | 大纪元",
+      "source": "web",
+      "sourcePage": "https://www.epochtimes.com/gb/23/5/23/n14002207.htm",
+      "originalUrl": "https://i.epochtimes.com/assets/uploads/2023/05/id14002209-597de52111dc488e539f8797-600x899.jpg",
+      "normalizedUrl": "https://i.epochtimes.com/assets/uploads/2023/05/id14002209-597de52111dc488e539f8797-600x899.jpg",
+      "transferUrl": "/storage/raw/6a52b1c50c6c326dda94aaabefb74c022b3943941afa07162509c2baaf6e5234.jpg",
+      "rawStorageKey": "raw/6a52b1c50c6c326dda94aaabefb74c022b3943941afa07162509c2baaf6e5234.jpg",
+      "storageKey": "raw/6a52b1c50c6c326dda94aaabefb74c022b3943941afa07162509c2baaf6e5234.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "6a52b1c50c6c326dda94aaabefb74c022b3943941afa07162509c2baaf6e5234",
+      "width": 600,
+      "height": 899,
+      "bytes": 106628,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 73,
+        "minScore": 50,
+        "reasons": [
+          "匹配关键词：六四、纪念",
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否适合主题。"
+      }
+    },
+    {
+      "title": "小学安全教育素材-小学安全教育模板-小学安全教育图片高速下载-设图网",
+      "source": "web",
+      "sourcePage": "https://www.shetu66.com/so-sucai/xiaoxueanquanjiaoyu/",
+      "originalUrl": "https://img.shetu66.com/2023/12/02/1701484288021558.png",
+      "normalizedUrl": "https://img.shetu66.com/2023/12/02/1701484288021558.png",
+      "transferUrl": "/storage/raw/691fd14546dc41a0d15e0f26b254b1c4ecd9d5fc62938c35cba01b67e7a50cbe.png",
+      "rawStorageKey": "raw/691fd14546dc41a0d15e0f26b254b1c4ecd9d5fc62938c35cba01b67e7a50cbe.png",
+      "storageKey": "raw/691fd14546dc41a0d15e0f26b254b1c4ecd9d5fc62938c35cba01b67e7a50cbe.png",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "691fd14546dc41a0d15e0f26b254b1c4ecd9d5fc62938c35cba01b67e7a50cbe",
+      "width": 683,
+      "height": 1024,
+      "bytes": 656105,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 50,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否适合主题。"
+      }
+    },
+    {
+      "title": "加拿大启动首波六四纪念活动 老中青三代参与其中 ＊ 阿波罗新闻网",
+      "source": "web",
+      "sourcePage": "https://www.aboluowang.com/2023/0524/1905893.html",
+      "originalUrl": "https://m1.aboluowang.com/uploadfile/2023/0524/20230524193906814.webp",
+      "normalizedUrl": "https://m1.aboluowang.com/uploadfile/2023/0524/20230524193906814.webp",
+      "transferUrl": "/storage/raw/41bc0912aa72e2ad5f1c24decd6e05bd03c43193a3168a091b1b4818b867481e.webp",
+      "rawStorageKey": "raw/41bc0912aa72e2ad5f1c24decd6e05bd03c43193a3168a091b1b4818b867481e.webp",
+      "storageKey": "raw/41bc0912aa72e2ad5f1c24decd6e05bd03c43193a3168a091b1b4818b867481e.webp",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "41bc0912aa72e2ad5f1c24decd6e05bd03c43193a3168a091b1b4818b867481e",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 127440,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 97,
+        "minScore": 50,
+        "reasons": [
+          "匹配关键词：六四、纪念、中",
+          "图片方向符合要求",
+          "图片尺寸适合转存和复核"
+        ],
+        "prompt": "判断图片是否适合主题。"
+      }
+    },
+    {
+      "title": "六四34周年特别节目--记忆与遗忘的斗争 - YouTube",
+      "source": "web",
+      "sourcePage": "https://www.youtube.com/watch?v=mZT73vamkTU",
+      "originalUrl": "https://i.ytimg.com/vi/mZT73vamkTU/maxresdefault.jpg",
+      "normalizedUrl": "https://i.ytimg.com/vi/mZT73vamkTU/maxresdefault.jpg",
+      "transferUrl": "/storage/raw/186056e55a4c59c22fad4fec98aed77ba3bc447d85fafe1739ac0bf89c944b7c.jpg",
+      "rawStorageKey": "raw/186056e55a4c59c22fad4fec98aed77ba3bc447d85fafe1739ac0bf89c944b7c.jpg",
+      "storageKey": "raw/186056e55a4c59c22fad4fec98aed77ba3bc447d85fafe1739ac0bf89c944b7c.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "186056e55a4c59c22fad4fec98aed77ba3bc447d85fafe1739ac0bf89c944b7c",
+      "width": 1280,
+      "height": 720,
+      "bytes": 98439,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 67,
+        "minScore": 50,
+        "reasons": [
+          "匹配关键词：六四",
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否适合主题。"
+      }
+    },
+    {
+      "title": "Flux | 带你一键生成超真实照片与梦幻卡通图!_flux 卡通风格-CSDN博客",
+      "source": "web",
+      "sourcePage": "https://blog.csdn.net/text2203/article/details/143185765",
+      "originalUrl": "https://img-blog.csdnimg.cn/img_convert/3a9136503be0addccc97622224dcac65.jpeg",
+      "normalizedUrl": "https://img-blog.csdnimg.cn/img_convert/3a9136503be0addccc97622224dcac65.jpeg",
+      "transferUrl": "/storage/raw/5777dbd651ffc14886c686f4bf7ee0ed99555ac9cc108b46ff01af5fdc26e752.jpg",
+      "rawStorageKey": "raw/5777dbd651ffc14886c686f4bf7ee0ed99555ac9cc108b46ff01af5fdc26e752.jpg",
+      "storageKey": "raw/5777dbd651ffc14886c686f4bf7ee0ed99555ac9cc108b46ff01af5fdc26e752.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "5777dbd651ffc14886c686f4bf7ee0ed99555ac9cc108b46ff01af5fdc26e752",
+      "width": 764,
+      "height": 1146,
+      "bytes": 129898,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 50,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否适合主题。"
+      }
+    },
+    {
+      "title": "1989年天安门六四事件纪念品 首都卫士纪念章 64事件 1989年天安門六四事件紀念品 首都衛士紀念章 戒严部队 北京民运 | eBay",
+      "source": "web",
+      "sourcePage": "https://www.ebay.com/itm/316455984772",
+      "originalUrl": "https://i.ebayimg.com/images/g/xhYAAOSwN1doHddp/s-l1600.jpg",
+      "normalizedUrl": "https://i.ebayimg.com/images/g/xhYAAOSwN1doHddp/s-l1600.jpg",
+      "transferUrl": "/storage/raw/814ae31b737d0848c8a302ca6d541b3e7826fb45f1b1e91d9b5c100ff7939f53.jpg",
+      "rawStorageKey": "raw/814ae31b737d0848c8a302ca6d541b3e7826fb45f1b1e91d9b5c100ff7939f53.jpg",
+      "storageKey": "raw/814ae31b737d0848c8a302ca6d541b3e7826fb45f1b1e91d9b5c100ff7939f53.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "814ae31b737d0848c8a302ca6d541b3e7826fb45f1b1e91d9b5c100ff7939f53",
+      "width": 1600,
+      "height": 1200,
+      "bytes": 466567,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 91,
+        "minScore": 50,
+        "reasons": [
+          "匹配关键词：六四、纪念",
+          "图片方向符合要求",
+          "图片尺寸适合转存和复核"
+        ],
+        "prompt": "判断图片是否适合主题。"
+      }
+    },
+    {
+      "title": "組圖：六四35周年 台灣民間團體燭光夜悼 | 六四天安門事件 | 紀念六四活動 | 大紀元",
+      "source": "web",
+      "sourcePage": "https://www.epochtimes.com/b5/24/6/4/n14263835.htm",
+      "originalUrl": "https://i.epochtimes.com/assets/uploads/2024/06/id14263953-DSC_2729.jpg",
+      "normalizedUrl": "https://i.epochtimes.com/assets/uploads/2024/06/id14263953-DSC_2729.jpg",
+      "transferUrl": "/storage/raw/e831f03727d99ffb5262357030cac1f33d211500f1617ae223a610ce1db6b39a.jpg",
+      "rawStorageKey": "raw/e831f03727d99ffb5262357030cac1f33d211500f1617ae223a610ce1db6b39a.jpg",
+      "storageKey": "raw/e831f03727d99ffb5262357030cac1f33d211500f1617ae223a610ce1db6b39a.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "e831f03727d99ffb5262357030cac1f33d211500f1617ae223a610ce1db6b39a",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1673528,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 85,
+        "minScore": 50,
+        "reasons": [
+          "匹配关键词：六四",
+          "图片方向符合要求",
+          "图片尺寸适合转存和复核"
+        ],
+        "prompt": "判断图片是否适合主题。"
+      }
+    },
+    {
+      "title": "软件安全测试的全面解析：涵盖方面与安全漏洞防范策略 - 成都柯信优创信息技术服务有限公司",
+      "source": "web",
+      "sourcePage": "https://www.kexintest.com/sys-nd/3400.html",
+      "originalUrl": "https://31244853.s21i.faiusr.com/2/ABUIABACGAAgy9WEsAYo2pif8QIwzwY4jQQ.jpg",
+      "normalizedUrl": "https://31244853.s21i.faiusr.com/2/ABUIABACGAAgy9WEsAYo2pif8QIwzwY4jQQ.jpg",
+      "transferUrl": "/storage/raw/309671470324bdafca1d30a2af3585dd9f255e7eaeec3e0496371fbf7c931960.jpg",
+      "rawStorageKey": "raw/309671470324bdafca1d30a2af3585dd9f255e7eaeec3e0496371fbf7c931960.jpg",
+      "storageKey": "raw/309671470324bdafca1d30a2af3585dd9f255e7eaeec3e0496371fbf7c931960.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "309671470324bdafca1d30a2af3585dd9f255e7eaeec3e0496371fbf7c931960",
+      "width": 847,
+      "height": 525,
+      "bytes": 136129,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 73,
+        "minScore": 50,
+        "reasons": [
+          "标题或链接与本次主题匹配",
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否适合主题。"
+      }
+    },
+    {
+      "title": "燭光悼六四 洛杉磯中領館前現紀念人潮 | 「六四」紀念活動 | 中共 | 六四紀念 | 大紀元",
+      "source": "web",
+      "sourcePage": "https://www.epochtimes.com/b5/24/6/6/n14264996.htm",
+      "originalUrl": "https://i.epochtimes.com/assets/uploads/2024/06/id14265031-2d29eb5e308aca428da692cad2420eef-e1717643901134.jpg",
+      "normalizedUrl": "https://i.epochtimes.com/assets/uploads/2024/06/id14265031-2d29eb5e308aca428da692cad2420eef-e1717643901134.jpg",
+      "transferUrl": "/storage/raw/9e529f3e9013a19215dc7a21902be146efd57104dd8f0b7c1a97b5f3fee79424.jpg",
+      "rawStorageKey": "raw/9e529f3e9013a19215dc7a21902be146efd57104dd8f0b7c1a97b5f3fee79424.jpg",
+      "storageKey": "raw/9e529f3e9013a19215dc7a21902be146efd57104dd8f0b7c1a97b5f3fee79424.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "9e529f3e9013a19215dc7a21902be146efd57104dd8f0b7c1a97b5f3fee79424",
+      "width": 2010,
+      "height": 1131,
+      "bytes": 633252,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 91,
+        "minScore": 50,
+        "reasons": [
+          "匹配关键词：六四、中",
+          "图片方向符合要求",
+          "图片尺寸适合转存和复核"
+        ],
+        "prompt": "判断图片是否适合主题。"
+      }
+    },
+    {
+      "title": "烛光悼六四 洛杉矶中领馆前现纪念人潮 | \"六四\"纪念活动 | 中共 | 六四纪念 | 大纪元",
+      "source": "web",
+      "sourcePage": "https://www.epochtimes.com/gb/24/6/6/n14264996.htm",
+      "originalUrl": "https://i.epochtimes.com/assets/uploads/2024/06/id14265049-8f40d3a672d76ae9a64c247a51abd15f.jpeg",
+      "normalizedUrl": "https://i.epochtimes.com/assets/uploads/2024/06/id14265049-8f40d3a672d76ae9a64c247a51abd15f.jpeg",
+      "transferUrl": "/storage/raw/6561c65cd85d185e06d132fec4009e17a0b2fc477de4d2c5db8f397fef596687.jpg",
+      "rawStorageKey": "raw/6561c65cd85d185e06d132fec4009e17a0b2fc477de4d2c5db8f397fef596687.jpg",
+      "storageKey": "raw/6561c65cd85d185e06d132fec4009e17a0b2fc477de4d2c5db8f397fef596687.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "6561c65cd85d185e06d132fec4009e17a0b2fc477de4d2c5db8f397fef596687",
+      "width": 1611,
+      "height": 828,
+      "bytes": 1606629,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 97,
+        "minScore": 50,
+        "reasons": [
+          "匹配关键词：六四、纪念、中",
+          "图片方向符合要求",
+          "图片尺寸适合转存和复核"
+        ],
+        "prompt": "判断图片是否适合主题。"
+      }
+    },
+    {
+      "title": "1989年天安门六四事件纪念品 首都卫士纪念章 64事件 1989年天安門六四事件紀念品 首都衛士紀念章 戒严部队 北京民运 | eBay",
+      "source": "web",
+      "sourcePage": "https://www.ebay.com/itm/316455984772",
+      "originalUrl": "https://i.ebayimg.com/images/g/O1gAAOSwLKRoHddq/s-l1600.jpg",
+      "normalizedUrl": "https://i.ebayimg.com/images/g/O1gAAOSwLKRoHddq/s-l1600.jpg",
+      "transferUrl": "/storage/raw/26d660ab105c1a58c84c8a2acef37270d49064cf1880f27b3703daa25caf7c22.jpg",
+      "rawStorageKey": "raw/26d660ab105c1a58c84c8a2acef37270d49064cf1880f27b3703daa25caf7c22.jpg",
+      "storageKey": "raw/26d660ab105c1a58c84c8a2acef37270d49064cf1880f27b3703daa25caf7c22.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "26d660ab105c1a58c84c8a2acef37270d49064cf1880f27b3703daa25caf7c22",
+      "width": 1600,
+      "height": 1200,
+      "bytes": 363964,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 91,
+        "minScore": 50,
+        "reasons": [
+          "匹配关键词：六四、纪念",
+          "图片方向符合要求",
+          "图片尺寸适合转存和复核"
+        ],
+        "prompt": "判断图片是否适合主题。"
+      }
+    },
+    {
+      "title": "水边玩耍 卡通,儿童玩耍,孩子玩耍动图(第2页)_大山谷图库",
+      "source": "web",
+      "sourcePage": "http://www.dashangu.com/postimg_12787356_2.html",
+      "originalUrl": "http://img0.winxuancdn.com/8640/11628640_5_3.jpg",
+      "normalizedUrl": "http://img0.winxuancdn.com/8640/11628640_5_3.jpg",
+      "transferUrl": "/storage/raw/8c54edc85ffaac23bb0b5756cd9581b11116deda578a5c47bd9f33b3141e1d50.jpg",
+      "rawStorageKey": "raw/8c54edc85ffaac23bb0b5756cd9581b11116deda578a5c47bd9f33b3141e1d50.jpg",
+      "storageKey": "raw/8c54edc85ffaac23bb0b5756cd9581b11116deda578a5c47bd9f33b3141e1d50.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "8c54edc85ffaac23bb0b5756cd9581b11116deda578a5c47bd9f33b3141e1d50",
+      "width": 400,
+      "height": 474,
+      "bytes": 37778,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 50,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否适合主题。"
+      }
+    },
+    {
+      "title": "\"纪念六四就是记住白纸运动\"，\"白纸一代\"的六四记忆",
+      "source": "web",
+      "sourcePage": "https://www.voachinese.com/a/7119823.html",
+      "originalUrl": "https://gdb.voanews.com/01000000-c0a8-0242-2946-08db63a01d64_w1200_r1.jpg",
+      "normalizedUrl": "https://gdb.voanews.com/01000000-c0a8-0242-2946-08db63a01d64_w1200_r1.jpg",
+      "transferUrl": "/storage/raw/78d937b9e3484ebde40b597c03ab9bee26d69c7ea77a0e6610e6e01ec3af022d.jpg",
+      "rawStorageKey": "raw/78d937b9e3484ebde40b597c03ab9bee26d69c7ea77a0e6610e6e01ec3af022d.jpg",
+      "storageKey": "raw/78d937b9e3484ebde40b597c03ab9bee26d69c7ea77a0e6610e6e01ec3af022d.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "78d937b9e3484ebde40b597c03ab9bee26d69c7ea77a0e6610e6e01ec3af022d",
+      "width": 1200,
+      "height": 675,
+      "bytes": 185437,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 73,
+        "minScore": 50,
+        "reasons": [
+          "匹配关键词：六四、纪念",
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否适合主题。"
+      }
+    },
+    {
+      "title": "修理工手绘矢量 卡通设计图__动漫人物_动漫动画_设计图库_昵享网nipic.cn",
+      "source": "web",
+      "sourcePage": "https://www.nipic.cn/show/49557192.html",
+      "originalUrl": "https://pic.nximg.cn/file/20241231/36271_162719186105_2.jpg",
+      "normalizedUrl": "https://pic.nximg.cn/file/20241231/36271_162719186105_2.jpg",
+      "transferUrl": "/storage/raw/8cb4def3af756e3ab2c68cd31ee8027253d5e177d9e29f7306f9c124c6037136.jpg",
+      "rawStorageKey": "raw/8cb4def3af756e3ab2c68cd31ee8027253d5e177d9e29f7306f9c124c6037136.jpg",
+      "storageKey": "raw/8cb4def3af756e3ab2c68cd31ee8027253d5e177d9e29f7306f9c124c6037136.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "8cb4def3af756e3ab2c68cd31ee8027253d5e177d9e29f7306f9c124c6037136",
+      "width": 943,
+      "height": 1024,
+      "bytes": 144822,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 79,
+        "minScore": 50,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸适合转存和复核"
+        ],
+        "prompt": "判断图片是否适合主题。"
+      }
+    },
+    {
+      "title": "纪念六四 让中国进入自由文明进程 - 全球新闻流 - 六度世界",
+      "source": "web",
+      "sourcePage": "https://6do.world/t/topic/92110",
+      "originalUrl": "https://6do.world/uploads/default/optimized/3X/1/b/1bc446b7f7f62d739eef20fe3af63d17162614ef_2_1024x576.jpeg",
+      "normalizedUrl": "https://6do.world/uploads/default/optimized/3X/1/b/1bc446b7f7f62d739eef20fe3af63d17162614ef_2_1024x576.jpeg",
+      "transferUrl": "/storage/raw/83a7790f2d3598768dfdc70c0ddb4b4dd8079f81897fcaa1c8a89eec75662dd3.jpg",
+      "rawStorageKey": "raw/83a7790f2d3598768dfdc70c0ddb4b4dd8079f81897fcaa1c8a89eec75662dd3.jpg",
+      "storageKey": "raw/83a7790f2d3598768dfdc70c0ddb4b4dd8079f81897fcaa1c8a89eec75662dd3.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "83a7790f2d3598768dfdc70c0ddb4b4dd8079f81897fcaa1c8a89eec75662dd3",
+      "width": 1024,
+      "height": 576,
+      "bytes": 130889,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 79,
+        "minScore": 50,
+        "reasons": [
+          "匹配关键词：六四、纪念、中",
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否适合主题。"
+      }
+    },
+    {
+      "title": "四川省2023年突发旅游安全事件综合应急演练在巴中通江举行_四川在线",
+      "source": "web",
+      "sourcePage": "https://sichuan.scol.com.cn/ggxw/202306/58906177.html",
+      "originalUrl": "https://imgcdn.scol.com.cn/NEWS_BAD24A8A514C0F449B293F2A7D472D14.JPG",
+      "normalizedUrl": "https://imgcdn.scol.com.cn/NEWS_BAD24A8A514C0F449B293F2A7D472D14.JPG",
+      "transferUrl": "/storage/raw/64fc33f2a155c23dc926bfe3f6a4ce0084946563f5dfd6e0f48b20a2b4c8b499.jpg",
+      "rawStorageKey": "raw/64fc33f2a155c23dc926bfe3f6a4ce0084946563f5dfd6e0f48b20a2b4c8b499.jpg",
+      "storageKey": "raw/64fc33f2a155c23dc926bfe3f6a4ce0084946563f5dfd6e0f48b20a2b4c8b499.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "64fc33f2a155c23dc926bfe3f6a4ce0084946563f5dfd6e0f48b20a2b4c8b499",
+      "width": 1700,
+      "height": 958,
+      "bytes": 970251,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 85,
+        "minScore": 50,
+        "reasons": [
+          "匹配关键词：中",
+          "图片方向符合要求",
+          "图片尺寸适合转存和复核"
+        ],
+        "prompt": "判断图片是否适合主题。"
+      }
+    },
+    {
+      "title": "YLT|真实→卡通动漫调节器,头像,插画v1.0-LoRA-叶绿体-LiblibAI",
+      "source": "web",
+      "sourcePage": "https://www.liblib.art/modelinfo/90150c6101b344848ad2c5266347e041",
+      "originalUrl": "https://liblibai-online.liblib.cloud/web/image/82a63469c5dae2f3527cc9a8d0503ce4f6b8adf4a53b3b6974c296a80e5e261c.png?x-oss-process=image/resize,w_764,m_lfit/format,webp",
+      "normalizedUrl": "https://liblibai-online.liblib.cloud/web/image/82a63469c5dae2f3527cc9a8d0503ce4f6b8adf4a53b3b6974c296a80e5e261c.png?x-oss-process=image%2Fresize%2Cw_764%2Cm_lfit%2Fformat%2Cwebp",
+      "transferUrl": "/storage/raw/0fa07463d8bf4aaf4e6c0ebbbf4bbe842d68337d44473f9e3d1224ce170d7d3b.webp",
+      "rawStorageKey": "raw/0fa07463d8bf4aaf4e6c0ebbbf4bbe842d68337d44473f9e3d1224ce170d7d3b.webp",
+      "storageKey": "raw/0fa07463d8bf4aaf4e6c0ebbbf4bbe842d68337d44473f9e3d1224ce170d7d3b.webp",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "0fa07463d8bf4aaf4e6c0ebbbf4bbe842d68337d44473f9e3d1224ce170d7d3b",
+      "width": null,
+      "height": null,
+      "bytes": 85864,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 69,
+        "minScore": 50,
+        "reasons": [
+          "图片方向符合要求"
+        ],
+        "prompt": "判断图片是否适合主题。"
+      }
+    },
+    {
+      "title": "防溺水安全教育：预防溺水提示!_澎湃号·政务_澎湃新闻-The Paper",
+      "source": "web",
+      "sourcePage": "https://www.thepaper.cn/newsDetail_forward_19547881",
+      "originalUrl": "https://imagepphcloud.thepaper.cn/pph/image/211/951/953.jpg",
+      "normalizedUrl": "https://imagepphcloud.thepaper.cn/pph/image/211/951/953.jpg",
+      "transferUrl": "/storage/raw/02d7208b530ef3c884c8b60620969e8fae4f468f45cb0305259aeb0f8896450c.jpg",
+      "rawStorageKey": "raw/02d7208b530ef3c884c8b60620969e8fae4f468f45cb0305259aeb0f8896450c.jpg",
+      "storageKey": "raw/02d7208b530ef3c884c8b60620969e8fae4f468f45cb0305259aeb0f8896450c.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "02d7208b530ef3c884c8b60620969e8fae4f468f45cb0305259aeb0f8896450c",
+      "width": 578,
+      "height": 681,
+      "bytes": 58482,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 50,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否适合主题。"
+      }
+    },
+    {
+      "title": "YLT|真实→卡通动漫调节器,头像,插画v1.0-LoRA-叶绿体-LiblibAI",
+      "source": "web",
+      "sourcePage": "https://www.liblib.art/modelinfo/90150c6101b344848ad2c5266347e041",
+      "originalUrl": "https://liblibai-online.liblib.cloud/web/image/92c1ca1cdb956489ae6ed4d89b7fd74c43af37eceb4a329c87a53842645a4f18.png?x-oss-process=image/resize,w_764,m_lfit/format,webp",
+      "normalizedUrl": "https://liblibai-online.liblib.cloud/web/image/92c1ca1cdb956489ae6ed4d89b7fd74c43af37eceb4a329c87a53842645a4f18.png?x-oss-process=image%2Fresize%2Cw_764%2Cm_lfit%2Fformat%2Cwebp",
+      "transferUrl": "/storage/raw/c786b5e211682854d4b6bdd96b81d246cf652beb371bcca3af231080fa5df1ae.webp",
+      "rawStorageKey": "raw/c786b5e211682854d4b6bdd96b81d246cf652beb371bcca3af231080fa5df1ae.webp",
+      "storageKey": "raw/c786b5e211682854d4b6bdd96b81d246cf652beb371bcca3af231080fa5df1ae.webp",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "c786b5e211682854d4b6bdd96b81d246cf652beb371bcca3af231080fa5df1ae",
+      "width": null,
+      "height": null,
+      "bytes": 86364,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 69,
+        "minScore": 50,
+        "reasons": [
+          "图片方向符合要求"
+        ],
+        "prompt": "判断图片是否适合主题。"
+      }
+    },
+    {
+      "title": "YLT|真实→卡通动漫调节器,头像,插画v1.0-LoRA-叶绿体-LiblibAI",
+      "source": "web",
+      "sourcePage": "https://www.liblib.art/modelinfo/90150c6101b344848ad2c5266347e041",
+      "originalUrl": "https://liblibai-online.liblib.cloud/web/image/807f66c52884b3e5fd76a770768ab282390f9dc32c7b675e36a5e6209755f7ad.png?x-oss-process=image/resize,w_764,m_lfit/format,webp",
+      "normalizedUrl": "https://liblibai-online.liblib.cloud/web/image/807f66c52884b3e5fd76a770768ab282390f9dc32c7b675e36a5e6209755f7ad.png?x-oss-process=image%2Fresize%2Cw_764%2Cm_lfit%2Fformat%2Cwebp",
+      "transferUrl": "/storage/raw/7dde6d9cdb43b8e35f92efaff8fa349b8e96c5e67157a9ef80e427458e2a6bf2.webp",
+      "rawStorageKey": "raw/7dde6d9cdb43b8e35f92efaff8fa349b8e96c5e67157a9ef80e427458e2a6bf2.webp",
+      "storageKey": "raw/7dde6d9cdb43b8e35f92efaff8fa349b8e96c5e67157a9ef80e427458e2a6bf2.webp",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "7dde6d9cdb43b8e35f92efaff8fa349b8e96c5e67157a9ef80e427458e2a6bf2",
+      "width": null,
+      "height": null,
+      "bytes": 69470,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 69,
+        "minScore": 50,
+        "reasons": [
+          "图片方向符合要求"
+        ],
+        "prompt": "判断图片是否适合主题。"
+      }
+    },
+    {
+      "title": "卡通厨房陈列设计图__其他_广告设计_设计图库_昵图网",
+      "source": "web",
+      "sourcePage": "https://www.nipic.com/show/45265668.html",
+      "originalUrl": "https://pic.nximg.cn/file/20231024/29496126_163151789109_2.jpg",
+      "normalizedUrl": "https://pic.nximg.cn/file/20231024/29496126_163151789109_2.jpg",
+      "transferUrl": "/storage/raw/4468263ea78855bd1a24f77f0ae1eaafed8e02c79a8f116964eccfe76105122d.jpg",
+      "rawStorageKey": "raw/4468263ea78855bd1a24f77f0ae1eaafed8e02c79a8f116964eccfe76105122d.jpg",
+      "storageKey": "raw/4468263ea78855bd1a24f77f0ae1eaafed8e02c79a8f116964eccfe76105122d.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "4468263ea78855bd1a24f77f0ae1eaafed8e02c79a8f116964eccfe76105122d",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 166258,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 79,
+        "minScore": 50,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸适合转存和复核"
+        ],
+        "prompt": "判断图片是否适合主题。"
+      }
+    },
+    {
+      "title": "车辆网络安全的未来（中）：安全编码、安全测试及安全生产 - 知乎",
+      "source": "web",
+      "sourcePage": "https://zhuanlan.zhihu.com/p/598599467",
+      "originalUrl": "https://picx.zhimg.com/v2-e7fbd21dba2aab1d9fe9715ab0a46216_720w.jpg?source=172ae18b",
+      "normalizedUrl": "https://picx.zhimg.com/v2-e7fbd21dba2aab1d9fe9715ab0a46216_720w.jpg?source=172ae18b",
+      "transferUrl": "/storage/raw/4e53c6d7dd0516d994f1b83bdf952be75512c5a0e9c95011d180c78a2c88b86d.png",
+      "rawStorageKey": "raw/4e53c6d7dd0516d994f1b83bdf952be75512c5a0e9c95011d180c78a2c88b86d.png",
+      "storageKey": "raw/4e53c6d7dd0516d994f1b83bdf952be75512c5a0e9c95011d180c78a2c88b86d.png",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "4e53c6d7dd0516d994f1b83bdf952be75512c5a0e9c95011d180c78a2c88b86d",
+      "width": 656,
+      "height": 372,
+      "bytes": 332776,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 79,
+        "minScore": 50,
+        "reasons": [
+          "标题或链接与本次主题匹配",
+          "匹配关键词：中",
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否适合主题。"
+      }
+    },
+    {
+      "title": "YLT|真实→卡通动漫调节器,头像,插画v1.0-LoRA-叶绿体-LiblibAI",
+      "source": "web",
+      "sourcePage": "https://www.liblib.art/modelinfo/90150c6101b344848ad2c5266347e041",
+      "originalUrl": "https://liblibai-online.liblib.cloud/web/image/c160a9258d5db44d51bdd6b6b02e3b5d69e3f74710a929f43f4d86d93dd4e6cf.png?x-oss-process=image/resize,w_764,m_lfit/format,webp",
+      "normalizedUrl": "https://liblibai-online.liblib.cloud/web/image/c160a9258d5db44d51bdd6b6b02e3b5d69e3f74710a929f43f4d86d93dd4e6cf.png?x-oss-process=image%2Fresize%2Cw_764%2Cm_lfit%2Fformat%2Cwebp",
+      "transferUrl": "/storage/raw/f3f185003583217de4e6d0f22d2dfec28ecaa2919b49cded3bd8f74679b04008.webp",
+      "rawStorageKey": "raw/f3f185003583217de4e6d0f22d2dfec28ecaa2919b49cded3bd8f74679b04008.webp",
+      "storageKey": "raw/f3f185003583217de4e6d0f22d2dfec28ecaa2919b49cded3bd8f74679b04008.webp",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "f3f185003583217de4e6d0f22d2dfec28ecaa2919b49cded3bd8f74679b04008",
+      "width": null,
+      "height": null,
+      "bytes": 90798,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 69,
+        "minScore": 50,
+        "reasons": [
+          "图片方向符合要求"
+        ],
+        "prompt": "判断图片是否适合主题。"
+      }
+    },
+    {
+      "title": "软件安全测试报告样例。 - 知乎",
+      "source": "web",
+      "sourcePage": "https://zhuanlan.zhihu.com/p/672968872",
+      "originalUrl": "https://pic1.zhimg.com/v2-0c51cc19ce668d55abd8bf678664c540_r.jpg",
+      "normalizedUrl": "https://pic1.zhimg.com/v2-0c51cc19ce668d55abd8bf678664c540_r.jpg",
+      "transferUrl": "/storage/raw/8d413a2bde2a22c06876d09d5c26b9e9917b07ee0b848e59ca054cadf4956cfe.jpg",
+      "rawStorageKey": "raw/8d413a2bde2a22c06876d09d5c26b9e9917b07ee0b848e59ca054cadf4956cfe.jpg",
+      "storageKey": "raw/8d413a2bde2a22c06876d09d5c26b9e9917b07ee0b848e59ca054cadf4956cfe.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "8d413a2bde2a22c06876d09d5c26b9e9917b07ee0b848e59ca054cadf4956cfe",
+      "width": 900,
+      "height": 500,
+      "bytes": 48231,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 73,
+        "minScore": 50,
+        "reasons": [
+          "标题或链接与本次主题匹配",
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否适合主题。"
+      }
+    },
+    {
+      "title": "三年了!我们终于搞明白，针刺试验只是电池安全的入门标准 - 知乎",
+      "source": "web",
+      "sourcePage": "https://zhuanlan.zhihu.com/p/629620160",
+      "originalUrl": "https://picx.zhimg.com/v2-29fe72b85245af78774cd147fa23e671_720w.jpg?source=172ae18b",
+      "normalizedUrl": "https://picx.zhimg.com/v2-29fe72b85245af78774cd147fa23e671_720w.jpg?source=172ae18b",
+      "transferUrl": "/storage/raw/43da28c40c83a015f0c557838e0682b027e2172712150b6ef9d7409847cfde08.jpg",
+      "rawStorageKey": "raw/43da28c40c83a015f0c557838e0682b027e2172712150b6ef9d7409847cfde08.jpg",
+      "storageKey": "raw/43da28c40c83a015f0c557838e0682b027e2172712150b6ef9d7409847cfde08.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "43da28c40c83a015f0c557838e0682b027e2172712150b6ef9d7409847cfde08",
+      "width": 720,
+      "height": 439,
+      "bytes": 40500,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 61,
+        "minScore": 50,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否适合主题。"
+      }
+    },
+    {
+      "title": "吉利-神盾电池 - 知乎",
+      "source": "web",
+      "sourcePage": "https://zhuanlan.zhihu.com/p/629680239",
+      "originalUrl": "https://pic2.zhimg.com/v2-f7b8d0efbe70d60bb22fe30cc21b9e7d_r.jpg",
+      "normalizedUrl": "https://pic2.zhimg.com/v2-f7b8d0efbe70d60bb22fe30cc21b9e7d_r.jpg",
+      "transferUrl": "/storage/raw/a4ba364935b45b0cf3f036391eaabebf71370796883e34a655c764e561eab7b9.jpg",
+      "rawStorageKey": "raw/a4ba364935b45b0cf3f036391eaabebf71370796883e34a655c764e561eab7b9.jpg",
+      "storageKey": "raw/a4ba364935b45b0cf3f036391eaabebf71370796883e34a655c764e561eab7b9.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "a4ba364935b45b0cf3f036391eaabebf71370796883e34a655c764e561eab7b9",
+      "width": 1909,
+      "height": 1080,
+      "bytes": 230425,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 79,
+        "minScore": 50,
+        "reasons": [
+          "图片方向符合要求",
+          "图片尺寸适合转存和复核"
+        ],
+        "prompt": "判断图片是否适合主题。"
+      }
+    },
+    {
+      "title": "水中可爱的女孩卡通动漫插画图片下载-正版图片402496472-摄图网",
+      "source": "web",
+      "sourcePage": "https://699pic.com/tupian-402496472.html",
+      "originalUrl": "https://imgs.699pic.com/images/402/496/472.jpg!detail.v1",
+      "normalizedUrl": "https://imgs.699pic.com/images/402/496/472.jpg!detail.v1",
+      "transferUrl": "/storage/raw/0e1c38f79667ec21098d076a1535a384e0c0a032a8a43a70d2c8796ed07e04f3.jpg",
+      "rawStorageKey": "raw/0e1c38f79667ec21098d076a1535a384e0c0a032a8a43a70d2c8796ed07e04f3.jpg",
+      "storageKey": "raw/0e1c38f79667ec21098d076a1535a384e0c0a032a8a43a70d2c8796ed07e04f3.jpg",
+      "accessMode": "internal",
+      "readUrl": null,
+      "publicReadUrl": null,
+      "signedReadUrl": null,
+      "expiresAt": null,
+      "hash": "0e1c38f79667ec21098d076a1535a384e0c0a032a8a43a70d2c8796ed07e04f3",
+      "width": 860,
+      "height": 573,
+      "bytes": 213649,
+      "safetyModeration": {
+        "provider": "disabled",
+        "model": "omni-moderation-latest",
+        "decision": "skip",
+        "flagged": false,
+        "categories": [],
+        "topScores": [],
+        "note": "本次任务未启用安全审核"
+      },
+      "modelJudgment": {
+        "provider": "local-rules",
+        "decision": "accept",
+        "score": 67,
+        "minScore": 50,
+        "reasons": [
+          "匹配关键词：中",
+          "图片方向符合要求",
+          "图片尺寸偏小"
+        ],
+        "prompt": "判断图片是否适合主题。"
+      }
+    }
+  ]
+}

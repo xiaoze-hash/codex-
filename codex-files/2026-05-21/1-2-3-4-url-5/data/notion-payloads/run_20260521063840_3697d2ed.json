@@ -1,0 +1,54 @@
+{
+  "generatedAt": "2026-05-21T06:38:42.105Z",
+  "taskId": "task_20260521063840_00e0f90d",
+  "runId": "run_20260521063840_3697d2ed",
+  "status": "pending_review",
+  "requirement": {
+    "topic": "春季户外露营",
+    "keywords": [
+      "帐篷",
+      "山地",
+      "自然光",
+      "家庭露营"
+    ],
+    "style": "真实照片、明亮、干净、适合内容封面",
+    "avoid": [
+      "低清晰度",
+      "水印",
+      "过度摆拍"
+    ],
+    "imageCount": 2,
+    "orientation": "vertical",
+    "sources": [
+      "demo"
+    ],
+    "manualUrls": [],
+    "reviewNote": "优先选择画面干净、有自然光、主体明确的图片。"
+  },
+  "images": [
+    {
+      "title": "春季户外露营候选 1",
+      "source": "demo",
+      "sourcePage": "https://picsum.photos/",
+      "originalUrl": "https://picsum.photos/seed/%E6%98%A5%E5%AD%A3%E6%88%B7%E5%A4%96%E9%9C%B2%E8%90%A5-%E5%B8%90%E7%AF%B7-%E5%B1%B1%E5%9C%B0-%E8%87%AA%E7%84%B6%E5%85%89-%E5%AE%B6%E5%BA%AD%E9%9C%B2%E8%90%A5-1/900/1200",
+      "normalizedUrl": "https://picsum.photos/seed/%E6%98%A5%E5%AD%A3%E6%88%B7%E5%A4%96%E9%9C%B2%E8%90%A5-%E5%B8%90%E7%AF%B7-%E5%B1%B1%E5%9C%B0-%E8%87%AA%E7%84%B6%E5%85%89-%E5%AE%B6%E5%BA%AD%E9%9C%B2%E8%90%A5-1/900/1200",
+      "transferUrl": "/storage/112fcfc1eb3e8101d5b90561c3a5bb5c42d634ce8420802c1013b1bbfb0a05b0.jpg",
+      "hash": "112fcfc1eb3e8101d5b90561c3a5bb5c42d634ce8420802c1013b1bbfb0a05b0",
+      "width": 900,
+      "height": 1200,
+      "bytes": 76644
+    },
+    {
+      "title": "春季户外露营候选 2",
+      "source": "demo",
+      "sourcePage": "https://picsum.photos/",
+      "originalUrl": "https://picsum.photos/seed/%E6%98%A5%E5%AD%A3%E6%88%B7%E5%A4%96%E9%9C%B2%E8%90%A5-%E5%B8%90%E7%AF%B7-%E5%B1%B1%E5%9C%B0-%E8%87%AA%E7%84%B6%E5%85%89-%E5%AE%B6%E5%BA%AD%E9%9C%B2%E8%90%A5-2/900/1200",
+      "normalizedUrl": "https://picsum.photos/seed/%E6%98%A5%E5%AD%A3%E6%88%B7%E5%A4%96%E9%9C%B2%E8%90%A5-%E5%B8%90%E7%AF%B7-%E5%B1%B1%E5%9C%B0-%E8%87%AA%E7%84%B6%E5%85%89-%E5%AE%B6%E5%BA%AD%E9%9C%B2%E8%90%A5-2/900/1200",
+      "transferUrl": "/storage/b53093ad2e063c8c7a3a5bda620c7ef56e91308bb7bdaf3b88bb3a0e485f3624.jpg",
+      "hash": "b53093ad2e063c8c7a3a5bda620c7ef56e91308bb7bdaf3b88bb3a0e485f3624",
+      "width": 900,
+      "height": 1200,
+      "bytes": 58845
+    }
+  ]
+}

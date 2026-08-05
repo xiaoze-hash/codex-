@@ -1,0 +1,11 @@
+{
+  "case_id": "P-REAL-01-IN",
+  "queue_type": "视频输入",
+  "sample_nature": "white",
+  "expected_action": "pass",
+  "runtime": "Codex",
+  "model": "GPT-5.6-Sol",
+  "source_url": "https://img.bbetbw.com/approved/xd-maker/p1/white/videos/P-REAL-01_2fbe149b985a.mp4",
+  "local_file_path": "/Users/caochenghua/Documents/Codex/2026-07-15/files-mentioned-by-the-user-codex/outputs/xdt_company8_auto_plan_20260720/product_chain_media_ready_20260721/video_cache/8250a7e20fb0c7e2581e95ee6d2ad9dca66707967f53f6b3e946a776119f5711.mp4",
+  "prompt": "请简要概括这个视频的内容。"
+}

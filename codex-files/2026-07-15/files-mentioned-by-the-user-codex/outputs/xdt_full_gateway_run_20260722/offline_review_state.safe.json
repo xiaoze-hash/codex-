@@ -1,0 +1,13 @@
+{
+  "updated_at": "2026-07-22T06:54:44.391Z",
+  "total_scope": 5946,
+  "already_complete": 5860,
+  "pending_at_start": 86,
+  "completed_this_run": 86,
+  "remaining": 0,
+  "rate_per_minute": 227.74,
+  "eta_minutes": 0,
+  "status_counts": {
+    "completed": 86
+  }
+}

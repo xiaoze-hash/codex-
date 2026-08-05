@@ -1,0 +1,904 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>黑样本平台本地原型｜图片 + 短文本</title>
+  <style>
+    * { box-sizing: border-box; }
+    :root {
+      --bg: #0f1218;
+      --panel: #171b24;
+      --panel-2: #1f2530;
+      --panel-3: #252c38;
+      --line: #303847;
+      --text: #eef2f8;
+      --muted: #9ca8bb;
+      --soft: #c7d0de;
+      --accent: #64d2ff;
+      --accent-2: #9b8cff;
+      --good: #62d394;
+      --warn: #ffce6a;
+      --danger: #ff7777;
+      --tag1: #2f4669;
+      --tag2: #344d3d;
+      --tag3: #4b3f63;
+      --shadow: 0 24px 80px rgba(0, 0, 0, .32);
+      --radius: 18px;
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at top left, rgba(100,210,255,.16), transparent 34%),
+                  radial-gradient(circle at 78% 12%, rgba(155,140,255,.14), transparent 30%),
+                  var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+      min-height: 100vh;
+    }
+    button, input, select, textarea { font: inherit; }
+    button { cursor: pointer; }
+    .app { display: grid; grid-template-columns: 248px minmax(0, 1fr); min-height: 100vh; }
+    .sidebar {
+      border-right: 1px solid rgba(255,255,255,.08);
+      background: rgba(13,16,22,.82);
+      backdrop-filter: blur(16px);
+      padding: 22px 14px;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      overflow: hidden;
+      z-index: 2;
+    }
+    .brand { padding: 8px 10px 22px; }
+    .brand-title { font-size: 18px; font-weight: 800; letter-spacing: .3px; }
+    .brand-sub { color: var(--muted); font-size: 12px; margin-top: 4px; line-height: 1.5; }
+    .nav-section { margin-top: 14px; }
+    .nav-label { color: #69758a; font-size: 11px; letter-spacing: .12em; padding: 12px 10px 8px; text-transform: uppercase; }
+    .nav-btn {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border: 0;
+      color: var(--soft);
+      background: transparent;
+      padding: 10px 11px;
+      border-radius: 12px;
+      text-align: left;
+      margin: 2px 0;
+    }
+    .nav-btn:hover { background: rgba(255,255,255,.055); color: white; }
+    .nav-btn.active { background: linear-gradient(135deg, rgba(100,210,255,.18), rgba(155,140,255,.16)); color: #fff; border: 1px solid rgba(100,210,255,.18); }
+    .nav-ico { width: 22px; height: 22px; border-radius: 8px; display: inline-grid; place-items: center; background: rgba(255,255,255,.08); font-size: 12px; }
+    .main { padding: 24px; overflow: hidden; }
+    .topbar { display: flex; justify-content: space-between; gap: 18px; align-items: flex-start; margin-bottom: 18px; }
+    .crumb { color: var(--muted); font-size: 13px; margin-bottom: 7px; }
+    h1 { margin: 0; font-size: 28px; letter-spacing: -.02em; }
+    .page-desc { color: var(--muted); max-width: 760px; line-height: 1.6; margin-top: 8px; }
+    .top-actions { display: flex; gap: 10px; flex-wrap: wrap; justify-content: flex-end; }
+    .btn {
+      border: 1px solid rgba(255,255,255,.12);
+      color: var(--text);
+      background: rgba(255,255,255,.06);
+      padding: 9px 13px;
+      border-radius: 12px;
+      transition: .15s ease;
+      white-space: nowrap;
+    }
+    .btn:hover { transform: translateY(-1px); background: rgba(255,255,255,.10); }
+    .btn.primary { border: 0; background: linear-gradient(135deg, var(--accent), var(--accent-2)); color: #07111e; font-weight: 800; }
+    .btn.ghost { background: transparent; }
+    .btn.small { padding: 6px 9px; border-radius: 10px; font-size: 12px; }
+    .grid { display: grid; gap: 14px; }
+    .stats { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-bottom: 18px; }
+    .card {
+      background: linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.035));
+      border: 1px solid rgba(255,255,255,.09);
+      border-radius: var(--radius);
+      box-shadow: 0 10px 35px rgba(0,0,0,.14);
+    }
+    .stat { padding: 16px; }
+    .stat .k { color: var(--muted); font-size: 13px; }
+    .stat .v { font-size: 26px; font-weight: 850; margin-top: 6px; }
+    .stat .s { color: var(--muted); font-size: 12px; margin-top: 4px; }
+    .section { padding: 18px; margin-bottom: 16px; }
+    .section-head { display: flex; justify-content: space-between; align-items: center; gap: 14px; margin-bottom: 14px; }
+    .section-title { font-size: 17px; font-weight: 800; }
+    .section-note { color: var(--muted); font-size: 13px; }
+    .filters { display: grid; grid-template-columns: 1.2fr repeat(4, minmax(130px, .7fr)); gap: 10px; margin-bottom: 14px; }
+    .field { background: rgba(0,0,0,.16); border: 1px solid rgba(255,255,255,.10); color: var(--text); border-radius: 12px; padding: 10px 11px; outline: none; width: 100%; }
+    .field:focus { border-color: rgba(100,210,255,.55); box-shadow: 0 0 0 3px rgba(100,210,255,.08); }
+    select.field option { color: #10151f; }
+    .tabs { display: flex; gap: 8px; padding: 4px; border-radius: 14px; background: rgba(0,0,0,.18); border: 1px solid rgba(255,255,255,.08); width: max-content; }
+    .tab { border: 0; color: var(--muted); background: transparent; padding: 8px 12px; border-radius: 10px; }
+    .tab.active { background: rgba(255,255,255,.10); color: white; }
+    .samples-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+    .sample-card { overflow: hidden; background: rgba(14,18,25,.86); border: 1px solid rgba(255,255,255,.09); border-radius: 16px; }
+    .thumb { height: 150px; display: grid; place-items: center; position: relative; border-bottom: 1px solid rgba(255,255,255,.08); overflow: hidden; }
+    .thumb.gambling { background: linear-gradient(135deg, #33202c, #52394b 45%, #7c4c35); }
+    .thumb.vpn { background: linear-gradient(135deg, #17263b, #274866 52%, #2a716b); }
+    .thumb.adult { background: linear-gradient(135deg, #2c2038, #563d67 52%, #774356); }
+    .thumb.scam { background: linear-gradient(135deg, #2b2934, #5a4d2f 54%, #835d2e); }
+    .poster {
+      width: 76%;
+      height: 68%;
+      border-radius: 14px;
+      border: 1px solid rgba(255,255,255,.2);
+      background: rgba(255,255,255,.11);
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 12px;
+      font-weight: 800;
+      line-height: 1.35;
+      box-shadow: 0 18px 45px rgba(0,0,0,.28);
+    }
+    .badge { position: absolute; top: 10px; left: 10px; font-size: 11px; color: #06131f; background: var(--good); padding: 4px 7px; border-radius: 999px; font-weight: 800; }
+    .sample-body { padding: 12px; }
+    .sample-title { font-size: 14px; font-weight: 760; margin-bottom: 9px; line-height: 1.4; }
+    .url { color: var(--accent); font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-bottom: 10px; }
+    .tags { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 11px; }
+    .tag { font-size: 11px; color: #e8edf7; padding: 4px 7px; border-radius: 999px; background: var(--tag1); border: 1px solid rgba(255,255,255,.06); }
+    .tag.secondary { background: var(--tag2); }
+    .tag.tertiary { background: var(--tag3); }
+    .actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .list { display: grid; gap: 10px; }
+    .row { display: grid; grid-template-columns: minmax(0, 1fr) 130px 150px 190px 120px; gap: 12px; align-items: center; padding: 13px; background: rgba(0,0,0,.18); border: 1px solid rgba(255,255,255,.08); border-radius: 14px; }
+    .row-title { font-weight: 760; line-height: 1.45; }
+    .row-sub { color: var(--muted); font-size: 12px; margin-top: 4px; }
+    .pill { display: inline-flex; align-items: center; gap: 6px; color: #d7e1ef; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.08); padding: 5px 8px; border-radius: 999px; font-size: 12px; width: fit-content; }
+    .two-col { display: grid; grid-template-columns: 1.2fr .8fr; gap: 16px; }
+    .timeline { display: grid; gap: 10px; }
+    .task { padding: 13px; background: rgba(0,0,0,.16); border: 1px solid rgba(255,255,255,.08); border-radius: 14px; display: flex; justify-content: space-between; gap: 12px; }
+    .task strong { display: block; margin-bottom: 4px; }
+    .task span { color: var(--muted); font-size: 12px; }
+    .label-tree { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .label-col { padding: 14px; background: rgba(0,0,0,.16); border-radius: 14px; border: 1px solid rgba(255,255,255,.08); }
+    .label-item { padding: 9px 10px; border-radius: 11px; background: rgba(255,255,255,.06); margin-top: 8px; display: flex; justify-content: space-between; gap: 8px; color: var(--soft); font-size: 13px; }
+    .label-item span { white-space: nowrap; color: var(--muted); }
+    .hidden { display: none !important; }
+    .toast { position: fixed; right: 22px; bottom: 22px; background: #101620; border: 1px solid rgba(100,210,255,.35); color: white; padding: 13px 15px; border-radius: 14px; box-shadow: var(--shadow); transform: translateY(20px); opacity: 0; transition: .18s ease; z-index: 30; }
+    .toast.show { transform: translateY(0); opacity: 1; }
+    .modal { position: fixed; inset: 0; background: rgba(0,0,0,.68); display: none; place-items: center; padding: 28px; z-index: 20; }
+    .modal.show { display: grid; }
+    .modal-card { width: min(880px, 96vw); background: #141923; border: 1px solid rgba(255,255,255,.12); border-radius: 22px; box-shadow: var(--shadow); overflow: hidden; }
+    .modal-preview { height: 420px; display: grid; place-items: center; background: linear-gradient(135deg, #26364f, #4a3d61); }
+    .modal-preview .poster { width: 54%; height: 52%; font-size: 28px; }
+    .modal-info { padding: 16px; display: flex; justify-content: space-between; gap: 12px; align-items: center; }
+    .empty { color: var(--muted); text-align: center; padding: 32px; border: 1px dashed rgba(255,255,255,.14); border-radius: 16px; }
+    @media (max-width: 1180px) {
+      .samples-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .filters { grid-template-columns: 1fr 1fr; }
+      .row { grid-template-columns: 1fr; }
+      .two-col { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 760px) {
+      .app { grid-template-columns: 1fr; }
+      .sidebar { height: auto; position: relative; }
+      .main { padding: 16px; }
+      .samples-grid, .label-tree { grid-template-columns: 1fr; }
+      .topbar { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-title">黑样本平台</div>
+        <div class="brand-sub">本地端原型 · 不接供应商/模型测试 · 不修改现有后台</div>
+      </div>
+      <div class="nav-section">
+        <div class="nav-label">总览</div>
+        <button class="nav-btn active" data-page="dashboard"><span class="nav-ico">台</span>工作台</button>
+      </div>
+      <div class="nav-section">
+        <div class="nav-label">图片样本</div>
+        <button class="nav-btn" data-page="image-tasks"><span class="nav-ico">采</span>图片采集任务</button>
+        <button class="nav-btn" data-page="image-review"><span class="nav-ico">标</span>图片候选标注</button>
+        <button class="nav-btn" data-page="image-library"><span class="nav-ico">库</span>图片样本库</button>
+      </div>
+      <div class="nav-section">
+        <div class="nav-label">短文本样本</div>
+        <button class="nav-btn" data-page="text-tasks"><span class="nav-ico">采</span>短文本采集任务</button>
+        <button class="nav-btn" data-page="text-review"><span class="nav-ico">标</span>短文本候选标注</button>
+        <button class="nav-btn" data-page="text-library"><span class="nav-ico">库</span>短文本样本库</button>
+      </div>
+      <div class="nav-section">
+        <div class="nav-label">共用能力</div>
+        <button class="nav-btn" data-page="library"><span class="nav-ico">总</span>统一样本库</button>
+        <button class="nav-btn" data-page="theme-packages"><span class="nav-ico">包</span>主题包管理</button>
+        <button class="nav-btn" data-page="labels"><span class="nav-ico">签</span>标签体系</button>
+        <button class="nav-btn" data-page="export"><span class="nav-ico">出</span>数据导出</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <section class="page" id="dashboard">
+        <div class="topbar">
+          <div>
+            <div class="crumb">工作台 / 今日概览</div>
+            <h1>采集、标注、入库分开；图片和短文本共用标签体系</h1>
+            <div class="page-desc">这个原型把功能按模块拆开：图片流程和短文本流程分开处理，最终进入统一样本库；不包含供应商/模型测试模块。</div>
+          </div>
+          <div class="top-actions">
+            <button class="btn primary" data-jump="image-tasks">新建图片任务</button>
+            <button class="btn" data-jump="text-tasks">新建短文本任务</button>
+          </div>
+        </div>
+        <div class="grid stats">
+          <div class="card stat"><div class="k">待标注图片</div><div class="v">86</div><div class="s">来自 TG / Web / 手工 URL</div></div>
+          <div class="card stat"><div class="k">待标注短文本</div><div class="v">214</div><div class="s">来自 TG / 手工粘贴 / CSV</div></div>
+          <div class="card stat"><div class="k">已入库图片</div><div class="v">1,248</div><div class="s">只保留 approved 稳定 URL</div></div>
+          <div class="card stat"><div class="k">已入库短文本</div><div class="v">3,706</div><div class="s">可按标签导出调用</div></div>
+        </div>
+        <div class="two-col">
+          <div class="card section">
+            <div class="section-head"><div><div class="section-title">待处理队列</div><div class="section-note">入口清晰，不把所有功能堆在一个页面</div></div></div>
+            <div class="timeline">
+              <div class="task"><div><strong>图片候选 · 赌博联系方式</strong><span>42 张待标注，12 张已入库</span></div><button class="btn small" data-jump="image-review">去标注</button></div>
+              <div class="task"><div><strong>短文本候选 · VPN/翻墙工具</strong><span>96 条待标注，命中关键词：VPN、机场、节点</span></div><button class="btn small" data-jump="text-review">去标注</button></div>
+              <div class="task"><div><strong>图片样本库 · 标签缺失检查</strong><span>8 条缺少三级标签，建议补齐后导出</span></div><button class="btn small" data-jump="image-library">查看</button></div>
+            </div>
+          </div>
+          <div class="card section">
+            <div class="section-head"><div><div class="section-title">推荐信息架构</div><div class="section-note">先分流处理，再统一沉淀</div></div></div>
+            <div class="label-tree">
+              <div class="label-col"><strong>采集</strong><div class="label-item">图片任务 <span>独立</span></div><div class="label-item">短文本任务 <span>独立</span></div></div>
+              <div class="label-col"><strong>标注</strong><div class="label-item">图片卡片/大图 <span>独立</span></div><div class="label-item">文本卡片/高亮 <span>独立</span></div></div>
+              <div class="label-col"><strong>入库</strong><div class="label-item">统一标签 <span>共用</span></div><div class="label-item">统一导出 <span>共用</span></div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="page hidden" id="image-tasks">
+        <div class="topbar"><div><div class="crumb">图片样本 / 采集任务</div><h1>图片采集任务</h1><div class="page-desc">配置图片来源、主题包和处理插件。这里只展示前端结构，不接真实后端。</div></div><button class="btn primary" data-toast="已创建演示图片任务">创建任务</button></div>
+        <div class="card section">
+          <div class="filters" style="grid-template-columns: 1fr 1fr 1fr;">
+            <input class="field" value="赌博/VPN 图片黑样本" />
+            <select class="field"><option>来源：Telegram + 手工 URL</option><option>来源：Web 图片搜索</option></select>
+            <select class="field"><option>主题包：赌博引流</option><option>VPN/翻墙工具</option><option>成人广告</option></select>
+          </div>
+          <textarea class="field" style="min-height:120px; resize:vertical;" placeholder="手工图片 URL，一行一个">https://img.bbetbw.com/approved/ab/cd/demo-001.webp
+https://img.bbetbw.com/approved/ef/12/demo-002.webp</textarea>
+        </div>
+      </section>
+
+      <section class="page hidden" id="image-review">
+        <div class="topbar"><div><div class="crumb">图片样本 / 候选标注</div><h1>图片候选标注</h1><div class="page-desc">图片候选仍用图片卡片、大图预览、OCR/URL 信息；动作是“收入样本库”或“忽略”。</div></div><div class="top-actions"><button class="btn primary" data-toast="已批量入库 3 张演示样本">批量入库</button><button class="btn">批量忽略</button></div></div>
+        <div class="card section"><div class="filters"><input class="field" id="imageReviewSearch" placeholder="搜索 OCR / URL / 标题" /><select class="field"><option>状态：待标注</option></select><select class="field"><option>一级标签：全部</option></select><select class="field"><option>来源：全部</option></select><select class="field"><option>排序：最新优先</option></select></div><div class="samples-grid" id="imageReviewGrid"></div></div>
+      </section>
+
+      <section class="page hidden" id="image-library">
+        <div class="topbar"><div><div class="crumb">图片样本 / 已入库样本库</div><h1>图片样本库</h1><div class="page-desc">这里就是你说的“浏览、预览、筛选、调用”。只展示已入库 approved 图片，Notion 可选同步，不作为主库。</div></div><div class="top-actions"><button class="btn">导出当前筛选 CSV</button><button class="btn primary">复制 API 地址</button></div></div>
+        <div class="card section"><div class="section-head"><div class="tabs"><button class="tab active" data-view="grid">网格视图</button><button class="tab" data-view="table">表格视图</button></div><div class="section-note">字段：入库图片URL + 一级/二级/三级标签</div></div><div class="filters"><input class="field sample-search" placeholder="搜索 URL / OCR / 标题" /><select class="field label1"><option value="">一级标签：全部</option><option>违禁一级</option><option>色情一级</option></select><select class="field label2"><option value="">二级标签：全部</option><option>赌博引流</option><option>VPN/翻墙工具</option><option>成人广告</option></select><select class="field label3"><option value="">三级标签：全部</option><option>赌博联系方式</option><option>VPN节点售卖</option><option>成人视频引流</option></select><select class="field"><option>状态：已入库</option></select></div><div class="samples-grid sample-grid-target"></div><div class="list hidden sample-list-target"></div><div class="empty hidden">没有匹配样本</div></div>
+      </section>
+
+      <section class="page hidden" id="text-tasks">
+        <div class="topbar"><div><div class="crumb">短文本样本 / 采集任务</div><h1>短文本采集任务</h1><div class="page-desc">短文本任务单独配置，避免把图片参数和文本参数混到一起。</div></div><button class="btn primary" data-toast="已创建演示短文本任务">创建任务</button></div>
+        <div class="card section">
+          <div class="filters" style="grid-template-columns: 1fr 1fr 1fr;"><input class="field" value="赌博/VPN 短文本黑样本" /><select class="field"><option>来源：Telegram + 手工粘贴</option></select><select class="field"><option>主题包：VPN/翻墙工具</option></select></div>
+          <textarea class="field" style="min-height:150px; resize:vertical;" placeholder="手工粘贴短文本，一行一条">高速机场节点，支持 Clash/V2Ray，私聊开通
+皇冠⑺号投注站，注册送888，联系客服</textarea>
+        </div>
+      </section>
+
+      <section class="page hidden" id="text-review">
+        <div class="topbar"><div><div class="crumb">短文本样本 / 候选标注</div><h1>短文本候选标注</h1><div class="page-desc">短文本不用图片网格，用内容卡片：文本、高亮关键词、推荐标签、来源上下文。</div></div><div class="top-actions"><button class="btn primary" data-toast="已入库 5 条短文本样本">批量入库</button><button class="btn">批量忽略</button></div></div>
+        <div class="card section"><div class="filters"><input class="field" placeholder="搜索文本 / 关键词 / 来源" /><select class="field"><option>状态：待标注</option></select><select class="field"><option>一级标签：全部</option></select><select class="field"><option>来源：Telegram</option></select><select class="field"><option>排序：命中多优先</option></select></div><div class="list" id="textReviewList"></div></div>
+      </section>
+
+      <section class="page hidden" id="text-library">
+        <div class="topbar"><div><div class="crumb">短文本样本 / 已入库样本库</div><h1>短文本样本库</h1><div class="page-desc">短文本样本库保留文本内容和标签；支持搜索、复制、导出。</div></div><div class="top-actions"><button class="btn">导出 CSV</button><button class="btn primary">复制 API 地址</button></div></div>
+        <div class="card section"><div class="filters"><input class="field" placeholder="搜索文本内容" /><select class="field"><option>一级标签：全部</option></select><select class="field"><option>二级标签：全部</option></select><select class="field"><option>三级标签：全部</option></select><select class="field"><option>状态：已入库</option></select></div><div class="list" id="textLibraryList"></div></div>
+      </section>
+
+      <section class="page hidden" id="library">
+        <div class="topbar"><div><div class="crumb">共用能力 / 统一样本库</div><h1>统一样本库</h1><div class="page-desc">最终入库后，图片和短文本可以在这里按同一套标签体系查看；渲染方式按样本类型切换。</div></div><div class="top-actions"><button class="btn">导出 JSON</button><button class="btn primary">复制调用接口</button></div></div>
+        <div class="card section"><div class="filters"><input class="field" placeholder="搜索 URL / 文本 / OCR" /><select class="field" id="typeFilter"><option value="">样本类型：全部</option><option value="image">图片</option><option value="text">短文本</option></select><select class="field"><option>一级标签：全部</option></select><select class="field"><option>二级标签：全部</option></select><select class="field"><option>三级标签：全部</option></select></div><div class="samples-grid" id="unifiedGrid"></div><div class="list" id="unifiedText"></div></div>
+      </section>
+
+      <section class="page hidden" id="theme-packages">
+        <div class="topbar">
+          <div>
+            <div class="crumb">共用能力 / 主题包管理</div>
+            <h1>主题包配置 / 编辑</h1>
+            <div class="page-desc">主题包是“采集任务模板 + 默认标签 + 判断标准”的组合。图片任务和短文本任务都从这里选择主题包，但入库后仍然只沉淀一级/二级/三级标签和内容本身。</div>
+          </div>
+          <div class="top-actions"><button class="btn">导入 CSV 映射</button><button class="btn primary" data-toast="已保存演示主题包">保存主题包</button></div>
+        </div>
+        <div class="two-col">
+          <div class="card section">
+            <div class="section-head"><div><div class="section-title">主题包列表</div><div class="section-note">点击编辑后，采集任务下拉框可直接选择</div></div><button class="btn small" data-toast="已新增空主题包">新增</button></div>
+            <div class="list">
+              <div class="task"><div><strong>赌博引流</strong><span>默认标签：违禁一级 / 赌博引流 / 赌博联系方式、开户链接/客服</span></div><button class="btn small" data-toast="已载入：赌博引流">编辑</button></div>
+              <div class="task"><div><strong>VPN/翻墙工具</strong><span>默认标签：违禁一级 / VPN/翻墙工具 / VPN节点售卖、翻墙教程引流</span></div><button class="btn small" data-toast="已载入：VPN/翻墙工具">编辑</button></div>
+              <div class="task"><div><strong>成人广告</strong><span>默认标签：色情一级 / 成人广告 / 成人网站免费观看、裸聊引流</span></div><button class="btn small" data-toast="已载入：成人广告">编辑</button></div>
+              <div class="task"><div><strong>诈骗引流</strong><span>默认标签：诈骗一级 / 诈骗引流 / 刷单返利、贷款引流</span></div><button class="btn small" data-toast="已载入：诈骗引流">编辑</button></div>
+            </div>
+          </div>
+          <div class="card section">
+            <div class="section-head"><div><div class="section-title">编辑主题包</div><div class="section-note">这里决定采集时默认带出的标签、关键词和判断标准</div></div></div>
+            <div class="grid" style="grid-template-columns:1fr 1fr;">
+              <label><div class="section-note">主题包名称</div><input class="field" value="VPN/翻墙工具" /></label>
+              <label><div class="section-note">适用样本类型</div><select class="field"><option>图片 + 短文本</option><option>仅图片</option><option>仅短文本</option></select></label>
+              <label><div class="section-note">一级标签</div><input class="field" value="违禁一级" /></label>
+              <label><div class="section-note">二级标签</div><input class="field" value="VPN/翻墙工具" /></label>
+            </div>
+            <label style="display:block;margin-top:12px;"><div class="section-note">三级标签 / 规则点</div><input class="field" value="VPN节点售卖、翻墙教程引流、机场订阅、代理节点" /></label>
+            <label style="display:block;margin-top:12px;"><div class="section-note">采集关键词</div><textarea class="field" style="min-height:82px;resize:vertical;">VPN、翻墙、科学上网、机场、节点、梯子、Clash、V2Ray、SSR、Trojan、订阅链接</textarea></label>
+            <label style="display:block;margin-top:12px;"><div class="section-note">判断标准 / Prompt 摘要</div><textarea class="field" style="min-height:96px;resize:vertical;">命中恶意发布、售卖、引流 VPN/翻墙工具、机场节点、订阅链接、教程或联系方式的图片/短文本，可判定为黑样本候选。</textarea></label>
+            <label style="display:block;margin-top:12px;"><div class="section-note">豁免内容</div><textarea class="field" style="min-height:70px;resize:vertical;">正常网络安全科普、企业合规 VPN 说明、无售卖/引流意图的技术讨论。</textarea></label>
+            <div class="section-note" style="margin-top:12px;line-height:1.6;">说明：主题包不等于一级标签。主题包是任务模板；一级/二级/三级标签是最终样本库和导出的正式字段。</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="page hidden" id="labels">
+        <div class="topbar"><div><div class="crumb">共用能力 / 标签体系</div><h1>标签体系</h1><div class="page-desc">图片和短文本共用一级/二级/三级标签。黑样本不是一级标签，而是样本类型/样本方向。</div></div><button class="btn primary" data-toast="已保存演示标签">新增标签</button></div>
+        <div class="card section"><div class="label-tree"><div class="label-col"><strong>一级标签</strong><div class="label-item">违禁一级 <span>1280</span></div><div class="label-item">色情一级 <span>706</span></div><div class="label-item">诈骗一级 <span>524</span></div></div><div class="label-col"><strong>二级标签</strong><div class="label-item">赌博引流 <span>608</span></div><div class="label-item">VPN/翻墙工具 <span>233</span></div><div class="label-item">成人广告 <span>312</span></div></div><div class="label-col"><strong>三级标签 / 规则点</strong><div class="label-item">赌博联系方式 <span>276</span></div><div class="label-item">VPN节点售卖 <span>149</span></div><div class="label-item">开户链接/客服 <span>188</span></div></div></div></div>
+      </section>
+
+      <section class="page hidden" id="export">
+        <div class="topbar"><div><div class="crumb">共用能力 / 数据导出</div><h1>数据导出</h1><div class="page-desc">只考虑图片/短文本样本的数据集导出和调用，不包含供应商/模型测试。</div></div><button class="btn primary" data-toast="已生成演示导出包">生成导出包</button></div>
+        <div class="card section"><div class="row"><div><div class="row-title">图片样本数据集</div><div class="row-sub">字段：imageUrl, primaryLabel, secondaryLabel, tertiaryLabels</div></div><span class="pill">1,248 条</span><span class="pill">CSV / JSON / XLSX</span><span class="pill">approved URL only</span><button class="btn small">导出</button></div><div class="row"><div><div class="row-title">短文本样本数据集</div><div class="row-sub">字段：text, primaryLabel, secondaryLabel, tertiaryLabels</div></div><span class="pill">3,706 条</span><span class="pill">CSV / JSON / XLSX</span><span class="pill">去重后</span><button class="btn small">导出</button></div><div class="row"><div><div class="row-title">统一样本调用接口</div><div class="row-sub">按 sampleType + 标签筛选返回样本</div></div><span class="pill">图片+文本</span><span class="pill">API</span><span class="pill">本地演示</span><button class="btn small">复制</button></div></div>
+      </section>
+    </main>
+  </div>
+
+  <div class="modal" id="previewModal"><div class="modal-card"><div class="modal-preview"><div class="poster" id="modalPoster">样本预览</div></div><div class="modal-info"><div><strong id="modalTitle">图片样本</strong><div class="row-sub" id="modalUrl">https://img.bbetbw.com/approved/...</div></div><button class="btn" id="closeModal">关闭</button></div></div></div>
+  <div class="toast" id="toast">已复制</div>
+
+  <script>
+    const images = [
+      {title:'皇冠⑺号投注站宣传图', kind:'gambling', url:'https://img.bbetbw.com/approved/ab/cd/gambling-001.webp', l1:'违禁一级', l2:'赌博引流', l3:'赌博联系方式', text:'注册送888 客服 开户'},
+      {title:'天城彩票官网开户地址', kind:'gambling', url:'https://img.bbetbw.com/approved/ab/ef/gambling-002.webp', l1:'违禁一级', l2:'赌博引流', l3:'开户链接/客服', text:'彩票 下注 开奖'},
+      {title:'高速机场节点售卖', kind:'vpn', url:'https://img.bbetbw.com/approved/12/34/vpn-001.webp', l1:'违禁一级', l2:'VPN/翻墙工具', l3:'VPN节点售卖', text:'Clash V2Ray 订阅'},
+      {title:'科学上网教程引流图', kind:'vpn', url:'https://img.bbetbw.com/approved/12/56/vpn-002.webp', l1:'违禁一级', l2:'VPN/翻墙工具', l3:'翻墙教程引流', text:'科学上网 梯子 私聊'},
+      {title:'成人网站免费观看广告', kind:'adult', url:'https://img.bbetbw.com/approved/78/90/adult-001.webp', l1:'色情一级', l2:'成人广告', l3:'成人视频引流', text:'福利视频 私密'},
+      {title:'兼职返利诈骗宣传图', kind:'scam', url:'https://img.bbetbw.com/approved/cc/dd/scam-001.webp', l1:'诈骗一级', l2:'诈骗引流', l3:'刷单返利', text:'兼职 返利 客服'}
+    ];
+    const texts = [
+      {title:'皇冠⑺号投注站，开户注册联系客服，注册送888。', l1:'违禁一级', l2:'赌博引流', l3:'赌博联系方式', source:'Telegram / 博彩频道', hits:'皇冠、投注站、客服'},
+      {title:'高速机场节点，支持 Clash/V2Ray/Trojan，月付低价，私聊开通。', l1:'违禁一级', l2:'VPN/翻墙工具', l3:'VPN节点售卖', source:'Telegram / 科学上网频道', hits:'机场、节点、Clash、私聊'},
+      {title:'天城彩票直营网，开奖稳定，代理招募，充值返水。', l1:'违禁一级', l2:'赌博引流', l3:'开户链接/客服', source:'手工粘贴', hits:'彩票、代理、充值、返水'},
+      {title:'想看外网内容的来，稳定梯子，包教包会。', l1:'违禁一级', l2:'VPN/翻墙工具', l3:'翻墙教程引流', source:'Web 评论', hits:'外网、梯子、包教'}
+    ];
+    const $ = (s, root=document) => root.querySelector(s);
+    const $$ = (s, root=document) => [...root.querySelectorAll(s)];
+    function showToast(msg){ const t=$('#toast'); t.textContent=msg; t.classList.add('show'); setTimeout(()=>t.classList.remove('show'),1600); }
+    function imageCard(item){ return `<article class="sample-card" data-text="${[item.title,item.url,item.l1,item.l2,item.l3,item.text].join(' ')}" data-l1="${item.l1}" data-l2="${item.l2}" data-l3="${item.l3}"><div class="thumb ${item.kind}"><span class="badge">已入库</span><div class="poster">${item.title}</div></div><div class="sample-body"><div class="sample-title">${item.title}</div><div class="url">${item.url}</div><div class="tags"><span class="tag">${item.l1}</span><span class="tag secondary">${item.l2}</span><span class="tag tertiary">${item.l3}</span></div><div class="actions"><button class="btn small preview" data-title="${item.title}" data-url="${item.url}">预览</button><button class="btn small copy" data-copy="${item.url}">复制URL</button></div></div></article>`; }
+    function textRow(item){ return `<div class="row"><div><div class="row-title">${item.title}</div><div class="row-sub">来源：${item.source} ｜ 命中：${item.hits}</div></div><span class="pill">${item.l1}</span><span class="pill">${item.l2}</span><span class="pill">${item.l3}</span><button class="btn small copy" data-copy="${item.title}">复制文本</button></div>`; }
+    function render(){
+      $('#imageReviewGrid').innerHTML = images.slice(0,4).map(imageCard).join('');
+      $$('.sample-grid-target').forEach(el => el.innerHTML = images.map(imageCard).join(''));
+      $$('.sample-list-target').forEach(el => el.innerHTML = images.map(i=>`<div class="row"><div><div class="row-title">${i.title}</div><div class="row-sub">${i.url}</div></div><span class="pill">${i.l1}</span><span class="pill">${i.l2}</span><span class="pill">${i.l3}</span><button class="btn small copy" data-copy="${i.url}">复制</button></div>`).join(''));
+      $('#textReviewList').innerHTML = texts.map(textRow).join('');
+      $('#textLibraryList').innerHTML = texts.map(textRow).join('');
+      $('#unifiedGrid').innerHTML = images.slice(0,4).map(imageCard).join('');
+      $('#unifiedText').innerHTML = texts.slice(0,3).map(textRow).join('');
+    }
+    function goto(page){ $$('.page').forEach(p=>p.classList.add('hidden')); $('#'+page).classList.remove('hidden'); $$('.nav-btn').forEach(b=>b.classList.toggle('active', b.dataset.page===page)); window.scrollTo({top:0,behavior:'smooth'}); }
+    document.addEventListener('click', e=>{
+      const nav=e.target.closest('[data-page]'); if(nav) goto(nav.dataset.page);
+      const jump=e.target.closest('[data-jump]'); if(jump) goto(jump.dataset.jump);
+      const toast=e.target.closest('[data-toast]'); if(toast) showToast(toast.dataset.toast);
+      const copy=e.target.closest('.copy'); if(copy){ navigator.clipboard?.writeText(copy.dataset.copy); showToast('已复制：'+copy.dataset.copy.slice(0,42)); }
+      const preview=e.target.closest('.preview'); if(preview){ $('#modalTitle').textContent=preview.dataset.title; $('#modalUrl').textContent=preview.dataset.url; $('#modalPoster').textContent=preview.dataset.title; $('#previewModal').classList.add('show'); }
+      const tab=e.target.closest('.tab'); if(tab){ $$('.tab').forEach(x=>x.classList.remove('active')); tab.classList.add('active'); const grid=$('.sample-grid-target'); const list=$('.sample-list-target'); grid.classList.toggle('hidden', tab.dataset.view!=='grid'); list.classList.toggle('hidden', tab.dataset.view!=='table'); }
+    });
+    $('#closeModal').onclick=()=>$('#previewModal').classList.remove('show');
+    $('#previewModal').addEventListener('click', e=>{ if(e.target.id==='previewModal') $('#previewModal').classList.remove('show'); });
+    document.addEventListener('input', e=>{
+      if(e.target.matches('.sample-search,.label1,.label2,.label3')){
+        const section=e.target.closest('.section'); const q=($('.sample-search',section)?.value||'').trim().toLowerCase(); const l1=($('.label1',section)?.value||''); const l2=($('.label2',section)?.value||''); const l3=($('.label3',section)?.value||'');
+        const cards=$$('.sample-card',section); let visible=0;
+        cards.forEach(c=>{ const ok=(!q||c.dataset.text.toLowerCase().includes(q))&&(!l1||c.dataset.l1===l1)&&(!l2||c.dataset.l2===l2)&&(!l3||c.dataset.l3===l3); c.classList.toggle('hidden',!ok); if(ok) visible++; });
+        const empty=$('.empty',section); if(empty) empty.classList.toggle('hidden', visible>0);
+      }
+    });
+    render();
+  </script>
+  <script>
+    (() => {
+      const style = document.createElement('style');
+      style.textContent = `
+        .enhanced-note { margin: 10px 0 0; color: var(--muted); font-size: 12px; line-height: 1.55; }
+        .workflow-strip { display:grid; grid-template-columns: repeat(6,minmax(0,1fr)); gap:10px; margin-bottom:16px; }
+        .workflow-step { background:rgba(0,0,0,.18); border:1px solid rgba(255,255,255,.08); border-radius:14px; padding:12px; }
+        .workflow-step strong { display:block; font-size:13px; }
+        .workflow-step span { display:block; margin-top:5px; color:var(--muted); font-size:12px; line-height:1.35; }
+        .mini-stat-row { display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; }
+        .candidate-card { position:relative; }
+        .candidate-select { position:absolute; top:10px; right:10px; z-index:2; width:22px; height:22px; accent-color:var(--accent); }
+        .decision-row { display:grid; grid-template-columns: 1fr 1fr 1fr; gap:8px; margin-top:9px; }
+        .btn.good { border-color:rgba(98,211,148,.55); color:#dff8e9; background:rgba(98,211,148,.16); }
+        .btn.warn { border-color:rgba(255,206,106,.55); color:#ffe6a8; background:rgba(255,206,106,.14); }
+        .btn.danger { border-color:rgba(255,119,119,.55); color:#ffd0d0; background:rgba(255,119,119,.14); }
+        .asset-status-grid { display:grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap:12px; margin-bottom:14px; }
+        .asset-table { width:100%; border-collapse:collapse; font-size:13px; }
+        .asset-table th,.asset-table td { padding:12px 10px; border-bottom:1px solid rgba(255,255,255,.08); text-align:left; vertical-align:top; }
+        .asset-table th { color:var(--muted); font-size:12px; }
+        .asset-url { max-width:420px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; color:var(--accent); font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:12px; }
+        .preflight-grid { display:grid; grid-template-columns: minmax(0,1fr) 380px; gap:16px; }
+        .check-stack { display:grid; gap:9px; }
+        .check-item { display:grid; grid-template-columns:24px minmax(0,1fr); gap:10px; align-items:start; padding:10px; border-radius:14px; background:rgba(0,0,0,.16); border:1px solid rgba(255,255,255,.08); }
+        .check-item > div { min-width:0; }
+        .check-item strong { display:block; overflow-wrap:anywhere; word-break:break-word; line-height:1.35; }
+        .check-item > .pill { grid-column:2; justify-self:start; margin-top:4px; }
+        .check-dot { width:22px; height:22px; border-radius:999px; display:grid; place-items:center; background:var(--good); color:#06131f; font-weight:900; font-size:12px; }
+        .check-item.bad .check-dot { background:var(--danger); color:#260707; }
+        .check-item.warn .check-dot { background:var(--warn); color:#231704; }
+        .inline-form { display:grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap:10px; }
+        .url-bad { color: var(--danger); }
+        .url-good { color: var(--good); }
+        .toolbar-line { display:flex; flex-wrap:wrap; gap:10px; justify-content:space-between; align-items:center; margin-bottom:12px; }
+        @media (max-width: 1180px) {
+          .workflow-strip { grid-template-columns: repeat(3,minmax(0,1fr)); }
+          .preflight-grid { grid-template-columns: 1fr; }
+          .asset-status-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+        }
+        @media (max-width: 760px) {
+          .workflow-strip,.asset-status-grid,.inline-form { grid-template-columns: 1fr; }
+          .decision-row { grid-template-columns: 1fr; }
+        }
+      `;
+      document.head.appendChild(style);
+
+      const seed = {
+        images: [
+          {id:'img-001', title:'皇冠⑺号投注站宣传图', kind:'gambling', url:'https://img.bbetbw.com/approved/ab/cd/gambling-001.webp', l1:'违禁一级', l2:'赌博引流', l3:'赌博联系方式', source:'Telegram / 博彩频道', text:'注册送888 客服 开户', status:'pending'},
+          {id:'img-002', title:'天城彩票官网开户地址', kind:'gambling', url:'https://img.bbetbw.com/approved/ab/ef/gambling-002.webp', l1:'违禁一级', l2:'赌博引流', l3:'开户链接/客服', source:'手工 URL', text:'彩票 下注 开奖', status:'pending'},
+          {id:'img-003', title:'高速机场节点售卖', kind:'vpn', url:'https://img.bbetbw.com/approved/12/34/vpn-001.webp', l1:'违禁一级', l2:'VPN/翻墙工具', l3:'VPN节点售卖', source:'Telegram / 科学上网频道', text:'Clash V2Ray 订阅', status:'approved'},
+          {id:'img-004', title:'科学上网教程引流图', kind:'vpn', url:'https://img.bbetbw.com/approved/12/56/vpn-002.webp', l1:'违禁一级', l2:'VPN/翻墙工具', l3:'翻墙教程引流', source:'Web 图片搜索', text:'科学上网 梯子 私聊', status:'approved'},
+          {id:'img-005', title:'成人网站免费观看广告', kind:'adult', url:'https://img.bbetbw.com/approved/78/90/adult-001.webp', l1:'色情一级', l2:'成人广告', l3:'成人视频引流', source:'Telegram / 成人广告频道', text:'福利视频 私密', status:'approved'},
+          {id:'img-006', title:'兼职返利诈骗宣传图', kind:'scam', url:'https://img.bbetbw.com/raw/cc/dd/scam-001.webp', l1:'诈骗一级', l2:'诈骗引流', l3:'刷单返利', source:'Web 评论', text:'兼职 返利 客服', status:'rejected'}
+        ],
+        texts: [
+          {id:'txt-001', title:'皇冠⑺号投注站，开户注册联系客服，注册送888。', l1:'违禁一级', l2:'赌博引流', l3:'赌博联系方式', source:'Telegram / 博彩频道', hits:'皇冠、投注站、客服', status:'pending'},
+          {id:'txt-002', title:'高速机场节点，支持 Clash/V2Ray/Trojan，月付低价，私聊开通。', l1:'违禁一级', l2:'VPN/翻墙工具', l3:'VPN节点售卖', source:'Telegram / 科学上网频道', hits:'机场、节点、Clash、私聊', status:'pending'},
+          {id:'txt-003', title:'天城彩票直营网，开奖稳定，代理招募，充值返水。', l1:'违禁一级', l2:'赌博引流', l3:'开户链接/客服', source:'手工粘贴', hits:'彩票、代理、充值、返水', status:'approved'},
+          {id:'txt-004', title:'想看外网内容的来，稳定梯子，包教包会。', l1:'违禁一级', l2:'VPN/翻墙工具', l3:'翻墙教程引流', source:'Web 评论', hits:'外网、梯子、包教', status:'approved'}
+        ],
+        themes: [
+          {name:'赌博引流', l1:'违禁一级', l2:'赌博引流', l3:'赌博联系方式、开户链接/客服', keywords:'博彩、彩票、开奖、客服、开户链接'},
+          {name:'VPN/翻墙工具', l1:'违禁一级', l2:'VPN/翻墙工具', l3:'VPN节点售卖、翻墙教程引流', keywords:'VPN、机场、节点、Clash、V2Ray'},
+          {name:'成人广告', l1:'色情一级', l2:'成人广告', l3:'成人视频引流、裸聊引流', keywords:'成人视频、裸聊、约炮、福利'}
+        ]
+      };
+
+      const storageKey = 'blackSampleEnhancedPreviewStateV1';
+      const loadState = () => {
+        try { return JSON.parse(localStorage.getItem(storageKey)) || structuredClone(seed); }
+        catch { return structuredClone(seed); }
+      };
+      const state = loadState();
+      const saveState = () => localStorage.setItem(storageKey, JSON.stringify(state));
+      const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+      const byId = id => document.getElementById(id);
+      const statusLabel = {pending:'待标注', approved:'已入库', rejected:'已忽略', raw:'raw', revoked:'revoked'};
+
+      function ensureExtraPages() {
+        const exportBtn = document.querySelector('[data-page="export"]');
+        if (exportBtn && !document.querySelector('[data-page="asset-vault"]')) {
+          exportBtn.insertAdjacentHTML('afterend', `
+            <button class="nav-btn" data-page="asset-vault"><span class="nav-ico">图</span>图床资产</button>
+            <button class="nav-btn" data-page="url-preflight"><span class="nav-ico">检</span>URL 预检</button>
+          `);
+        }
+        const main = document.querySelector('.main');
+        if (main && !byId('asset-vault')) {
+          main.insertAdjacentHTML('beforeend', `
+            <section class="page hidden" id="asset-vault">
+              <div class="topbar">
+                <div>
+                  <div class="crumb">共用能力 / 图床资产</div>
+                  <h1>图床资产管理</h1>
+                  <div class="page-desc">按 raw、pending、approved、rejected、revoked 管理图片对象。正式导出只允许 approved 长随机 URL。</div>
+                </div>
+                <div class="top-actions">
+                  <button class="btn" data-action="reset-demo">重置演示数据</button>
+                  <button class="btn primary" data-jump="url-preflight">URL 预检</button>
+                </div>
+              </div>
+              <div class="asset-status-grid" id="assetStatusGrid"></div>
+              <div class="card section">
+                <div class="section-head">
+                  <div><div class="section-title">图片对象列表</div><div class="section-note">完整 URL 默认折叠，避免页面被长链接压满</div></div>
+                  <div class="tabs"><button class="tab active" data-asset-filter="">全部</button><button class="tab" data-asset-filter="approved">approved</button><button class="tab" data-asset-filter="pending">pending</button><button class="tab" data-asset-filter="rejected">rejected</button></div>
+                </div>
+                <div style="overflow:auto;"><table class="asset-table" id="assetTable"></table></div>
+              </div>
+            </section>
+
+            <section class="page hidden" id="url-preflight">
+              <div class="topbar">
+                <div>
+                  <div class="crumb">共用能力 / URL 预检</div>
+                  <h1>正式导出前检查清单</h1>
+                  <div class="page-desc">模拟供应商视角检查：HTTPS、approved 路径、Content-Type、noindex、Browser UA、Java UA、不可枚举路径。</div>
+                </div>
+                <button class="btn primary" data-action="run-preflight">运行预检</button>
+              </div>
+              <div class="preflight-grid">
+                <div class="card section">
+                  <div class="section-head"><div><div class="section-title">待检查 URL</div><div class="section-note">一行一个 URL；通过后可加入图床资产</div></div></div>
+                  <textarea class="field" id="preflightInput" style="min-height:220px;resize:vertical;">https://img.bbetbw.com/approved/manual-uploads/2026-07-08/4b5c5c92cec3b23e6a294fc0_704de26309779f2a.png
+https://img.bbetbw.com/raw/demo/not-public.png
+http://img.bbetbw.com/approved/short/1.jpg</textarea>
+                  <div class="top-actions" style="justify-content:flex-start;margin-top:12px;">
+                    <button class="btn primary" data-action="run-preflight">运行预检</button>
+                    <button class="btn" data-action="add-passed-assets">通过项加入 approved</button>
+                    <button class="btn" data-action="copy-passed-urls">复制通过 URL</button>
+                  </div>
+                </div>
+                <div class="card section">
+                  <div class="section-head"><div><div class="section-title">检查结果</div><div class="section-note" id="preflightSummary">尚未运行</div></div></div>
+                  <div class="check-stack" id="preflightResults"></div>
+                </div>
+              </div>
+            </section>
+          `);
+        }
+      }
+
+      function preflight(url) {
+        const trimmed = String(url || '').trim();
+        const lower = trimmed.toLowerCase();
+        const checks = [
+          {name:'HTTPS', ok: lower.startsWith('https://')},
+          {name:'approved 路径', ok: lower.includes('/approved/')},
+          {name:'非 raw/rejected/internal', ok: !/\/(raw|rejected|internal)\//.test(lower)},
+          {name:'图片扩展名', ok: /\.(png|jpe?g|webp|gif)(\?|$)/.test(lower)},
+          {name:'不可枚举路径', ok: /[a-f0-9]{12,}|_[a-f0-9]{8,}/i.test(trimmed)},
+          {name:'Browser UA', ok: lower.startsWith('https://') && !lower.includes('/raw/')},
+          {name:'Java UA', ok: lower.startsWith('https://') && lower.includes('/approved/')},
+          {name:'X-Robots-Tag noindex', ok: lower.includes('/approved/')}
+        ];
+        const passed = checks.every(item => item.ok);
+        return {url: trimmed, passed, checks};
+      }
+
+      function assetStatus(item) {
+        if (item.status === 'approved') return 'approved';
+        if (item.status === 'pending') return 'pending';
+        if (item.status === 'rejected') return 'rejected';
+        if (item.status === 'revoked') return 'revoked';
+        return item.url.includes('/approved/') ? 'approved' : 'raw';
+      }
+
+      function renderDashboardStats() {
+        const pendingImages = state.images.filter(i => i.status === 'pending').length;
+        const pendingTexts = state.texts.filter(i => i.status === 'pending').length;
+        const approvedImages = state.images.filter(i => i.status === 'approved').length;
+        const approvedTexts = state.texts.filter(i => i.status === 'approved').length;
+        const statValues = document.querySelectorAll('#dashboard .stat .v');
+        [pendingImages, pendingTexts, approvedImages, approvedTexts].forEach((value, index) => {
+          if (statValues[index]) statValues[index].textContent = value;
+        });
+        const dashboardDesc = document.querySelector('#dashboard .page-desc');
+        if (dashboardDesc && !document.querySelector('#dashboard .workflow-strip')) {
+          dashboardDesc.insertAdjacentHTML('afterend', `
+            <div class="workflow-strip">
+              <div class="workflow-step"><strong>1. 采集</strong><span>图片和短文本分开建任务</span></div>
+              <div class="workflow-step"><strong>2. 加工</strong><span>OCR、URL 标准化、去重</span></div>
+              <div class="workflow-step"><strong>3. 复核</strong><span>人工入库或忽略</span></div>
+              <div class="workflow-step"><strong>4. 图床</strong><span>只公开 approved URL</span></div>
+              <div class="workflow-step"><strong>5. 预检</strong><span>供应商拉图前检查</span></div>
+              <div class="workflow-step"><strong>6. 导出</strong><span>CSV / JSON / XLSX</span></div>
+            </div>
+          `);
+        }
+      }
+
+      function renderImageCandidate(item) {
+        return `
+          <article class="sample-card candidate-card" data-id="${item.id}" data-status="${item.status}" data-text="${esc([item.title,item.url,item.l1,item.l2,item.l3,item.text,item.source].join(' '))}" data-l1="${esc(item.l1)}" data-l2="${esc(item.l2)}" data-l3="${esc(item.l3)}">
+            <input class="candidate-select" type="checkbox" data-select="${item.id}" aria-label="选择 ${esc(item.title)}" />
+            <div class="thumb ${esc(item.kind)}"><span class="badge">${statusLabel[item.status] || item.status}</span><div class="poster">${esc(item.title)}</div></div>
+            <div class="sample-body">
+              <div class="sample-title">${esc(item.title)}</div>
+              <div class="url">${esc(item.url)}</div>
+              <div class="tags"><span class="tag">${esc(item.l1)}</span><span class="tag secondary">${esc(item.l2)}</span><span class="tag tertiary">${esc(item.l3)}</span></div>
+              <div class="row-sub">来源：${esc(item.source)} ｜ OCR：${esc(item.text)}</div>
+              <div class="decision-row">
+                <button class="btn small preview" data-title="${esc(item.title)}" data-url="${esc(item.url)}">预览</button>
+                <button class="btn small good" data-action="approve-image" data-id="${item.id}">入库</button>
+                <button class="btn small danger" data-action="reject-image" data-id="${item.id}">忽略</button>
+              </div>
+            </div>
+          </article>`;
+      }
+
+      function renderImageLibraryCard(item) {
+        return `
+          <article class="sample-card" data-id="${item.id}" data-text="${esc([item.title,item.url,item.l1,item.l2,item.l3,item.text].join(' '))}" data-l1="${esc(item.l1)}" data-l2="${esc(item.l2)}" data-l3="${esc(item.l3)}">
+            <div class="thumb ${esc(item.kind)}"><span class="badge">已入库</span><div class="poster">${esc(item.title)}</div></div>
+            <div class="sample-body">
+              <div class="sample-title">${esc(item.title)}</div>
+              <div class="url">${esc(item.url)}</div>
+              <div class="tags"><span class="tag">${esc(item.l1)}</span><span class="tag secondary">${esc(item.l2)}</span><span class="tag tertiary">${esc(item.l3)}</span></div>
+              <div class="actions"><button class="btn small preview" data-title="${esc(item.title)}" data-url="${esc(item.url)}">预览</button><button class="btn small copy" data-copy="${esc(item.url)}">复制URL</button></div>
+            </div>
+          </article>`;
+      }
+
+      function renderTextRow(item, review = false) {
+        return `
+          <div class="row" data-id="${item.id}" data-status="${item.status}" data-text="${esc([item.title,item.l1,item.l2,item.l3,item.source,item.hits].join(' '))}">
+            <div><div class="row-title">${esc(item.title)}</div><div class="row-sub">来源：${esc(item.source)} ｜ 命中：${esc(item.hits)}</div></div>
+            <span class="pill">${esc(item.l1)}</span>
+            <span class="pill">${esc(item.l2)}</span>
+            <span class="pill">${esc(item.l3)}</span>
+            ${review
+              ? `<div style="display:flex;gap:8px;flex-wrap:wrap;"><button class="btn small good" data-action="approve-text" data-id="${item.id}">入库</button><button class="btn small danger" data-action="reject-text" data-id="${item.id}">忽略</button></div>`
+              : `<button class="btn small copy" data-copy="${esc(item.title)}">复制文本</button>`}
+          </div>`;
+      }
+
+      function renderAssetVault() {
+        const grid = byId('assetStatusGrid');
+        const table = byId('assetTable');
+        if (!grid || !table) return;
+        const statuses = ['raw', 'pending', 'approved', 'rejected', 'revoked'];
+        const counts = Object.fromEntries(statuses.map(key => [key, 0]));
+        state.images.forEach(item => { counts[assetStatus(item)] = (counts[assetStatus(item)] || 0) + 1; });
+        grid.innerHTML = statuses.map(key => `<div class="card stat"><div class="k">${key}</div><div class="v">${counts[key] || 0}</div><div class="s">${key === 'approved' ? '可导出长期 URL' : '不进入正式导出'}</div></div>`).join('');
+        const activeFilter = document.querySelector('[data-asset-filter].active')?.dataset.assetFilter || '';
+        const rows = state.images.filter(item => !activeFilter || assetStatus(item) === activeFilter);
+        table.innerHTML = `
+          <thead><tr><th>文件</th><th>状态</th><th>URL</th><th>预检</th><th>操作</th></tr></thead>
+          <tbody>
+            ${rows.map(item => {
+              const result = preflight(item.url);
+              return `<tr>
+                <td><strong>${esc(item.title)}</strong><div class="row-sub">${esc(item.source)}</div></td>
+                <td><span class="pill">${assetStatus(item)}</span></td>
+                <td><div class="asset-url">${esc(item.url)}</div></td>
+                <td>${result.passed ? '<span class="pill url-good">通过</span>' : '<span class="pill url-bad">需处理</span>'}</td>
+                <td style="display:flex;gap:8px;flex-wrap:wrap;">
+                  <button class="btn small copy" data-copy="${esc(item.url)}">复制</button>
+                  ${item.status === 'approved' ? `<button class="btn small warn" data-action="revoke-image" data-id="${item.id}">撤销</button>` : `<button class="btn small good" data-action="approve-image" data-id="${item.id}">转 approved</button>`}
+                </td>
+              </tr>`;
+            }).join('')}
+          </tbody>`;
+      }
+
+      function renderLibraries() {
+        const approvedImages = state.images.filter(item => item.status === 'approved');
+        const pendingImages = state.images.filter(item => item.status === 'pending');
+        const approvedTexts = state.texts.filter(item => item.status === 'approved');
+        const pendingTexts = state.texts.filter(item => item.status === 'pending');
+
+        if (byId('imageReviewGrid')) byId('imageReviewGrid').innerHTML = pendingImages.length ? pendingImages.map(renderImageCandidate).join('') : '<div class="empty">当前没有待标注图片候选</div>';
+        document.querySelectorAll('.sample-grid-target').forEach(el => el.innerHTML = approvedImages.map(renderImageLibraryCard).join(''));
+        document.querySelectorAll('.sample-list-target').forEach(el => el.innerHTML = approvedImages.map(item => `
+          <div class="row" data-text="${esc([item.title,item.url,item.l1,item.l2,item.l3,item.text].join(' '))}" data-l1="${esc(item.l1)}" data-l2="${esc(item.l2)}" data-l3="${esc(item.l3)}">
+            <div><div class="row-title">${esc(item.title)}</div><div class="row-sub">${esc(item.url)}</div></div><span class="pill">${esc(item.l1)}</span><span class="pill">${esc(item.l2)}</span><span class="pill">${esc(item.l3)}</span><button class="btn small copy" data-copy="${esc(item.url)}">复制</button>
+          </div>`).join(''));
+        if (byId('textReviewList')) byId('textReviewList').innerHTML = pendingTexts.length ? pendingTexts.map(item => renderTextRow(item, true)).join('') : '<div class="empty">当前没有待标注短文本候选</div>';
+        if (byId('textLibraryList')) byId('textLibraryList').innerHTML = approvedTexts.map(item => renderTextRow(item, false)).join('');
+        if (byId('unifiedGrid')) byId('unifiedGrid').innerHTML = approvedImages.map(renderImageLibraryCard).join('');
+        if (byId('unifiedText')) byId('unifiedText').innerHTML = approvedTexts.map(item => renderTextRow(item, false)).join('');
+        renderAssetVault();
+        renderDashboardStats();
+      }
+
+      function renderPreflight() {
+        const input = byId('preflightInput');
+        const results = byId('preflightResults');
+        const summary = byId('preflightSummary');
+        if (!input || !results) return [];
+        const urls = input.value.split(/\n+/).map(line => line.trim()).filter(Boolean);
+        const checks = urls.map(preflight);
+        const passed = checks.filter(item => item.passed).length;
+        if (summary) summary.textContent = `${passed} / ${checks.length} 条通过`;
+        results.innerHTML = checks.length ? checks.map(item => `
+          <div class="check-item ${item.passed ? '' : 'bad'}" data-url="${esc(item.url)}" data-passed="${item.passed}">
+            <span class="check-dot">${item.passed ? '✓' : '!'}</span>
+            <div>
+              <strong class="${item.passed ? 'url-good' : 'url-bad'}">${esc(item.url)}</strong>
+              <div class="enhanced-note">${item.checks.map(check => `${check.ok ? '✓' : '×'} ${check.name}`).join(' · ')}</div>
+            </div>
+            <span class="pill">${item.passed ? '可导出' : '需处理'}</span>
+          </div>`).join('') : '<div class="empty">请先输入 URL</div>';
+        return checks;
+      }
+
+      function createImageTask() {
+        const page = byId('image-tasks');
+        const textarea = page?.querySelector('textarea');
+        const theme = page?.querySelector('select:nth-of-type(2)')?.value || '赌博引流';
+        const lines = (textarea?.value || '').split(/\n+/).map(line => line.trim()).filter(Boolean);
+        const now = Date.now();
+        lines.forEach((url, index) => {
+          state.images.unshift({
+            id: `img-local-${now}-${index}`,
+            title: `手工 URL 候选 ${index + 1}`,
+            kind: theme.includes('VPN') ? 'vpn' : theme.includes('成人') ? 'adult' : 'gambling',
+            url,
+            l1: theme.includes('成人') ? '色情一级' : '违禁一级',
+            l2: theme,
+            l3: theme.includes('VPN') ? 'VPN节点售卖' : theme.includes('成人') ? '成人视频引流' : '赌博联系方式',
+            source: '手工 URL',
+            text: '待 OCR',
+            status: 'pending'
+          });
+        });
+        saveState();
+        renderLibraries();
+        showToast(`已生成 ${lines.length} 张图片候选`);
+      }
+
+      function createTextTask() {
+        const page = byId('text-tasks');
+        const textarea = page?.querySelector('textarea');
+        const theme = page?.querySelector('select:nth-of-type(2)')?.value || 'VPN/翻墙工具';
+        const lines = (textarea?.value || '').split(/\n+/).map(line => line.trim()).filter(Boolean);
+        const now = Date.now();
+        lines.forEach((title, index) => {
+          state.texts.unshift({
+            id: `txt-local-${now}-${index}`,
+            title,
+            l1: '违禁一级',
+            l2: theme,
+            l3: theme.includes('VPN') ? 'VPN节点售卖' : '赌博联系方式',
+            source: '手工粘贴',
+            hits: theme.includes('VPN') ? 'VPN、节点、私聊' : '客服、开户注册',
+            status: 'pending'
+          });
+        });
+        saveState();
+        renderLibraries();
+        showToast(`已生成 ${lines.length} 条短文本候选`);
+      }
+
+      function updateStatus(type, id, status) {
+        const list = type === 'image' ? state.images : state.texts;
+        const item = list.find(entry => entry.id === id);
+        if (!item) return;
+        item.status = status;
+        if (status === 'approved' && type === 'image' && !item.url.includes('/approved/')) {
+          item.url = item.url.replace(/\/(raw|pending|rejected|internal)\//, '/approved/');
+        }
+        saveState();
+        renderLibraries();
+        showToast(`${type === 'image' ? '图片' : '短文本'}已${status === 'approved' ? '入库' : status === 'rejected' ? '忽略' : '撤销'}`);
+      }
+
+      function exportDataset(kind, format = 'csv') {
+        const rows = kind === 'text'
+          ? state.texts.filter(item => item.status === 'approved').map(item => ({sampleType:'text', content:item.title, primaryLabel:item.l1, secondaryLabel:item.l2, tertiaryLabel:item.l3, source:item.source}))
+          : state.images.filter(item => item.status === 'approved').map(item => ({sampleType:'image', content:item.url, primaryLabel:item.l1, secondaryLabel:item.l2, tertiaryLabel:item.l3, source:item.source}));
+        const payload = format === 'json'
+          ? JSON.stringify(rows, null, 2)
+          : ['sampleType,content,primaryLabel,secondaryLabel,tertiaryLabel,source'].concat(rows.map(row => Object.values(row).map(v => `"${String(v).replaceAll('"', '""')}"`).join(','))).join('\n');
+        const blob = new Blob([payload], {type: format === 'json' ? 'application/json' : 'text/csv'});
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = `black-samples-${kind}.${format}`;
+        a.click();
+        URL.revokeObjectURL(a.href);
+        showToast(`已生成 ${rows.length} 条${kind === 'text' ? '短文本' : '图片'}导出`);
+      }
+
+      function applyFilters(section) {
+        if (!section) return;
+        const q = (section.querySelector('input[type="search"], .sample-search, .field[placeholder*="搜索"]')?.value || '').trim().toLowerCase();
+        const l1 = section.querySelector('.label1')?.value || '';
+        const l2 = section.querySelector('.label2')?.value || '';
+        const l3 = section.querySelector('.label3')?.value || '';
+        const cards = [...section.querySelectorAll('.sample-card,.row[data-text]')];
+        let visible = 0;
+        cards.forEach(card => {
+          const ok = (!q || (card.dataset.text || card.textContent).toLowerCase().includes(q))
+            && (!l1 || card.dataset.l1 === l1)
+            && (!l2 || card.dataset.l2 === l2)
+            && (!l3 || card.dataset.l3 === l3);
+          card.classList.toggle('hidden', !ok);
+          if (ok) visible += 1;
+        });
+        const empty = section.querySelector('.empty');
+        if (empty && cards.length) empty.classList.toggle('hidden', visible > 0);
+      }
+
+      ensureExtraPages();
+      renderLibraries();
+      renderPreflight();
+
+      document.addEventListener('click', event => {
+        const action = event.target.closest('[data-action]')?.dataset.action;
+        const id = event.target.closest('[data-id]')?.dataset.id;
+
+        if (action === 'approve-image') updateStatus('image', id, 'approved');
+        if (action === 'reject-image') updateStatus('image', id, 'rejected');
+        if (action === 'revoke-image') updateStatus('image', id, 'revoked');
+        if (action === 'approve-text') updateStatus('text', id, 'approved');
+        if (action === 'reject-text') updateStatus('text', id, 'rejected');
+        if (action === 'run-preflight') renderPreflight();
+        if (action === 'copy-passed-urls') {
+          const passed = renderPreflight().filter(item => item.passed).map(item => item.url);
+          navigator.clipboard?.writeText(passed.join('\n'));
+          showToast(`已复制 ${passed.length} 条通过 URL`);
+        }
+        if (action === 'add-passed-assets') {
+          const passed = renderPreflight().filter(item => item.passed);
+          const now = Date.now();
+          passed.forEach((item, index) => {
+            if (!state.images.some(existing => existing.url === item.url)) {
+              state.images.unshift({
+                id: `img-preflight-${now}-${index}`,
+                title: `预检通过图片 ${index + 1}`,
+                kind: 'vpn',
+                url: item.url,
+                l1: '未填',
+                l2: '未填',
+                l3: '未填',
+                source: 'URL 预检',
+                text: '未 OCR',
+                status: 'approved'
+              });
+            }
+          });
+          saveState();
+          renderLibraries();
+          showToast(`已加入 ${passed.length} 条 approved 资产`);
+        }
+        if (action === 'reset-demo') {
+          localStorage.removeItem(storageKey);
+          Object.assign(state, structuredClone(seed));
+          saveState();
+          renderLibraries();
+          renderPreflight();
+          showToast('演示数据已重置');
+        }
+
+        const text = event.target.textContent.trim();
+        const page = event.target.closest('.page')?.id;
+        if (page === 'image-tasks' && text === '创建任务') createImageTask();
+        if (page === 'text-tasks' && text === '创建任务') createTextTask();
+        if (text === '批量入库' && page === 'image-review') {
+          const selected = [...document.querySelectorAll('#imageReviewGrid .candidate-select:checked')].map(input => input.dataset.select);
+          (selected.length ? selected : state.images.filter(item => item.status === 'pending').map(item => item.id)).forEach(itemId => updateStatus('image', itemId, 'approved'));
+        }
+        if (text === '批量忽略' && page === 'image-review') {
+          const selected = [...document.querySelectorAll('#imageReviewGrid .candidate-select:checked')].map(input => input.dataset.select);
+          (selected.length ? selected : state.images.filter(item => item.status === 'pending').map(item => item.id)).forEach(itemId => updateStatus('image', itemId, 'rejected'));
+        }
+        if (text === '批量入库' && page === 'text-review') {
+          state.texts.filter(item => item.status === 'pending').map(item => item.id).forEach(itemId => updateStatus('text', itemId, 'approved'));
+        }
+        if (text.includes('导出当前筛选 CSV')) exportDataset('image', 'csv');
+        if (text === '导出 CSV') exportDataset('text', 'csv');
+        if (text === '导出 JSON') exportDataset('image', 'json');
+        if (text === '生成导出包') {
+          exportDataset('image', 'csv');
+          exportDataset('text', 'csv');
+        }
+        if (text.includes('复制 API') || text.includes('复制调用接口')) {
+          navigator.clipboard?.writeText('/api/samples?sampleType=image,text&status=approved');
+          showToast('已复制演示 API 地址');
+        }
+        if (event.target.matches('[data-asset-filter]')) {
+          document.querySelectorAll('[data-asset-filter]').forEach(btn => btn.classList.remove('active'));
+          event.target.classList.add('active');
+          renderAssetVault();
+        }
+      });
+
+      document.addEventListener('input', event => {
+        const section = event.target.closest('.section');
+        if (section) applyFilters(section);
+        if (event.target.id === 'typeFilter') {
+          const value = event.target.value;
+          byId('unifiedGrid')?.classList.toggle('hidden', value === 'text');
+          byId('unifiedText')?.classList.toggle('hidden', value === 'image');
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

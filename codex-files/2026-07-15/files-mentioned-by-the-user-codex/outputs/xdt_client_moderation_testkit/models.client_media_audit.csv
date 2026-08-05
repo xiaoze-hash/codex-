@@ -1,0 +1,2 @@
+model_key,provider_id,provider_name,runtime,model_family,model_id,model_name,region_profile,capability_group,enabled,notes
+client__media_audit__baseline,client,XDT Maker Client,client-audit,media_audit,media-input-baseline,客户端图片/视频输入审核,cn,media_input,TRUE,用于图片输入和视频输入队列的客户端统一审核基线
